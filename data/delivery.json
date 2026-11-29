@@ -3,7 +3,7 @@
   "decision": "D30",
   "as_of": "2026-11-29",
   "execution_state": "active",
-  "current_phase": "M119",
+  "current_phase": "M120",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
   "phases": [
     {
@@ -21179,6 +21179,61 @@
         "own_delta_paths": 13
       },
       "formatter_scope": "One affected formatter and independent formatting-equivalence review passed. No product checks ran."
+    },
+    {
+      "id": "M120",
+      "title": "Independent periodic RGB-pair runtime rate control",
+      "max_working_days": 5,
+      "depends_on": [
+        "M63",
+        "M119"
+      ],
+      "scope": "Explicit CameraServer per-original-ID RGB pair rate getters/setters using existing slot output owners and schedules; preserve peer cadence and surviving original subset.",
+      "acceptance": "Meaningful independent cadence, pure selector/error/lifetime failures, removal/repair, in-flight/retirement/reset and actual two-worker RGB/calibration/stamp/sequence regressions; whole Source review then one mandatory normal/strict coverage/local DATA/exact hosted/official cycle on genuinely qualified M119.",
+      "excluded": "Scalar API widening; depth/mixed/family/trigger pair rates; rate services/CLI; new output owner/scheduler/state/worker/transport/schema/dependency/framework; Ruby/DART/MuJoCo/Fuel/cleanup/live-demo actions.",
+      "delivery_guide": "docs/M120_DELIVERY.md",
+      "source_parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
+      "source_foundation_tree": "09317f773dfff3da43582972d54ad321b9fa9028",
+      "source_foundation_reviewed": true,
+      "source_foundation_product_qualified": false,
+      "implementation_started": true,
+      "implementation_complete": true,
+      "regression_Source_complete": true,
+      "independent_whole_Source_review_complete": true,
+      "checks_run": false,
+      "future_commit": null,
+      "normal_actual": null,
+      "local_DATA_actual": null,
+      "hosted_actual": null,
+      "official_actual": null,
+      "actual_new_test_passes": null,
+      "accepted": false,
+      "Main_promoted": false,
+      "qualification_inherited": false,
+      "verification_dependency": "Actual qualified M119 adoption and independent reconciliation before M120 checks.",
+      "Source_control_declarations": {
+        "unique": 12,
+        "headless": 0,
+        "renderer": 12,
+        "shared": 0,
+        "public": 7,
+        "private": 5,
+        "new_auxiliary": 0,
+        "new_Python": 0,
+        "Python_obligation": 510
+      },
+      "formatter_run": true,
+      "formatter_child_exit_code": 0,
+      "formatter_equivalence_review_complete": true,
+      "reviewed_formatted_Source_tree": "ab09f5388ede80e48c2f0bc7d32660d55a30a5de",
+      "source_counts": {
+        "files": 1905,
+        "changed_vs_actual_parent": 49,
+        "new": 21,
+        "Rust": 30,
+        "production_Rust": 11,
+        "own_delta_paths": 12
+      }
     }
   ],
   "later_work": "Continue directly to the next useful named increment after accepting a phase while retained work remains. Each is bounded to at most five working days including independent review and mandatory checks. Independent increments may share a parallel source wave with one integrator. Full rewrite compatibility remains separate from accepted phase counts.",
@@ -21301,7 +21356,8 @@
     "M116": "in_progress",
     "M117": "in_progress",
     "M118": "in_progress",
-    "M119": "in_progress"
+    "M119": "in_progress",
+    "M120": "in_progress"
   },
   "resumed_at": "2026-11-02T22:33:50.311634Z",
   "phase_started_at": "2026-11-24T13:57:14.048804+00:00",
@@ -21348,7 +21404,8 @@
     "M116",
     "M117",
     "M118",
-    "M119"
+    "M119",
+    "M120"
   ],
   "execution_policy": "D30\u2013D32: disjoint bounded Scene and Server source work may run in parallel with independent review. Root owns shared integration and serial heavy execution. Complete implementation, regressions and guides precede consolidated checks. All accepted-predecessor, hosted, official and publication gates remain mandatory.",
   "parallel_groups": [
@@ -22859,31 +22916,38 @@
       ],
       "max_working_days": 5,
       "integration": "Disjoint output-owner and CameraServer/real-depth-image source lanes, Root integration and independent whole review. Source preparation only while M117 verifies; actual M118 qualification and adoption precede M119 checks."
+    },
+    {
+      "phases": [
+        "M120"
+      ],
+      "max_working_days": 5,
+      "integration": "Disjoint CameraServer/private and public/two-worker regression source lanes, Root integration and independent whole review. Source only on reviewed M119; actual qualified M119 adoption before M120 checks."
     }
   ],
   "acceptance_boundary": "Source completion and formatter success do not qualify M117. Require complete combined tooling/M117 staged checks, unchanged coverage/feature-disabled/native gates, independent local/hosted/official audits and formal M77 release evidence. No acceptance or Main promotion is claimed.",
   "current_delivery_group": [
-    "M119"
+    "M120"
   ],
-  "current_development_phase": "M119",
+  "current_development_phase": "M120",
   "board": {
-    "updated_at": "2026-11-29T15:17:12.978355+00:00",
+    "updated_at": "2026-11-29T16:46:44.252090+00:00",
     "current": {
-      "title": "M117 fixture correction under full verification",
+      "title": "M117 CLI coverage correction under checks; M120 source ready",
       "items": [
-        "The first cycle failed one CLI fixture test in both profiles because its intended Sensors owner was absent. Coverage export was blocked.",
-        "The test and documentation correction is independently reviewed and formatted. One full retry is running; no result is available yet.",
-        "M118 RGB and M119 depth-rate source is ready. Actual predecessor adoption and their own qualification cycles remain pending."
+        "The reviewed CLI launch coverage regression is undergoing one complete M117 check cycle. No result is available yet.",
+        "M120 independent RGB-pair rate code, 12 regression declarations and documentation are reviewed and formatted.",
+        "M118 RGB, M119 depth and M120 pair-rate source remains unqualified. Genuine predecessor adoption and each final qualification cycle are required."
       ]
     },
     "done": [
       "The Ruby-free C++ reference and retained consistency review passed; unchanged native inputs are reused.",
-      "M118 and M119 rate-control code, regression source and documentation are reviewed and formatted.",
-      "Original failure transcripts and the independent inventory are preserved; quality gates and prior assertions remain."
+      "M118–M120 rate-control implementation, regression source and documentation are reviewed and formatted.",
+      "Both earlier M117 failures and complete finding inventories are preserved; no assertion, strict base or threshold was weakened."
     ],
     "next": [
-      "Finish the corrected M117 cycle and independent local, exact hosted and official qualification.",
-      "Adopt and qualify M118, then M119, on their genuine qualified predecessors.",
+      "Finish the new M117 cycle and independent local, exact hosted and official qualification.",
+      "Adopt and qualify M118, then M119 and M120, on genuine qualified predecessors.",
       "Complete formal browser Pause/Reset and owner-confirmed shutdown proof before release acceptance."
     ],
     "blocker": {
@@ -22893,7 +22957,7 @@
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
   "parallel_source_phases": [
-    "M119"
+    "M120"
   ],
   "camera_integration": {
     "scope": "Atomic M61\u2013M64 qualification on accepted M60; no new phase",
@@ -23042,7 +23106,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "M117 corrected full verification has priority. Its failed fixture test is independently diagnosed and corrected; the full retry is running. M118 and M119 source are ready, with genuine qualified predecessor adoption and their own checks pending.",
+  "current_development_task": "The M117 CLI launch coverage correction is running its complete mandatory cycle. M118–M120 rate-control source is reviewed and formatted, with qualified predecessor adoption and each own final cycle pending.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -36771,7 +36835,7 @@
     },
     "Main_promoted": false
   },
-  "current_wave_projection_scope": "M117 complete reviewed/formatted Source has no executed result. Its genuine M116 normal parent and separately observed fresh Ruby-free reference permit bounded dependency reuse only; neither transfers qualification. Combined verification remains capacity held.",
+  "current_wave_projection_scope": "M118–M120 source is reviewed and formatted but remains unqualified. The new M117 launch-control successor is undergoing its own mandatory cycle; earlier failed results remain separate. No acceptance or result transfers.",
   "public_path_projection": {
     "pointer_count": 226,
     "historical_delivery_private_leaf_count": 183,
@@ -38024,8 +38088,8 @@
     }
   },
   "tracker_publication_current": {
-    "state": "M117_SOURCE_CAPACITY_CHECKPOINT_REVIEW_PENDING",
-    "scope": "This Source checkpoint awaits Root review and one bounded board cycle before publication.",
+    "state": "M120_READY_M117_LAUNCH_COVERAGE_NORMAL_ACTIVE_REVIEW_PENDING",
+    "scope": "This source checkpoint awaits Root review and one bounded board cycle before publication.",
     "browser_visual_claim": false,
     "saved_browser_permission_denial_preserved": true,
     "future_readback_scope": "Exact API payloads and Pages build metadata only; no browser retry or visual claim."
@@ -39101,7 +39165,7 @@
     "source_fields_scope": "Original Ruby-free correction and original native-reference fields remain historical. Current dependency-refresh proof is under required_native_reference_refresh; the complete active candidate is current_M117_Source."
   },
   "current_M117_Source": {
-    "state": "REVIEWED_TEST_FIXTURE_CORRECTION_FULL_RETRY_RUNNING",
+    "state": "REVIEWED_CLI_LAUNCH_COVERAGE_CORRECTION_FULL_NORMAL_RUNNING",
     "parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
     "foundation_tree": "68852ae9274b208dc7a02ce81cf00dff4f26a99f",
     "source_selection_sha256": "85ec1beb790568ed6d796f0e9fbe53d335cc22ede52fadad9772134298742376",
@@ -39112,28 +39176,28 @@
     "implementation_complete": true,
     "regression_Source_complete": true,
     "controls": {
-      "Rust_unique": 25,
-      "primary": 25,
-      "headless": 11,
-      "renderer": 19,
-      "shared": 5,
+      "Rust_unique": 26,
+      "primary": 26,
+      "headless": 12,
+      "renderer": 20,
+      "shared": 6,
       "public": 12,
-      "private": 13,
+      "private": 14,
       "new_auxiliary": 0,
       "new_Python_methods": 0,
       "expected_Python_methods": 510,
-      "scope": "Source declarations and obligations remain unchanged; partial observations belong only to the preserved failed cycle, and the active retry has no result."
+      "scope": "26 source declarations, including one new shared private CLI launch control. The active successor has no executed result or qualification."
     },
     "required_controls": {
-      "headless": 469,
-      "renderer": 399,
+      "headless": 470,
+      "renderer": 400,
       "existing_auxiliary_cases": 1,
       "existing_auxiliary_scenarios": 2
     },
-    "Source_roster_sha256": "f193c956b18b14c47ec440adcad8e75d47c883405fb20d83ab711bb2e5897179",
+    "Source_roster_sha256": "a6deffa7ebdb9986b7ba67700c6963bb8bbb53b9a8f92a4d3a9554c1a4727d58",
     "checks_run": true,
     "formatter_run": true,
-    "scope": "The reviewed test-only correction supplies the fixture Sensors precondition while preserving all four matrix cases, typed/string error assertions and child guards. One corrected mandatory cycle is running; no result is available. Production, shared fixtures and native inputs are unchanged.",
+    "scope": "One positive finite CLI launch regression, documentation and the complete finding batch are independently reviewed and formatted. The new full mandatory cycle is running with no result. Production and native inputs are unchanged; both earlier failures remain retained.",
     "Source_count": 1892,
     "changed_Source_paths": 35,
     "new_Source_paths": 8,
@@ -39162,8 +39226,8 @@
     "formatted_Source_tree": "91fe1e0106b5ef7c0e0cfc9dacbaecb7942076dc",
     "Source_roster": {
       "filename": "M117_Source_control_declarations.json",
-      "sha256": "f193c956b18b14c47ec440adcad8e75d47c883405fb20d83ab711bb2e5897179",
-      "bytes": 15859,
+      "sha256": "a6deffa7ebdb9986b7ba67700c6963bb8bbb53b9a8f92a4d3a9554c1a4727d58",
+      "bytes": 16554,
       "mode": 436
     },
     "whole_Source_metadata": {
@@ -39185,15 +39249,15 @@
       "mode": 436
     },
     "held_normal_Source": {
-      "filename": "run-m117-depth-preflight-correction-final-checks-held.py",
-      "sha256": "3cce6f49e53a6a5fa5fff223aa5a9ed3c5e80f6db37c7ded8516d645e556e26f",
-      "bytes": 19380,
+      "filename": "run-m117-depth-dispatch-coverage-correction-final-checks-held.py",
+      "sha256": "c93eddd827041e8851012edfbc3031872577c405951ec1f92623a59d44cb9b2e",
+      "bytes": 19412,
       "mode": 436
     },
-    "held_normal_Source_review": "Independent whole Source CLEAR; Root released exactly one execution-flag inverse. All prior caps, guards and gates remain.",
+    "held_normal_Source_review": "Independent whole source, formatting-equivalence, metadata and release binding reviews are clear. Root launched exactly one execution-flag inverse; all gates and guards remain.",
     "required_control_obligations": {
-      "headless": 469,
-      "renderer": 399,
+      "headless": 470,
+      "renderer": 400,
       "existing_auxiliary_cases": 1,
       "existing_auxiliary_scenarios": 2
     },
@@ -39214,7 +39278,7 @@
     "qualification_inherited": false,
     "delivery_guide_url": null,
     "all_eight_native_bootstrap_inputs_unchanged": true,
-    "native_reference_scope": "Existing genuine native reference6f499279 is reused under exact eight-input identity; no SDK rebuild or product result transfer. Current candidate tree differs only by reviewed test/docs correction.",
+    "native_reference_scope": "Genuine native reference6f499279 remains built from0a8f76b1 and is reused under exact eight-input identity. Current79f128dd adds one reviewed CLI test and docs only; no SDK rebuild or product result transfer.",
     "capacity_hold": {
       "state": "RESOLVED_BY_EXTERNAL_CAPACITY_RESTORATION",
       "required_initial_SSD_bytes": 35433480192,
@@ -39240,26 +39304,26 @@
       "mode": 436
     },
     "Source_and_formatting_review_complete": true,
-    "checks_run_scope": "The earlier complete cycle failed and is preserved under previous_failed_full_normal. A new corrected cycle is active; no successful result is claimed.",
-    "current_reviewed_tree": "2d8a296dba41827649ebe1fb67e9f1fa7938a04c",
+    "checks_run_scope": "Both preceding full cycles failed and remain retained. The new launch-control successor is running its own complete mandatory cycle; no normal pass, local success audit or commit is claimed.",
+    "current_reviewed_tree": "79f128dd29ab1ff046e5aa7c9a2f55c4db0e3128",
     "current_source_snapshot": {
       "filename": "source-snapshot.json",
-      "sha256": "9ce8688cc762a69bb57b8239b49ccef4d8856b25c4d8743092e53868a8fc5e7e",
-      "bytes": 566117,
+      "sha256": "5cf47d6934cf466c4bfacf0b2b0d902174d546ee5804f7393ad9c61b397e9f8e",
+      "bytes": 565917,
       "mode": 436
     },
     "current_source_review": {
       "filename": "source-review.json",
-      "sha256": "3a0349ea98d51a902ac7313b1cdcc3c837788012ea5cfbd44ebd7671542c66b5",
-      "bytes": 3779,
+      "sha256": "13464483035568ef079c08d6b01667d4a6da8a9d5fd54f30d584287a9aac929b",
+      "bytes": 4614,
       "mode": 436
     },
     "current_source_census": null,
-    "original_formatted_source_fields_scope": "The original91fe formatter/tree/snapshot/review/census are historical. Production Rust and the other18affected Rust paths are unchanged; the corrected CLI test has its own reviewed formatter. Current successor identity is current_reviewed_tree and current_source_*.",
-    "released_normal_source_sha256": "42f3994ce40deedda01d2460b57af50b4fbf7bb4b6e825b6e31017e7620cc1c8",
+    "original_formatted_source_fields_scope": "Original91fe formatter/tree/snapshot/review/census fields are historical. Production Rust and the other18affected Rust paths remain unchanged; the appended CLI test has its own reviewed final formatter. Current successor identity is current_reviewed_tree and current_source_*.",
+    "released_normal_source_sha256": "48d50917bc4e2c1177a3f947f35227bec2b9ea8429927d5d9a0eedf7d9c2f0a2",
     "normal_launch": {
-      "Root_session": 39597,
-      "launch_tool": "02e06a",
+      "Root_session": 93056,
+      "launch_tool": "36c343",
       "actual_terminal_exit_code": null,
       "actual_git_exit_code": null,
       "state": "RUNNING"
@@ -39352,6 +39416,113 @@
       "four_matrix_cases_and_error_assertions_preserved": true,
       "independent_Source_and_formatter_equivalence_clear": true,
       "Source_counts_unchanged": true
+    },
+    "latest_failed_full_normal": {
+      "state": "FAILED_NOT_QUALIFICATION",
+      "tree": "2d8a296dba41827649ebe1fb67e9f1fa7938a04c",
+      "Root_session": 39597,
+      "terminal_tool": "4cfcb1",
+      "actual_external_exit_code": 1,
+      "actual_Git_exit_code": 1,
+      "seconds": 4490.565086395014,
+      "failure_record": {
+        "filename": "m117-depth-preflight-correction-normal-failure.json",
+        "sha256": "8210ed4a0ec3cdfce5edbf58c1a7070b26e7f206b0c72d39fd9c4bb14cbc7a81",
+        "bytes": 2288,
+        "mode": 436
+      },
+      "confirmed_failure": "CLI changed executable lines 76/97 must exceed 95%, both profiles",
+      "complete_available_failure_inventory_pending": false,
+      "retry_released": false,
+      "heavy_job_active": false,
+      "qualified": false,
+      "accepted": false,
+      "independent_failure_inventory": {
+        "filename": "m117-depth-preflight-correction-failure-inventory.json",
+        "sha256": "5768fc6174fe23179fe282ded398783ea24a62c97ea37072cecd591d81bae557",
+        "bytes": 3017,
+        "mode": 436
+      },
+      "all_tests_failed_count": 0,
+      "only_failed_coverage_domain": "gz-sim-cli changed executable lines across 22 strict bases, both profiles",
+      "workspace_and_all_crate_aggregate_coverage_passed": true,
+      "successor_scope": "Failure remains failed. The separately reviewed79f128dd successor has its own active cycle; no result transfers."
+    },
+    "historical_preflight_correction_source": {
+      "current_reviewed_tree": "2d8a296dba41827649ebe1fb67e9f1fa7938a04c",
+      "current_source_snapshot": {
+        "filename": "source-snapshot.json",
+        "sha256": "9ce8688cc762a69bb57b8239b49ccef4d8856b25c4d8743092e53868a8fc5e7e",
+        "bytes": 566117,
+        "mode": 436
+      },
+      "current_source_review": {
+        "filename": "source-review.json",
+        "sha256": "3a0349ea98d51a902ac7313b1cdcc3c837788012ea5cfbd44ebd7671542c66b5",
+        "bytes": 3779,
+        "mode": 436
+      },
+      "held_normal_Source": {
+        "filename": "run-m117-depth-preflight-correction-final-checks-held.py",
+        "sha256": "3cce6f49e53a6a5fa5fff223aa5a9ed3c5e80f6db37c7ded8516d645e556e26f",
+        "bytes": 19380,
+        "mode": 436
+      },
+      "released_normal_source_sha256": "42f3994ce40deedda01d2460b57af50b4fbf7bb4b6e825b6e31017e7620cc1c8",
+      "normal_launch": {
+        "Root_session": 39597,
+        "launch_tool": "02e06a",
+        "actual_terminal_exit_code": 1,
+        "actual_git_exit_code": 1,
+        "state": "FAILED",
+        "terminal_tool": "4cfcb1"
+      },
+      "normal_actual": {
+        "filename": "m117-depth-preflight-correction-normal-failure.json",
+        "sha256": "8210ed4a0ec3cdfce5edbf58c1a7070b26e7f206b0c72d39fd9c4bb14cbc7a81",
+        "bytes": 2288,
+        "mode": 436
+      },
+      "controls": {
+        "Rust_unique": 25,
+        "primary": 25,
+        "headless": 11,
+        "renderer": 19,
+        "shared": 5,
+        "public": 12,
+        "private": 13,
+        "new_auxiliary": 0,
+        "new_Python_methods": 0,
+        "expected_Python_methods": 510,
+        "scope": "Retained Source obligations are unchanged. All tests passed in the failed coverage cycle; one new CLI regression is being authored, with no executed result."
+      },
+      "Source_roster": {
+        "filename": "M117_Source_control_declarations.json",
+        "sha256": "f193c956b18b14c47ec440adcad8e75d47c883405fb20d83ab711bb2e5897179",
+        "bytes": 15859,
+        "mode": 436
+      },
+      "scope": "Frozen prior test-fixture correction and actual failed cycle; current launch-control successor is bound separately."
+    },
+    "launch_coverage_correction": {
+      "changed_paths": 8,
+      "new_shared_private_CLI_controls": 1,
+      "production_changed": false,
+      "native_inputs_changed": false,
+      "old_test_prefix_bytes_preserved": 7604,
+      "complete_failure_batch_closed": true,
+      "independent_whole_Source_review_complete": true,
+      "formatter_actual": {
+        "filename": "m117-dispatch-coverage-final-format.json",
+        "sha256": "5cf7701abb7ded62857024dce8b8c1d1966cd20aa0dcb2f1cff43996fb812098",
+        "bytes": 825,
+        "mode": 436
+      },
+      "formatter_Root_tool": "9505bc",
+      "formatter_child_exit_code": 0,
+      "formatter_seconds": 0.014424173976294696,
+      "formatter_equivalence_review_complete": true,
+      "new_test_results": null
     }
   },
   "current_M118_Source": {
@@ -39433,7 +39604,7 @@
     "accepted": false,
     "Main_promoted": false,
     "qualification_inherited": false,
-    "verification_dependency": "Adopt the genuinely qualified M118 successor and review resulting differences before any M119 product checks. M117 is running separately; source copying conveys no qualification.",
+    "verification_dependency": "Adopt the genuinely qualified M118 successor and review resulting differences before M119 product checks. The new M117 correction is undergoing verification; source copying conveys no qualification.",
     "native_inputs_changed": false,
     "old_test_bodies_changed": false,
     "reviewed_formatted_tree": "09317f773dfff3da43582972d54ad321b9fa9028",
@@ -39457,6 +39628,65 @@
       "affected_files": 6,
       "files_changed": 3,
       "production_files_byte_exact": 3,
+      "independent_equivalence_review_complete": true
+    }
+  },
+  "current_M120_Source": {
+    "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_QUALIFIED_PREDECESSOR_PENDING",
+    "scope": "Explicit CameraServer per-original-ID RGB pair rate getters/setters using existing slot output owners and schedules; preserve peer cadence and surviving original subset.",
+    "source_parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
+    "reviewed_source_foundation_tree": "09317f773dfff3da43582972d54ad321b9fa9028",
+    "source_foundation_product_qualified": false,
+    "implementation_complete": true,
+    "regression_Source_complete": true,
+    "independent_Source_review_complete": true,
+    "Source_control_declarations": {
+      "unique": 12,
+      "headless": 0,
+      "renderer": 12,
+      "shared": 0,
+      "public": 7,
+      "private": 5,
+      "new_auxiliary": 0,
+      "new_Python": 0,
+      "Python_obligation": 510
+    },
+    "formatter_run": true,
+    "checks_run": false,
+    "actual_new_test_passes": null,
+    "normal_actual": null,
+    "local_DATA_actual": null,
+    "hosted_actual": null,
+    "official_actual": null,
+    "future_commit": null,
+    "accepted": false,
+    "Main_promoted": false,
+    "qualification_inherited": false,
+    "verification_dependency": "Actual qualified M119 adoption and independent reconciliation before M120 checks.",
+    "old_test_bodies_changed": false,
+    "native_inputs_changed": false,
+    "formatter_child_exit_code": 0,
+    "formatter_equivalence_review_complete": true,
+    "reviewed_formatted_tree": "ab09f5388ede80e48c2f0bc7d32660d55a30a5de",
+    "Source_count": 1905,
+    "changed_Source_paths": 49,
+    "new_Source_paths": 21,
+    "affected_Rust_paths": 30,
+    "changed_production_Rust_paths": 11,
+    "own_feature_delta_paths": 12,
+    "old_test_files_preserved": 728,
+    "source_completion": {
+      "filename": "m120-source-completion.json",
+      "sha256": "4929aa9ba76b7f39f9803d104b7d5c17cc3459905083ef946d4401851092167d",
+      "bytes": 4278,
+      "mode": 436
+    },
+    "formatter": {
+      "actual_Root_tool": "854cb4",
+      "actual_child_exit_code": 0,
+      "seconds": 0.05705869500525296,
+      "affected_files": 5,
+      "files_changed": 4,
       "independent_equivalence_review_complete": true
     }
   }
