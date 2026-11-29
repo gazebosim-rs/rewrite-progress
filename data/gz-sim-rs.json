@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-11-25T06:10:41.950727+00:00",
+  "updated_at": "2026-11-29T13:37:04.978658+00:00",
   "state": "active",
-  "summary": "M118 periodic RGB rate-control code is reviewed and formatted. Product verification awaits capacity and genuine M117 predecessor qualification.",
+  "summary": "Work resumed. Disk capacity is restored; a native dependency refresh after host security updates precedes M117 qualification. M118 source is reviewed and ready.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
@@ -13,13 +13,13 @@
     },
     {
       "id": "M117",
-      "title": "Reviewed source; verification capacity-held",
-      "detail": "Implementation, regression source, docs, formatting and all held audit tooling are independently reviewed. The full check cycle awaits the unchanged SSD reserve; no qualification is inherited."
+      "title": "Native-reference refresh before final checks",
+      "detail": "M117 source, regressions, documentation, formatting and audit tooling are independently reviewed. Host security updates require a reviewed dependency refresh and fresh native reference before qualification on a new successor. No M117 product checks have started."
     },
     {
       "id": "M77-persistent-demo",
-      "title": "Persistent demo restored; formal proof pending",
-      "detail": "The no-expiry demo is operational again under the owner instruction to leave it running. The prior unexpected failure and OOM flag are preserved with unknown cause. Formal browser observation and owner-confirmed shutdown proof remain incomplete."
+      "title": "Persistent demo protected; formal proof pending",
+      "detail": "The owner requires no automatic expiry and confirmation before stopping or restarting the live demo. Formal browser observation and owner-confirmed shutdown proof remain incomplete."
     }
   ],
   "accepted_slices": [
@@ -1035,13 +1035,13 @@
     }
   ],
   "remaining": [
-    "Restore capacity and qualify the frozen M117 candidate.",
+    "Refresh the native reference, then qualify M117 with the reviewed dependency refresh.",
     "Adopt and review the M118 delta against that qualified predecessor, then run its complete final check cycle.",
     "Complete formal browser Pause/Reset and owner-confirmed shutdown proof before release acceptance."
   ],
   "blockers": [
     "Release acceptance awaits formal browser and owner-confirmed shutdown evidence. The recorded browser permission denial remains unresolved.",
-    "Frozen M117 verification requires the unchanged 33 GiB initial SSD reserve. The latest observation remains below it; the existing owner capacity decision is pending."
+    "Host security updates changed binutils and native library inputs. Review the dependency refresh and qualify a fresh reference before M117 product verification; no owner action is needed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1092,7 +1092,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted metrics still describe M76. M115 is source-qualified and unaccepted; M116 owns a normal pass. M117 verification remains capacity-held. M118 code and 14 new Rust declarations are reviewed, not product-qualified. Its final cycle needs the genuine M117 successor and all local, hosted, official and formal release gates.",
+    "note": "Accepted metrics still describe M76. M115 is source-qualified and unaccepted; M116 owns a normal pass. M117 awaits native-reference refresh after host updates. M118 code and 14 new Rust declarations are reviewed, not product-qualified. Local, hosted, official and formal release gates remain.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -14231,7 +14231,7 @@
       }
     },
     "tracker_publication_current": {
-      "state": "M117_SOURCE_CAPACITY_CHECKPOINT_REVIEW_PENDING",
+      "state": "RESUMED_NATIVE_REFERENCE_REFRESH_SOURCE_REVIEW_PENDING",
       "scope": "This Source checkpoint awaits Root review and one bounded board cycle before publication.",
       "browser_visual_claim": false,
       "saved_browser_permission_denial_preserved": true,
@@ -14244,7 +14244,7 @@
       "depends_on": [
         "M115"
       ],
-      "scope": "The fourth complete M116 normal passed on commit 1a3706d1 / tree 6d286 after 4,502.547 seconds. Independent retained audit and hosted qualification remain held while the separate reviewed Ruby-free native tooling candidate completes its full required checks. Its fresh selected reference passed; full product checks are held on SSD capacity.",
+      "scope": "The fourth complete M116 normal passed on commit 1a3706d1 after 4,502.547 seconds. Its independent and hosted qualification is superseded by the combined M117 cycle, which also qualifies reviewed Ruby-free tooling and the required native dependency refresh.",
       "acceptance": "Complete implementation, meaningful regressions, guides and independent Source review; close all findings before one affected formatter and consolidated mandatory staged hook. Prove native Boolean admission and actual software-rendered Image/CameraInfo pixels, calibration, sequence and early stamps; quiet, pause/busy/inactive/no-demand, reset/removal/metadata/callback retirement and original-key ownership. Require both profiles, strict workspace/crate/changed-base coverage, own local DATA, exact hosted CI and official originals. Formal browser/shutdown gates remain.",
       "excluded": "Depth/mixed/multi-RGB triggering, new workers/renderers/protocols/schemas/SDK or backend campaigns, scheduler frameworks, DART/MuJoCo, Fuel, live demo and cleanup changes.",
       "delivery_guide": "docs/M116_DELIVERY.md",
@@ -15160,13 +15160,13 @@
       "independent_retained_audit_state": "HELD",
       "hosted_qualification_state": "HELD",
       "official_qualification_state": "HELD",
-      "no_Ruby_tooling_gate": "current_no_Ruby_tooling_Source.capacity_hold",
+      "no_Ruby_tooling_gate": "current_no_Ruby_tooling_Source.required_native_reference_refresh",
       "normal_execution_state": "PASSED"
     },
     "current_no_Ruby_tooling_Source": {
-      "state": "CODE_SOURCE_REVIEW_CLEAR_FRESH_CPP_REFERENCE_PASSED_FULL_CHECKS_CAPACITY_HELD",
+      "state": "CODE_SOURCE_CLEAR_NATIVE_REFERENCE_REFRESH_REQUIRED",
       "task": "TOOL-NO-RUBY",
-      "scope": "Complete Ruby-free native-client tooling and regression Source passed independent review. One fresh selected C++ reference build and probe passed; the required product full normal and hosted qualification have not run. Full checks await the unchanged 33 GiB initial SSD reserve.",
+      "scope": "Ruby-free tooling source is independently reviewed. Host security updates require the exact binutils dependency pin and native reference to be refreshed before the combined M117 product cycle. Disk capacity is restored; no product checks have started.",
       "owner_guidance": {
         "filename": "owner-no-ruby-guidance.json",
         "sha256": "86bceff1c20bbad6dc65a5d7ae9babd5c46980a8830906341793bde0a821c5cf",
@@ -15255,7 +15255,7 @@
       "product_checks_run": false,
       "expected_tests_scope": "510 Python method declarations are required obligations; no execution result is claimed.",
       "capacity_hold": {
-        "state": "HELD_PENDING_OWNER_CAPACITY_DECISION",
+        "state": "RESOLVED_BY_EXTERNAL_CAPACITY_RESTORATION",
         "observed_SSD_bytes": 34434772992,
         "observation_basis": {
           "filename": "fresh-build-result.json",
@@ -15266,16 +15266,24 @@
         "required_initial_SSD_bytes": 35433480192,
         "shortfall_bytes": 998707200,
         "owner_requested_free_SSD_GiB": 36,
-        "owner_decision": "pending",
+        "owner_decision": "Owner chose to free or add space; fresh observation exceeds the retained starting reserve.",
         "fresh_resource_admission_passed": false,
         "full_normal_released": false,
         "future_fit_guarantee": false,
-        "new_cleanup_authorized": false
+        "new_cleanup_authorized": false,
+        "latest_observed_SSD_bytes": 274515013632,
+        "current_capacity_blocker": false
       },
-      "combined_product_verification_phase": "M117"
+      "combined_product_verification_phase": "M117",
+      "required_native_reference_refresh": {
+        "state": "SOURCE_PREPARATION",
+        "reason": "Host security updates changed the exact binutils package pin from .10 to .11, the readelf tool and four Kerberos library files. Original source and reference evidence remain intact; the dependency refresh needs its own review and qualification.",
+        "owner_decision_needed": false,
+        "product_checks_started": false
+      }
     },
     "current_M117_Source": {
-      "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_VERIFICATION_CAPACITY_HELD",
+      "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_NATIVE_REFERENCE_REFRESH_PENDING",
       "parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
       "foundation_tree": "68852ae9274b208dc7a02ce81cf00dff4f26a99f",
       "source_selection_sha256": "85ec1beb790568ed6d796f0e9fbe53d335cc22ede52fadad9772134298742376",
@@ -15307,7 +15315,7 @@
       "Source_roster_sha256": "f193c956b18b14c47ec440adcad8e75d47c883405fb20d83ab711bb2e5897179",
       "checks_run": false,
       "formatter_run": true,
-      "scope": "Explicit single triggered-depth implementation, regressions, guides, census and formatting passed independent Source review. No M117 product checks, result or commit exists. The combined Ruby-free tooling/M117 full cycle remains held on the unchanged SSD starting reserve.",
+      "scope": "M117 implementation, regressions, guides and formatting are independently reviewed. Disk capacity is restored. A reviewed native dependency refresh after host security updates precedes the combined product cycle on a new successor; no M117 product result or commit exists.",
       "Source_count": 1892,
       "changed_Source_paths": 32,
       "new_Source_paths": 8,
@@ -15388,9 +15396,9 @@
       "qualification_inherited": false,
       "delivery_guide_url": null,
       "all_eight_native_bootstrap_inputs_unchanged": true,
-      "native_reference_scope": "The separately observed Ruby-free reference may be reused only after exact eight-input and maintained-reference validation. Its build/probe pass transfers no M117 result.",
+      "native_reference_scope": "The earlier Ruby-free C++ reference originals are retained. Changed host tools/libraries require a fresh qualified reference and exact input validation before M117 checks; no old product result transfers.",
       "capacity_hold": {
-        "state": "HELD_PENDING_OWNER_CAPACITY_DECISION",
+        "state": "RESOLVED_BY_EXTERNAL_CAPACITY_RESTORATION",
         "required_initial_SSD_bytes": 35433480192,
         "observed_SSD_bytes": 34351304704,
         "observation_basis": {
@@ -15400,10 +15408,12 @@
           "mode": 436
         },
         "owner_requested_free_SSD_GiB": 36,
-        "owner_decision": "pending",
+        "owner_decision": "Owner chose to free or add space; fresh observation exceeds the retained starting reserve.",
         "full_normal_released": false,
         "new_cleanup_authorized": false,
-        "future_fit_guarantee": false
+        "future_fit_guarantee": false,
+        "latest_observed_SSD_bytes": 274515013632,
+        "current_capacity_blocker": false
       },
       "formatted_Source_review": {
         "filename": "m117-formatted-source-review.json",
@@ -15412,6 +15422,42 @@
         "mode": 436
       },
       "Source_and_formatting_review_complete": true
+    },
+    "current_M118_Source": {
+      "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_CHECKS_HELD",
+      "scope": "Programmatic rate control for one periodic RGB camera using the existing scheduler and output owner.",
+      "source_parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
+      "reviewed_source_foundation_tree": "91fe1e0106b5ef7c0e0cfc9dacbaecb7942076dc",
+      "source_foundation_product_qualified": false,
+      "guide_URL": null,
+      "implementation_complete": true,
+      "regression_Source_complete": true,
+      "independent_Source_review_complete": true,
+      "checks_run": false,
+      "Source_control_declarations": {
+        "unique": 14,
+        "headless": 2,
+        "renderer": 14,
+        "shared": 2,
+        "public": 6,
+        "private": 8,
+        "new_auxiliary": 0,
+        "new_Python": 0,
+        "Python_obligation": 510
+      },
+      "accepted": false,
+      "qualification_inherited": false,
+      "code_Source_review_complete": true,
+      "formatter_run": true,
+      "formatter_child_exit_code": 0,
+      "formatter_equivalence_review_complete": true,
+      "Source_count": 1897,
+      "changed_Source_paths": 38,
+      "new_Source_paths": 13,
+      "affected_Rust_paths": 24,
+      "changed_production_Rust_paths": 11,
+      "own_feature_delta_paths": 15,
+      "all_runtime_results": null
     }
   },
   "phase_status": {
