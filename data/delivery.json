@@ -3,7 +3,7 @@
   "decision": "D30",
   "as_of": "2026-11-29",
   "execution_state": "active",
-  "current_phase": "M120",
+  "current_phase": "M121",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
   "phases": [
     {
@@ -21234,6 +21234,60 @@
         "production_Rust": 11,
         "own_delta_paths": 12
       }
+    },
+    {
+      "id": "M121",
+      "title": "Independent periodic depth-pair runtime rate control",
+      "max_working_days": 5,
+      "depends_on": [
+        "M69",
+        "M120"
+      ],
+      "scope": "Explicit per-original-ID depth-pair rate getters/setters on existing CameraServer slots. Preserve peer cadence, surviving originals, all scalar/RGB-pair APIs and original metadata.",
+      "acceptance": "Complete source, meaningful pure mode/clock/ID/peer repair and independent cadence/nonfinite/atomicity/inflight/retirement/reset controls, plus two actual depth-worker Image/CameraInfo fullpixel/calibration/stamp/sequence cases. Whole review before one mandatory normal/strict coverage/local DATA/exact hosted/official cycle on genuinely qualified M120.",
+      "excluded": "RGB API widening; mixed/family/trigger rates; services/CLI; new state/owner/scheduler/worker/Scene/renderer/transport/schema/dependency/framework; Ruby/DART/MuJoCo/Fuel/cleanup/live-demo actions.",
+      "delivery_guide": "docs/M121_DELIVERY.md",
+      "source_parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
+      "source_foundation_tree": "ab09f5388ede80e48c2f0bc7d32660d55a30a5de",
+      "source_foundation_reviewed": true,
+      "source_foundation_product_qualified": false,
+      "implementation_started": true,
+      "implementation_complete": true,
+      "regression_Source_complete": true,
+      "independent_whole_Source_review_complete": true,
+      "checks_run": false,
+      "formatter_run": true,
+      "future_commit": null,
+      "normal_actual": null,
+      "local_DATA_actual": null,
+      "hosted_actual": null,
+      "official_actual": null,
+      "actual_new_test_passes": null,
+      "accepted": false,
+      "Main_promoted": false,
+      "qualification_inherited": false,
+      "verification_dependency": "Adopt genuinely qualified M120 and independently reconcile all resulting changes before M121 checks.",
+      "Source_control_declarations": {
+        "unique": 12,
+        "headless": 0,
+        "renderer": 12,
+        "shared": 0,
+        "public": 7,
+        "private": 5,
+        "new_auxiliary": 0,
+        "new_Python": 0,
+        "Python_obligation": 510
+      },
+      "formatter_child_exit_code": 0,
+      "formatter_equivalence_review_complete": true,
+      "source_counts": {
+        "files": 1909,
+        "changed_vs_actual_parent": 53,
+        "new": 25,
+        "Rust": 33,
+        "production_Rust": 11,
+        "own_delta_paths": 11
+      }
     }
   ],
   "later_work": "Continue directly to the next useful named increment after accepting a phase while retained work remains. Each is bounded to at most five working days including independent review and mandatory checks. Independent increments may share a parallel source wave with one integrator. Full rewrite compatibility remains separate from accepted phase counts.",
@@ -21357,7 +21411,8 @@
     "M117": "in_progress",
     "M118": "in_progress",
     "M119": "in_progress",
-    "M120": "in_progress"
+    "M120": "in_progress",
+    "M121": "in_progress"
   },
   "resumed_at": "2026-11-02T22:33:50.311634Z",
   "phase_started_at": "2026-11-24T13:57:14.048804+00:00",
@@ -21405,7 +21460,8 @@
     "M117",
     "M118",
     "M119",
-    "M120"
+    "M120",
+    "M121"
   ],
   "execution_policy": "D30\u2013D32: disjoint bounded Scene and Server source work may run in parallel with independent review. Root owns shared integration and serial heavy execution. Complete implementation, regressions and guides precede consolidated checks. All accepted-predecessor, hosted, official and publication gates remain mandatory.",
   "parallel_groups": [
@@ -22923,31 +22979,42 @@
       ],
       "max_working_days": 5,
       "integration": "Disjoint CameraServer/private and public/two-worker regression source lanes, Root integration and independent whole review. Source only on reviewed M119; actual qualified M119 adoption before M120 checks."
+    },
+    {
+      "phases": [
+        "M121"
+      ],
+      "max_working_days": 5,
+      "integration": "Disjoint application/private and public/two-depth-worker source lanes; Root integration and independent whole review. Source only on reviewed M120; actual qualified M120 adoption before checks."
     }
   ],
   "acceptance_boundary": "Source completion and formatter success do not qualify M117. Require complete combined tooling/M117 staged checks, unchanged coverage/feature-disabled/native gates, independent local/hosted/official audits and formal M77 release evidence. No acceptance or Main promotion is claimed.",
   "current_delivery_group": [
-    "M120"
+    "M118",
+    "M119",
+    "M120",
+    "M121"
   ],
-  "current_development_phase": "M120",
+  "current_development_phase": "M121",
   "board": {
-    "updated_at": "2026-11-29T16:46:44.252090+00:00",
+    "updated_at": "2026-11-29T17:37:08.494494+00:00",
     "current": {
-      "title": "M117 CLI coverage correction under checks; M120 source ready",
+      "title": "Rate-control source and integration reviewed; M117 qualification first",
       "items": [
-        "The reviewed CLI launch coverage regression is undergoing one complete M117 check cycle. No result is available yet.",
-        "M120 independent RGB-pair rate code, 12 regression declarations and documentation are reviewed and formatted.",
-        "M118 RGB, M119 depth and M120 pair-rate source remains unqualified. Genuine predecessor adoption and each final qualification cycle are required."
+        "M118–M121 RGB, depth and paired-camera rate code, regressions and documentation are reviewed and formatted.",
+        "Whole review of the single integrated rate-control candidate is clear. Its checks remain held for fully qualified M117 adoption and reconciliation.",
+        "M117 full checks are still active with no result or qualified commit. Local DATA, exact hosted CI and official audit also remain required."
       ]
     },
     "done": [
-      "The Ruby-free C++ reference and retained consistency review passed; unchanged native inputs are reused.",
-      "M118–M120 rate-control implementation, regression source and documentation are reviewed and formatted.",
-      "Both earlier M117 failures and complete finding inventories are preserved; no assertion, strict base or threshold was weakened."
+      "M121 adds 12 renderer regression declarations, including two actual depth-worker controls; all 731 older test files are unchanged.",
+      "D31 integration review is clear. One future combined cycle retains every phase observation, strict base and gate.",
+      "Both M117 failures, original contracts and frozen source are preserved; unchanged native inputs retain their own reference proof."
     ],
     "next": [
-      "Finish the new M117 cycle and independent local, exact hosted and official qualification.",
-      "Adopt and qualify M118, then M119 and M120, on genuine qualified predecessors.",
+      "Finish M117 normal, independent local DATA, exact hosted CI and official audit.",
+      "Adopt and reconcile the actual fully qualified M117 commit into the reviewed rate-control candidate.",
+      "Run one complete M118–M121 normal/local/hosted/official cycle, with separate actual evidence for each phase.",
       "Complete formal browser Pause/Reset and owner-confirmed shutdown proof before release acceptance."
     ],
     "blocker": {
@@ -22957,7 +23024,10 @@
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
   "parallel_source_phases": [
-    "M120"
+    "M118",
+    "M119",
+    "M120",
+    "M121"
   ],
   "camera_integration": {
     "scope": "Atomic M61\u2013M64 qualification on accepted M60; no new phase",
@@ -23106,7 +23176,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "The M117 CLI launch coverage correction is running its complete mandatory cycle. M118–M120 rate-control source is reviewed and formatted, with qualified predecessor adoption and each own final cycle pending.",
+  "current_development_task": "M118–M121 source and whole integrated-candidate review are complete. M117 full checks remain active with no result. Fully qualified M117 adoption and reconciliation precede one combined rate-control qualification cycle.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -36835,7 +36905,7 @@
     },
     "Main_promoted": false
   },
-  "current_wave_projection_scope": "M118–M120 source is reviewed and formatted but remains unqualified. The new M117 launch-control successor is undergoing its own mandatory cycle; earlier failed results remain separate. No acceptance or result transfers.",
+  "current_wave_projection_scope": "M118–M121 source and integrated-candidate review are clear. Actual fully qualified M117 normal/local/hosted/official success and parent adoption/reconciliation still gate one future combined cycle. Every phase observation and unchanged strict gate remains mandatory.",
   "public_path_projection": {
     "pointer_count": 226,
     "historical_delivery_private_leaf_count": 183,
@@ -38088,8 +38158,8 @@
     }
   },
   "tracker_publication_current": {
-    "state": "M120_READY_M117_LAUNCH_COVERAGE_NORMAL_ACTIVE_REVIEW_PENDING",
-    "scope": "This source checkpoint awaits Root review and one bounded board cycle before publication.",
+    "state": "M121_SOURCE_AND_D31_INTEGRATION_CLEAR_M117_QUALIFICATION_PENDING",
+    "scope": "This completed source/integration checkpoint awaits one independent tracker payload review before the prescribed check/publication cycle. No wave product check, qualification or acceptance is claimed.",
     "browser_visual_claim": false,
     "saved_browser_permission_denial_preserved": true,
     "future_readback_scope": "Exact API payloads and Pages build metadata only; no browser retry or visual claim."
@@ -39569,7 +39639,8 @@
       "original_feature_review_and_formatting_preserved": true,
       "qualification_inherited": false,
       "reviewed_composed_tree": "b88fcc0a2f536d170f7641aabc6b15b72e2b9b6a"
-    }
+    },
+    "verification_dependency": "The D31 integrated candidate is source-reviewed. Actual fully qualified M117 normal/local/hosted/official success and real parent adoption/reconciliation precede the single M118–M121 cycle. Original serial source contracts remain retained history."
   },
   "current_M119_Source": {
     "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_QUALIFIED_PREDECESSOR_PENDING",
@@ -39604,7 +39675,7 @@
     "accepted": false,
     "Main_promoted": false,
     "qualification_inherited": false,
-    "verification_dependency": "Adopt the genuinely qualified M118 successor and review resulting differences before M119 product checks. The new M117 correction is undergoing verification; source copying conveys no qualification.",
+    "verification_dependency": "The D31 integrated candidate is source-reviewed. Actual fully qualified M117 normal/local/hosted/official success and real parent adoption/reconciliation precede the single M118–M121 cycle. Original serial source contracts remain retained history.",
     "native_inputs_changed": false,
     "old_test_bodies_changed": false,
     "reviewed_formatted_tree": "09317f773dfff3da43582972d54ad321b9fa9028",
@@ -39629,7 +39700,8 @@
       "files_changed": 3,
       "production_files_byte_exact": 3,
       "independent_equivalence_review_complete": true
-    }
+    },
+    "individual_serial_adoption_history": "Adopt the genuinely qualified M118 successor and review resulting differences before M119 product checks. The new M117 correction is undergoing verification; source copying conveys no qualification."
   },
   "current_M120_Source": {
     "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_QUALIFIED_PREDECESSOR_PENDING",
@@ -39662,7 +39734,7 @@
     "accepted": false,
     "Main_promoted": false,
     "qualification_inherited": false,
-    "verification_dependency": "Actual qualified M119 adoption and independent reconciliation before M120 checks.",
+    "verification_dependency": "The D31 integrated candidate is source-reviewed. Actual fully qualified M117 normal/local/hosted/official success and real parent adoption/reconciliation precede the single M118–M121 cycle. Original serial source contracts remain retained history.",
     "old_test_bodies_changed": false,
     "native_inputs_changed": false,
     "formatter_child_exit_code": 0,
@@ -39688,6 +39760,180 @@
       "affected_files": 5,
       "files_changed": 4,
       "independent_equivalence_review_complete": true
-    }
+    },
+    "individual_serial_adoption_history": "Actual qualified M119 adoption and independent reconciliation before M120 checks."
+  },
+  "current_M121_Source": {
+    "state": "COMPLETE_REVIEWED_FORMATTED_SOURCE_NO_QUALIFICATION",
+    "scope": "Explicit per-original-ID depth-pair rate getters/setters on existing CameraServer slots. Preserve peer cadence, surviving originals, all scalar/RGB-pair APIs and original metadata.",
+    "source_parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
+    "reviewed_source_foundation_tree": "ab09f5388ede80e48c2f0bc7d32660d55a30a5de",
+    "source_foundation_product_qualified": false,
+    "implementation_complete": true,
+    "regression_Source_complete": true,
+    "independent_Source_review_complete": true,
+    "Source_control_declarations": {
+      "unique": 12,
+      "headless": 0,
+      "renderer": 12,
+      "shared": 0,
+      "public": 7,
+      "private": 5,
+      "new_auxiliary": 0,
+      "new_Python": 0,
+      "Python_obligation": 510
+    },
+    "formatter_run": true,
+    "formatter_child_exit_code": 0,
+    "formatter_equivalence_review_complete": true,
+    "reviewed_formatted_tree": "86cb8d10823e93584b213a341a9db6321b47fa94",
+    "Source_count": 1909,
+    "changed_Source_paths": 53,
+    "new_Source_paths": 25,
+    "affected_Rust_paths": 33,
+    "changed_production_Rust_paths": 11,
+    "own_feature_delta_paths": 11,
+    "old_test_files_preserved": 731,
+    "source_completion": {
+      "filename": "m121-source-completion.json",
+      "sha256": "124f746ffd2bdfe36ee44b41df3e6b32da8a795f66db0283c721df20d4144590",
+      "bytes": 4036,
+      "mode": 436
+    },
+    "formatter": {
+      "actual_Root_tool": "0cb076",
+      "actual_child_exit_code": 0,
+      "seconds": 0.05038077099015936,
+      "affected_files": 4,
+      "files_changed": 3,
+      "application_bytes_unchanged": true,
+      "independent_equivalence_review_complete": true
+    },
+    "checks_run": false,
+    "actual_new_test_passes": null,
+    "normal_actual": null,
+    "local_DATA_actual": null,
+    "hosted_actual": null,
+    "official_actual": null,
+    "future_commit": null,
+    "accepted": false,
+    "Main_promoted": false,
+    "qualification_inherited": false,
+    "native_inputs_changed": false,
+    "old_test_bodies_changed": false,
+    "verification_dependency": "The D31 integrated candidate is source-reviewed. Actual fully qualified M117 normal/local/hosted/official success and real parent adoption/reconciliation precede the single M118–M121 cycle. Original serial source contracts remain retained history."
+  },
+  "current_camera_rate_wave": {
+    "state": "SOURCE_INTEGRATION_REVIEW_CLEAR_ACTUAL_PARENT_ADOPTION_HELD",
+    "phases": [
+      "M118",
+      "M119",
+      "M120",
+      "M121"
+    ],
+    "contract": "docs/M118_M121_RATE_WAVE.md",
+    "max_working_days": 5,
+    "source_basis_tree": "86cb8d10823e93584b213a341a9db6321b47fa94",
+    "reviewed_predecessor_source_tree_not_commit": "79f128dd29ab1ff046e5aa7c9a2f55c4db0e3128",
+    "actual_Git_parent": "1a3706d19043fde0db8688fd7d5a070ffaf177dd",
+    "actual_fully_qualified_M117_commit": null,
+    "M117_current_normal_session": 93056,
+    "new_controls": {
+      "unique": 48,
+      "H": 2,
+      "R": 48,
+      "shared": 2,
+      "public": 26,
+      "private": 22
+    },
+    "combined_obligations": {
+      "unique": 116,
+      "primary": 115,
+      "H": 32,
+      "R": 98,
+      "shared": 15,
+      "public": 51,
+      "private": 65,
+      "auxiliary": 1,
+      "requiredH": 472,
+      "requiredR": 448,
+      "Python": 510
+    },
+    "strict_base_policy": "All22 actual retained bases plus real qualified M117 commit as23rd before checks; no nonexistent future commits or tree hashes.",
+    "individual_serial_adoption_contracts": "Preserved as original source-preparation history; only prospective ordering superseded under D31.",
+    "native_inputs_changed": false,
+    "rate_feature_test_bodies_changed_for_integration": false,
+    "predecessor_test_leaf_replaced_exactly": "crates/gz-sim-cli/tests/private/triggered_depth_cli.rs from reviewed79f, carrying both corrections",
+    "tests_or_lint_run": false,
+    "new_formatter_run": false,
+    "execution_released": false,
+    "qualification_inherited": false,
+    "normal_actual": null,
+    "local_DATA_actual": null,
+    "hosted_actual": null,
+    "official_actual": null,
+    "accepted": false,
+    "Main_promoted": false,
+    "independent_whole_Source_review_complete": true,
+    "integration_reviewer": "release_review whole Source plus current-alias clarification CLEAR",
+    "source_preparation_tree": "b677f574628a6df4f9e45be70d01a33117453186",
+    "whole_integration_Source_review_complete": true,
+    "source_counts": {
+      "files": 1910,
+      "changed_vs_actual_parent": 54,
+      "new": 26,
+      "Rust": 33,
+      "production_Rust": 11,
+      "own_delta_paths_vs_M121": 9
+    },
+    "Source_plan": {
+      "filename": "source-plan.json",
+      "sha256": "f76ea3fc51de517076024a91adec5bfb51163bd2b3774f776ae1c859e76af8f5",
+      "bytes": 3574,
+      "mode": 436
+    },
+    "Source_plan_independent_review_complete": true,
+    "review_state": "WHOLE_INTEGRATION_SOURCE_REVIEW_CLEAR_EXECUTION_HELD",
+    "Source_integration_review": {
+      "filename": "source-integration-review.json",
+      "sha256": "98db5203c1535054d529495180d288dce2096768269a7f27cabde241df25fe34",
+      "bytes": 3822,
+      "mode": 436
+    },
+    "functional_proof_scope": "All four phases require their own actual case, package, harness and profile observations on the shared commit; no source completion or prior pass transfers."
+  },
+  "current_M117_qualification": {
+    "state": "DEPTH_DISPATCH_COVERAGE_CORRECTION_FULL_NORMAL_ACTIVE",
+    "tree": "79f128dd29ab1ff046e5aa7c9a2f55c4db0e3128",
+    "Root_session": 93056,
+    "launch_tool": "36c343",
+    "actual_terminal_exit_code": null,
+    "new_CLI_case_headless_observation": "ok in existing full normal, tool70cddc; no targeted trial",
+    "previous_failed_normal": {
+      "state": "CORRECTED_NORMAL_FAILED_CLI_CHANGED_LINE_COVERAGE",
+      "tree": "2d8a296dba41827649ebe1fb67e9f1fa7938a04c",
+      "actual_outer_exit_code": 1,
+      "actual_Git_exit_code": 1,
+      "seconds": 4490.565086395014,
+      "confirmed_changed_line_coverage": {
+        "crate": "gz-sim-cli",
+        "covered": 76,
+        "executable": 97,
+        "requirement": "strictly greater than 95%",
+        "profiles": [
+          "headless",
+          "renderer"
+        ]
+      },
+      "failure_card": "artifacts/m117-delivery/m117-depth-preflight-correction-normal-failure.json",
+      "all_available_failure_review_pending": false,
+      "retry_released": false,
+      "qualified": false,
+      "authoritative_over_historical_current_M117_Source": true,
+      "correction_source_state": "FINITE_CLI_LAUNCH_CONTROL_COMPLETE_REVIEW_PENDING"
+    },
+    "qualified": false,
+    "authoritative_over_historical_current_M117_Source": true,
+    "retained_current_M117_Source_scope": "Current79f/session93056 is authoritative. current_M117_Source binds the same current candidate; nested0a/35836 and2d/39597 records are failed observation-time history, not other active jobs."
   }
 }
