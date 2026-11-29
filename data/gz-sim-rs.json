@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-11-29T21:40:14.320588+00:00",
+  "updated_at": "2026-11-29T23:26:15.532402+00:00",
   "state": "active",
-  "summary": "Mixed RGB/depth rate code and regression tests have completed independent review. M122 checks await a qualified predecessor and reviewed adoption. The predecessor\u2019s full cycle is still running with no result.",
+  "summary": "The corrected full normal passed locally; local DATA, exact hosted CI and official audit remain. The owner requested sustained migration-stage 1\u20137 completion, with concrete remaining work organized for parallel implementation.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
-      "id": "M122",
-      "title": "Mixed-camera rate code reviewed; checks await predecessor",
-      "detail": "Two mixed RGB/depth camera rate APIs and 14 regression declarations have completed whole independent review. Both finding classes are closed. No M122 formatter, test, build or qualification has run; genuinely qualified predecessor adoption and reconciliation must come first."
-    },
-    {
       "id": "M117-M121",
-      "title": "Corrected predecessor checks running; result unknown",
-      "detail": "The corrected predecessor remains in its one full check cycle after review and formatting of the three-class failure batch. No result, new commit or packet is known. M122 Source preparation proceeds independently; no qualification transfers. Local review, exact hosted CI and official audit remain."
+      "title": "Full normal passed; independent qualification pending",
+      "detail": "The corrected candidate passed its full normal at ee9d92c8/Git0 in 4,609.429 seconds. Original failures remain preserved. Independent retained local DATA, exact hosted CI and the official artifact audit are still pending; this is not acceptance."
     },
     {
-      "id": "M77-persistent-demo",
-      "title": "Persistent demo protected; formal proof pending",
-      "detail": "The owner requires no automatic expiry and confirmation before stopping or restarting the live demo. Formal browser observation and owner-confirmed shutdown proof remain incomplete."
+      "id": "M122",
+      "title": "Mixed-camera code reviewed; qualified adoption pending",
+      "detail": "Implementation and 14 regression declarations completed independent review. No M122 formatter, test, build or qualification has run. Adopt and reconcile a genuinely qualified predecessor before its final cycle."
+    },
+    {
+      "id": "migration-completion",
+      "title": "Remaining migration reconciled for parallel work",
+      "detail": "The owner requested sustained closure of stages 1\u20137. Existing code already implements substantial systems, assets, sensors and focused workflows; the old 78-row not-migrated register is not a current census. Concrete gaps are being split into independent bounded lanes without changing acceptance gates."
     }
   ],
   "accepted_slices": [
@@ -1035,12 +1035,12 @@
     }
   ],
   "remaining": [
-    "Finish predecessor checks, independent local review, exact hosted CI and the official artifact audit.",
-    "Adopt the genuinely qualified predecessor, review the M122 integration, then run its consolidated final cycle and required audits.",
-    "Complete formal browser Pause/Reset and owner-confirmed shutdown evidence before release acceptance."
+    "Close local DATA, exact hosted CI and official audit for the locally passed candidate.",
+    "Turn concrete stage gaps into parallel bounded implementation lanes, preserving implemented and accepted subsets instead of stale blanket counts.",
+    "Adopt the qualified predecessor for M122 and complete remaining final/release evidence, including formal browser and owner-confirmed shutdown proof."
   ],
   "blockers": [
-    "M122 final checks await a genuinely qualified predecessor and independently reviewed adoption. Its predecessor\u2019s full normal is active with no result; no owner decision is needed.",
+    "The locally passed candidate still needs independent local DATA, exact hosted CI and official audit before qualified adoption. Broader retained-scope implementation and original-test mapping remain incomplete. No owner decision is needed.",
     "Release acceptance awaits formal browser Pause/Reset and owner-confirmed shutdown evidence. The live demo remains preserved; the earlier permission denial is historical."
   ],
   "plan_status": {
@@ -1092,7 +1092,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Numerical metrics still describe accepted M76. The corrected predecessor\u2019s full cycle is active with no result; three IMU case observations passed, not the whole profile. M122 implementation and14 regression declarations completed independent review, with no checks run. No qualification transfers; genuine parent adoption, final checks, local review, exact hosted CI, official audit and formal release evidence remain.",
+    "note": "Numerical metrics still describe accepted M76. Corrected full normal passed locally at ee9d92c8/Git0; independent local DATA, exact hosted CI and official audit remain pending. M122 code is reviewed with 14 unexecuted regression declarations. Stages1\u20137 remain a broader retained-scope migration effort; implemented subsets and stale ledger labels are being reconciled. No new acceptance or overall completion percentage is claimed.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -17389,7 +17389,7 @@
     }
   },
   "current_reported_test_failures": {
-    "state": "CORRECTED_FULL_NORMAL_ACTIVE_ORIGINAL_FAILURE_BATCH_PRESERVED_NO_NEW_RESULT",
+    "state": "HISTORICAL_ORIGINAL_NINE_CASE_FAILURE_CORRECTED_FULL_NORMAL_NOW_PASSED",
     "original_Root_session": 62237,
     "original_frozen_tree": "3aa4c836ac06804dcdc36bdc7ee8cc37bd698c19",
     "observed_failed_case_count": 9,
@@ -17419,7 +17419,7 @@
       "whole_normal_pass": false
     },
     "correction": {
-      "state": "FINAL_WHOLE_SOURCE_REVIEW_CLEAR_FULL_NORMAL_ACTUALLY_ACTIVE_RESULT_UNKNOWN",
+      "state": "FULL_NORMAL_PASSED_LOCAL_HOSTED_OFFICIAL_QUALIFICATION_PENDING",
       "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
       "whole_Source_review_complete": true,
       "whole_Source_review": {
@@ -17459,8 +17459,26 @@
         "only_changes": "Two worker assertion whitespace wraps."
       },
       "normal_actual": null,
-      "normal_result": null,
-      "normal_commit": null,
+      "normal_result": {
+        "filename": "result.json",
+        "sha256": "fa8043bb583bc2ce42af3c461e59b1f16347714277bb7bc59bed6c2bd90135eb",
+        "bytes": 8077,
+        "state": "FINAL_CHECKS_PASSED",
+        "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
+        "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+        "parent": "04b31ed536f43f8ba4b26024b0dea4c48b349b5a",
+        "actual_git_exit_code": 0,
+        "elapsed_seconds": 4609.429355297994,
+        "errors": [],
+        "capacity_faults": [],
+        "Root_actual_attestation": null,
+        "local_DATA_actual": null,
+        "hosted_actual": null,
+        "official_actual": null,
+        "accepted": false,
+        "Main_promoted": false
+      },
+      "normal_commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
       "normal_packet": null,
       "preformat_whole_Source_review": {
         "filename": "scheduler-gate-corrected-whole-Source-review.json",
@@ -17468,7 +17486,7 @@
         "bytes": 1492
       },
       "normal_execution": {
-        "state": "ACTUAL_CORRECTED_FULL_COMBINED_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+        "state": "ACTUAL_CORRECTED_FULL_NORMAL_RETAINED_RESULT_PASSED_GIT0",
         "Root_session": 66629,
         "launch_tool": "078b82",
         "Root_sole_watcher": true,
@@ -17499,18 +17517,26 @@
         },
         "execution_released": true,
         "actual_terminal_exit_code": null,
-        "actual_git_exit_code": null,
-        "result": null,
-        "actual_commit": null,
+        "actual_git_exit_code": 0,
+        "result": {
+          "filename": "result.json",
+          "sha256": "fa8043bb583bc2ce42af3c461e59b1f16347714277bb7bc59bed6c2bd90135eb",
+          "bytes": 8077
+        },
+        "actual_commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
         "actual_packet": null,
-        "success_claimed": false,
+        "success_claimed": true,
         "all_qualification_complete": false,
         "retired_ordinary_compiler_objects_only_reused": true,
         "fresh_product_profiles_RAW_and_results_required": true,
         "native_builder_tree_unchanged": "3aa4c836ac06804dcdc36bdc7ee8cc37bd698c19",
         "all_eight_native_inputs_identical": true,
         "product_or_qualification_evidence_inherited": false,
-        "no_other_heavy_job_active": true
+        "no_other_heavy_job_active": true,
+        "latest_reported_observation": "Completed full normal passed; replaces prior running-only observations.",
+        "elapsed_seconds": 4609.429355297994,
+        "success_scope": "Retained full normal/Git0 only; independent local/hosted/official qualification and acceptance remain pending.",
+        "Root_actual_attestation": null
       }
     },
     "owner_decision_needed": false,
@@ -17554,9 +17580,9 @@
         "raw_future_deadline_requires_a_due_connected_imu_before_zero_or_nan_updates"
       ]
     },
-    "scope": "Historical actual original3aa failure:9unique cases/12profile observations in three classes. Corrected8d11 normal is active with no result or failures inferred from the old run.",
+    "scope": "Original3aa failed9unique cases/12profile observations in three classes; that complete batch remains historical. The corrected8d11 full normal passed Git0 at ee9d92c8. Independent local DATA/exact hosted/official evidence remain pending; no original failure is rewritten.",
     "current_corrected_normal": {
-      "state": "ACTUAL_CORRECTED_FULL_COMBINED_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+      "state": "ACTUAL_CORRECTED_FULL_NORMAL_RETAINED_RESULT_PASSED_GIT0",
       "Root_session": 66629,
       "launch_tool": "078b82",
       "Root_sole_watcher": true,
@@ -17587,18 +17613,26 @@
       },
       "execution_released": true,
       "actual_terminal_exit_code": null,
-      "actual_git_exit_code": null,
-      "result": null,
-      "actual_commit": null,
+      "actual_git_exit_code": 0,
+      "result": {
+        "filename": "result.json",
+        "sha256": "fa8043bb583bc2ce42af3c461e59b1f16347714277bb7bc59bed6c2bd90135eb",
+        "bytes": 8077
+      },
+      "actual_commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
       "actual_packet": null,
-      "success_claimed": false,
+      "success_claimed": true,
       "all_qualification_complete": false,
       "retired_ordinary_compiler_objects_only_reused": true,
       "fresh_product_profiles_RAW_and_results_required": true,
       "native_builder_tree_unchanged": "3aa4c836ac06804dcdc36bdc7ee8cc37bd698c19",
       "all_eight_native_inputs_identical": true,
       "product_or_qualification_evidence_inherited": false,
-      "no_other_heavy_job_active": true
+      "no_other_heavy_job_active": true,
+      "latest_reported_observation": "Completed full normal passed; replaces prior running-only observations.",
+      "elapsed_seconds": 4609.429355297994,
+      "success_scope": "Retained full normal/Git0 only; independent local/hosted/official qualification and acceptance remain pending.",
+      "Root_actual_attestation": null
     }
   },
   "historical_pre_M88_M89_active_work_cards": [
@@ -18987,7 +19021,25 @@
     "source_foundation_tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
     "actual_Git_parent": "04b31ed536f43f8ba4b26024b0dea4c48b349b5a",
     "predecessor_normal_session": 66629,
-    "predecessor_normal_result": null,
+    "predecessor_normal_result": {
+      "filename": "result.json",
+      "sha256": "fa8043bb583bc2ce42af3c461e59b1f16347714277bb7bc59bed6c2bd90135eb",
+      "bytes": 8077,
+      "state": "FINAL_CHECKS_PASSED",
+      "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
+      "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "parent": "04b31ed536f43f8ba4b26024b0dea4c48b349b5a",
+      "actual_git_exit_code": 0,
+      "elapsed_seconds": 4609.429355297994,
+      "errors": [],
+      "capacity_faults": [],
+      "Root_actual_attestation": null,
+      "local_DATA_actual": null,
+      "hosted_actual": null,
+      "official_actual": null,
+      "accepted": false,
+      "Main_promoted": false
+    },
     "contract_independent_Source_review_complete": true,
     "implementation_complete": true,
     "regression_Source_complete": true,
@@ -19047,6 +19099,47 @@
     "future_commit": null,
     "actual_new_test_passes": null,
     "predecessor_adopted": false,
-    "qualification_inherited": false
+    "qualification_inherited": false,
+    "predecessor_fully_qualified": false
+  },
+  "owner_migration_closure": {
+    "state": "OWNER_REQUESTED_SUSTAINED_STAGES1_THROUGH7_MIGRATION_CLOSURE",
+    "stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
+    "current_action": "Reconcile actual implementation and acceptance evidence, close current qualification, then implement concrete missing contracts.",
+    "P2_already_accepted": true,
+    "all_stages_complete": false,
+    "completion_percent": null,
+    "stale_78_system_not_migrated_register_is_current_census": false,
+    "current_implemented_system_count": null,
+    "current_missing_system_count": null,
+    "Source_present_does_not_imply_acceptance": true,
+    "proposed_parallel_lanes": [
+      "Qualification and retained-case/system ledger reconciliation",
+      "Missing physical/environmental sensor contracts",
+      "Asset and offscreen mesh/material/terrain contracts",
+      "Missing controller and dynamics contracts",
+      "Retained recording/Python/distributed workflow contracts",
+      "Current distribution and measured lifecycle/performance closeout"
+    ],
+    "retired_scope_not_reactivated": [
+      "DART",
+      "MuJoCo",
+      "Ruby product tooling",
+      "dynamic system-loader framework",
+      "standalone Messages/transport runtimes"
+    ],
+    "formal_acceptance_status_unchanged": true,
+    "qualification_gates_weakened": false,
+    "owner_decision_needed": false,
+    "stage_numbering": "Owner-requested seven completion stages; separate from historical P0\u2013P7 acceptance packets."
   }
 }
