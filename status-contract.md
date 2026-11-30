@@ -59,6 +59,12 @@ Owner scope decisions may move repositories and packets to catalog
 evidence, but retired packets do not count as completed or active release work.
 The dashboard must state when its denominator changes because of scope.
 
+For large status files, GitHub Contents can return an empty body with
+`encoding: none`. The updater reads the immutable Git blob identified by that
+response, checks its byte count and Git object identity, and then preserves the
+same timestamp, owner and compare-and-update checks. It never replaces the
+previous report with an empty document.
+
 ## Weekly deliveries (D30)
 
 P0–P7 `phase_status` remains historical/long-term acceptance evidence. The current

@@ -5,6 +5,7 @@
 import argparse
 import base64
 from datetime import datetime, timezone
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -86,12 +87,29 @@ def api(path, body=None):
     return json.loads(result.stdout)
 
 
+def previous_report(previous):
+    """Contents omits large bodies; read that exact immutable Git blob instead."""
+    source = previous
+    sha = previous['sha']
+    require(isinstance(sha, str) and len(sha) == 40 and
+            all(c in '0123456789abcdef' for c in sha), 'invalid previous blob identity')
+    if previous.get('encoding') == 'none' and previous.get('content') == '':
+        source = api(f'repos/gazebosim-rs/rewrite-progress/git/blobs/{sha}')
+        require(source.get('sha') == sha, 'previous blob identity changed')
+    require(source.get('encoding') == 'base64', 'unsupported previous report encoding')
+    raw = base64.b64decode(''.join(source['content'].split()), validate=True)
+    require(len(raw) == previous['size'], 'previous report size differs')
+    actual = hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+    require(actual == sha, 'previous report blob differs')
+    return json.loads(raw)
+
+
 def publish(data, repository):
     endpoint = f'repos/gazebosim-rs/rewrite-progress/contents/data/{repository}.json'
     payload = base64.b64encode((json.dumps(data, indent=2) + '\n').encode()).decode()
     for attempt in range(3):
         previous = api(endpoint + '?ref=status')
-        previous_data = json.loads(base64.b64decode(previous['content']))
+        previous_data = previous_report(previous)
         if previous_data == data:
             print('Report already current:', repository)
             return
