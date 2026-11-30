@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "execution_state": "active",
   "current_phase": "M122",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23039,26 +23039,26 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-11-29T23:26:15.532402+00:00",
+    "updated_at": "2026-11-30T00:34:52.908339+00:00",
     "current": {
-      "title": "Full normal passed; closing qualification and the remaining migration",
+      "title": "Hosted checks running; fixed joints and WindEffects in development",
       "items": [
-        "The corrected full check cycle passed locally. Independent retained-data review, exact hosted CI and the official audit remain pending.",
-        "The owner requested sustained completion of migration stages 1\u20137. Remaining work is being reconciled against current code so independent implementation can proceed in parallel."
+        "Exact hosted checks are running. Current release builds, package assembly, clean Ubuntu installation and their independent audits passed.",
+        "Fixed-joint and mixed-camera code await qualification. WindEffects implementation is proceeding in parallel."
       ]
     },
     "done": [
-      "The complete regression correction passed the full normal. Its earlier nine-case failure and all original evidence remain preserved.",
-      "M122 mixed-camera rate code and tests completed independent review. Accepted work and the live demo remain protected; M122 checks have not run."
+      "The full local check and independent audit passed. The exact review branch was published; hosted package installation and native reference construction succeeded.",
+      "The current package passed relocation and independent DATA. All 47 shipped worlds ran successfully in clean Ubuntu as an unprivileged user."
     ],
     "next": [
-      "Close local DATA, exact hosted CI and official audit for the locally passed candidate.",
-      "Turn concrete stage gaps into parallel bounded implementation lanes, preserving implemented and accepted subsets instead of stale blanket counts.",
-      "Adopt the qualified predecessor for M122 and complete remaining final/release evidence, including formal browser and owner-confirmed shutdown proof."
+      "Complete exact hosted and official qualification, then installed-camera and live browser/lifecycle evidence.",
+      "Integrate reviewed fixed-joint and mixed-camera changes, finish WindEffects source/review, then run one consolidated final check cycle.",
+      "Continue retained core, systems, rendering/sensor and workflow gaps; final migration acceptance is still open."
     ],
     "blocker": {
-      "text": "Local DATA and exact hosted/official qualification remain before predecessor adoption. Formal browser Pause/Reset and owner-confirmed shutdown evidence also remain incomplete; the live demo is preserved. No owner decision is needed.",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/blob/57b44de10713dc6132c5549d769dac00dc041f56/docs/M77_DELIVERY.md"
+      "text": "Release acceptance awaits exact hosted/official results and installed-camera/browser evidence. The prior demo is no longer listening; its stop time and cause are unknown. No owner decision is needed.",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
@@ -23212,7 +23212,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Complete stages 1\u20137 in a sustained effort: close the current locally passed normal through local/hosted/official qualification, reconcile remaining retained behavior, and implement independent bounded gaps in parallel. M122 Source is reviewed; checks await qualified adoption.",
+  "current_development_task": "Finish exact qualification and provisional packaging while completing bounded fixed-joint and WindEffects migration work in parallel. M122 remains reviewed Source only; no whole-migration completion is claimed.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -36953,14 +36953,21 @@
     }
   },
   "persistent_demo_current": {
-    "state": "RESTORED_OPERATIONAL_READY_NO_EXPIRY_NOT_GUI_QUALIFIED",
-    "restoration_started": true,
-    "operational_ready_observed": true,
+    "state": "LATEST_READ_ONLY_PORT_OBSERVATION_NOT_LISTENING_CAUSE_UNKNOWN",
+    "observed_at": "2026-11-30T00:00:51Z",
+    "Root_observation_tool": "366763",
+    "ports": {
+      "8082": "not_listening",
+      "9014": "not_listening",
+      "7449": "not_listening"
+    },
+    "cause": "UNKNOWN",
+    "stop_time": "UNKNOWN",
+    "Root_stop_or_restart_performed": false,
     "automatic_session_expiry": false,
     "owner_stop_recorded": false,
     "formal_browser_proof": false,
-    "prior_unrequested_failure_preserved": true,
-    "prior_OOM_cause": "UNKNOWN"
+    "prior_state_retained_in_history": true
   },
   "current_M114_Source": {
     "state": "ALL_OWN_QUALIFICATION_CLEAR_UNACCEPTED_REVIEW_REFERENCE_ONLY",
@@ -40112,7 +40119,7 @@
     "authoritative_current_qualification": "current_camera_rate_wave"
   },
   "current_camera_rate_wave": {
-    "state": "CORRECTED_FULL_NORMAL_PASSED_RETAINED_GIT0_LOCAL_HOSTED_OFFICIAL_PENDING",
+    "state": "NORMAL_AND_LOCAL_DATA_PASSED_EXACT_HOSTED_PRODUCT_CHECKS_RUNNING",
     "phases": [
       "M118",
       "M119",
@@ -40155,9 +40162,36 @@
     "new_formatter_run": false,
     "execution_released": true,
     "qualification_inherited": false,
-    "normal_actual": null,
-    "local_DATA_actual": null,
-    "hosted_actual": null,
+    "normal_actual": {
+      "filename": "scheduler-gate-correction-normal-actual.json",
+      "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+      "bytes": 3603,
+      "mode": 436
+    },
+    "local_DATA_actual": {
+      "filename": "scheduler-gate-correction-local-actual.json",
+      "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+      "bytes": 3276,
+      "mode": 436
+    },
+    "hosted_actual": {
+      "id": 46326076533,
+      "attempt": 1,
+      "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+      "job": 141545059862,
+      "locked_snapshot_packages": "success",
+      "selected_native_client_build": "success",
+      "product_checks": "running",
+      "whole_CI_passed": false,
+      "official_audit_passed": false,
+      "Root_observation_tools": [
+        "05aee3",
+        "ac5a7f"
+      ]
+    },
     "official_actual": null,
     "accepted": false,
     "Main_promoted": false,
@@ -40188,8 +40222,8 @@
     "M117_normal_running": false,
     "verification_dependency": "Retained corrected full normal is FINAL_CHECKS_PASSED at ee9d92c8/Git0. Independent local DATA, exact hosted CI and official audit remain pending before qualification and M122 adoption. No acceptance transfers.",
     "predecessor_local_DATA_state": "ACTUAL_PASSED_ATTEMPT2",
-    "hosted_writes_held": true,
-    "hosted_publication_state": "PARENT_HOSTED_FAILURE_RETAINED_NEW_COMBINED_PUBLICATION_NOT_RELEASED",
+    "hosted_writes_held": false,
+    "hosted_publication_state": "EXACT_REVIEW_REF_PUBLISHED_AND_READ_BACK",
     "predecessor_hosted_state": "PARENT_COMPLETED_FAILURE_SQLITE_CONFLICT_PRESERVED",
     "predecessor_review_publication": {
       "state": "ACTUAL_NONFORCED_EXACT_REVIEW_REF_PUBLISHED",
@@ -40573,10 +40607,56 @@
       "latest_reported_observation": "Completed full normal passed; replaces prior running-only observations.",
       "elapsed_seconds": 4609.429355297994,
       "success_scope": "Retained full normal/Git0 only; independent local/hosted/official qualification and acceptance remain pending.",
-      "Root_actual_attestation": null
+      "Root_actual_attestation": {
+        "filename": "scheduler-gate-correction-normal-actual.json",
+        "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+        "bytes": 3603,
+        "mode": 436
+      },
+      "local_DATA_actual": {
+        "filename": "scheduler-gate-correction-local-actual.json",
+        "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+        "bytes": 3276,
+        "mode": 436
+      },
+      "hosted_actual": {
+        "id": 46326076533,
+        "attempt": 1,
+        "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+        "job": 141545059862,
+        "locked_snapshot_packages": "success",
+        "selected_native_client_build": "success",
+        "product_checks": "running",
+        "whole_CI_passed": false,
+        "official_audit_passed": false,
+        "Root_observation_tools": [
+          "05aee3",
+          "ac5a7f"
+        ]
+      }
     },
     "normal_running": false,
-    "new_candidate_hosted_run": null,
+    "new_candidate_hosted_run": {
+      "id": 46326076533,
+      "attempt": 1,
+      "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+      "job": 141545059862,
+      "locked_snapshot_packages": "success",
+      "selected_native_client_build": "success",
+      "product_checks": "running",
+      "whole_CI_passed": false,
+      "official_audit_passed": false,
+      "Root_observation_tools": [
+        "05aee3",
+        "ac5a7f"
+      ]
+    },
     "predecessor_hosted_run_role": "Historical failed parent04b run46296852604, not the new candidate hosted run.",
     "actual_native27_qualification": {
       "state": "ACTUAL_NATIVE27_ADMISSION_AND_FRESH_BUILD_PASSED_INDEPENDENT_RETAINED_CONSISTENCY_CLEAR",
@@ -40656,7 +40736,7 @@
       "role": "Historical actual publication of the Source-clear-before-native checkpoint; it does not publish this new draft or imply product qualification."
     },
     "current_regression_correction": {
-      "state": "ORIGINAL_FAILURE_BATCH_CLOSED_CORRECTED_FULL_NORMAL_PASSED_LOCAL_HOSTED_PENDING",
+      "state": "NORMAL_AND_LOCAL_DATA_PASSED_EXACT_HOSTED_PRODUCT_CHECKS_RUNNING",
       "original_Root_session": 62237,
       "original_frozen_tree": "3aa4c836ac06804dcdc36bdc7ee8cc37bd698c19",
       "observed_failed_case_count": 9,
@@ -40686,7 +40766,7 @@
         "whole_normal_pass": false
       },
       "correction": {
-        "state": "FULL_NORMAL_PASSED_LOCAL_HOSTED_OFFICIAL_QUALIFICATION_PENDING",
+        "state": "NORMAL_AND_LOCAL_DATA_PASSED_EXACT_HOSTED_PRODUCT_CHECKS_RUNNING",
         "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
         "whole_Source_review_complete": true,
         "whole_Source_review": {
@@ -40725,7 +40805,12 @@
           "Rust_files": 7,
           "only_changes": "Two worker assertion whitespace wraps."
         },
-        "normal_actual": null,
+        "normal_actual": {
+          "filename": "scheduler-gate-correction-normal-actual.json",
+          "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+          "bytes": 3603,
+          "mode": 436
+        },
         "normal_result": {
           "filename": "result.json",
           "sha256": "fa8043bb583bc2ce42af3c461e59b1f16347714277bb7bc59bed6c2bd90135eb",
@@ -40738,9 +40823,36 @@
           "elapsed_seconds": 4609.429355297994,
           "errors": [],
           "capacity_faults": [],
-          "Root_actual_attestation": null,
-          "local_DATA_actual": null,
-          "hosted_actual": null,
+          "Root_actual_attestation": {
+            "filename": "scheduler-gate-correction-normal-actual.json",
+            "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+            "bytes": 3603,
+            "mode": 436
+          },
+          "local_DATA_actual": {
+            "filename": "scheduler-gate-correction-local-actual.json",
+            "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+            "bytes": 3276,
+            "mode": 436
+          },
+          "hosted_actual": {
+            "id": 46326076533,
+            "attempt": 1,
+            "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+            "status": "in_progress",
+            "conclusion": null,
+            "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+            "job": 141545059862,
+            "locked_snapshot_packages": "success",
+            "selected_native_client_build": "success",
+            "product_checks": "running",
+            "whole_CI_passed": false,
+            "official_audit_passed": false,
+            "Root_observation_tools": [
+              "05aee3",
+              "ac5a7f"
+            ]
+          },
           "official_actual": null,
           "accepted": false,
           "Main_promoted": false
@@ -40803,7 +40915,36 @@
           "latest_reported_observation": "Completed full normal passed; replaces prior running-only observations.",
           "elapsed_seconds": 4609.429355297994,
           "success_scope": "Retained full normal/Git0 only; independent local/hosted/official qualification and acceptance remain pending.",
-          "Root_actual_attestation": null
+          "Root_actual_attestation": {
+            "filename": "scheduler-gate-correction-normal-actual.json",
+            "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+            "bytes": 3603,
+            "mode": 436
+          },
+          "local_DATA_actual": {
+            "filename": "scheduler-gate-correction-local-actual.json",
+            "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+            "bytes": 3276,
+            "mode": 436
+          },
+          "hosted_actual": {
+            "id": 46326076533,
+            "attempt": 1,
+            "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+            "status": "in_progress",
+            "conclusion": null,
+            "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+            "job": 141545059862,
+            "locked_snapshot_packages": "success",
+            "selected_native_client_build": "success",
+            "product_checks": "running",
+            "whole_CI_passed": false,
+            "official_audit_passed": false,
+            "Root_observation_tools": [
+              "05aee3",
+              "ac5a7f"
+            ]
+          }
         }
       },
       "owner_decision_needed": false,
@@ -40937,12 +41078,137 @@
       "elapsed_seconds": 4609.429355297994,
       "errors": [],
       "capacity_faults": [],
-      "Root_actual_attestation": null,
-      "local_DATA_actual": null,
-      "hosted_actual": null,
+      "Root_actual_attestation": {
+        "filename": "scheduler-gate-correction-normal-actual.json",
+        "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+        "bytes": 3603,
+        "mode": 436
+      },
+      "local_DATA_actual": {
+        "filename": "scheduler-gate-correction-local-actual.json",
+        "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+        "bytes": 3276,
+        "mode": 436
+      },
+      "hosted_actual": {
+        "id": 46326076533,
+        "attempt": 1,
+        "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+        "job": 141545059862,
+        "locked_snapshot_packages": "success",
+        "selected_native_client_build": "success",
+        "product_checks": "running",
+        "whole_CI_passed": false,
+        "official_audit_passed": false,
+        "Root_observation_tools": [
+          "05aee3",
+          "ac5a7f"
+        ]
+      },
       "official_actual": null,
       "accepted": false,
       "Main_promoted": false
+    },
+    "current_qualification_checkpoint": {
+      "state": "LOCAL_PACKAGE_INSTALL_DATA_PASSED_EXACT_HOSTED_CHECKS_RUNNING",
+      "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
+      "normal_actual": {
+        "filename": "scheduler-gate-correction-normal-actual.json",
+        "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+        "bytes": 3603,
+        "mode": 436
+      },
+      "normal_terminal_exit_code": null,
+      "normal_success_basis": "retained_finalization_Git0; terminal tool outcome unavailable, not fabricated",
+      "local_DATA_actual": {
+        "filename": "scheduler-gate-correction-local-actual.json",
+        "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+        "bytes": 3276,
+        "mode": 436
+      },
+      "local_DATA_passed": true,
+      "local_counts": {
+        "headless": 2232,
+        "renderer": 1796,
+        "quiet_Python": 514
+      },
+      "review_publication": {
+        "filename": "result.json",
+        "sha256": "679909f864565479f77d9a6036107ed8cd85e192a96cdade522a7230c32acc94",
+        "bytes": 21735,
+        "mode": 384
+      },
+      "exact_nonforced_review_ref_published_and_read_back": true,
+      "hosted_actual": {
+        "id": 46326076533,
+        "attempt": 1,
+        "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+        "job": 141545059862,
+        "locked_snapshot_packages": "success",
+        "selected_native_client_build": "success",
+        "product_checks": "running",
+        "whole_CI_passed": false,
+        "official_audit_passed": false,
+        "Root_observation_tools": [
+          "05aee3",
+          "ac5a7f"
+        ]
+      },
+      "release_build_actual": {
+        "filename": "current-release-actual.json",
+        "sha256": "ff4fc16baca2f4a5dcc92170833a725195588738b2bb1449781f7d6706ceca3f",
+        "bytes": 2287,
+        "mode": 436
+      },
+      "independent_release_audit_actual": {
+        "filename": "current-release-audit-actual.json",
+        "sha256": "a59b689f181544d2ac2f779afc0f8e143cadbf106866ee029ebb284f15a0d3dc",
+        "bytes": 1933,
+        "mode": 436
+      },
+      "four_release_roles_passed": true,
+      "package_input_collection_result": {
+        "filename": "result.json",
+        "sha256": "f988d1dac9dc111b6d6f0781dfe7833838c28a72293d4ccad25cc237d7413178",
+        "bytes": 31856,
+        "mode": 436
+      },
+      "package_input_collection_passed": true,
+      "package_input_DATA_passed": true,
+      "assembly_passed": true,
+      "clean_install_passed": true,
+      "official_passed": false,
+      "accepted": false,
+      "Main_promoted": false,
+      "owner_decision_needed": false,
+      "assembly_running": false,
+      "package_input_DATA_basis": "Actual whole input DATA, assembly, independent package DATA, clean Ubuntu installation and independent retained install DATA passed; no product replay in the readers.",
+      "independent_package_DATA_passed": true,
+      "archive_bytes": 65131821,
+      "payload_files": 1672,
+      "notice_packages": 757,
+      "notice_files": 1604,
+      "clean_install_invoked": true,
+      "clean_install_Source_in_review": false,
+      "independent_clean_install_DATA_passed": true,
+      "finite_installed_worlds": 47,
+      "clean_install_actual": {
+        "filename": "current-clean-ubuntu-install-actual.json",
+        "sha256": "22b2fbc06f08f9ee10df862b832cf60885ea221092b14318134191a392a4a55a",
+        "bytes": 1861
+      },
+      "clean_install_DATA_actual": {
+        "filename": "current-clean-ubuntu-install-audit-actual.json",
+        "sha256": "dc482c2a77a058322aa46d332bb6c6c80ae9fe32376c27e7b20205889c8ce5c5",
+        "bytes": 1768
+      }
     }
   },
   "current_M117_qualification": {
@@ -41320,5 +41586,115 @@
     "qualification_gates_weakened": false,
     "owner_decision_needed": false,
     "stage_numbering": "Owner-requested seven completion stages; separate from historical P0\u2013P7 acceptance packets."
+  },
+  "current_migration_qualification": {
+    "state": "LOCAL_PACKAGE_INSTALL_DATA_PASSED_EXACT_HOSTED_CHECKS_RUNNING",
+    "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+    "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
+    "normal_actual": {
+      "filename": "scheduler-gate-correction-normal-actual.json",
+      "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+      "bytes": 3603,
+      "mode": 436
+    },
+    "normal_terminal_exit_code": null,
+    "normal_success_basis": "retained_finalization_Git0; terminal tool outcome unavailable, not fabricated",
+    "local_DATA_actual": {
+      "filename": "scheduler-gate-correction-local-actual.json",
+      "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+      "bytes": 3276,
+      "mode": 436
+    },
+    "local_DATA_passed": true,
+    "local_counts": {
+      "headless": 2232,
+      "renderer": 1796,
+      "quiet_Python": 514
+    },
+    "review_publication": {
+      "filename": "result.json",
+      "sha256": "679909f864565479f77d9a6036107ed8cd85e192a96cdade522a7230c32acc94",
+      "bytes": 21735,
+      "mode": 384
+    },
+    "exact_nonforced_review_ref_published_and_read_back": true,
+    "hosted_actual": {
+      "id": 46326076533,
+      "attempt": 1,
+      "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+      "job": 141545059862,
+      "locked_snapshot_packages": "success",
+      "selected_native_client_build": "success",
+      "product_checks": "running",
+      "whole_CI_passed": false,
+      "official_audit_passed": false,
+      "Root_observation_tools": [
+        "05aee3",
+        "ac5a7f"
+      ]
+    },
+    "release_build_actual": {
+      "filename": "current-release-actual.json",
+      "sha256": "ff4fc16baca2f4a5dcc92170833a725195588738b2bb1449781f7d6706ceca3f",
+      "bytes": 2287,
+      "mode": 436
+    },
+    "independent_release_audit_actual": {
+      "filename": "current-release-audit-actual.json",
+      "sha256": "a59b689f181544d2ac2f779afc0f8e143cadbf106866ee029ebb284f15a0d3dc",
+      "bytes": 1933,
+      "mode": 436
+    },
+    "four_release_roles_passed": true,
+    "package_input_collection_result": {
+      "filename": "result.json",
+      "sha256": "f988d1dac9dc111b6d6f0781dfe7833838c28a72293d4ccad25cc237d7413178",
+      "bytes": 31856,
+      "mode": 436
+    },
+    "package_input_collection_passed": true,
+    "package_input_DATA_passed": true,
+    "assembly_passed": true,
+    "clean_install_passed": true,
+    "official_passed": false,
+    "accepted": false,
+    "Main_promoted": false,
+    "owner_decision_needed": false,
+    "assembly_running": false,
+    "package_input_DATA_basis": "Actual whole input DATA, assembly, independent package DATA, clean Ubuntu installation and independent retained install DATA passed; no product replay in the readers.",
+    "independent_package_DATA_passed": true,
+    "archive_bytes": 65131821,
+    "payload_files": 1672,
+    "notice_packages": 757,
+    "notice_files": 1604,
+    "clean_install_invoked": true,
+    "clean_install_Source_in_review": false,
+    "independent_clean_install_DATA_passed": true,
+    "finite_installed_worlds": 47,
+    "clean_install_actual": {
+      "filename": "current-clean-ubuntu-install-actual.json",
+      "sha256": "22b2fbc06f08f9ee10df862b832cf60885ea221092b14318134191a392a4a55a",
+      "bytes": 1861
+    },
+    "clean_install_DATA_actual": {
+      "filename": "current-clean-ubuntu-install-audit-actual.json",
+      "sha256": "dc482c2a77a058322aa46d332bb6c6c80ae9fe32376c27e7b20205889c8ce5c5",
+      "bytes": 1768
+    }
+  },
+  "current_fixed_joint_Source": {
+    "state": "IMPLEMENTATION_AND_13_SOURCE_CONTROLS_INDEPENDENT_REVIEW_CLEAR_CHECKS_PENDING",
+    "scope": "One passive world-anchored fixed joint on a dynamic link in Rapier; no scalar DOF or actuation.",
+    "Source_controls": 13,
+    "review_strengthening_completed": true,
+    "Root_narrow_recheck_pending": false,
+    "tests_run": false,
+    "qualified": false,
+    "accepted": false,
+    "independent_whole_Source_review_clear": true,
+    "formatter_run": false
   }
 }
