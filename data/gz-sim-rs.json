@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-11-30T04:22:27.347444+00:00",
+  "updated_at": "2026-11-30T05:15:24.892271+00:00",
   "state": "active",
-  "summary": "The reviewed test correction is under one consolidated mandatory check cycle. Parent official and distribution audits passed; the live demo still awaits browser access.",
+  "summary": "Four additional feature batches are integrated and independently reviewed. Two assertion failures from the earlier active check are corrected in source; the combined candidate awaits final qualification.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Corrected core batch under final checks",
-      "detail": "The earlier combined run failed compilation before tests on one unsupported test helper. Its reviewed literal-only correction is now under the full mandatory cycle. Static-plane and typed contact-observation implementation proceed independently."
+      "title": "Qualify the combined geometry/contact/application source",
+      "detail": "Whole integration review passed. The active earlier check has two observed failures with reviewed source corrections; no checks have run on the combined151-declaration candidate."
     },
     {
       "id": "M117-M121",
@@ -18,8 +18,8 @@
     },
     {
       "id": "migration-contact",
-      "title": "Contact and static-plane contracts",
-      "detail": "Collision identity is integrated into the reviewed batch. Contact-force freshness, orientation and static-plane contracts remain source work; no full contact sensor or whole migration pass is claimed."
+      "title": "Complete physical contact sensing",
+      "detail": "Typed bounded contact observations and real plane support are Source CLEAR. Full ContactSensor configuration, canonical messages, scheduling and lifecycle remain under implementation contract review."
     }
   ],
   "accepted_slices": [
@@ -1035,9 +1035,9 @@
     }
   ],
   "remaining": [
-    "Finish the corrected mandatory cycle, then its local, exact CI and official audits.",
-    "Complete real browser Play, forward/turn, Pause/Reset and owner-confirmed shutdown once app policy permits access.",
-    "Continue contact sensing and static-plane contracts alongside remaining core, systems, rendering and workflow gaps."
+    "Finish the failure batch and run one consolidated mandatory cycle for the combined source.",
+    "Complete browser Play, forward/turn, Pause/Reset and owner-confirmed shutdown once app policy permits access.",
+    "Implement full contact sensing and the remaining mapped core, system, rendering and workflow requirements."
   ],
   "blockers": [
     "Automated browser qualification is blocked by a saved or managed app permission. The no-expiry demo is running. The corrected combined batch still needs its own qualification."
@@ -1091,7 +1091,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Numerical metrics retain accepted M76. Parent exact CI, package/install, six-camera DATA and official audit passed. The corrected combined batch is under its own mandatory cycle; no current result is claimed. The no-expiry demo is live and automated browser access is policy-blocked. Whole migration remains incomplete.",
+    "note": "Numerical metrics retain accepted M76. Parent exact CI, package/install, camera and official audits passed. The active earlier check has two observed assertion failures without a terminal result; the integrated new candidate is untested. Browser access remains app-policy blocked and the no-expiry demo is live. Migration is incomplete.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -19173,7 +19173,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Complete the corrected combined mandatory cycle while static-plane and typed contact-observation implementation proceeds independently; finish browser lifecycle proof once app policy permits.",
+    "current_action": "Finish collecting the two observed regression failures, then qualify the integrated and independently reviewed geometry/contact/application batch in one consolidated mandatory cycle.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -19420,7 +19420,7 @@
     }
   },
   "current_completion_wave": {
-    "state": "COMPLETE103_API_CORRECTION_FULL_NORMAL_ACTUALLY_RUNNING_NO_RESULT",
+    "state": "COMPLETE103_NORMAL_ACTIVE_TWO_REGRESSION_FAILURES_OBSERVED",
     "actual_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
     "components": [
       "CORE-FIXED-01",
@@ -19502,7 +19502,26 @@
       "result": null,
       "commit": null,
       "packet": null,
-      "accepted": false
+      "accepted": false,
+      "partial_product_failure_observed": true,
+      "terminal_failure_batch_closed": false,
+      "partial_actual": {
+        "filename": "first-observed-body-fixed-failure-partial-actual.json",
+        "sha256": "08fc1232cae0ef9dd8d3704d98f1f19cebbc2887e74f9753d987e488424a1f8f",
+        "bytes": 1446
+      },
+      "partial_failed_case": "joints::body_fixed_tests::body_fixed_definition_edits_do_not_rebind_parent_create_dof_or_enroll_actuation",
+      "correction_Source_only": "Exact Scene nonfinite error precedence and fixture-derived Hamilton quaternion component. Same case IDs/inputs/all numerical bounds; frozen active tree unchanged.",
+      "observed_partial_failed_cases": [
+        "joints::body_fixed_tests::body_fixed_definition_edits_do_not_rebind_parent_create_dof_or_enroll_actuation",
+        "sdf_prismatic_resolves_full_frames_and_reports_metres_with_a_moving_child_joint_pose"
+      ],
+      "observed_failure_classes": 2,
+      "partial_prismatic_failure_and_Source_correction": {
+        "filename": "source-correction-proposal.json",
+        "sha256": "3f22d084d16432f07cbaa130b7d1fd79c079b891c3d0b179ac8117ca2ef2f56c",
+        "bytes": 2066
+      }
     },
     "normal_passed": null,
     "local_DATA": null,
@@ -19658,6 +19677,35 @@
       "normal_retry_released": true,
       "historical_preformat_source_tree": "4b1c532e2100b160cfbeac857841bfb3dfa51a9a",
       "final_Source_binding_basis": "Root git write-tree4ec390 after only six factual post-formatter metadata updates;1961 Source files,64 Rust paths and empty formatter diff unchanged."
+    },
+    "next_parallel_Source_batches": {
+      "static_plane": {
+        "Source_complete": true,
+        "whole_Source_review_clear": true,
+        "new_declarations": 16,
+        "headless": 16,
+        "renderer": 2
+      },
+      "shape_values": {
+        "Source_complete": true,
+        "whole_Source_review_clear": true,
+        "new_declarations": 7
+      },
+      "static_embedding": {
+        "Source_complete": true,
+        "whole_Source_review_clear": true,
+        "new_declarations": 5,
+        "Python_bindings_complete": false
+      },
+      "contact_observation": {
+        "Source_complete": true,
+        "whole_Source_review_clear": true,
+        "new_declarations": 19,
+        "open_Source_finding": null,
+        "closed_Source_finding": "Reuse charged alternate buffer to preserve original solver points during removal compaction."
+      },
+      "new_feature_tests_run": false,
+      "accepted": false
     }
   },
   "current_camera_rate_wave": {
@@ -20336,5 +20384,29 @@
       },
       "owner_current_action": "Complete the reviewed103 mandatory check cycle while contact and static-plane work proceeds independently; finish browser lifecycle proof once app policy permits."
     }
+  },
+  "next_combined_source_candidate": {
+    "state": "COMBINED151_IMPLEMENTATION_AND_WHOLE_INTEGRATION_SOURCE_REVIEW_CLEAR_FINAL_CENSUS_PENDING",
+    "actual_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+    "new_primary_declarations": 151,
+    "headless": 137,
+    "renderer": 66,
+    "shared": 52,
+    "public": 73,
+    "private": 78,
+    "Source_file_count": 1983,
+    "review": {
+      "filename": "combined-source-review-before-prismatic-failure.json",
+      "sha256": "7d3091ec8f16990c065c57be5427887e3d720a8accd93d5cbe36c81f65e60121",
+      "bytes": 1354
+    },
+    "formatter_run": false,
+    "tests_lint_run": false,
+    "normal_released": false,
+    "accepted": false,
+    "qualified": false,
+    "all_four_added_batches_Source_review_clear": true,
+    "full_ContactSensor_complete": false,
+    "Python_bindings_complete": false
   }
 }
