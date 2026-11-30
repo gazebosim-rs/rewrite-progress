@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-11-29T23:26:15.532402+00:00",
+  "updated_at": "2026-11-30T00:34:52.908339+00:00",
   "state": "active",
-  "summary": "The corrected full normal passed locally; local DATA, exact hosted CI and official audit remain. The owner requested sustained migration-stage 1\u20137 completion, with concrete remaining work organized for parallel implementation.",
+  "summary": "Package and clean Ubuntu qualification passed, including 47 worlds. Hosted checks continue while fixed-joint, camera and WindEffects development proceeds in parallel.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "M117-M121",
-      "title": "Full normal passed; independent qualification pending",
-      "detail": "The corrected candidate passed its full normal at ee9d92c8/Git0 in 4,609.429 seconds. Original failures remain preserved. Independent retained local DATA, exact hosted CI and the official artifact audit are still pending; this is not acceptance."
+      "title": "Hosted and package qualification in progress",
+      "detail": "Normal/local DATA, current release builds, package assembly, clean Ubuntu installation and independent audits passed. Exact hosted product checks are running; installed-camera, browser and release acceptance remain."
+    },
+    {
+      "id": "migration-core",
+      "title": "Fixed joint reviewed; WindEffects in development",
+      "detail": "The passive fixed-joint port and 13 written controls completed independent review; no checks have run. WindEffects is being implemented with separate Scene and canonical transport owners. Both remain unqualified."
     },
     {
       "id": "M122",
-      "title": "Mixed-camera code reviewed; qualified adoption pending",
-      "detail": "Implementation and 14 regression declarations completed independent review. No M122 formatter, test, build or qualification has run. Adopt and reconcile a genuinely qualified predecessor before its final cycle."
-    },
-    {
-      "id": "migration-completion",
-      "title": "Remaining migration reconciled for parallel work",
-      "detail": "The owner requested sustained closure of stages 1\u20137. Existing code already implements substantial systems, assets, sensors and focused workflows; the old 78-row not-migrated register is not a current census. Concrete gaps are being split into independent bounded lanes without changing acceptance gates."
+      "title": "Mixed-camera Source reviewed; adoption pending",
+      "detail": "Implementation and 14 regression declarations completed independent review. Its formatter, final checks and qualified-predecessor adoption have not run."
     }
   ],
   "accepted_slices": [
@@ -1035,13 +1035,12 @@
     }
   ],
   "remaining": [
-    "Close local DATA, exact hosted CI and official audit for the locally passed candidate.",
-    "Turn concrete stage gaps into parallel bounded implementation lanes, preserving implemented and accepted subsets instead of stale blanket counts.",
-    "Adopt the qualified predecessor for M122 and complete remaining final/release evidence, including formal browser and owner-confirmed shutdown proof."
+    "Complete exact hosted and official qualification, then installed-camera and live browser/lifecycle evidence.",
+    "Finish fixed-joint, mixed-camera and WindEffects integration, independent source review and one consolidated final check cycle.",
+    "Continue retained core, systems, rendering/sensor and workflow gaps; final migration acceptance is still open."
   ],
   "blockers": [
-    "The locally passed candidate still needs independent local DATA, exact hosted CI and official audit before qualified adoption. Broader retained-scope implementation and original-test mapping remain incomplete. No owner decision is needed.",
-    "Release acceptance awaits formal browser Pause/Reset and owner-confirmed shutdown evidence. The live demo remains preserved; the earlier permission denial is historical."
+    "Release acceptance awaits exact hosted/official results and installed-camera/browser evidence. The prior demo is no longer listening; its stop time and cause are unknown. No owner decision is needed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1092,7 +1091,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Numerical metrics still describe accepted M76. Corrected full normal passed locally at ee9d92c8/Git0; independent local DATA, exact hosted CI and official audit remain pending. M122 code is reviewed with 14 unexecuted regression declarations. Stages1\u20137 remain a broader retained-scope migration effort; implemented subsets and stale ledger labels are being reconciled. No new acceptance or overall completion percentage is claimed.",
+    "note": "Numerical metrics retain accepted M76. Current normal and local DATA passed with H2232/R1796/Python514. Fresh release/package/clean Ubuntu evidence and independent audits passed, including 47 installed worlds. Hosted checks run on exact ee9d92c8; installed-camera/browser evidence remains. Fixed-joint, M122 and WindEffects work is unqualified. Whole migration remains incomplete.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1135,7 +1134,7 @@
       "bytes": 1614,
       "sha256": "98e7a6c13529cbe5ea4a7cb560b0748b28a552d1008de05fa05197cc6a4693d5"
     },
-    "qualification_scope": "Accepted measurements retain their own revision. M115 owns all four qualification passes without acceptance; M116 has no corrected normal or audit result and inherits none.",
+    "qualification_scope": "Accepted metrics retain their own revision. The current ee9d92c8 normal/local and provisional package/install proofs are separate from exact hosted/official qualification, release acceptance and the unqualified new feature candidates.",
     "accepted_baseline_revision": "dddf1f4284557c420e384d263a4365b2153dfde2",
     "M76_acceptance_receipt": {
       "bytes": 3134,
@@ -18980,14 +18979,21 @@
     }
   },
   "persistent_demo_current": {
-    "state": "RESTORED_OPERATIONAL_READY_NO_EXPIRY_NOT_GUI_QUALIFIED",
-    "restoration_started": true,
-    "operational_ready_observed": true,
+    "state": "LATEST_READ_ONLY_PORT_OBSERVATION_NOT_LISTENING_CAUSE_UNKNOWN",
+    "observed_at": "2026-11-30T00:00:51Z",
+    "Root_observation_tool": "366763",
+    "ports": {
+      "8082": "not_listening",
+      "9014": "not_listening",
+      "7449": "not_listening"
+    },
+    "cause": "UNKNOWN",
+    "stop_time": "UNKNOWN",
+    "Root_stop_or_restart_performed": false,
     "automatic_session_expiry": false,
     "owner_stop_recorded": false,
     "formal_browser_proof": false,
-    "prior_unrequested_failure_preserved": true,
-    "prior_OOM_cause": "UNKNOWN"
+    "prior_state_retained_in_history": true
   },
   "historical_pre_native27_correction_reported_test_failures": {
     "as_of": "2026-11-20T18:46:16.511800+00:00",
@@ -19102,16 +19108,33 @@
     "qualification_inherited": false,
     "predecessor_fully_qualified": false
   },
+  "historical_before_seven_stage_closure_active_cards": [
+    {
+      "id": "M122",
+      "title": "Mixed-camera rate code reviewed; checks await predecessor",
+      "detail": "Two mixed RGB/depth camera rate APIs and 14 regression declarations have completed whole independent review. Both finding classes are closed. No M122 formatter, test, build or qualification has run; genuinely qualified predecessor adoption and reconciliation must come first."
+    },
+    {
+      "id": "M117-M121",
+      "title": "Corrected predecessor checks running; result unknown",
+      "detail": "The corrected predecessor remains in its one full check cycle after review and formatting of the three-class failure batch. No result, new commit or packet is known. M122 Source preparation proceeds independently; no qualification transfers. Local review, exact hosted CI and official audit remain."
+    },
+    {
+      "id": "M77-persistent-demo",
+      "title": "Persistent demo protected; formal proof pending",
+      "detail": "The owner requires no automatic expiry and confirmation before stopping or restarting the live demo. Formal browser observation and owner-confirmed shutdown proof remain incomplete."
+    }
+  ],
   "owner_migration_closure": {
     "state": "OWNER_REQUESTED_SUSTAINED_STAGES1_THROUGH7_MIGRATION_CLOSURE",
     "stages": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
     "current_action": "Reconcile actual implementation and acceptance evidence, close current qualification, then implement concrete missing contracts.",
@@ -19139,7 +19162,116 @@
     ],
     "formal_acceptance_status_unchanged": true,
     "qualification_gates_weakened": false,
+    "owner_decision_needed": false
+  },
+  "current_migration_qualification": {
+    "state": "LOCAL_PACKAGE_INSTALL_DATA_PASSED_EXACT_HOSTED_CHECKS_RUNNING",
+    "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+    "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
+    "normal_actual": {
+      "filename": "scheduler-gate-correction-normal-actual.json",
+      "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
+      "bytes": 3603,
+      "mode": 436
+    },
+    "normal_terminal_exit_code": null,
+    "normal_success_basis": "retained_finalization_Git0; terminal tool outcome unavailable, not fabricated",
+    "local_DATA_actual": {
+      "filename": "scheduler-gate-correction-local-actual.json",
+      "sha256": "edc8284fcd6c05290d6c36545279c72e03440829dede2e7aef3dec4a6352edf6",
+      "bytes": 3276,
+      "mode": 436
+    },
+    "local_DATA_passed": true,
+    "local_counts": {
+      "headless": 2232,
+      "renderer": 1796,
+      "quiet_Python": 514
+    },
+    "review_publication": {
+      "filename": "result.json",
+      "sha256": "679909f864565479f77d9a6036107ed8cd85e192a96cdade522a7230c32acc94",
+      "bytes": 21735,
+      "mode": 384
+    },
+    "exact_nonforced_review_ref_published_and_read_back": true,
+    "hosted_actual": {
+      "id": 46326076533,
+      "attempt": 1,
+      "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
+      "job": 141545059862,
+      "locked_snapshot_packages": "success",
+      "selected_native_client_build": "success",
+      "product_checks": "running",
+      "whole_CI_passed": false,
+      "official_audit_passed": false,
+      "Root_observation_tools": [
+        "05aee3",
+        "ac5a7f"
+      ]
+    },
+    "release_build_actual": {
+      "filename": "current-release-actual.json",
+      "sha256": "ff4fc16baca2f4a5dcc92170833a725195588738b2bb1449781f7d6706ceca3f",
+      "bytes": 2287,
+      "mode": 436
+    },
+    "independent_release_audit_actual": {
+      "filename": "current-release-audit-actual.json",
+      "sha256": "a59b689f181544d2ac2f779afc0f8e143cadbf106866ee029ebb284f15a0d3dc",
+      "bytes": 1933,
+      "mode": 436
+    },
+    "four_release_roles_passed": true,
+    "package_input_collection_result": {
+      "filename": "result.json",
+      "sha256": "f988d1dac9dc111b6d6f0781dfe7833838c28a72293d4ccad25cc237d7413178",
+      "bytes": 31856,
+      "mode": 436
+    },
+    "package_input_collection_passed": true,
+    "package_input_DATA_passed": true,
+    "assembly_passed": true,
+    "clean_install_passed": true,
+    "official_passed": false,
+    "accepted": false,
+    "Main_promoted": false,
     "owner_decision_needed": false,
-    "stage_numbering": "Owner-requested seven completion stages; separate from historical P0\u2013P7 acceptance packets."
+    "assembly_running": false,
+    "package_input_DATA_basis": "Actual whole input DATA, assembly, independent package DATA, clean Ubuntu installation and independent retained install DATA passed; no product replay in the readers.",
+    "independent_package_DATA_passed": true,
+    "archive_bytes": 65131821,
+    "payload_files": 1672,
+    "notice_packages": 757,
+    "notice_files": 1604,
+    "clean_install_invoked": true,
+    "clean_install_Source_in_review": false,
+    "independent_clean_install_DATA_passed": true,
+    "finite_installed_worlds": 47,
+    "clean_install_actual": {
+      "filename": "current-clean-ubuntu-install-actual.json",
+      "sha256": "22b2fbc06f08f9ee10df862b832cf60885ea221092b14318134191a392a4a55a",
+      "bytes": 1861
+    },
+    "clean_install_DATA_actual": {
+      "filename": "current-clean-ubuntu-install-audit-actual.json",
+      "sha256": "dc482c2a77a058322aa46d332bb6c6c80ae9fe32376c27e7b20205889c8ce5c5",
+      "bytes": 1768
+    }
+  },
+  "current_fixed_joint_Source": {
+    "state": "IMPLEMENTATION_AND_13_SOURCE_CONTROLS_INDEPENDENT_REVIEW_CLEAR_CHECKS_PENDING",
+    "scope": "One passive world-anchored fixed joint on a dynamic link in Rapier; no scalar DOF or actuation.",
+    "Source_controls": 13,
+    "review_strengthening_completed": true,
+    "Root_narrow_recheck_pending": false,
+    "tests_run": false,
+    "qualified": false,
+    "accepted": false,
+    "independent_whole_Source_review_clear": true,
+    "formatter_run": false
   }
 }
