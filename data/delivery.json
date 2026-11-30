@@ -23039,25 +23039,25 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-11-30T00:34:52.908339+00:00",
+    "updated_at": "2026-11-30T01:49:37.848169+00:00",
     "current": {
-      "title": "Hosted checks running; fixed joints and WindEffects in development",
+      "title": "Parent CI passed; corrected feature checks and prismatic-joint review",
       "items": [
-        "Exact hosted checks are running. Current release builds, package assembly, clean Ubuntu installation and their independent audits passed.",
-        "Fixed-joint and mixed-camera code await qualification. WindEffects implementation is proceeding in parallel."
+        "The parent candidate passed exact CI, package, clean Ubuntu and installed-camera audits. Official and browser evidence remain.",
+        "The full correction is reviewed and formatted. Consolidated checks are running; prismatic-joint code is under review in parallel."
       ]
     },
     "done": [
-      "The full local check and independent audit passed. The exact review branch was published; hosted package installation and native reference construction succeeded.",
-      "The current package passed relocation and independent DATA. All 47 shipped worlds ran successfully in clean Ubuntu as an unprivileged user."
+      "All 47 shipped worlds ran in clean Ubuntu; six installed-camera sessions and their independent audit passed.",
+      "The source, job-log and coverage archives are retained in RAM and on SSD. Their collection is complete; the official audit is pending."
     ],
     "next": [
-      "Complete exact hosted and official qualification, then installed-camera and live browser/lifecycle evidence.",
-      "Integrate reviewed fixed-joint and mixed-camera changes, finish WindEffects source/review, then run one consolidated final check cycle.",
-      "Continue retained core, systems, rendering/sensor and workflow gaps; final migration acceptance is still open."
+      "Finish the current mandatory checks, then the feature wave\u2019s local audit, exact CI and official audit.",
+      "Complete the parent official audit and real browser Pause/Reset plus owner-confirmed shutdown evidence.",
+      "Continue retained core, systems, sensors, rendering and workflow gaps, then final migration parity."
     ],
     "blocker": {
-      "text": "Release acceptance awaits exact hosted/official results and installed-camera/browser evidence. The prior demo is no longer listening; its stop time and cause are unknown. No owner decision is needed.",
+      "text": "Release acceptance awaits official audits and real browser/lifecycle evidence. The corrected feature wave is under full checks, with no result yet. No owner decision is needed.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -40119,7 +40119,7 @@
     "authoritative_current_qualification": "current_camera_rate_wave"
   },
   "current_camera_rate_wave": {
-    "state": "NORMAL_AND_LOCAL_DATA_PASSED_EXACT_HOSTED_PRODUCT_CHECKS_RUNNING",
+    "state": "NORMAL_LOCAL_AND_EXACT_CI_PASSED_OFFICIAL_AND_FORMAL_BROWSER_PENDING",
     "phases": [
       "M118",
       "M119",
@@ -40178,16 +40178,45 @@
       "id": 46326076533,
       "attempt": 1,
       "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
       "job": 141545059862,
       "locked_snapshot_packages": "success",
       "selected_native_client_build": "success",
-      "product_checks": "running",
-      "whole_CI_passed": false,
+      "product_checks": "success",
+      "whole_CI_passed": true,
       "official_audit_passed": false,
       "Root_observation_tools": [
+        "c4b058"
+      ],
+      "terminal_metadata": {
+        "filename": "run.json",
+        "sha256": "3b82e8e8db5a749b599a10849af5a7cfa2530dbb186c19f513ec685dd2ce6e74",
+        "bytes": 12573,
+        "mode": 436
+      },
+      "terminal_capture_actual": {
+        "filename": "capture-root-actual.json",
+        "sha256": "483ab11e5fb2c1743d661140c511a3f67ab0932025ae53b84269b95ac8befb25",
+        "bytes": 2716,
+        "mode": 436
+      },
+      "original_collection_actual": {
+        "filename": "collector-schema-corrected-root-actual.json",
+        "sha256": "00fc538ebef44545d202c0575494359ca2238c1bf161027cc6279b1f36296d4c",
+        "bytes": 3028,
+        "mode": 436
+      },
+      "original_collection": {
+        "filename": "collection.json",
+        "sha256": "f1071fcd698d4d4d7068065d1655a7de2d0ddb99da016adac3b94ffaba42eeea",
+        "bytes": 32479,
+        "mode": 436
+      },
+      "original_file_count": 3,
+      "original_ZIPs_retained_RAM_and_individual_SSD": true,
+      "historical_running_observation_tools": [
         "05aee3",
         "ac5a7f"
       ]
@@ -40205,7 +40234,7 @@
       "mode": 436
     },
     "Source_plan_independent_review_complete": true,
-    "review_state": "WHOLE_NEW_SOURCE_REVIEW_CLEAR_ALL_FOUR_FINDINGS_CLOSED_NO_EXECUTION",
+    "review_state": "HISTORICAL_STANDALONE_SOURCE_REVIEW_PRESERVED_CURRENT_PARENT_QUALIFICATION_SEPARATE",
     "Source_integration_review": {
       "filename": "source-integration-review.json",
       "sha256": "98db5203c1535054d529495180d288dce2096768269a7f27cabde241df25fe34",
@@ -40220,7 +40249,7 @@
       "mode": 436
     },
     "M117_normal_running": false,
-    "verification_dependency": "Retained corrected full normal is FINAL_CHECKS_PASSED at ee9d92c8/Git0. Independent local DATA, exact hosted CI and official audit remain pending before qualification and M122 adoption. No acceptance transfers.",
+    "verification_dependency": "Exact ee9 normal, independent local DATA and hosted CI passed. Package, clean Ubuntu and six installed-camera sessions plus independent DATA passed provisionally. Official audit and formal browser/shutdown evidence remain; no acceptance transfers.",
     "predecessor_local_DATA_state": "ACTUAL_PASSED_ATTEMPT2",
     "hosted_writes_held": false,
     "hosted_publication_state": "EXACT_REVIEW_REF_PUBLISHED_AND_READ_BACK",
@@ -40461,14 +40490,14 @@
     },
     "separate_fully_qualified_M117_prerequisite_superseded": true,
     "parent_fully_qualified": false,
-    "Python_obligation_state": "FULL_NORMAL_GIT0_PASSED_CURRENT514_OBLIGATION_LOCAL_HOSTED_OFFICIAL_PENDING",
+    "Python_obligation_state": "FULL_NORMAL_LOCAL_DATA_AND_EXACT_HOSTED_PASSED_514_OFFICIAL_PENDING",
     "parent_actual_Python_obligation": 510,
     "actual_final_Python_census": null,
     "native_input_changes_selected": true,
     "fresh_native_reference_required": true,
     "native_input_admission_state": "ACTUAL_NATIVE27_HOST_ADMISSION_PASSED_FRESH_NATIVE_AND_INDEPENDENT_RETAINED_REVIEW_CLEAR",
     "retained_rate_feature_Source_review_complete": true,
-    "retained_wave_Source_metadata_scope": "Existing b677 Source plan/review/count fields remain historical donor metadata. Current frozen combined Source is 3aa4, with its own corrected snapshot and whole Source review CLEAR; no qualification transfers.",
+    "retained_wave_Source_metadata_scope": "The b677 and 3aa Source fields are historical donor metadata. Parent ee9 normal/local/exact CI passed; official evidence remains pending. The faff corrected feature wave is under its own checks, with no pass transferred.",
     "final_candidate_Source_census": {
       "state": "SOURCE_FROZEN_AND_WHOLE_REVIEW_CLEAR_NOT_QUALIFIED",
       "tree": "3aa4c836ac06804dcdc36bdc7ee8cc37bd698c19",
@@ -40555,7 +40584,7 @@
       "actual_global_Python_passes": null
     },
     "execution_scope": "The corrected full normal completed. Root closes its retained local, exact hosted and official evidence; later Source preparation does not inherit qualification.",
-    "checks_run_scope": "Full normal result is FINAL_CHECKS_PASSED/Git0 in 4,609.429355297994s with errors[] and capacity_faults[]. Exact commit ee9d92c8/tree8d11 retained. No local DATA, hosted/official success or acceptance is claimed.",
+    "checks_run_scope": "Parent ee9 retained normal/Git0, independent local DATA and exact CI passed. Package/install/camera proofs are separate. The current integrated successor is running under current_completion_wave; full outcome is unknown.",
     "normal_execution": {
       "state": "ACTUAL_CORRECTED_FULL_NORMAL_RETAINED_RESULT_PASSED_GIT0",
       "Root_session": 66629,
@@ -40606,7 +40635,7 @@
       "no_other_heavy_job_active": true,
       "latest_reported_observation": "Completed full normal passed; replaces prior running-only observations.",
       "elapsed_seconds": 4609.429355297994,
-      "success_scope": "Retained full normal/Git0 only; independent local/hosted/official qualification and acceptance remain pending.",
+      "success_scope": "Retained ee9 full normal/Git0 and later local/hosted proofs; official audit and formal acceptance remain separate.",
       "Root_actual_attestation": {
         "filename": "scheduler-gate-correction-normal-actual.json",
         "sha256": "c94320ce07fe0668ea7d281d8d22ebe18193bc291c21bc83f8d6d91410dfa591",
@@ -40623,36 +40652,95 @@
         "id": 46326076533,
         "attempt": 1,
         "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
         "job": 141545059862,
         "locked_snapshot_packages": "success",
         "selected_native_client_build": "success",
-        "product_checks": "running",
-        "whole_CI_passed": false,
+        "product_checks": "success",
+        "whole_CI_passed": true,
         "official_audit_passed": false,
         "Root_observation_tools": [
+          "c4b058"
+        ],
+        "terminal_metadata": {
+          "filename": "run.json",
+          "sha256": "3b82e8e8db5a749b599a10849af5a7cfa2530dbb186c19f513ec685dd2ce6e74",
+          "bytes": 12573,
+          "mode": 436
+        },
+        "terminal_capture_actual": {
+          "filename": "capture-root-actual.json",
+          "sha256": "483ab11e5fb2c1743d661140c511a3f67ab0932025ae53b84269b95ac8befb25",
+          "bytes": 2716,
+          "mode": 436
+        },
+        "original_collection_actual": {
+          "filename": "collector-schema-corrected-root-actual.json",
+          "sha256": "00fc538ebef44545d202c0575494359ca2238c1bf161027cc6279b1f36296d4c",
+          "bytes": 3028,
+          "mode": 436
+        },
+        "original_collection": {
+          "filename": "collection.json",
+          "sha256": "f1071fcd698d4d4d7068065d1655a7de2d0ddb99da016adac3b94ffaba42eeea",
+          "bytes": 32479,
+          "mode": 436
+        },
+        "original_file_count": 3,
+        "original_ZIPs_retained_RAM_and_individual_SSD": true,
+        "historical_running_observation_tools": [
           "05aee3",
           "ac5a7f"
         ]
-      }
+      },
+      "observation_scope": "Historical completed ee9 normal observation; not the current successor correction state."
     },
     "normal_running": false,
     "new_candidate_hosted_run": {
       "id": 46326076533,
       "attempt": 1,
       "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
       "job": 141545059862,
       "locked_snapshot_packages": "success",
       "selected_native_client_build": "success",
-      "product_checks": "running",
-      "whole_CI_passed": false,
+      "product_checks": "success",
+      "whole_CI_passed": true,
       "official_audit_passed": false,
       "Root_observation_tools": [
+        "c4b058"
+      ],
+      "terminal_metadata": {
+        "filename": "run.json",
+        "sha256": "3b82e8e8db5a749b599a10849af5a7cfa2530dbb186c19f513ec685dd2ce6e74",
+        "bytes": 12573,
+        "mode": 436
+      },
+      "terminal_capture_actual": {
+        "filename": "capture-root-actual.json",
+        "sha256": "483ab11e5fb2c1743d661140c511a3f67ab0932025ae53b84269b95ac8befb25",
+        "bytes": 2716,
+        "mode": 436
+      },
+      "original_collection_actual": {
+        "filename": "collector-schema-corrected-root-actual.json",
+        "sha256": "00fc538ebef44545d202c0575494359ca2238c1bf161027cc6279b1f36296d4c",
+        "bytes": 3028,
+        "mode": 436
+      },
+      "original_collection": {
+        "filename": "collection.json",
+        "sha256": "f1071fcd698d4d4d7068065d1655a7de2d0ddb99da016adac3b94ffaba42eeea",
+        "bytes": 32479,
+        "mode": 436
+      },
+      "original_file_count": 3,
+      "original_ZIPs_retained_RAM_and_individual_SSD": true,
+      "historical_running_observation_tools": [
         "05aee3",
         "ac5a7f"
       ]
@@ -41094,16 +41182,45 @@
         "id": 46326076533,
         "attempt": 1,
         "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
         "job": 141545059862,
         "locked_snapshot_packages": "success",
         "selected_native_client_build": "success",
-        "product_checks": "running",
-        "whole_CI_passed": false,
+        "product_checks": "success",
+        "whole_CI_passed": true,
         "official_audit_passed": false,
         "Root_observation_tools": [
+          "c4b058"
+        ],
+        "terminal_metadata": {
+          "filename": "run.json",
+          "sha256": "3b82e8e8db5a749b599a10849af5a7cfa2530dbb186c19f513ec685dd2ce6e74",
+          "bytes": 12573,
+          "mode": 436
+        },
+        "terminal_capture_actual": {
+          "filename": "capture-root-actual.json",
+          "sha256": "483ab11e5fb2c1743d661140c511a3f67ab0932025ae53b84269b95ac8befb25",
+          "bytes": 2716,
+          "mode": 436
+        },
+        "original_collection_actual": {
+          "filename": "collector-schema-corrected-root-actual.json",
+          "sha256": "00fc538ebef44545d202c0575494359ca2238c1bf161027cc6279b1f36296d4c",
+          "bytes": 3028,
+          "mode": 436
+        },
+        "original_collection": {
+          "filename": "collection.json",
+          "sha256": "f1071fcd698d4d4d7068065d1655a7de2d0ddb99da016adac3b94ffaba42eeea",
+          "bytes": 32479,
+          "mode": 436
+        },
+        "original_file_count": 3,
+        "original_ZIPs_retained_RAM_and_individual_SSD": true,
+        "historical_running_observation_tools": [
           "05aee3",
           "ac5a7f"
         ]
@@ -41113,7 +41230,7 @@
       "Main_promoted": false
     },
     "current_qualification_checkpoint": {
-      "state": "LOCAL_PACKAGE_INSTALL_DATA_PASSED_EXACT_HOSTED_CHECKS_RUNNING",
+      "state": "PARENT_NORMAL_LOCAL_CI_PACKAGE_INSTALL_CAMERA_DATA_PASSED_OFFICIAL_BROWSER_PENDING",
       "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
       "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
       "normal_actual": {
@@ -41147,16 +41264,45 @@
         "id": 46326076533,
         "attempt": 1,
         "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
         "job": 141545059862,
         "locked_snapshot_packages": "success",
         "selected_native_client_build": "success",
-        "product_checks": "running",
-        "whole_CI_passed": false,
+        "product_checks": "success",
+        "whole_CI_passed": true,
         "official_audit_passed": false,
         "Root_observation_tools": [
+          "c4b058"
+        ],
+        "terminal_metadata": {
+          "filename": "run.json",
+          "sha256": "3b82e8e8db5a749b599a10849af5a7cfa2530dbb186c19f513ec685dd2ce6e74",
+          "bytes": 12573,
+          "mode": 436
+        },
+        "terminal_capture_actual": {
+          "filename": "capture-root-actual.json",
+          "sha256": "483ab11e5fb2c1743d661140c511a3f67ab0932025ae53b84269b95ac8befb25",
+          "bytes": 2716,
+          "mode": 436
+        },
+        "original_collection_actual": {
+          "filename": "collector-schema-corrected-root-actual.json",
+          "sha256": "00fc538ebef44545d202c0575494359ca2238c1bf161027cc6279b1f36296d4c",
+          "bytes": 3028,
+          "mode": 436
+        },
+        "original_collection": {
+          "filename": "collection.json",
+          "sha256": "f1071fcd698d4d4d7068065d1655a7de2d0ddb99da016adac3b94ffaba42eeea",
+          "bytes": 32479,
+          "mode": 436
+        },
+        "original_file_count": 3,
+        "original_ZIPs_retained_RAM_and_individual_SSD": true,
+        "historical_running_observation_tools": [
           "05aee3",
           "ac5a7f"
         ]
@@ -41208,8 +41354,183 @@
         "filename": "current-clean-ubuntu-install-audit-actual.json",
         "sha256": "dc482c2a77a058322aa46d332bb6c6c80ae9fe32376c27e7b20205889c8ce5c5",
         "bytes": 1768
+      },
+      "installed_camera_actual": {
+        "filename": "current-installed-camera-actual.json",
+        "sha256": "3e12d090cfb3c2c9b283614375937a7583fe5e9b1f6afb200942b413fa6a8f72",
+        "bytes": 2376,
+        "mode": 436
+      },
+      "installed_camera_DATA_actual": {
+        "filename": "current-installed-camera-data-actual.json",
+        "sha256": "ecd413d1398db2cb112dd8fe75887a9c1ba93d41de7625be3221b2113e64480c",
+        "bytes": 1735,
+        "mode": 436
+      },
+      "installed_camera_DATA_report": {
+        "sha256": "bc799342c49696153e6713014b8f0d835bdebc197b16efbd16e340d975634b71",
+        "bytes": 271685,
+        "mode": 436,
+        "filename": "independent-installed-camera-witness-corrected-audit.json"
+      },
+      "installed_camera_passed": true,
+      "independent_installed_camera_DATA_passed": true,
+      "installed_camera_sessions": 6,
+      "actual_browser_passed": false,
+      "owner_confirmed_clean_shutdown_evidence_complete": false
+    },
+    "current_completion_successor": {
+      "state": "COMPLETE_CORRECTION_REVIEWED_FORMATTED_FULL_NORMAL_RUNNING_NO_RESULT",
+      "actual_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
+      "components": [
+        "CORE-FIXED-01",
+        "M122",
+        "SYSTEM-WIND-01",
+        "WORKFLOW-CLI-SEED-01"
+      ],
+      "Source_review": {
+        "filename": "final-whole-source-review.json",
+        "sha256": "2fc6f946495341eafad56b31507806afd1dcf39647cb044d689057df73fe39d7",
+        "bytes": 1800,
+        "mode": 436
+      },
+      "new_controls": {
+        "unique": 65,
+        "headless": 51,
+        "renderer": 47,
+        "shared": 33,
+        "headless_only": 18,
+        "renderer_only": 14,
+        "public": 29,
+        "private": 36
+      },
+      "normal_execution": {
+        "state": "ACTIVE_WITH_NO_TERMINAL_RESULT",
+        "Root_session": 67226,
+        "launch_tool": "6df198",
+        "latest_observation_tool": "c6e385",
+        "Root_sole_watcher": true,
+        "root_release": {
+          "filename": "normal-root-release.json",
+          "sha256": "c3ae5d637403fbb74081601eac6b0998d324da264c27431afd42e6a06c69ecc7",
+          "bytes": 1856,
+          "mode": 436
+        },
+        "released_runner": {
+          "filename": "run-core-camera-wind-seed-compile-correction-root-released.py",
+          "sha256": "e666ca62782d0152aa9c891077e43b2364cd1c30ddbc1d665f7c3c59a99ac049",
+          "bytes": 42826,
+          "mode": 436
+        },
+        "actual_exit_code": null,
+        "actual_git_exit_code": null,
+        "elapsed_seconds": null,
+        "result": null,
+        "running": true,
+        "advanced_beyond_compilation_and_lint": true,
+        "Python_progress_observed": true,
+        "all_test_results": null,
+        "coverage_result": null,
+        "success_claimed": false
+      },
+      "confirmed_failure_classes": [
+        "New Wind test-helper local binding shadows setup function",
+        "Retained seven-family test fixture must explicitly refuse Wind alongside other non-fixture families",
+        "New seed test compares one cloned string instead of a borrowed singleton slice",
+        "New fixed-joint refusal tests require matches on non-PartialEq InputError"
+      ],
+      "complete_available_failure_batch_closed": true,
+      "correction_Source_in_progress": false,
+      "normal_passed": null,
+      "local_DATA": null,
+      "hosted": null,
+      "official": null,
+      "accepted": false,
+      "qualification_inherited": false,
+      "prismatic_joint_Source_parallel": true,
+      "owner_decision_needed": false,
+      "correction_Source_review_complete": true,
+      "successor_worktree_name": "gz-sim-migration-core-camera-wind-seed-compile-correction",
+      "successor_final_source_tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
+      "Source_snapshot": {
+        "filename": "final-source-snapshot.json",
+        "sha256": "ab2615fbbfcbd45218f8b3be8487b7afebd5d48af5e7e01f837bac84fe307515",
+        "bytes": 383434,
+        "mode": 436
+      },
+      "Source_file_count": 1938,
+      "prior_normal_failures": [
+        {
+          "tree": "83969a0e29cfff1e1e69efa77ff5e75520e20d5a",
+          "Root_failure_actual": {
+            "filename": "full-normal-attempt1-failure-actual.json",
+            "sha256": "7554c0f06647428f75de0650c3e9b595733f862fee1058c6f94e817563ddcfe6",
+            "bytes": 2936,
+            "mode": 436
+          },
+          "actual_exit_code": 1,
+          "actual_git_exit_code": 1,
+          "product_tests_reached": false
+        },
+        {
+          "Root_session": 42813,
+          "launch_tool": "b7dfd0",
+          "terminal_tool": "3c275e",
+          "actual_exit_code": 1,
+          "actual_git_exit_code": 1,
+          "elapsed_seconds": 29.94646443199599,
+          "root_release": {
+            "filename": "normal-root-release.json",
+            "sha256": "090e8245305447a3dabeb09fe4bc1d9569d4389136fbf802da06a8026123813b",
+            "bytes": 1810,
+            "mode": 436
+          },
+          "released_runner": {
+            "filename": "run-core-camera-wind-seed-correction-root-released.py",
+            "sha256": "dd8c63d3c8297fbc788e50d464964eda8064b4e6b5b1a5466c395d60a25c12ae",
+            "bytes": 40580,
+            "mode": 436
+          },
+          "result": {
+            "filename": "result.json",
+            "sha256": "daab4d2d2434c8ed36f12d32f3b8dd3008562e29c767506f8bf2f646c5c14fe0",
+            "bytes": 11538,
+            "mode": 436
+          },
+          "running": false,
+          "product_tests_reached": false,
+          "coverage_reached": false,
+          "capacity_faults": [],
+          "Root_failure_actual": {
+            "filename": "full-normal-attempt2-failure-actual.json",
+            "sha256": "c0ab9369afdc03371ac104537386575ef57d62d82e8233aa2331380215aa3f8d",
+            "bytes": 2757,
+            "mode": 436
+          },
+          "tree": "eec55c0e19e957b1df6a119bcc1b210272606e5d",
+          "state": "ACTUAL_CLIPPY_TEST_SOURCE_FAILURE_BEFORE_TESTS"
+        }
+      ],
+      "prismatic_joint_Source_review_in_progress": true,
+      "one_affected_formatter_passed": true,
+      "formatter_basis": {
+        "actual_exit_code": 0,
+        "launch_tool": "b7041f",
+        "terminal_tool": "efa09d",
+        "session": 17269
       }
-    }
+    },
+    "historical_standalone_Source_flags": {
+      "tests_or_lint_run": null,
+      "new_formatter_run": false,
+      "review_state": "WHOLE_NEW_SOURCE_REVIEW_CLEAR_ALL_FOUR_FINDINGS_CLOSED_NO_EXECUTION",
+      "Python_obligation_state": "FULL_NORMAL_GIT0_PASSED_CURRENT514_OBLIGATION_LOCAL_HOSTED_OFFICIAL_PENDING",
+      "retained_wave_Source_metadata_scope": "Existing b677 Source plan/review/count fields remain historical donor metadata. Current frozen combined Source is 3aa4, with its own corrected snapshot and whole Source review CLEAR; no qualification transfers.",
+      "checks_run_scope": "Full normal result is FINAL_CHECKS_PASSED/Git0 in 4,609.429355297994s with errors[] and capacity_faults[]. Exact commit ee9d92c8/tree8d11 retained. No local DATA, hosted/official success or acceptance is claimed."
+    },
+    "Source_preparation_flags_scope": "The retained tests_or_lint_run, new_formatter_run and original Source counts describe historical standalone rate-wave authoring, not current ee9 qualification or faff integrated checks. Current parent proofs are in current_migration_qualification; current feature execution is in current_completion_wave.",
+    "current_completion_wave_authoritative": true
   },
   "current_M117_qualification": {
     "state": "PARENT_NORMAL_LOCAL_PASSED_HOSTED_FAILURE_RETAINED_NEW_COMBINED_SOURCE_SELECTED",
@@ -41459,7 +41780,7 @@
     }
   },
   "current_M122_Source": {
-    "state": "SOURCE_REVIEW_CLEAR_AWAITING_QUALIFIED_PREDECESSOR_ADOPTION",
+    "state": "HISTORICAL_STANDALONE_SOURCE_ORIGIN_CURRENT_STATE_IN_CURRENT_COMPLETION_WAVE",
     "at": "2026-11-29T21:21:55.658492+00:00",
     "phase": "M122",
     "guide": "docs/M122_DELIVERY.md",
@@ -41545,7 +41866,13 @@
     "actual_new_test_passes": null,
     "predecessor_adopted": false,
     "qualification_inherited": false,
-    "predecessor_fully_qualified": false
+    "predecessor_fully_qualified": false,
+    "historical_standalone_state": "SOURCE_REVIEW_CLEAR_AWAITING_QUALIFIED_PREDECESSOR_ADOPTION",
+    "observation_role": "The M122 mixed-camera authoring snapshot is retained history. Its formatter, check and adoption flags describe that standalone tree only; current integrated execution is authoritative in current_completion_wave.",
+    "current_completion_wave_authoritative": true,
+    "current_integrated_source_tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
+    "current_integrated_formatter_run": true,
+    "current_integrated_normal_running": true
   },
   "owner_migration_closure": {
     "state": "OWNER_REQUESTED_SUSTAINED_STAGES1_THROUGH7_MIGRATION_CLOSURE",
@@ -41559,7 +41886,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Reconcile actual implementation and acceptance evidence, close current qualification, then implement concrete missing contracts.",
+    "current_action": "Close parent official/browser evidence, qualify the reviewed feature-wave correction, and review prismatic joints in parallel.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -41588,7 +41915,7 @@
     "stage_numbering": "Owner-requested seven completion stages; separate from historical P0\u2013P7 acceptance packets."
   },
   "current_migration_qualification": {
-    "state": "LOCAL_PACKAGE_INSTALL_DATA_PASSED_EXACT_HOSTED_CHECKS_RUNNING",
+    "state": "PARENT_NORMAL_LOCAL_CI_PACKAGE_INSTALL_CAMERA_DATA_PASSED_OFFICIAL_BROWSER_PENDING",
     "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
     "tree": "8d11a437ad31b901a4c113140df259f2aa51bdc8",
     "normal_actual": {
@@ -41622,16 +41949,45 @@
       "id": 46326076533,
       "attempt": 1,
       "commit": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/46326076533",
       "job": 141545059862,
       "locked_snapshot_packages": "success",
       "selected_native_client_build": "success",
-      "product_checks": "running",
-      "whole_CI_passed": false,
+      "product_checks": "success",
+      "whole_CI_passed": true,
       "official_audit_passed": false,
       "Root_observation_tools": [
+        "c4b058"
+      ],
+      "terminal_metadata": {
+        "filename": "run.json",
+        "sha256": "3b82e8e8db5a749b599a10849af5a7cfa2530dbb186c19f513ec685dd2ce6e74",
+        "bytes": 12573,
+        "mode": 436
+      },
+      "terminal_capture_actual": {
+        "filename": "capture-root-actual.json",
+        "sha256": "483ab11e5fb2c1743d661140c511a3f67ab0932025ae53b84269b95ac8befb25",
+        "bytes": 2716,
+        "mode": 436
+      },
+      "original_collection_actual": {
+        "filename": "collector-schema-corrected-root-actual.json",
+        "sha256": "00fc538ebef44545d202c0575494359ca2238c1bf161027cc6279b1f36296d4c",
+        "bytes": 3028,
+        "mode": 436
+      },
+      "original_collection": {
+        "filename": "collection.json",
+        "sha256": "f1071fcd698d4d4d7068065d1655a7de2d0ddb99da016adac3b94ffaba42eeea",
+        "bytes": 32479,
+        "mode": 436
+      },
+      "original_file_count": 3,
+      "original_ZIPs_retained_RAM_and_individual_SSD": true,
+      "historical_running_observation_tools": [
         "05aee3",
         "ac5a7f"
       ]
@@ -41683,10 +42039,33 @@
       "filename": "current-clean-ubuntu-install-audit-actual.json",
       "sha256": "dc482c2a77a058322aa46d332bb6c6c80ae9fe32376c27e7b20205889c8ce5c5",
       "bytes": 1768
-    }
+    },
+    "installed_camera_actual": {
+      "filename": "current-installed-camera-actual.json",
+      "sha256": "3e12d090cfb3c2c9b283614375937a7583fe5e9b1f6afb200942b413fa6a8f72",
+      "bytes": 2376,
+      "mode": 436
+    },
+    "installed_camera_DATA_actual": {
+      "filename": "current-installed-camera-data-actual.json",
+      "sha256": "ecd413d1398db2cb112dd8fe75887a9c1ba93d41de7625be3221b2113e64480c",
+      "bytes": 1735,
+      "mode": 436
+    },
+    "installed_camera_DATA_report": {
+      "sha256": "bc799342c49696153e6713014b8f0d835bdebc197b16efbd16e340d975634b71",
+      "bytes": 271685,
+      "mode": 436,
+      "filename": "independent-installed-camera-witness-corrected-audit.json"
+    },
+    "installed_camera_passed": true,
+    "independent_installed_camera_DATA_passed": true,
+    "installed_camera_sessions": 6,
+    "actual_browser_passed": false,
+    "owner_confirmed_clean_shutdown_evidence_complete": false
   },
   "current_fixed_joint_Source": {
-    "state": "IMPLEMENTATION_AND_13_SOURCE_CONTROLS_INDEPENDENT_REVIEW_CLEAR_CHECKS_PENDING",
+    "state": "HISTORICAL_STANDALONE_SOURCE_ORIGIN_CURRENT_STATE_IN_CURRENT_COMPLETION_WAVE",
     "scope": "One passive world-anchored fixed joint on a dynamic link in Rapier; no scalar DOF or actuation.",
     "Source_controls": 13,
     "review_strengthening_completed": true,
@@ -41695,6 +42074,154 @@
     "qualified": false,
     "accepted": false,
     "independent_whole_Source_review_clear": true,
-    "formatter_run": false
+    "formatter_run": false,
+    "historical_standalone_state": "IMPLEMENTATION_AND_13_SOURCE_CONTROLS_INDEPENDENT_REVIEW_CLEAR_CHECKS_PENDING",
+    "observation_role": "The fixed-joint authoring snapshot is retained history. Its formatter, check and adoption flags describe that standalone tree only; current integrated execution is authoritative in current_completion_wave.",
+    "current_completion_wave_authoritative": true,
+    "current_integrated_source_tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
+    "current_integrated_formatter_run": true,
+    "current_integrated_normal_running": true
+  },
+  "current_completion_wave": {
+    "state": "COMPLETE_CORRECTION_REVIEWED_FORMATTED_FULL_NORMAL_RUNNING_NO_RESULT",
+    "actual_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+    "tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
+    "components": [
+      "CORE-FIXED-01",
+      "M122",
+      "SYSTEM-WIND-01",
+      "WORKFLOW-CLI-SEED-01"
+    ],
+    "Source_review": {
+      "filename": "final-whole-source-review.json",
+      "sha256": "2fc6f946495341eafad56b31507806afd1dcf39647cb044d689057df73fe39d7",
+      "bytes": 1800,
+      "mode": 436
+    },
+    "new_controls": {
+      "unique": 65,
+      "headless": 51,
+      "renderer": 47,
+      "shared": 33,
+      "headless_only": 18,
+      "renderer_only": 14,
+      "public": 29,
+      "private": 36
+    },
+    "normal_execution": {
+      "state": "ACTIVE_WITH_NO_TERMINAL_RESULT",
+      "Root_session": 67226,
+      "launch_tool": "6df198",
+      "latest_observation_tool": "c6e385",
+      "Root_sole_watcher": true,
+      "root_release": {
+        "filename": "normal-root-release.json",
+        "sha256": "c3ae5d637403fbb74081601eac6b0998d324da264c27431afd42e6a06c69ecc7",
+        "bytes": 1856,
+        "mode": 436
+      },
+      "released_runner": {
+        "filename": "run-core-camera-wind-seed-compile-correction-root-released.py",
+        "sha256": "e666ca62782d0152aa9c891077e43b2364cd1c30ddbc1d665f7c3c59a99ac049",
+        "bytes": 42826,
+        "mode": 436
+      },
+      "actual_exit_code": null,
+      "actual_git_exit_code": null,
+      "elapsed_seconds": null,
+      "result": null,
+      "running": true,
+      "advanced_beyond_compilation_and_lint": true,
+      "Python_progress_observed": true,
+      "all_test_results": null,
+      "coverage_result": null,
+      "success_claimed": false
+    },
+    "confirmed_failure_classes": [
+      "New Wind test-helper local binding shadows setup function",
+      "Retained seven-family test fixture must explicitly refuse Wind alongside other non-fixture families",
+      "New seed test compares one cloned string instead of a borrowed singleton slice",
+      "New fixed-joint refusal tests require matches on non-PartialEq InputError"
+    ],
+    "complete_available_failure_batch_closed": true,
+    "correction_Source_in_progress": false,
+    "normal_passed": null,
+    "local_DATA": null,
+    "hosted": null,
+    "official": null,
+    "accepted": false,
+    "qualification_inherited": false,
+    "prismatic_joint_Source_parallel": true,
+    "owner_decision_needed": false,
+    "correction_Source_review_complete": true,
+    "successor_worktree_name": "gz-sim-migration-core-camera-wind-seed-compile-correction",
+    "successor_final_source_tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
+    "Source_snapshot": {
+      "filename": "final-source-snapshot.json",
+      "sha256": "ab2615fbbfcbd45218f8b3be8487b7afebd5d48af5e7e01f837bac84fe307515",
+      "bytes": 383434,
+      "mode": 436
+    },
+    "Source_file_count": 1938,
+    "prior_normal_failures": [
+      {
+        "tree": "83969a0e29cfff1e1e69efa77ff5e75520e20d5a",
+        "Root_failure_actual": {
+          "filename": "full-normal-attempt1-failure-actual.json",
+          "sha256": "7554c0f06647428f75de0650c3e9b595733f862fee1058c6f94e817563ddcfe6",
+          "bytes": 2936,
+          "mode": 436
+        },
+        "actual_exit_code": 1,
+        "actual_git_exit_code": 1,
+        "product_tests_reached": false
+      },
+      {
+        "Root_session": 42813,
+        "launch_tool": "b7dfd0",
+        "terminal_tool": "3c275e",
+        "actual_exit_code": 1,
+        "actual_git_exit_code": 1,
+        "elapsed_seconds": 29.94646443199599,
+        "root_release": {
+          "filename": "normal-root-release.json",
+          "sha256": "090e8245305447a3dabeb09fe4bc1d9569d4389136fbf802da06a8026123813b",
+          "bytes": 1810,
+          "mode": 436
+        },
+        "released_runner": {
+          "filename": "run-core-camera-wind-seed-correction-root-released.py",
+          "sha256": "dd8c63d3c8297fbc788e50d464964eda8064b4e6b5b1a5466c395d60a25c12ae",
+          "bytes": 40580,
+          "mode": 436
+        },
+        "result": {
+          "filename": "result.json",
+          "sha256": "daab4d2d2434c8ed36f12d32f3b8dd3008562e29c767506f8bf2f646c5c14fe0",
+          "bytes": 11538,
+          "mode": 436
+        },
+        "running": false,
+        "product_tests_reached": false,
+        "coverage_reached": false,
+        "capacity_faults": [],
+        "Root_failure_actual": {
+          "filename": "full-normal-attempt2-failure-actual.json",
+          "sha256": "c0ab9369afdc03371ac104537386575ef57d62d82e8233aa2331380215aa3f8d",
+          "bytes": 2757,
+          "mode": 436
+        },
+        "tree": "eec55c0e19e957b1df6a119bcc1b210272606e5d",
+        "state": "ACTUAL_CLIPPY_TEST_SOURCE_FAILURE_BEFORE_TESTS"
+      }
+    ],
+    "prismatic_joint_Source_review_in_progress": true,
+    "one_affected_formatter_passed": true,
+    "formatter_basis": {
+      "actual_exit_code": 0,
+      "launch_tool": "b7041f",
+      "terminal_tool": "efa09d",
+      "session": 17269
+    }
   }
 }
