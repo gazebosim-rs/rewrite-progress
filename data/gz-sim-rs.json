@@ -1,20 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-01T20:58:29Z",
+  "updated_at": "2026-12-01T22:09:53Z",
   "state": "active",
-  "summary": "The corrected full normal is running after Clippy and Python passed. Original contact mismatch remains open; all seven stages are incomplete.",
+  "summary": "Headless checks closed with ten failures; renderer checks continue. Six corrections and an independent Python slice are Source reviewed, not qualified. All seven stages remain incomplete.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Full verification running",
-      "detail": "The corrected full normal is running after Clippy and Python passed. No full-profile, coverage or qualification result is available."
+      "title": "Renderer checks continuing",
+      "detail": "Headless checks finished with ten failures; renderer checks are still running. The overall verification result is not yet available."
     },
     {
       "id": "migration-sensors",
-      "title": "Reviewed corrections",
-      "detail": "The integrated repairs and receive-result correction are reviewed and audited. Contact mismatch remains open; reduced-slider behavior still needs runtime verification."
+      "title": "Reviewed fixture and witness corrections",
+      "detail": "Six fixture and force-witness corrections are reviewed in Source but untested. The original four-contact physical mismatch remains open."
+    },
+    {
+      "id": "migration-python",
+      "title": "Independent Python Source ready",
+      "detail": "Independent Python bindings are reviewed, resolved and metadata-checked. Their full verification is held until the current run retires."
     }
   ],
   "accepted_slices": [
@@ -1030,12 +1035,12 @@
     }
   ],
   "remaining": [
-    "Complete both full profiles, strict coverage and required native interoperability, then audit every result.",
-    "Verify the unresolved physical cases; advance the selected ModelPoseOnly and installed-Python Source work without claiming test results.",
-    "Finish hosted, installation, browser, lifecycle and performance evidence before accepting any remaining stage."
+    "Finish renderer results and batch all concrete failures; keep the larger correction batch held until they are addressed.",
+    "Qualify the independent Python slice with its own gates after the current run retires and fresh resource admission succeeds.",
+    "Resolve remaining physical cases and complete hosted, installed, browser, lifecycle and performance evidence before acceptance."
   ],
   "blockers": [
-    "Qualification remains incomplete. The original contact fixture still misses its four-pair oracle, and the reduced-slider replacement is not runtime verified. The current full normal has no result yet."
+    "Qualification is incomplete: the headless suite has ten failures, the original contact mismatch remains unresolved, and renderer checks are still running. Reviewed corrections and the independent Python slice have no full-cycle result."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1086,7 +1091,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted metrics retain their original revision. The latest completed normal stopped at four compiler diagnostics before Python or product tests. The corrected full normal is active after Clippy and Python passed. Contact mismatch and reduced-slider runtime verification remain open; no coverage or qualification is inherited.",
+    "note": "Accepted metrics retain their original revision. Current headless results are 2836 passed,10 failed and2 ignored; renderer checks continue. Six fixture/witness corrections and the independent Python slice are reviewed Source, not qualified. Original contact mismatch remains open; no full-normal or coverage pass is inherited.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1165,7 +1170,7 @@
       "bytes": 1988
     },
     "current_candidate": {
-      "state": "SOURCE_REVIEWED_CORRECTION_FULL_NORMAL_RUNNING",
+      "state": "HEADLESS_PROFILE_FAILED_RENDERER_RUNNING_NOT_QUALIFIED",
       "staged_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
       "source_only": false,
       "formatted": true,
@@ -1179,7 +1184,7 @@
       "accepted": false,
       "qualification_inherited": false,
       "authoritative_current_role": "current_sensing_integration_Source",
-      "scope": "The reviewed corrected candidate has one full normal running after Clippy and Python passed. No full-profile, coverage, native or qualification outcome is available. Original contact mismatch remains open; reduced-slider runtime behavior is unverified."
+      "scope": "The current headless suite closed with ten failures; renderer checks continue and the overall normal exit is unknown. Six fixture/witness corrections are Source reviewed but untested. Independent Python Source, lock, metadata and zero-delta formatting are reviewed; its own normal is held."
     },
     "installed_finite_scope": "Own current package passed the same 47 plain finite worlds in three distinct setup runs with separate DATA. Distinct census stays 47; current camera recapture, browser runtime and acceptance remain pending.",
     "historical_release_build_active_current_candidate": {
@@ -17481,26 +17486,46 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-01T20:58:29Z",
-    "state": "LATEST_COMPLETED_NORMAL_FAILED_COMPILATION_CURRENT_SUCCESSOR_RUNNING",
-    "count": null,
-    "count_scope": "No product test-case outcomes in the latest completed attempt; four compiler diagnostics are recorded separately.",
-    "unique_compiler_diagnostics": 4,
-    "compiler_diagnostic_classes": 1,
-    "failed_candidate_tree": "ec3d354746a8e39b9575bf5ad921357ceedfa533",
-    "normal_Root_exit_code": 1,
-    "normal_Git_exit_code": 1,
-    "elapsed_seconds": 39.63768964307383,
-    "product_tests_reached": false,
-    "coverage_result": "UNMEASURED",
-    "qualified_commit": null,
-    "independent_retained_failure_DATA_review": "CLEAR",
-    "result": {
-      "filename": "result.json",
-      "sha256": "888114a430ad8797c3ce69ff6c16c726f4a70af945e7f689cdee797d2d75f63f",
-      "bytes": 16213
+    "as_of": "2026-12-01T22:09:53Z",
+    "state": "CLOSED_HEADLESS_FAILURES_RENDERER_RUNNING_OVERALL_RESULT_UNKNOWN",
+    "candidate_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
+    "count": 10,
+    "count_scope": "Actual failed headless test cases, not compiler diagnostics or a final normal result.",
+    "headless": {
+      "state": "COMPLETE_HEADLESS_PROFILE_WITH_REPORTED_FAILURES",
+      "passed": 2836,
+      "failed": 10,
+      "ignored": 2,
+      "summary_rows": 278,
+      "failure_groups": {
+        "original_contact": 4,
+        "generic_force_witness": 1,
+        "DVL_routing_fixtures": 4,
+        "WorldIO_invalid_key_fixture": 1
+      },
+      "observation_basis": "Root complete retained headless stdout; the renderer is still running and the overall normal exit is unknown.",
+      "physical_oracles_unchanged": true,
+      "qualified": false
     },
-    "scope": "The ec3d attempt failed at the timed receive Option API before Python or product tests. The corrected current normal is separate; its final outcome is unknown."
+    "renderer_result": null,
+    "normal_Root_exit_code": null,
+    "normal_Git_exit_code": null,
+    "qualified_commit": null,
+    "correction_scope": {
+      "state": "SIX_CASE_FIXTURE_AND_WITNESS_CORRECTIONS_SOURCE_REVIEWED_UNTESTED",
+      "affected_failed_cases": 6,
+      "generic_force_witness_cases": 1,
+      "DVL_routing_fixture_cases": 4,
+      "WorldIO_invalid_key_fixture_cases": 1,
+      "Source_review_clear": true,
+      "tests_run": false,
+      "included_in_running_R": false,
+      "routing_fixture_tree": "1bcbb2867d2d8ac09556146a68af4e3902e69ed2",
+      "scope": "Use canonical ServerOptions keys for four DVL controls, keep the valid empty-partition clock positive and use a genuinely malformed negative key. The force witness uses a matched no-effort reference plus unchanged absolute momentum and anchor bounds. Original contact counts/tolerances remain unchanged and unresolved.",
+      "qualified": false,
+      "accepted": false
+    },
+    "scope": "The original four Contact failures remain open. The other six case corrections are reviewed Source only; renderer and final normal outcomes remain unknown."
   },
   "historical_pre_M88_M89_active_work_cards": [
     {
@@ -19074,7 +19099,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Complete the corrected full normal and inspect its retained results; prepare the selected ModelPoseOnly and installed-Python consumer Source work.",
+    "current_action": "Finish renderer results and batch all findings; qualify the independent Python slice with its own gates. Keep the larger correction batch held until all concrete failures are addressed.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20404,7 +20429,7 @@
     }
   },
   "next_combined_source_candidate": {
-    "state": "CURRENT_REVIEWED_CORRECTION_FULL_NORMAL_RUNNING",
+    "state": "CURRENT_R_RENDERER_RUNNING_HEADLESS_FAILED_SEPARATE_SOURCE_CORRECTIONS_UNTESTED",
     "authoritative_scope": "current_sensing_integration_Source",
     "changed_paths": 2,
     "final_source_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
@@ -20749,7 +20774,7 @@
     }
   },
   "current_verification_operation": {
-    "state": "FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+    "state": "FULL_NORMAL_RENDERER_RUNNING_HEADLESS_FAILED_OVERALL_EXIT_UNKNOWN",
     "repository": "gz-sim-rs",
     "running": true,
     "heavy_job_active": true,
@@ -20803,12 +20828,12 @@
     "elapsed_seconds": null,
     "commit": null,
     "resource_launch_admission_completed": null,
-    "current_blocker": "FULL_VERIFICATION_PENDING_WITH_KNOWN_CONTACT_MISMATCH",
+    "current_blocker": "HEADLESS_FAILURES_REMAIN_RENDERER_AND_FULL_QUALIFICATION_PENDING",
     "Root_launch_tool": "3e239f",
     "current_compiler_target_written": true,
     "latest_retired_compiler_writer_tree": "ec3d354746a8e39b9575bf5ad921357ceedfa533",
     "compiler_cache_qualification_reused": false,
-    "observation_role": "One actual current full-normal invocation reported running. Current Clippy/Python/docs passed; final exit, full profiles, coverage, native interoperability and commit are unknown.",
+    "observation_role": "The headless profile completed with 2836 passed,10 failed and2 ignored across278 summaries. Renderer checks remain active; no final normal exit, coverage completion, qualified commit or acceptance is inferred.",
     "Root_terminal_tool": null,
     "progress_record": "current_sensing_integration_Source.current_normal_progress",
     "planned_retirement": null,
@@ -21986,8 +22011,8 @@
     "current_completion_wave_authoritative": true
   },
   "current_parallel_Source": {
-    "state": "REVIEWED_SOURCE_CURRENT_FULL_NORMAL_RUNNING",
-    "scope": "The integrated75-path repair batch and the two-path receive-result correction have complete Source, formatting and retained static DATA reviews. One corrected full normal is running. Original contact mismatch remains open; reduced-slider runtime behavior is unverified.",
+    "state": "HEADLESS_RESULT_CLOSED_RENDERER_RUNNING_SEPARATE_PYTHON_SOURCE_READY",
+    "scope": "The current headless suite closed with ten failures; renderer checks continue and the overall normal exit is unknown. Six fixture/witness corrections are Source reviewed but untested. Independent Python Source, lock, metadata and zero-delta formatting are reviewed; its own normal is held.",
     "physical_ForceTorque": {
       "state": "UPSTREAM_PHYSICAL_OBSERVER_CHOICE_PENDING",
       "scope": "ForceTorque library/codecs do not prove Scene joint-sensor transmitted-wrench witnesses or original simulator weight cases.",
@@ -22291,7 +22316,7 @@
       "original_contact_oracles_preserved": true
     },
     "default_routing_receive_correction": {
-      "state": "TWO_PATH_SOURCE_FORMAT_STATIC_DATA_CLEAR_FULL_NORMAL_RUNNING",
+      "state": "SOURCE_REVIEWED_CORRECTION_HEADLESS_FAILED_RENDERER_RUNNING",
       "changed_paths": 2,
       "final_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
       "new_declarations": 0,
@@ -22308,14 +22333,80 @@
       "accepted": false
     },
     "selected_followup_Source": {
-      "state": "SELECTED_NOT_RUNTIME_VERIFIED",
+      "state": "SEPARATE_SOURCE_PREPARED_NOT_RUNTIME_VERIFIED",
       "scopes": [
         "Exact original ModelPoseOnly counterpart",
-        "Installed-Python lifecycle consumer"
+        "Independent empty-world and installed-lifecycle Python slice"
       ],
-      "implementation_complete": false,
-      "checks_run": false,
-      "included_in_current_candidate": false
+      "included_in_current_candidate": false,
+      "product_checks_run": false,
+      "scope": "Independent Python readiness is recorded separately; no result transfers from the current 859-row simulation candidate."
+    },
+    "current_fixture_and_witness_corrections": {
+      "state": "SIX_CASE_FIXTURE_AND_WITNESS_CORRECTIONS_SOURCE_REVIEWED_UNTESTED",
+      "affected_failed_cases": 6,
+      "generic_force_witness_cases": 1,
+      "DVL_routing_fixture_cases": 4,
+      "WorldIO_invalid_key_fixture_cases": 1,
+      "Source_review_clear": true,
+      "tests_run": false,
+      "included_in_running_R": false,
+      "routing_fixture_tree": "1bcbb2867d2d8ac09556146a68af4e3902e69ed2",
+      "scope": "Use canonical ServerOptions keys for four DVL controls, keep the valid empty-partition clock positive and use a genuinely malformed negative key. The force witness uses a matched no-effort reference plus unchanged absolute momentum and anchor bounds. Original contact counts/tolerances remain unchanged and unresolved.",
+      "qualified": false,
+      "accepted": false
+    },
+    "independent_Python_Source": {
+      "state": "INDEPENDENT_SOURCE_LOCK_METADATA_AND_ZERO_DELTA_FORMAT_REVIEW_CLEAR_FULL_NORMAL_HELD",
+      "worktree_name": "gz-sim-migration-python-independent-delivery",
+      "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "final_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
+      "Source_files": 1931,
+      "scope": "Focused empty-world real Server binding and installed lifecycle consumer, Python-only admission/retention/optional-package/CI joins. Accepted production Rust, existing Rust tests, profiles and eight native inputs remain exact; only the disclosed synthetic Python fixture setup and optional installed guard adapt accepted tooling.",
+      "independent_whole_Source_review_clear": true,
+      "lock": {
+        "actual_exit_code": 0,
+        "operation_seconds": 1.1204915549606085,
+        "sha256": "64057451d54bd83999d885c03bc74f7993f02ef3c7072ba2aac51942b88b325c",
+        "old_records": 677,
+        "old_records_exact": true,
+        "resolved_records": 684,
+        "added_workspace_records": 1,
+        "added_registry_records": 6,
+        "removed_or_changed_old_records": 0,
+        "independent_retained_DATA_review": "CLEAR"
+      },
+      "metadata": {
+        "actual_exit_code": 0,
+        "metadata_seconds": 0.5094307999825105,
+        "operation_seconds": 1.9042857610620558,
+        "captured_Source_tree": "f32281dace39100efcbaaf7e21fd43db69522e4c",
+        "packages": 684,
+        "workspace_members": 19,
+        "workspace_targets": 294,
+        "accepted_targets_joined_by_Source": 293,
+        "prior_metadata_result_invented": false,
+        "Python_metadata_children": 8,
+        "all_metadata_children_actual_zero": true,
+        "input_custody_clear": true,
+        "independent_retained_DATA_review": "CLEAR",
+        "scope": "Default metadata and retained Source joins only. ABI aliases do not admit additional runtimes or prove either profile graph, compilation or installed behavior."
+      },
+      "formatter": {
+        "actual_exit_code": 0,
+        "seconds": 0.040122281992807984,
+        "zero_Source_delta": true,
+        "independent_retained_review_clear": true
+      },
+      "normal_invoked": false,
+      "normal_running": false,
+      "normal_result": null,
+      "full_normal_held_reason": "Current R normal remains the sole active verification job; fresh resource admission and the independent slice full normal are still required.",
+      "builds_or_product_tests_run": false,
+      "installed_import_run": false,
+      "qualified": false,
+      "accepted": false,
+      "proof_inherited_from_running_R": false
     }
   },
   "historical_pre219_product_failure_reported_test_failures": {
@@ -22565,7 +22656,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete the corrected full normal and inspect its retained results; prepare the selected ModelPoseOnly and installed-Python consumer Source work.",
+  "current_development_task": "Finish renderer results and batch all findings; qualify the independent Python slice with its own gates. Keep the larger correction batch held until all concrete failures are addressed.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -24022,7 +24113,7 @@
     "old_Python_target": 545
   },
   "current_sensing_integration_Source": {
-    "state": "REVIEWED_CORRECTION_FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+    "state": "HEADLESS_PROFILE_FAILED_RENDERER_RUNNING_OVERALL_EXIT_UNKNOWN",
     "worktree_name": "gz-sim-migration-default-routing-receive-correction",
     "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
     "final_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
@@ -24175,7 +24266,7 @@
       "bytes": 49724
     },
     "compiler_check_reached": true,
-    "product_tests_run": null,
+    "product_tests_run": true,
     "coverage_measured": false,
     "formatter_evidence_scope": "Actual one-leaf zero-delta rustfmt; the prior whole ec3d formatter is retained only for unchanged Source. The current normal format check and all final gates remain mandatory.",
     "Python_security_profile_Source": {
@@ -24187,10 +24278,10 @@
       "native27_modified": false,
       "actual_admission_pass_is_not_test_or_runtime_pass": true
     },
-    "observation_role": "Current reviewed successor Source and active normal. Prior failed attempts retain their own scopes; no full normal, profile, coverage or native result is inherited.",
+    "observation_role": "Current R headless results are closed; renderer checks are still active. Separate reviewed fixture/witness corrections and independent Python Source have no runtime qualification or pass transfer.",
     "current_normal_progress": {
-      "observed_at": "2026-12-01T20:58:29Z",
-      "observed_at_role": "Tracker authoring timestamp. Root reported the launch at20:54 UTC and the current substeps; no extra job poll.",
+      "observed_at": "2026-12-01T22:09:53Z",
+      "observed_at_role": "Tracker authoring timestamp; direct Root closed-headless and still-running-renderer observations, with no extra job poll.",
       "Root_launch_tool": "3e239f",
       "Root_session": 84502,
       "normal_active": true,
@@ -24211,13 +24302,35 @@
       "current_run_doc_commands_actual_exit": 0,
       "current_run_auxiliary6_result": null,
       "current_run_default_graph_result": null,
-      "current_run_full_Rust_profile_result": null,
+      "current_run_full_Rust_profile_result": {
+        "headless": {
+          "state": "COMPLETE_HEADLESS_PROFILE_WITH_REPORTED_FAILURES",
+          "passed": 2836,
+          "failed": 10,
+          "ignored": 2,
+          "summary_rows": 278,
+          "failure_groups": {
+            "original_contact": 4,
+            "generic_force_witness": 1,
+            "DVL_routing_fixtures": 4,
+            "WorldIO_invalid_key_fixture": 1
+          },
+          "observation_basis": "Root complete retained headless stdout; the renderer is still running and the overall normal exit is unknown.",
+          "physical_oracles_unchanged": true,
+          "qualified": false
+        },
+        "renderer": {
+          "state": "RUNNING_OUTCOME_UNKNOWN",
+          "result": null
+        },
+        "both_profiles_passed": false
+      },
       "current_run_coverage_result": null,
       "current_run_native_interoperability_result": null,
       "normal_result": null,
       "prior_passes_inherited": false,
       "whole_normal_pass_claimed": false,
-      "observation_basis": "Direct current-run Root observations. Clippy/Python/docs are limited substeps; no full-profile, coverage, native or qualification outcome is inferred."
+      "observation_basis": "Root reported the complete headless result and ongoing renderer. Existing direct Clippy/Python/docs observations remain genuine; no final normal, strict coverage, global native interoperability or qualification outcome is inferred."
     },
     "retained_Rust_formatter_reused": true,
     "current_normal_format_check_mandatory": true,
@@ -27938,7 +28051,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "current_wave_projection_scope": "The integrated75-path repair batch and the two-path receive-result correction have complete Source, formatting and retained static DATA reviews. One corrected full normal is running. Original contact mismatch remains open; reduced-slider runtime behavior is unverified.",
+  "current_wave_projection_scope": "The current headless suite closed with ten failures; renderer checks continue and the overall normal exit is unknown. Six fixture/witness corrections are Source reviewed but untested. Independent Python Source, lock, metadata and zero-delta formatting are reviewed; its own normal is held.",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -28230,5 +28343,27 @@
       "original_contact_oracles_preserved": true,
       "runtime_result": null
     }
+  },
+  "historical_ec3d_reported_compiler_failure_before_R_headless": {
+    "as_of": "2026-12-01T20:58:29Z",
+    "state": "LATEST_COMPLETED_NORMAL_FAILED_COMPILATION_CURRENT_SUCCESSOR_RUNNING",
+    "count": null,
+    "count_scope": "No product test-case outcomes in the latest completed attempt; four compiler diagnostics are recorded separately.",
+    "unique_compiler_diagnostics": 4,
+    "compiler_diagnostic_classes": 1,
+    "failed_candidate_tree": "ec3d354746a8e39b9575bf5ad921357ceedfa533",
+    "normal_Root_exit_code": 1,
+    "normal_Git_exit_code": 1,
+    "elapsed_seconds": 39.63768964307383,
+    "product_tests_reached": false,
+    "coverage_result": "UNMEASURED",
+    "qualified_commit": null,
+    "independent_retained_failure_DATA_review": "CLEAR",
+    "result": {
+      "filename": "result.json",
+      "sha256": "888114a430ad8797c3ce69ff6c16c726f4a70af945e7f689cdee797d2d75f63f",
+      "bytes": 16213
+    },
+    "scope": "The ec3d attempt failed at the timed receive Option API before Python or product tests. The corrected current normal is separate; its final outcome is unknown."
   }
 }
