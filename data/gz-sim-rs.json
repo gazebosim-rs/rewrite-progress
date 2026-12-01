@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-01T17:04:23Z",
+  "updated_at": "2026-12-01T17:28:47Z",
   "state": "active",
-  "summary": "The latest normal failed worker/client/regression compile/lint before tests or coverage. Its retained failure DATA review is clear; the next complete Source correction is in progress. All seven stages remain incomplete.",
+  "summary": "Current compiler checks, 561 Python tests and doc commands passed. Runtime qualification is executing with no outcome; full profiles, coverage and native interoperability remain incomplete. All seven stages remain incomplete.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Latest downstream failure retained",
-      "detail": "The latest normal failed during worker, client and regression compilation and lint before tests, coverage or native runtime. Independent retained review confirmed the complete available failure batch."
+      "title": "Current compiler and Python checks passed",
+      "detail": "Both current all-target Clippy commands and all 561 Python tests passed; doc commands exited zero. Runtime qualification is executing, with no gate outcome or full-normal result yet."
     },
     {
       "id": "migration-sensors",
-      "title": "Worker and client correction in progress",
-      "detail": "The next complete-batch Source correction is in progress in a separate successor. No completed review, formatter, inventory or corrected run is claimed for it."
+      "title": "Runtime qualification continues; no result",
+      "detail": "The corrected catalog and independent Source/inventory reviews are complete. Prior passes and the failed gate remain separate; full profiles, coverage, native interoperability and release proof are not qualified."
     }
   ],
   "accepted_slices": [
@@ -1030,12 +1030,12 @@
     }
   ],
   "remaining": [
-    "Complete the Source correction and independent Source review before formatting, final inventory and one affected cycle.",
-    "Complete tests, coverage and native gates, followed by exact-candidate local, hosted, official and release evidence.",
+    "Let the one current normal finish, then review its actual full result and retained evidence before any qualification step.",
+    "After a passing normal and independent local DATA review, complete exact-candidate hosted, official and release evidence.",
     "Keep browser, lifecycle and performance gates and the physical ForceTorque observer decision open. All seven stages remain incomplete."
   ],
   "blockers": [
-    "The latest normal failed compile/lint before tests or coverage. Its failure evidence is independently reviewed; the next complete Source correction is in progress. No Source review transfers qualification; formal browser proof remains policy-held."
+    "Current runtime qualification is executing with no outcome. Passing compiler, Python and doc substeps does not complete full profiles, coverage, native interoperability or release proof. Formal browser proof stays policy-held."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1086,7 +1086,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted M76 numerical quality and history remain unchanged. The independently Source/inventory-reviewed candidate failed worker/client/regression compile/lint before tests, coverage or native runtime, with no capacity fault. Its retained failure DATA review is clear; the next complete Source correction is in progress. No normal remains active or runtime pass claimed.",
+    "note": "Accepted M76 numerical quality and history remain unchanged. The active current normal directly passed both Clippy commands, 561 Python tests and doc commands. These passes come from the new log, not previous evidence. Runtime qualification is executing with no gate/full-normal result; full profiles, coverage, native interoperability and release proof remain incomplete. The prior catalog-gate failure stays failed.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1165,21 +1165,21 @@
       "bytes": 1988
     },
     "current_candidate": {
-      "state": "FULL_NORMAL_FAILED_WORKER_CLIENT_REGRESSION_COMPILE_LINT_BEFORE_TESTS",
-      "staged_tree": "d0b2a0e874b90a7c0852c00d8f7fa2448b2fc166",
+      "state": "NORMAL_ACTIVE_CURRENT_CLIPPY_PYTHON_DOCS_PASSED_QUALIFIER_IN_PROGRESS",
+      "staged_tree": "4bca4ba2505b57724605810787ebeac9e8d4490d",
       "source_only": false,
       "formatted": true,
       "correction_Source_review_clear": true,
-      "consumer_normal_running": false,
-      "normal_running": false,
-      "active_owned_job": false,
-      "heavy_job_active": false,
+      "consumer_normal_running": true,
+      "normal_running": true,
+      "active_owned_job": true,
+      "heavy_job_active": true,
       "normal_released": true,
       "qualified": false,
       "accepted": false,
       "qualification_inherited": false,
       "authoritative_current_role": "current_sensing_integration_Source",
-      "scope": "Latest d0b2 Source/inventory reviews were clear, then its one normal failed compile/lint before tests or runtime. Retained failure DATA review is clear and the next Source correction is in progress. No normal is active; failed compiler output is not pass evidence."
+      "scope": "Current 4bca normal remains active after direct current both-Clippy/Python561/doc passes. Native-off qualifier is executing, with no gate/full-normal/full-profile/coverage/native-interop outcome. Prior 5378 passes and failed gate remain separate."
     },
     "installed_finite_scope": "Own current package passed the same 47 plain finite worlds in three distinct setup runs with separate DATA. Distinct census stays 47; current camera recapture, browser runtime and acceptance remain pending.",
     "historical_release_build_active_current_candidate": {
@@ -19115,7 +19115,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Complete the full Source correction and independent review, then one affected formatter/inventory/mandatory cycle. Preserve the independently reviewed failed originals and every unchanged gate; no corrected outcome is claimed.",
+    "current_action": "Complete the one active normal for the reviewed catalog correction, then inspect its actual retained result. Preserve the previous failed gate and separate prior passes; all mandatory current-run and release gates remain.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20810,19 +20810,15 @@
     }
   },
   "current_verification_operation": {
-    "state": "FULL_NORMAL_FAILED_WORKER_CLIENT_REGRESSION_COMPILE_LINT_BEFORE_TESTS",
+    "state": "NORMAL_ACTIVE_CURRENT_CLIPPY_PYTHON_DOCS_PASSED_QUALIFIER_IN_PROGRESS",
     "repository": "gz-sim-rs",
-    "running": false,
-    "heavy_job_active": false,
-    "local_heavy_job_active": false,
-    "gz_sim_normal_running": false,
-    "Root_session": 33509,
-    "normal_result": {
-      "filename": "result.json",
-      "sha256": "2d099d72bd8a603d4273a4e34251eaa759c1c63af961fe204608ab4b9ecea932",
-      "bytes": 12850
-    },
-    "current_staged_Source_tree": "d0b2a0e874b90a7c0852c00d8f7fa2448b2fc166",
+    "running": true,
+    "heavy_job_active": true,
+    "local_heavy_job_active": true,
+    "gz_sim_normal_running": true,
+    "Root_session": 18397,
+    "normal_result": null,
+    "current_staged_Source_tree": "4bca4ba2505b57724605810787ebeac9e8d4490d",
     "current_Source_count": 2308,
     "source_review_clear": true,
     "controller_Source_review_clear": true,
@@ -20836,18 +20832,18 @@
       "observation_tool": null,
       "observation_record": {
         "filename": "result.json",
-        "sha256": "2d099d72bd8a603d4273a4e34251eaa759c1c63af961fe204608ab4b9ecea932",
-        "bytes": 12850
+        "sha256": "baaed5737e5382a1441223dc638fc147efc6a2e29ac8ff1a2537d7aa4de970d2",
+        "bytes": 12862
       },
-      "SSD_free_bytes": 173207130112,
+      "SSD_free_bytes": 172828430336,
       "SHM_free_bytes": 32548126720,
       "runtime_free_bytes": 6731239424,
-      "MemAvailable_KiB": 59230208,
+      "MemAvailable_KiB": 59589728,
       "initial_SSD_met": true,
       "initial_SHM_met": true,
       "all_initial_floors_met": true,
       "capacity_faults": [],
-      "basis": "Actual final resource observation from failed d0b2 controller; all its guards held and no capacity fault was recorded. No fresh host probe or lower reserve is inferred."
+      "basis": "Historical final resource snapshot from retired 5378 controller, whose guards held. No new host measurement, completed current-run resource admission, attribution or lower reserve is inferred."
     },
     "cause_of_capacity_loss": "UNKNOWN",
     "automatic_eviction_authorized": false,
@@ -20864,18 +20860,19 @@
     "owner_SSD_capacity_request_fulfilled": true,
     "remaining_resource_admission_blocker": null,
     "generated_metadata_cleanup_completed": true,
-    "actual_Git_exit_code": 1,
-    "actual_controller_exit_code": 1,
-    "elapsed_seconds": 40.88258088007569,
+    "actual_Git_exit_code": null,
+    "actual_controller_exit_code": null,
+    "elapsed_seconds": null,
     "commit": null,
-    "resource_launch_admission_completed": true,
-    "current_blocker": "FINAL_CLIENT_SOURCE_CORRECTION_AND_AFFECTED_CYCLE_PENDING",
-    "Root_launch_tool": "0acb2b",
+    "resource_launch_admission_completed": null,
+    "current_blocker": "ACTIVE_NATIVE_OFF_QUALIFIER_AND_FULL_NORMAL_RESULT_PENDING",
+    "Root_launch_tool": "5cb93a",
     "current_compiler_target_written": true,
-    "latest_retired_compiler_writer_tree": "d0b2a0e874b90a7c0852c00d8f7fa2448b2fc166",
+    "latest_retired_compiler_writer_tree": "5378df2060083379594d785e95a7728eb3959c83",
     "compiler_cache_qualification_reused": false,
-    "observation_role": "The one d0b2 normal retired1/40.88258088007569s before tests/coverage, with independent retained failure DATA review CLEAR. No normal is active; the separate successor Source correction is in progress.",
-    "Root_terminal_tool": "337017"
+    "observation_role": "Current 4bca normal remains active with current both-Clippy/Python561/doc substeps passed directly in its new log. Native-off qualifier is executing/instrumented compile, with no gate or terminal result. No current full-profile/coverage/native-interop qualification.",
+    "Root_terminal_tool": null,
+    "progress_record": "current_sensing_integration_Source.current_normal_progress"
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -22049,8 +22046,8 @@
     "current_completion_wave_authoritative": true
   },
   "current_parallel_Source": {
-    "state": "FINAL_CLIENT_CORRECTION_SOURCE_IN_PROGRESS",
-    "scope": "The independently Source/inventory-reviewed d0b2 normal failed worker/client/regression compile/lint, with independent retained failure DATA review CLEAR. The next complete-batch Source correction is in progress in a separate successor.",
+    "state": "CATALOG_SOURCE_AND_INVENTORY_REVIEW_CLEAR_NORMAL_ACTIVE_NO_RESULT",
+    "scope": "Reviewed catalog correction and static inventory are clear. One current normal has direct current Clippy/Python/doc passes and is executing runtime qualification. Prior 5378 failure stays separate; no current qualifier/full-normal/profile/coverage/native-interop outcome is claimed.",
     "physical_ForceTorque": {
       "state": "UPSTREAM_PHYSICAL_OBSERVER_CHOICE_PENDING",
       "scope": "ForceTorque library/codecs do not prove Scene joint-sensor transmitted-wrench witnesses or original simulator weight cases.",
@@ -22073,19 +22070,125 @@
     },
     "all_seven_migration_stages_complete": false,
     "final_client_correction": {
-      "state": "SOURCE_IN_PROGRESS",
+      "state": "WHOLE_SOURCE_REVIEW_CLEAR_NORMAL_FAILED_RUNTIME_CATALOG_GATE",
       "worktree_name": "gz-sim-migration-final-client-correction",
-      "implementation_complete": false,
-      "whole_Source_review_clear": false,
-      "formatted": false,
-      "checks_run": false,
-      "normal_invoked": false,
-      "final_candidate_tree": null,
-      "final_source_inventory": null,
+      "implementation_complete": true,
+      "whole_Source_review_clear": true,
+      "formatted": true,
+      "checks_run": null,
+      "normal_invoked": true,
+      "final_candidate_tree": "5378df2060083379594d785e95a7728eb3959c83",
+      "final_source_inventory": {
+        "actual_exit": 0,
+        "seconds": 4.241690113092773,
+        "result": {
+          "filename": "inventory-result.json",
+          "sha256": "a06199d451c118d23f67d4d8db87fc56885455d41441407a8362d3b258a92131",
+          "bytes": 276
+        },
+        "Source_count": 2308,
+        "Source_bytes": 65195823,
+        "authored_Rust_controls": 731,
+        "union_Rust_controls": 847,
+        "selected_headless": 1074,
+        "selected_renderer": 855,
+        "Python_declarations": 561,
+        "strict_bases": 24,
+        "new_controls": 0,
+        "bound_cards": 442,
+        "Source_inputs": 435,
+        "selected_same_ID_body_repairs": 2,
+        "outside_selected_same_ID_body_repairs": 13,
+        "independent_retained_DATA_review": "CLEAR"
+      },
       "qualified": false,
       "accepted": false,
-      "scope": "Complete available worker Box<Request>, ClientError trait, pose slice-reference, map-count and let-return findings; no completed review or corrected execution claimed.",
-      "preservation_contract": "Original IDs, assertions, fixtures, numerical values, API intent, dependencies and gates remain; no lint allow or weakened oracle."
+      "scope": "Seven-path Source correction is reviewed/formatted/inventoried. The one normal passed compiler/Python/target tests but failed the strict catalog count gate. No full-profile/coverage/native proof or qualification is inferred.",
+      "preservation_contract": "Original IDs, assertions, fixtures, numerical values, API intent, dependencies and gates remain; no lint allow or weakened oracle.",
+      "owned_paths": 7,
+      "formatter": {
+        "filename": "formatter-result.json",
+        "sha256": "c1c5db1e72837ed13af79e1d1f45ea28483468c2ff5a4161cdaec3c864eda131",
+        "bytes": 252
+      },
+      "formatter_actual_exit_code": 0,
+      "formatter_elapsed_seconds": 3.8471878280397505,
+      "preformat_index": "e739a345f236b450e8c262db40e59531de11122e",
+      "formatter_Source_equivalence_review_clear": true,
+      "final_Source_review": {
+        "filename": "final-source-review.json",
+        "sha256": "6ee72eb6af2b2fce1f46470264ad8519390db97d3747b8108950770159c01211",
+        "bytes": 3222
+      },
+      "checks_completed": false,
+      "normal_running": false,
+      "normal_actual": {
+        "filename": "result.json",
+        "sha256": "baaed5737e5382a1441223dc638fc147efc6a2e29ac8ff1a2537d7aa4de970d2",
+        "bytes": 12862
+      }
+    },
+    "runtime_catalog_correction": {
+      "state": "SOURCE_AND_STATIC_INVENTORY_REVIEW_CLEAR_NORMAL_ACTIVE",
+      "implementation_complete": true,
+      "whole_Source_review_clear": true,
+      "checks_run": null,
+      "normal_invoked": true,
+      "scope": "Strict four-name catalog includes the exact existing DVL case; one existing Python regression and factual unfiltered-LLVM guide are corrected. All561IDs/907Rust files remain, Source formatting is reused, and the fresh normal has no result.",
+      "worktree_name": "gz-sim-migration-native-off-catalog-correction",
+      "owned_paths": 3,
+      "staged_Source_tree": "4bca4ba2505b57724605810787ebeac9e8d4490d",
+      "independent_Source_review": "CLEAR",
+      "Rust_bytes_unchanged_from_5378": true,
+      "Source_path_set_unchanged": true,
+      "new_test_declarations": 0,
+      "existing_Python_control_strengthened": true,
+      "new_formatter_invoked": false,
+      "formatter_evidence_scope": "Reuse genuine formatter/equivalence evidence only for exactly unchanged Rust; no formatter rerun or new formatter exit is claimed.",
+      "unchanged_Rust_Source_files": 907,
+      "final_source_snapshot": {
+        "filename": "final-source-snapshot.json",
+        "sha256": "501fcdbcc220bda4178e70d91e2ec1b91a3d69664043df561815ae421a6546eb",
+        "bytes": 664904
+      },
+      "final_source_census": {
+        "filename": "current-final-static-source-census.json",
+        "sha256": "c7d4ec922373d64e727882dd65d6b18bb2d03063a9bd95310435d7ac7f763ffe",
+        "bytes": 81464
+      },
+      "final_source_roster": {
+        "filename": "current-final-static-declarations-and-harness-roster.json",
+        "sha256": "f8f5498aea6d291f2b12119d770105abb351f67fadd79a19326799b8c6366e09",
+        "bytes": 1286215
+      },
+      "static_inventory": {
+        "actual_exit": 0,
+        "seconds": 3.798989091999829,
+        "result": {
+          "filename": "inventory-result.json",
+          "sha256": "a8e259906cfd0a033282efa0e96b0ed396dbb4c6678f1a1e6d1c6cc53e97bd47",
+          "bytes": 445
+        },
+        "Source_count": 2308,
+        "Source_bytes": 65197305,
+        "authored_Rust_controls": 731,
+        "union_Rust_controls": 847,
+        "selected_headless": 1074,
+        "selected_renderer": 855,
+        "Python_declarations": 561,
+        "strict_bases": 24,
+        "new_controls": 0,
+        "independent_retained_DATA_review": "CLEAR"
+      },
+      "final_independent_Source_review": {
+        "filename": "final-source-review.json",
+        "sha256": "5c3d2f2bcbc7c9c741d69a36dfb921a3687083b0c469a45cbfc52c7331643041",
+        "bytes": 3475
+      },
+      "normal_released": true,
+      "normal_running": true,
+      "normal_actual": null,
+      "checks_completed": false
     }
   },
   "historical_pre219_product_failure_reported_test_failures": {
@@ -22335,7 +22438,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete the full Source correction and independent review, then one affected formatter/inventory/mandatory cycle. Preserve the independently reviewed failed originals and every unchanged gate; no corrected outcome is claimed.",
+  "current_development_task": "Complete the one active normal for the reviewed catalog correction, then inspect its actual retained result. Preserve the previous failed gate and separate prior passes; all mandatory current-run and release gates remain.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -23792,12 +23895,12 @@
     "old_Python_target": 545
   },
   "current_sensing_integration_Source": {
-    "state": "FULL_NORMAL_FAILED_WORKER_CLIENT_REGRESSION_COMPILE_LINT_BEFORE_TESTS",
-    "worktree_name": "gz-sim-migration-server-test-correction",
+    "state": "NORMAL_ACTIVE_CURRENT_CLIPPY_PYTHON_DOCS_PASSED_QUALIFIER_IN_PROGRESS",
+    "worktree_name": "gz-sim-migration-native-off-catalog-correction",
     "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-    "final_tree": "d0b2a0e874b90a7c0852c00d8f7fa2448b2fc166",
+    "final_tree": "4bca4ba2505b57724605810787ebeac9e8d4490d",
     "current_Source_count": 2308,
-    "current_Source_bytes": 65191840,
+    "current_Source_bytes": 65197305,
     "authored_Rust_control_declarations": 731,
     "authored_profile_declarations": {
       "headless": 592,
@@ -23844,32 +23947,32 @@
     "independent_final_metadata_review": "CLEAR",
     "final_Source_snapshot": {
       "filename": "final-source-snapshot.json",
-      "sha256": "0cb1619d1b1ae6a752de2c6f5d338946ec81772944bd499b3a3e813b5a704465",
-      "bytes": 664897
+      "sha256": "501fcdbcc220bda4178e70d91e2ec1b91a3d69664043df561815ae421a6546eb",
+      "bytes": 664904
     },
     "final_Source_census": {
       "filename": "current-final-static-source-census.json",
-      "sha256": "d17e8be247e6258f3cfadc74251e579247a26f3d08da409d7651f21489241ee0",
-      "bytes": 65020
+      "sha256": "c7d4ec922373d64e727882dd65d6b18bb2d03063a9bd95310435d7ac7f763ffe",
+      "bytes": 81464
     },
     "final_Source_roster": {
       "filename": "current-final-static-declarations-and-harness-roster.json",
-      "sha256": "bc313a9c3cb5392fbb8e86998b7ed95ec969a9e1e30f599acc2bde8308d56366",
-      "bytes": 1264406
+      "sha256": "f8f5498aea6d291f2b12119d770105abb351f67fadd79a19326799b8c6366e09",
+      "bytes": 1286215
     },
     "final_Source_review": {
       "filename": "final-source-review.json",
-      "sha256": "3b9ea1bcc06e4aae541f578b7f33d599bfcfd0e7919bacee8aafd90a88edd623",
-      "bytes": 3100
+      "sha256": "5c3d2f2bcbc7c9c741d69a36dfb921a3687083b0c469a45cbfc52c7331643041",
+      "bytes": 3475
     },
-    "final_Source_review_role": "Actual complete independent Source and retained inventory DATA review for d0b2 before its one failed normal; not runtime qualification.",
+    "final_Source_review_role": "Actual independent Source and current 4bca inventory DATA review clear before the one new normal; no runtime qualification.",
     "formatter": {
       "filename": "formatter-result.json",
-      "sha256": "29ec5a59d1a93dd9a7513fe41b73d973b464742dfc5379e4ac68dcad4b6d9eeb",
+      "sha256": "c1c5db1e72837ed13af79e1d1f45ea28483468c2ff5a4161cdaec3c864eda131",
       "bytes": 252
     },
     "formatter_actual_exit_code": 0,
-    "formatter_elapsed_seconds": 3.8397478339029476,
+    "formatter_elapsed_seconds": 3.8471878280397505,
     "formatter_changed_Rust_paths": null,
     "formatter_Source_equivalence_review_clear": true,
     "workspace_target_discovery": {
@@ -23883,31 +23986,27 @@
     },
     "static_inventory": {
       "actual_exit": 0,
-      "seconds": 4.119457041961141,
+      "seconds": 3.798989091999829,
       "result": {
         "filename": "inventory-result.json",
-        "sha256": "dcc7d968f019b6a2c2811bbb780e6b204a10ce9209336d05a7b405788eb35e13",
-        "bytes": 275
+        "sha256": "a8e259906cfd0a033282efa0e96b0ed396dbb4c6678f1a1e6d1c6cc53e97bd47",
+        "bytes": 445
       },
       "projection_comparison_matches": true,
       "product_verification": false,
-      "independent_retained_output_review": "release_review whole CLEAR"
+      "independent_retained_output_review": "release_review whole4fb DATA and narrow4bca Doc/tree/cards CLEAR"
     },
     "normal_controller_Source_review_clear": true,
-    "normal_controller_scope": "The independently reviewed d0b2 procedure ran once and retired Root/Git1 after40.88258088007569s, before tests/coverage/native runtime, without capacity faults or commit.",
+    "normal_controller_scope": "Current 4bca normal launched once by Root 5cb93a/session18397 and remains active. Direct current log shows both Clippy commands 34.53/10.52s,561Python tests 79.065s/OK and doc commands0; runtime qualifier is executing with no gate/full-normal result.",
     "normal_invoked": true,
     "normal_released": true,
-    "normal_running": false,
-    "normal_actual": {
-      "filename": "result.json",
-      "sha256": "2d099d72bd8a603d4273a4e34251eaa759c1c63af961fe204608ab4b9ecea932",
-      "bytes": 12850
-    },
+    "normal_running": true,
+    "normal_actual": null,
     "local_DATA": null,
     "hosted": null,
     "official": null,
     "native_DAE_comparison_invoked": false,
-    "native_interoperability_run": false,
+    "native_interoperability_run": null,
     "qualified": false,
     "accepted": false,
     "qualification_inherited": false,
@@ -23928,13 +24027,13 @@
     },
     "normal_controller_Source": {
       "filename": "run-consolidated-full-normal.py",
-      "sha256": "c231757b843010c55736e6086c2ebfed70347d221b436eacc88cf8742f443806",
-      "bytes": 36922
+      "sha256": "3a1b0401120671c03cd192158a304560ee98ffe29f8ed9346e03da85ff31ddd1",
+      "bytes": 36950
     },
     "compiler_check_reached": true,
-    "product_tests_run": false,
-    "coverage_measured": false,
-    "formatter_evidence_scope": "One actual formatter exited zero, followed by independent formatter-equivalence review CLEAR. This is Source preparation and supplies no test/runtime result.",
+    "product_tests_run": null,
+    "coverage_measured": null,
+    "formatter_evidence_scope": "All 907 Rust Source files are byte-exact 5378, so its genuine Source formatter/equivalence evidence is reused without rerun. The current normal format check remains mandatory; no new current-run exit is inferred.",
     "Python_security_profile_Source": {
       "state": "EXACT_SECURITY_METADATA_PROFILE_SOURCE_REVIEW_CLEAR_ACTUAL_ADMISSION_PASSED",
       "exact_version": "3.12.3-1ubuntu0.18",
@@ -23944,7 +24043,40 @@
       "native27_modified": false,
       "actual_admission_pass_is_not_test_or_runtime_pass": true
     },
-    "observation_role": "Latest independently Source/inventory-reviewed and executed d0b2 candidate. Its normal failed downstream worker/client/regression compile/lint, with independent retained failure DATA review CLEAR. A separate successor Source correction is in progress."
+    "observation_role": "Current 4bca known substep passes come directly from its new hook log. Earlier 5378 test passes and failed catalog gate remain separate. The current native-off qualifier, full profiles, coverage and native interoperability have no completed result.",
+    "current_normal_progress": {
+      "observed_at": "2026-12-01T17:28:47Z",
+      "Root_launch_tool": "5cb93a",
+      "Root_session": 18397,
+      "initial_outer_result": "RUNNING_NOT_PASS",
+      "normal_active": true,
+      "current_run_Clippy_result": {
+        "commands_passed": 2,
+        "elapsed_seconds_from_actual_log": [
+          34.53,
+          10.52
+        ]
+      },
+      "current_run_Python_unittest_result": {
+        "tests_run": 561,
+        "reported_seconds": 79.065,
+        "reported_result": "OK",
+        "per_case_pass_records_invented": false
+      },
+      "current_run_target_test_result": null,
+      "current_run_full_Rust_profile_result": null,
+      "current_run_coverage_result": null,
+      "current_run_native_result": null,
+      "normal_result": null,
+      "prior_passes_inherited": false,
+      "observation_basis": "Root directly read current 4bca hook.stderr: current Clippy34.53/10.52,Python56179.065OK,doccommands0. These are current-run observations, not prior 5378 transfer. Growing log has no immutable whole-log hash; qualifier and full-normal outcomes remain unknown.",
+      "current_run_doc_commands_actual_exit": 0,
+      "current_native_off_qualifier_phase": "EXECUTING_INSTRUMENTED_COMPILE",
+      "current_native_off_qualifier_result": null
+    },
+    "formatter_rerun": false,
+    "retained_Rust_formatter_reused": true,
+    "current_normal_format_check_mandatory": true
   },
   "current_contact_first_impact_diagnostic": {
     "state": "ACTUAL_DIAGNOSTIC_COUNTERPART_METHOD_FAILED_NOT_PRODUCT_QUALIFICATION",
@@ -26760,7 +26892,7 @@
     "directly_located_source_sites": 22,
     "diagnostics_without_individually_printed_sites": 0,
     "site_count_role": "Independent retained failure DATA review confirmed22 diagnostics at22 directly printed sites in5 classes; the prior duplicate-module9+1 distinction is historical only.",
-    "observation_role": "Latest retired d0b2 failure before tests or coverage. No newer normal is active or corrected outcome claimed."
+    "observation_role": "Historical latest compile/lint failure at d0b2, not the outcome or blocker of the current5378 catalog-gate failure."
   },
   "historical_76b96b_compile_lint_failure": {
     "state": "FULL_NORMAL_FAILED_KEEP_GOING_COMPILE_LINT_BEFORE_TESTS",
@@ -27294,5 +27426,230 @@
       "session": 33509,
       "initial_outer_result": "RUNNING_NOT_PASS"
     }
+  },
+  "historical_d0b2_worker_client_compile_failure": {
+    "state": "FULL_NORMAL_FAILED_WORKER_CLIENT_REGRESSION_COMPILE_LINT_BEFORE_TESTS",
+    "tree": "d0b2a0e874b90a7c0852c00d8f7fa2448b2fc166",
+    "Root_launch_tool": "0acb2b",
+    "Root_session": 33509,
+    "actual_controller_exit_code": 1,
+    "actual_Git_exit_code": 1,
+    "elapsed_seconds": 40.88258088007569,
+    "commit": null,
+    "Python_admission": {
+      "state": "PYTHON_BINDING_BUILD_INPUT_CUSTODY_CLEAR",
+      "exact_package_version": "3.12.3-1ubuntu0.18",
+      "pre_metadata_children": 4,
+      "post_metadata_children": 4,
+      "all_actual_exits_zero": true,
+      "input_custody_clear": true,
+      "admission": {
+        "filename": "admission.json",
+        "sha256": "d142c6efe8491e8a75a08322f3fbb3da3ec0753da51e1b76ec6f04f93738befa",
+        "bytes": 419812
+      },
+      "pre_commands": {
+        "filename": "pre-commands.json",
+        "sha256": "68630041a7244b5c9f37450d34155f18766b3d67a527cc0d304ab0d48edbfa71",
+        "bytes": 14684
+      },
+      "post_commands": {
+        "filename": "post-commands.json",
+        "sha256": "3538c12e0f2ae8a085742e133a0e21b7cc6f7c59c2a3fef9ff6fa1887adbf9e8",
+        "bytes": 14692
+      },
+      "scope": "Prerequisite metadata/admission only; no Python extension import/build or test pass is inferred."
+    },
+    "normal_format_check_passed": true,
+    "clippy_keep_going_actual_exit": 101,
+    "unique_diagnostics": 22,
+    "diagnostic_classes": [
+      "Worker fixture Box<Request> consumer type",
+      "CLI ClientError lacks Error trait",
+      "Pose cloned_ref_to_slice_refs",
+      "map followed by count",
+      "let_and_return"
+    ],
+    "compiler_check_reached": true,
+    "tests_reached": false,
+    "coverage_reached": false,
+    "native_runtime_reached": false,
+    "Rust_test_outcomes": null,
+    "Python_test_outcomes": null,
+    "coverage": null,
+    "capacity_faults": [],
+    "Source_and_native_custody_held": true,
+    "target_identity_held": true,
+    "current_target_was_compiler_writer": true,
+    "compiler_cache_role": "Rebuildable failed-run compiler objects only; no pass, coverage or qualification is inherited.",
+    "result": {
+      "filename": "result.json",
+      "sha256": "2d099d72bd8a603d4273a4e34251eaa759c1c63af961fe204608ab4b9ecea932",
+      "bytes": 12850
+    },
+    "hook_stderr": {
+      "filename": "hook.stderr",
+      "sha256": "704ef9048790ed765be60938f1d25e3115ce532ec43e3ae56141f9d6a4c37ea2",
+      "bytes": 18815
+    },
+    "target_locator": {
+      "filename": "target-locator.json",
+      "sha256": "e054c561577581f9bd18ef203a9e84cc1599593dafe75d02b2673b8ac98dd22b",
+      "bytes": 1472
+    },
+    "stage_packet_name": "d0b2a0e874b90a7c0852c00d8f7fa2448b2fc166-w2iw9o79",
+    "independent_retained_failure_DATA_review_clear": true,
+    "independent_reviewer": "release_review",
+    "review_role": "release_review independent retained failure DATA review CLEAR:22 diagnostics in5 classes (16 worker Box<Request>,2 ClientError trait,2 cloned-reference slices,1 suspicious map/count and1 let-return); Python8zero/fmtpass/no tests/coverage/native/capacity fault.",
+    "qualified": false,
+    "accepted": false,
+    "distinct_source_sites": 22,
+    "absence_observation_scope": "No global compiler pass, disappearance of every old error, or executed-test result is inferred from the available keep-going stderr.",
+    "Root_terminal_tool": "337017",
+    "diagnostic_class_count": 5,
+    "diagnostic_count_role": "INDEPENDENT_RETAINED_FAILURE_DATA_REVIEW_CLEAR",
+    "available_diagnostic_class_counts": {
+      "worker_fixture_Box_Request_consumer": 16,
+      "CLI_ClientError_Error_trait": 2,
+      "pose_cloned_ref_to_slice_refs": 2,
+      "map_count": 1,
+      "let_return": 1
+    },
+    "directly_located_source_sites": 22,
+    "diagnostics_without_individually_printed_sites": 0,
+    "site_count_role": "Independent retained failure DATA review confirmed22 diagnostics at22 directly printed sites in5 classes; the prior duplicate-module9+1 distinction is historical only.",
+    "observation_role": "Latest retired d0b2 failure before tests or coverage. No newer normal is active or corrected outcome claimed."
+  },
+  "current_runtime_catalog_failure": {
+    "state": "MANDATORY_RUNTIME_QUALIFICATION_GATE_FAILED",
+    "tree": "5378df2060083379594d785e95a7728eb3959c83",
+    "Root_launch_tool": "d8d7f1",
+    "Root_session": 12002,
+    "Root_terminal_tool": "8d8f9a",
+    "actual_controller_exit_code": 1,
+    "actual_Git_exit_code": 1,
+    "elapsed_seconds": 296.6762663819827,
+    "commit": null,
+    "capacity_faults": [],
+    "failed_gate": "qualify-rapier-runtime.py strict TARGETS expected test count",
+    "test_failures_in_targeted_runs": 0,
+    "observed_targets": {
+      "no_native_backends": {
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      },
+      "no_native_runtime": {
+        "passed": 3,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    "observed_target_total_passed": 4,
+    "closed_catalog_expected_CLI_tests": 2,
+    "actual_CLI_tests": 3,
+    "unregistered_existing_case": "explicit_dvl_worker_does_not_start_or_inspect_a_worker_for_an_absent_family",
+    "cause_scope": "Existing closed catalog omits the additional DVL-absent-family source case. Every actual target test passed; strict count qualification failed. Catalog/policy/thresholds are not weakened.",
+    "both_all_target_Clippy_commands_passed": true,
+    "Python_unittest_aggregate": {
+      "tests_run": 561,
+      "reported_seconds": 80.195,
+      "reported_result": "OK"
+    },
+    "full_Rust_profiles_complete": false,
+    "coverage_measured": false,
+    "native_runtime_proof_complete": false,
+    "qualification_inherited": false,
+    "qualified": false,
+    "accepted": false,
+    "result": {
+      "filename": "result.json",
+      "sha256": "baaed5737e5382a1441223dc638fc147efc6a2e29ac8ff1a2537d7aa4de970d2",
+      "bytes": 12862
+    },
+    "hook_stderr": {
+      "filename": "hook.stderr",
+      "sha256": "077080050a31cdcb66d68e4d4117822be07849c445f54ce2cd0891629605517a",
+      "bytes": 44458
+    },
+    "stage_result": {
+      "filename": "stage-result.json",
+      "sha256": "39a9d448fbcccbcc0dc5f647fdefbc592d2742beeb8045bd1173f127bcd782be",
+      "bytes": 5242
+    },
+    "stage_packet_name": "5378df2060083379594d785e95a7728eb3959c83-7xr109nl",
+    "target_output_directory": "rapier-runtime",
+    "commands": {
+      "filename": "commands.json",
+      "sha256": "e247aed46e3412e8192517009d4ab70e7f64ff760ff57720ea197bce142f5fb4",
+      "bytes": 494
+    },
+    "target_outputs": [
+      {
+        "filename": "no_native_backends.stdout",
+        "sha256": "b29bbe37fff01ac327f1111e85d0e7b0cdff4b257b332a3ee950aecbd438efe4",
+        "bytes": 313767
+      },
+      {
+        "filename": "no_native_runtime.stdout",
+        "sha256": "e01ce2ce880b4ffc1c08db60ee85a5849d4a483de0462f361a7c7b053dfb3b52",
+        "bytes": 565502
+      }
+    ],
+    "independent_retained_failure_DATA_review": "CLEAR",
+    "review_role": "release_review independent retained failure DATA review CLEAR by message:39 retained roles/12 raw records; both Clippy passes,24 zero-case doc summaries,561 Python aggregate and4actual target passes; catalog gate failed before closure/examples/fullprofiles/coverage/native interoperability, with source/native/target custody held and no capacity fault. No replay or invented reviewer exit.",
+    "zero_case_doc_summary_count": 24,
+    "runtime_closure_completed": false,
+    "example_suite_completed": false,
+    "native_interoperability_reached": false,
+    "Source_native_target_custody_held": true,
+    "observation_role": "Latest retired 5378 catalog-gate failure and prior passes; not the outcome of the current active 4bca normal."
+  },
+  "historical_5378_normal_progress": {
+    "observed_at": "2026-12-01T17:14:44Z",
+    "all_target_Clippy_commands_passed": 2,
+    "Clippy_elapsed_seconds_from_actual_logs": [
+      34.47,
+      8.77
+    ],
+    "configured_doc_targets_completed": [
+      "gz_camera_output",
+      "gz_render_client",
+      "gz_render_frame",
+      "gz_render_protocol",
+      "gz_render_scene",
+      "gz_renderer",
+      "gz_sim_core",
+      "gz_sim_scene"
+    ],
+    "configured_doc_test_cases": 0,
+    "configured_doc_failures": 0,
+    "doc_completion_is_GPU_runtime_proof": false,
+    "Python_unittest_phase": "COMPLETED_AGGREGATE_OK",
+    "full_Rust_profile_results": null,
+    "coverage_result": null,
+    "native_runtime_result": null,
+    "normal_result": {
+      "filename": "result.json",
+      "sha256": "baaed5737e5382a1441223dc638fc147efc6a2e29ac8ff1a2537d7aa4de970d2",
+      "bytes": 12862
+    },
+    "observation_basis": "Independent retained failure DATA review confirms both Clippy passes,24 zero-case documentation summaries,561 Python aggregate and4target passes, followed by failed catalog gate before closure/examples/fullprofiles/coverage/native interoperability. No replay or qualification transfer.",
+    "Python_unittest_aggregate": {
+      "tests_run": 561,
+      "reported_seconds": 80.195,
+      "reported_result": "OK",
+      "per_case_pass_records_invented": false,
+      "role": "Actual normal unittest aggregate, separate from561 static declarations and accepted quality metrics."
+    },
+    "workspace_doc_test_command_actual_exit": 0,
+    "current_phase": "FAILED_RUNTIME_QUALIFICATION_CATALOG_COUNT",
+    "targeted_no_native_tests": {
+      "passed": 4,
+      "failed": 0,
+      "gate_qualified": false
+    },
+    "normal_active": false,
+    "zero_case_doc_summary_count": 24
   }
 }
