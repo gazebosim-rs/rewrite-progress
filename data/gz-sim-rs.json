@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-01T13:47:28Z",
+  "updated_at": "2026-12-01T14:18:39Z",
   "state": "active",
-  "summary": "Individual PosePublisher and direct-sensor source, formatting, retained DATA and normal-procedure reviews cleared. Product tests have not run; the consolidated final check waits for space. All seven stages remain incomplete.",
+  "summary": "Generated Rust metadata cleanup restored the SSD reserve. The reviewed individual-pose candidate still awaits shared-memory space; product tests have not run. All seven migration stages remain incomplete.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Individual pose reviewed; checks waiting for space",
-      "detail": "Individual PosePublisher and direct-sensor pose source, formatting, retained DATA and normal-procedure Source reviews cleared. Product tests have not run; the consolidated final check is waiting for space."
+      "title": "SSD restored; reviewed checks waiting for shared memory",
+      "detail": "The reviewed individual-pose candidate remains ready for verification. SSD space now meets its launch reserve; shared memory is still below the required reserve, so product tests have not run."
     },
     {
       "id": "migration-sensors",
@@ -1030,12 +1030,12 @@
     }
   ],
   "remaining": [
-    "Restore required space without eviction, then run the current reviewed full normal, coverage and native checks.",
+    "Restore the required shared-memory reserve while preserving retained originals, then run the full normal, coverage and native checks.",
     "Complete same-candidate local, hosted, official, release, browser, lifecycle and performance evidence.",
     "After current qualification, continue remaining retained migration cases and resolve the physical ForceTorque observer decision. All seven stages remain incomplete."
   ],
   "blockers": [
-    "Checks need 129 GiB SSD and 14 GiB SHM; the last host read found about 31 GiB and 10.6 GiB. The space request is pending and no eviction is authorized. Keep the protected demo running; browser policy still blocks formal proof."
+    "SSD space now meets its 129 GiB reserve. Shared memory remains about 10.6 GiB, below the required 14 GiB, so verification is still held. The SSD request is fulfilled; retained shared-memory originals and the protected live demo remain untouched. Browser proof stays policy-held."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1086,7 +1086,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted M76 numeric quality and historical evidence are unchanged. Individual-pose implementation/shared/format and retained DATA reviews cleared; declarations are not passes. Product tests have not run and unchanged capacity guards remain unmet. The exact native ModelPoseOnly first-message case and physical ForceTorque observer decision remain open.",
+    "note": "Accepted M76 numeric quality and historical evidence are unchanged. Individual-pose Source, formatting, retained DATA and normal-procedure reviews remain clear; declarations and cleanup are not passes. SSD reserve is met, but unchanged shared-memory admission still holds verification. The exact native ModelPoseOnly first-message case, physical ForceTorque decision and formal proof remain open.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1179,7 +1179,7 @@
       "accepted": false,
       "qualification_inherited": false,
       "authoritative_current_role": "current_sensing_integration_Source",
-      "scope": "Individual PosePublisher/direct-sensor implementation, shared guides, formatting, retained static DATA and current normal procedure are independently Source-reviewed. Product tests have not run and unchanged capacity guards remain unmet."
+      "scope": "Individual-pose implementation, formatting, retained static DATA and current normal procedure remain independently Source-reviewed. SSD reserve is restored; product tests remain unrun below unchanged shared-memory admission."
     },
     "installed_finite_scope": "Own current package passed the same 47 plain finite worlds in three distinct setup runs with separate DATA. Distinct census stays 47; current camera recapture, browser runtime and acceptance remain pending.",
     "historical_release_build_active_current_candidate": {
@@ -18910,8 +18910,8 @@
     "owner_app_access_question_pending": false,
     "old_port_observation_preserved": true,
     "browser_retry_or_workaround_authorized": false,
-    "latest_read_only_poll_tool": "760f49",
-    "latest_read_only_poll_result": "Actual latest read-only poll found protected session27870 still running without output; no signal, stop or restart."
+    "latest_read_only_poll_tool": "6ceb6e",
+    "latest_read_only_poll_result": "Root actual read-only poll found protected session27870 still running without output; no signal, stop or restart."
   },
   "historical_pre_native27_correction_reported_test_failures": {
     "as_of": "2026-11-20T18:46:16.511800+00:00",
@@ -19115,7 +19115,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Restore unchanged capacity without eviction and run the current complete reviewed consolidated final procedure. No further implementation is planned before that cycle; remaining retained cases and the physical ForceTorque observer decision stay open.",
+    "current_action": "The owner-authorized metadata cleanup fulfilled the SSD space request. Restore the required shared-memory reserve without losing retained originals before the current reviewed consolidated final procedure. No normal or native job is released.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20810,7 +20810,7 @@
     }
   },
   "current_verification_operation": {
-    "state": "FULL_NORMAL_UNINVOKED_SSD_AND_SHM_CAPACITY_HELD",
+    "state": "FULL_NORMAL_UNINVOKED_SHARED_MEMORY_CAPACITY_HELD",
     "repository": "gz-sim-rs",
     "running": false,
     "heavy_job_active": false,
@@ -20827,36 +20827,33 @@
     "initial_SHM_required_GiB": 14,
     "global_growth_cap_GiB": 120,
     "last_capacity_observation": {
-      "at": null,
-      "timestamp_role": "Actual retained host read 2684e8; no exact same-instant timestamp was supplied.",
-      "observation_tool": "2684e8",
-      "SSD_free_bytes": 33260498944,
+      "at": "2026-12-01T14:16:24.764561+00:00",
+      "timestamp_role": "Actual retained cleanup summary time and resource snapshot, not a new probe by this reporting author.",
+      "observation_tool": "14a097",
+      "SSD_free_bytes": 194968940544,
       "SHM_free_bytes": 11337539584,
-      "runtime_free_bytes": 6731243520,
-      "MemAvailable_KiB": 40893136,
-      "initial_SSD_met": false,
+      "runtime_free_bytes": 6731239424,
+      "MemAvailable_KiB": null,
+      "MemAvailable_observation_role": "Not measured in this cleanup summary; the preceding observation remains historical.",
+      "initial_SSD_met": true,
       "initial_SHM_met": false,
-      "basis": "Actual retained Root host read; no new probe, allocation attribution or permission to lower reserves."
+      "basis": "Owner-authorized generated metadata cleanup restored SSD reserve; shared-memory originals remain untouched and no normal/test/native job is released."
     },
     "cause_of_capacity_loss": "UNKNOWN",
     "automatic_eviction_authorized": false,
     "owner_requested_SSD_capacity_GiB": 140,
-    "owner_capacity_request_pending": true,
+    "owner_capacity_request_pending": false,
     "protected_idle_demo_session": 27870,
     "qualification_inherited": false,
     "final_metadata_review_clear": true,
-    "bounded_capacity_analysis": {
-      "known_SSD_target_bytes_approx": 18900000000,
-      "known_metadata_bytes_approx": 3260000000,
-      "sufficient_for_launch_gap": false,
-      "role": "Read-only bounded analysis; no cleanup approval, removal or cause inference.",
-      "eviction_authorized": false
-    },
     "historical_capacity_guard_observation": {
       "prior_full_normal_SSD_fall_GB": 87.6,
       "cause": "UNATTRIBUTED",
       "role": "Actual historical aggregate host observation; not a per-product consumption attribution or permission to lower the unchanged 129 GiB launch reserve."
-    }
+    },
+    "owner_SSD_capacity_request_fulfilled": true,
+    "remaining_resource_admission_blocker": "SHM",
+    "generated_metadata_cleanup_completed": true
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -22301,7 +22298,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Restore unchanged capacity without eviction and run the current complete reviewed consolidated final procedure. No further implementation is planned before that cycle; remaining retained cases and the physical ForceTorque observer decision stay open.",
+  "current_development_task": "The owner-authorized metadata cleanup fulfilled the SSD space request. Restore the required shared-memory reserve without losing retained originals before the current reviewed consolidated final procedure. No normal or native job is released.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -24462,8 +24459,8 @@
   },
   "current_tracker_publication": {
     "state": "LAST_COMPLETED_MAIN_AND_OWNED_STATUS_READBACK_PAGES_BUILT_NEW_DRAFT_UNPUBLISHED",
-    "last_completed_Main_at_report_authoring": "4ab4f77ef0efa207cba9a7cf9d46b42f901e333d",
-    "last_completed_owned_status_at_report_authoring": "da40a24e09c71bf32cf2b4000fde711fe19acd34",
+    "last_completed_Main_at_report_authoring": "aa0f7fae2d0209de5c24e9f9be922643f294a8d5",
+    "last_completed_owned_status_at_report_authoring": "8846ef3faa54a2e8ccc89c593e3c306489c033f4",
     "ordinary_push_and_owned_updater_exit_zero": true,
     "all_Main_files_and_modes_readback_exact": true,
     "owned_payload_readback_exact": true,
@@ -24471,7 +24468,10 @@
     "Pages_built_exact_Main": true,
     "browser_visual_claim": false,
     "new_draft_QA_or_publication_run": false,
-    "role": "Actual completed publication and retained readback reported by Root and independently checked. This Source draft is unreviewed/unpublished and does not name its future commit."
+    "role": "Known completed Main/owned-status publication, retained exact readback and Pages-built observation. The earlier quota failure is preserved separately; this new cleanup Source draft is unpublished.",
+    "prior_quota_failure_preserved": true,
+    "prior_quota_failure_record": "publication.json",
+    "completed_recovery_record": "publication-completed.json"
   },
   "historical_before_combined560_current_fields": {
     "current_sensing_integration_Source": {
@@ -26425,5 +26425,66 @@
     "normal_invoked": false,
     "qualified": false,
     "accepted": false
+  },
+  "historical_before_generated_metadata_cleanup_resources": {
+    "last_capacity_observation": {
+      "at": null,
+      "timestamp_role": "Actual retained host read 2684e8; no exact same-instant timestamp was supplied.",
+      "observation_tool": "2684e8",
+      "SSD_free_bytes": 33260498944,
+      "SHM_free_bytes": 11337539584,
+      "runtime_free_bytes": 6731243520,
+      "MemAvailable_KiB": 40893136,
+      "initial_SSD_met": false,
+      "initial_SHM_met": false,
+      "basis": "Actual retained Root host read; no new probe, allocation attribution or permission to lower reserves."
+    },
+    "owner_capacity_request_pending": true,
+    "bounded_capacity_analysis": {
+      "known_SSD_target_bytes_approx": 18900000000,
+      "known_metadata_bytes_approx": 3260000000,
+      "sufficient_for_launch_gap": false,
+      "role": "Read-only bounded analysis; no cleanup approval, removal or cause inference.",
+      "eviction_authorized": false
+    },
+    "previous_demo_poll": {
+      "tool": "760f49",
+      "result": "Actual latest read-only poll found protected session27870 still running without output; no signal, stop or restart."
+    }
+  },
+  "current_generated_metadata_cleanup": {
+    "state": "OWNER_AUTHORIZED_GENERATED_COMPILER_METADATA_CLEANUP_COMPLETED_SSD_RESERVE_RESTORED",
+    "authorization": "Owner: Free up disk space",
+    "scope": "Recognized regular singly-linked nonexecutable Rust .rmeta metadata files only, inside inactive M20-M116 Cargo dependency caches with valid cache tags.",
+    "removed_files": 135563,
+    "removed_allocated_bytes": 161886420992,
+    "removed_logical_bytes": 161608587707,
+    "candidate_library_identity_checks_unchanged": 80810,
+    "current_M117_target_untouched": true,
+    "current_Source_tree_unchanged": "630060811612aeb4cad25a681a394140e7b4ddee",
+    "libraries_executables_sources_archives_profiles_preserved": true,
+    "Fuel_repository_untouched": true,
+    "shared_memory_originals_untouched": true,
+    "summary": {
+      "filename": "cleanup-summary.json",
+      "sha256": "bbdcdbd5fd37f0ee9ef876e5e29635cde0ad213aeb25a6bebf1a76ccf2d8f1f1",
+      "bytes": 915
+    },
+    "initial_guard_result": {
+      "filename": "result.json",
+      "sha256": "7a807898d00535b611a0e8f08ab20321c5617f23595813e83b15e88ccf8fd145",
+      "bytes": 629
+    },
+    "completed_result": {
+      "filename": "completed-result.json",
+      "sha256": "ae0e1be65320cfac9886ef3d87a24b3f08e41199d06bf39391ec3ec4a02761f0",
+      "bytes": 20064
+    },
+    "initial_guard_stop_preserved": true,
+    "initial_guard_stop_scope": "The first attempt stopped after six recognized metadata files at an unknown header; that file was retained. The separate completed result preserves the stop and records the remaining recognized removals.",
+    "unknown_headers_left_intact": true,
+    "scope_audit_correction": "A filename-only audit label mistook cached Fuel dependency metadata for Fuel repository work. The scope-based check corrected the label without further deletion.",
+    "cleanup_is_runtime_qualification": false,
+    "normal_test_or_native_job_released": false
   }
 }
