@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-01T22:09:53Z",
+  "updated_at": "2026-12-01T22:25:29Z",
   "state": "active",
-  "summary": "Headless checks closed with ten failures; renderer checks continue. Six corrections and an independent Python slice are Source reviewed, not qualified. All seven stages remain incomplete.",
+  "summary": "Both profiles finished; the full normal failed with 32 unique cases. Corrections are unverified. Independent Python has reviewed bindings, but its full normal waits for SSD reserve. All seven stages remain incomplete.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Renderer checks continuing",
-      "detail": "Headless checks finished with ten failures; renderer checks are still running. The overall verification result is not yet available."
+      "title": "Complete failure batch retained",
+      "detail": "Both test profiles finished with failures. The full normal exited unsuccessfully; no heavy verification job is active."
     },
     {
       "id": "migration-sensors",
-      "title": "Reviewed fixture and witness corrections",
-      "detail": "Six fixture and force-witness corrections are reviewed in Source but untested. The original four-contact physical mismatch remains open."
+      "title": "Reviewed corrections remain unverified",
+      "detail": "The original Contact mismatch remains open. Fixture, witness and renderer corrections are Source reviewed but remain unverified."
     },
     {
       "id": "migration-python",
-      "title": "Independent Python Source ready",
-      "detail": "Independent Python bindings are reviewed, resolved and metadata-checked. Their full verification is held until the current run retires."
+      "title": "Independent Python checks held",
+      "detail": "Independent Python Source and its fully bound normal procedure are reviewed. Full verification is uninvoked and held solely for the SSD reserve."
     }
   ],
   "accepted_slices": [
@@ -1035,12 +1035,12 @@
     }
   ],
   "remaining": [
-    "Finish renderer results and batch all concrete failures; keep the larger correction batch held until they are addressed.",
-    "Qualify the independent Python slice with its own gates after the current run retires and fresh resource admission succeeds.",
-    "Resolve remaining physical cases and complete hosted, installed, browser, lifecycle and performance evidence before acceptance."
+    "Batch all terminal failures and verify correction coverage; keep the larger rerun held until remaining concrete findings are addressed.",
+    "Restore the required disk reserve before invoking the fully bound, reviewed independent Python full normal.",
+    "Resolve original Contact and other retained cases, then complete coverage, hosted, installed, browser, lifecycle and performance gates."
   ],
   "blockers": [
-    "Qualification is incomplete: the headless suite has ten failures, the original contact mismatch remains unresolved, and renderer checks are still running. Reviewed corrections and the independent Python slice have no full-cycle result."
+    "Disk admission is held: about 108 GiB SSD is free versus 129 GiB required. The owner request to reach 150 GiB is pending. Original Contact and other runtime failures remain unqualified. No new cleanup is authorized; full verification waits for the required reserve."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1091,7 +1091,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted metrics retain their original revision. Current headless results are 2836 passed,10 failed and2 ignored; renderer checks continue. Six fixture/witness corrections and the independent Python slice are reviewed Source, not qualified. Original contact mismatch remains open; no full-normal or coverage pass is inherited.",
+    "note": "Accepted metrics retain their original revision. The complete normal failed: 32 unique cases across both profiles. Corrections remain unverified; original Contact mismatch is open. Independent Python Source/static reviews are clear, but its own normal is uninvoked and held solely for SSD admission. No aggregate coverage/native qualification is inherited.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1170,21 +1170,21 @@
       "bytes": 1988
     },
     "current_candidate": {
-      "state": "HEADLESS_PROFILE_FAILED_RENDERER_RUNNING_NOT_QUALIFIED",
+      "state": "FULL_NORMAL_FAILED_BOTH_PROFILES_NO_ACTIVE_HEAVY_JOB",
       "staged_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
       "source_only": false,
       "formatted": true,
       "correction_Source_review_clear": true,
-      "consumer_normal_running": true,
-      "normal_running": true,
-      "active_owned_job": true,
-      "heavy_job_active": true,
+      "consumer_normal_running": false,
+      "normal_running": false,
+      "active_owned_job": false,
+      "heavy_job_active": false,
       "normal_released": true,
       "qualified": false,
       "accepted": false,
       "qualification_inherited": false,
       "authoritative_current_role": "current_sensing_integration_Source",
-      "scope": "The current headless suite closed with ten failures; renderer checks continue and the overall normal exit is unknown. Six fixture/witness corrections are Source reviewed but untested. Independent Python Source, lock, metadata and zero-delta formatting are reviewed; its own normal is held."
+      "scope": "The full normal retired unsuccessfully after both profiles: 32 unique failed cases across 36 observations, including four shared Contact failures. Corrections remain unverified. Independent Python Source/static audits are ready; its own normal is uninvoked and fully bound and Source reviewed, but held solely for SSD admission."
     },
     "installed_finite_scope": "Own current package passed the same 47 plain finite worlds in three distinct setup runs with separate DATA. Distinct census stays 47; current camera recapture, browser runtime and acceptance remain pending.",
     "historical_release_build_active_current_candidate": {
@@ -17486,30 +17486,34 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-01T22:09:53Z",
-    "state": "CLOSED_HEADLESS_FAILURES_RENDERER_RUNNING_OVERALL_RESULT_UNKNOWN",
+    "as_of": "2026-12-01T22:25:29Z",
+    "state": "COMPLETE_BOTH_PROFILE_FAILURES_FULL_NORMAL_RETIRED",
     "candidate_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
-    "count": 10,
-    "count_scope": "Actual failed headless test cases, not compiler diagnostics or a final normal result.",
+    "count": 32,
+    "count_scope": "Unique failed cases across both complete profiles; 36 failed observations include four shared Contact cases.",
     "headless": {
-      "state": "COMPLETE_HEADLESS_PROFILE_WITH_REPORTED_FAILURES",
       "passed": 2836,
       "failed": 10,
       "ignored": 2,
-      "summary_rows": 278,
-      "failure_groups": {
-        "original_contact": 4,
-        "generic_force_witness": 1,
-        "DVL_routing_fixtures": 4,
-        "WorldIO_invalid_key_fixture": 1
-      },
-      "observation_basis": "Root complete retained headless stdout; the renderer is still running and the overall normal exit is unknown.",
-      "physical_oracles_unchanged": true,
-      "qualified": false
+      "summary_rows": 278
     },
-    "renderer_result": null,
-    "normal_Root_exit_code": null,
-    "normal_Git_exit_code": null,
+    "renderer": {
+      "passed": 2177,
+      "failed": 26,
+      "ignored": 2,
+      "summary_rows": 260
+    },
+    "failed_profile_observations": 36,
+    "shared_failed_cases": 4,
+    "normal_Root_exit_code": 1,
+    "normal_Git_exit_code": 1,
+    "elapsed_seconds": 5040.791187937022,
+    "result": {
+      "filename": "result.json",
+      "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+      "bytes": 19566
+    },
+    "independent_retained_failure_DATA_review": "CLEAR",
     "qualified_commit": null,
     "correction_scope": {
       "state": "SIX_CASE_FIXTURE_AND_WITNESS_CORRECTIONS_SOURCE_REVIEWED_UNTESTED",
@@ -17525,7 +17529,17 @@
       "qualified": false,
       "accepted": false
     },
-    "scope": "The original four Contact failures remain open. The other six case corrections are reviewed Source only; renderer and final normal outcomes remain unknown."
+    "renderer_correction_scope": {
+      "state": "FOUR_CLASS_RENDERER_CORRECTION_WHOLE_SOURCE_REVIEW_CLEAR_UNVERIFIED",
+      "implementation_complete": true,
+      "whole_independent_Source_review_clear": true,
+      "product_checks_run": false,
+      "scope": "Complete renderer correction donor has whole Root and Release Source review CLEAR; no formatter, checks, retry or successful product correction is inferred.",
+      "qualified": false,
+      "accepted": false,
+      "tree_prefix": "c966612f"
+    },
+    "scope": "Original Contact physical mismatch remains open. Paired-witness, Server-routing, ModelPose and renderer corrections have Source review but remain unverified. No larger rerun is released."
   },
   "historical_pre_M88_M89_active_work_cards": [
     {
@@ -19099,7 +19113,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Finish renderer results and batch all findings; qualify the independent Python slice with its own gates. Keep the larger correction batch held until all concrete failures are addressed.",
+    "current_action": "Batch all terminal profile findings and preserve reviewed corrections. Keep the larger correction batch held until concrete failures are addressed; restore disk admission before qualifying the fully bound independent Python slice.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20429,14 +20443,18 @@
     }
   },
   "next_combined_source_candidate": {
-    "state": "CURRENT_R_RENDERER_RUNNING_HEADLESS_FAILED_SEPARATE_SOURCE_CORRECTIONS_UNTESTED",
+    "state": "CURRENT_R_NORMAL_FAILED_SEPARATE_CORRECTIONS_HELD_UNVERIFIED",
     "authoritative_scope": "current_sensing_integration_Source",
     "changed_paths": 2,
     "final_source_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
     "current_Source_file_count": 2314,
     "normal_released": true,
-    "normal_running": true,
-    "normal_result": null,
+    "normal_running": false,
+    "normal_result": {
+      "filename": "result.json",
+      "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+      "bytes": 19566
+    },
     "normal_passed": false,
     "accepted": false,
     "qualified": false
@@ -20774,14 +20792,18 @@
     }
   },
   "current_verification_operation": {
-    "state": "FULL_NORMAL_RENDERER_RUNNING_HEADLESS_FAILED_OVERALL_EXIT_UNKNOWN",
+    "state": "FULL_NORMAL_RETIRED_FAILED_NO_HEAVY_JOB_SSD_ADMISSION_HELD",
     "repository": "gz-sim-rs",
-    "running": true,
-    "heavy_job_active": true,
-    "local_heavy_job_active": true,
-    "gz_sim_normal_running": true,
+    "running": false,
+    "heavy_job_active": false,
+    "local_heavy_job_active": false,
+    "gz_sim_normal_running": false,
     "Root_session": 84502,
-    "normal_result": null,
+    "normal_result": {
+      "filename": "result.json",
+      "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+      "bytes": 19566
+    },
     "current_staged_Source_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
     "current_Source_count": 2314,
     "source_review_clear": true,
@@ -20792,26 +20814,26 @@
     "global_growth_cap_GiB": 120,
     "last_capacity_observation": {
       "at": null,
-      "timestamp_role": "Retained ec3d final resource snapshot; not a fresh current-run measurement.",
+      "timestamp_role": "Actual retired R final resource snapshot; not a fresh host probe.",
       "observation_record": {
         "filename": "result.json",
-        "sha256": "888114a430ad8797c3ce69ff6c16c726f4a70af945e7f689cdee797d2d75f63f",
-        "bytes": 16213
+        "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+        "bytes": 19566
       },
-      "SSD_free_bytes": 152983891968,
+      "SSD_free_bytes": 116460900352,
       "SHM_free_bytes": 30934855680,
       "runtime_free_bytes": 6731239424,
-      "MemAvailable_KiB": 57566268,
-      "initial_SSD_met": true,
+      "MemAvailable_KiB": 58268620,
+      "initial_SSD_met": false,
       "initial_SHM_met": true,
-      "all_initial_floors_met": true,
+      "all_initial_floors_met": false,
       "capacity_faults": [],
-      "basis": "Retained failed normal resource ledger; launch reserves remain unchanged and current admission is owned by Root."
+      "basis": "R final resource ledger stayed above early guards but its final SSD free space is below the next launch reserve. Guards are unchanged; no cleanup is authorized."
     },
     "cause_of_capacity_loss": "UNKNOWN",
     "automatic_eviction_authorized": false,
-    "owner_requested_SSD_capacity_GiB": 140,
-    "owner_capacity_request_pending": false,
+    "owner_requested_SSD_capacity_GiB": 150,
+    "owner_capacity_request_pending": true,
     "protected_idle_demo_session": 27870,
     "qualification_inherited": false,
     "final_metadata_review_clear": true,
@@ -20820,24 +20842,29 @@
       "cause": "UNATTRIBUTED",
       "role": "Actual historical aggregate host observation; not a per-product consumption attribution or permission to lower the unchanged 129 GiB launch reserve."
     },
-    "owner_SSD_capacity_request_fulfilled": true,
-    "remaining_resource_admission_blocker": null,
+    "owner_SSD_capacity_request_fulfilled": false,
+    "remaining_resource_admission_blocker": "SSD free below unchanged 129 GiB launch floor; owner request to reach 150 GiB pending, no new eviction.",
     "generated_metadata_cleanup_completed": true,
-    "actual_Git_exit_code": null,
-    "actual_controller_exit_code": null,
-    "elapsed_seconds": null,
+    "actual_Git_exit_code": 1,
+    "actual_controller_exit_code": 1,
+    "elapsed_seconds": 5040.791187937022,
     "commit": null,
-    "resource_launch_admission_completed": null,
-    "current_blocker": "HEADLESS_FAILURES_REMAIN_RENDERER_AND_FULL_QUALIFICATION_PENDING",
+    "resource_launch_admission_completed": true,
+    "current_blocker": "SSD_ADMISSION_HELD_AND_RUNTIME_FAILURES_UNRESOLVED",
     "Root_launch_tool": "3e239f",
     "current_compiler_target_written": true,
-    "latest_retired_compiler_writer_tree": "ec3d354746a8e39b9575bf5ad921357ceedfa533",
+    "latest_retired_compiler_writer_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
     "compiler_cache_qualification_reused": false,
-    "observation_role": "The headless profile completed with 2836 passed,10 failed and2 ignored across278 summaries. Renderer checks remain active; no final normal exit, coverage completion, qualified commit or acceptance is inferred.",
+    "observation_role": "Both profiles completed and the one full normal retired with Root/Git exit 1. No heavy job is active; failed-run DATA/custody review is clear, without aggregate coverage/native qualification or a commit.",
     "Root_terminal_tool": null,
     "progress_record": "current_sensing_integration_Source.current_normal_progress",
     "planned_retirement": null,
-    "controller_retired": false
+    "controller_retired": true,
+    "historical_previous_capacity_request": {
+      "requested_SSD_capacity_GiB": 140,
+      "pending": false,
+      "fulfilled": true
+    }
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -22011,8 +22038,8 @@
     "current_completion_wave_authoritative": true
   },
   "current_parallel_Source": {
-    "state": "HEADLESS_RESULT_CLOSED_RENDERER_RUNNING_SEPARATE_PYTHON_SOURCE_READY",
-    "scope": "The current headless suite closed with ten failures; renderer checks continue and the overall normal exit is unknown. Six fixture/witness corrections are Source reviewed but untested. Independent Python Source, lock, metadata and zero-delta formatting are reviewed; its own normal is held.",
+    "state": "FULL_NORMAL_FAILED_CORRECTIONS_UNVERIFIED_PYTHON_SOURCE_READY_HELD",
+    "scope": "The full normal retired unsuccessfully after both profiles: 32 unique failed cases across 36 observations, including four shared Contact failures. Corrections remain unverified. Independent Python Source/static audits are ready; its own normal is uninvoked and fully bound and Source reviewed, but held solely for SSD admission.",
     "physical_ForceTorque": {
       "state": "UPSTREAM_PHYSICAL_OBSERVER_CHOICE_PENDING",
       "scope": "ForceTorque library/codecs do not prove Scene joint-sensor transmitted-wrench witnesses or original simulator weight cases.",
@@ -22316,7 +22343,7 @@
       "original_contact_oracles_preserved": true
     },
     "default_routing_receive_correction": {
-      "state": "SOURCE_REVIEWED_CORRECTION_HEADLESS_FAILED_RENDERER_RUNNING",
+      "state": "SOURCE_REVIEWED_CORRECTION_FULL_NORMAL_FAILED_BOTH_PROFILES",
       "changed_paths": 2,
       "final_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
       "new_declarations": 0,
@@ -22327,8 +22354,12 @@
       "all_predecessor_859_IDs_and_profiles_preserved": true,
       "prior_23_body_dispositions_preserved_as_history": true,
       "normal_Root_session": 84502,
-      "normal_running": true,
-      "normal_result": null,
+      "normal_running": false,
+      "normal_result": {
+        "filename": "result.json",
+        "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+        "bytes": 19566
+      },
       "qualified": false,
       "accepted": false
     },
@@ -22357,7 +22388,7 @@
       "accepted": false
     },
     "independent_Python_Source": {
-      "state": "INDEPENDENT_SOURCE_LOCK_METADATA_AND_ZERO_DELTA_FORMAT_REVIEW_CLEAR_FULL_NORMAL_HELD",
+      "state": "INDEPENDENT_SOURCE_STATIC_AND_BOUND_NORMAL_REVIEW_CLEAR_SSD_RESERVE_HELD",
       "worktree_name": "gz-sim-migration-python-independent-delivery",
       "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
       "final_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
@@ -22401,12 +22432,43 @@
       "normal_invoked": false,
       "normal_running": false,
       "normal_result": null,
-      "full_normal_held_reason": "Current R normal remains the sole active verification job; fresh resource admission and the independent slice full normal are still required.",
+      "full_normal_held_reason": "The fully bound normal procedure has whole Root and Release Source review CLEAR. Full normal is uninvoked, held solely because 116460900352 B SSD free is below unchanged 129 GiB admission. The request to reach 150 GiB is pending; no new cleanup.",
       "builds_or_product_tests_run": false,
       "installed_import_run": false,
       "qualified": false,
       "accepted": false,
-      "proof_inherited_from_running_R": false
+      "proof_inherited_from_running_R": false,
+      "static_inventory": {
+        "actual_exit_code": 0,
+        "seconds": 1.2938192950095981,
+        "Source_files": 1931,
+        "Source_bytes": 55282902,
+        "Python_controls": 546,
+        "accepted_Python_controls_preserved": 514,
+        "new_Python_controls": 32,
+        "new_headless_Rust_controls": 12,
+        "independent_retained_DATA_review": "CLEAR",
+        "product_checks_run": false
+      },
+      "paired_witness_server_routing_and_ModelPose_Source_role": "Separate reviewed Source remains unverified; no R failure or product pass transfers to independent Python.",
+      "normal_controller_Source": {
+        "filename": "run-consolidated-full-normal.py",
+        "sha256": "7088172805f568758c1236c58edde149f66dc9a7063069d8a1238e70d69ff5db",
+        "bytes": 53888,
+        "mode": 436
+      },
+      "normal_controller_Source_review_clear": true,
+      "retired_writer_binding_review_clear": true
+    },
+    "renderer_runtime_corrections": {
+      "state": "FOUR_CLASS_RENDERER_CORRECTION_WHOLE_SOURCE_REVIEW_CLEAR_UNVERIFIED",
+      "implementation_complete": true,
+      "whole_independent_Source_review_clear": true,
+      "product_checks_run": false,
+      "scope": "Complete renderer correction donor has whole Root and Release Source review CLEAR; no formatter, checks, retry or successful product correction is inferred.",
+      "qualified": false,
+      "accepted": false,
+      "tree_prefix": "c966612f"
     }
   },
   "historical_pre219_product_failure_reported_test_failures": {
@@ -22656,7 +22718,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish renderer results and batch all findings; qualify the independent Python slice with its own gates. Keep the larger correction batch held until all concrete failures are addressed.",
+  "current_development_task": "Batch all terminal profile findings and preserve reviewed corrections. Keep the larger correction batch held until concrete failures are addressed; restore disk admission before qualifying the fully bound independent Python slice.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -24113,7 +24175,7 @@
     "old_Python_target": 545
   },
   "current_sensing_integration_Source": {
-    "state": "HEADLESS_PROFILE_FAILED_RENDERER_RUNNING_OVERALL_EXIT_UNKNOWN",
+    "state": "FULL_NORMAL_RETIRED_FAILED_BOTH_PROFILES_UNQUALIFIED",
     "worktree_name": "gz-sim-migration-default-routing-receive-correction",
     "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
     "final_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
@@ -24235,8 +24297,12 @@
     "normal_controller_scope": "Current bound ordinary full-normal procedure is Source reviewed and invoked once; both full profiles and all coverage/native/final gates remain mandatory.",
     "normal_invoked": true,
     "normal_released": true,
-    "normal_running": true,
-    "normal_actual": null,
+    "normal_running": false,
+    "normal_actual": {
+      "filename": "result.json",
+      "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+      "bytes": 19566
+    },
     "local_DATA": null,
     "hosted": null,
     "official": null,
@@ -24267,7 +24333,7 @@
     },
     "compiler_check_reached": true,
     "product_tests_run": true,
-    "coverage_measured": false,
+    "coverage_measured": null,
     "formatter_evidence_scope": "Actual one-leaf zero-delta rustfmt; the prior whole ec3d formatter is retained only for unchanged Source. The current normal format check and all final gates remain mandatory.",
     "Python_security_profile_Source": {
       "state": "EXACT_SECURITY_METADATA_PROFILE_SOURCE_REVIEW_CLEAR_ACTUAL_ADMISSION_PASSED",
@@ -24278,13 +24344,13 @@
       "native27_modified": false,
       "actual_admission_pass_is_not_test_or_runtime_pass": true
     },
-    "observation_role": "Current R headless results are closed; renderer checks are still active. Separate reviewed fixture/witness corrections and independent Python Source have no runtime qualification or pass transfer.",
+    "observation_role": "The complete normal failed after both profiles; all retained failures and custody are independently reviewed. No aggregate coverage/native qualification or accepted result is inferred. Successor corrections and independent Python require their own verification.",
     "current_normal_progress": {
-      "observed_at": "2026-12-01T22:09:53Z",
-      "observed_at_role": "Tracker authoring timestamp; direct Root closed-headless and still-running-renderer observations, with no extra job poll.",
+      "observed_at": "2026-12-01T22:25:29Z",
+      "observed_at_role": "Tracker authoring timestamp; actual terminal and complete retained profile results reported by Root, no extra job poll.",
       "Root_launch_tool": "3e239f",
       "Root_session": 84502,
-      "normal_active": true,
+      "normal_active": false,
       "initial_outer_result": "RUNNING_EXIT_UNKNOWN",
       "current_run_Clippy_result": {
         "commands_passed": 2,
@@ -24304,33 +24370,35 @@
       "current_run_default_graph_result": null,
       "current_run_full_Rust_profile_result": {
         "headless": {
-          "state": "COMPLETE_HEADLESS_PROFILE_WITH_REPORTED_FAILURES",
           "passed": 2836,
           "failed": 10,
           "ignored": 2,
-          "summary_rows": 278,
-          "failure_groups": {
-            "original_contact": 4,
-            "generic_force_witness": 1,
-            "DVL_routing_fixtures": 4,
-            "WorldIO_invalid_key_fixture": 1
-          },
-          "observation_basis": "Root complete retained headless stdout; the renderer is still running and the overall normal exit is unknown.",
-          "physical_oracles_unchanged": true,
-          "qualified": false
+          "summary_rows": 278
         },
         "renderer": {
-          "state": "RUNNING_OUTCOME_UNKNOWN",
-          "result": null
+          "passed": 2177,
+          "failed": 26,
+          "ignored": 2,
+          "summary_rows": 260
         },
+        "unique_failed_cases": 32,
+        "failed_profile_observations": 36,
+        "shared_failed_cases": 4,
         "both_profiles_passed": false
       },
       "current_run_coverage_result": null,
       "current_run_native_interoperability_result": null,
-      "normal_result": null,
+      "normal_result": {
+        "filename": "result.json",
+        "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+        "bytes": 19566
+      },
       "prior_passes_inherited": false,
       "whole_normal_pass_claimed": false,
-      "observation_basis": "Root reported the complete headless result and ongoing renderer. Existing direct Clippy/Python/docs observations remain genuine; no final normal, strict coverage, global native interoperability or qualification outcome is inferred."
+      "observation_basis": "Complete terminal profile observations and independent retained failure DATA/custody CLEAR. Earlier Clippy/Python/docs substeps remain genuine; no aggregate coverage/native qualification or full-normal pass.",
+      "actual_controller_exit_code": 1,
+      "actual_Git_exit_code": 1,
+      "elapsed_seconds": 5040.791187937022
     },
     "retained_Rust_formatter_reused": true,
     "current_normal_format_check_mandatory": true,
@@ -24339,7 +24407,7 @@
     "limited_headless_native_helper_attempts": {
       "attempted": null,
       "global_required_native_interoperability_phase_reached": null,
-      "scope": "No current-run native-helper outcome has been reported. Prior attempts remain historical."
+      "scope": "Individual helper outcomes are not aggregated here. The failed full normal supplies no global native-interoperability qualification."
     },
     "known_unresolved_runtime_findings": [
       "The original contact fixture still has an unresolved four point-bearing pair / forty accumulated acquisition mismatch. Actual right-side impulse allocation accounts for the motion; no justified adapter, compliance or solver-policy correction has been established. All original contact cases and numerical bounds remain selected."
@@ -24358,32 +24426,43 @@
       "runtime_result_scope": "Compiler failure before Python/product tests; no physical result."
     },
     "latest_completed_normal": {
-      "state": "RETIRED_COMPILER_FAILURE_BEFORE_PYTHON_OR_PRODUCT_TESTS",
-      "tree": "ec3d354746a8e39b9575bf5ad921357ceedfa533",
-      "Root_launch_tool": "3d4855",
-      "Root_session": 76632,
-      "Root_terminal_tool": "2e3b03",
+      "state": "RETIRED_FULL_NORMAL_FAILED_BOTH_PROFILES",
+      "tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
+      "Root_session": 84502,
+      "Root_launch_tool": "3e239f",
       "actual_controller_exit_code": 1,
       "actual_Git_exit_code": 1,
-      "elapsed_seconds": 39.63768964307383,
+      "elapsed_seconds": 5040.791187937022,
       "commit": null,
+      "headless": {
+        "passed": 2836,
+        "failed": 10,
+        "ignored": 2,
+        "summary_rows": 278
+      },
+      "renderer": {
+        "passed": 2177,
+        "failed": 26,
+        "ignored": 2,
+        "summary_rows": 260
+      },
+      "unique_failed_cases": 32,
+      "failed_profile_observations": 36,
+      "shared_failed_cases": 4,
+      "shared_failure_scope": "Four original Contact cases appear in both profiles.",
       "capacity_faults": [],
-      "unique_diagnostics": 4,
-      "diagnostic_class_count": 1,
-      "diagnostic_class": "E0599 timed receive Result<Option<Sample/Reply>> treated as the message",
-      "tests_reached": false,
-      "Python_suite_reached": false,
-      "coverage_reached": false,
-      "native_runtime_reached": false,
-      "independent_retained_failure_DATA_review_clear": true,
       "result": {
         "filename": "result.json",
-        "sha256": "888114a430ad8797c3ce69ff6c16c726f4a70af945e7f689cdee797d2d75f63f",
-        "bytes": 16213
+        "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+        "bytes": 19566
       },
+      "independent_retained_failure_DATA_review": "CLEAR",
+      "non_RAW_files_hash_exact": 541,
+      "Source_native_target_custody_exact": true,
+      "aggregate_coverage_qualification": false,
+      "aggregate_native_qualification": false,
       "qualified": false,
-      "accepted": false,
-      "observation_role": "Latest completed normal only; the corrected successor has its own active invocation and no final result."
+      "accepted": false
     }
   },
   "current_contact_first_impact_diagnostic": {
@@ -27125,7 +27204,7 @@
     },
     "qualified": false,
     "accepted": false,
-    "observation_role": "Latest completed normal only; the corrected successor has its own active invocation and no final result."
+    "observation_role": "Historical ec3d compiler failure. The latest retired full-normal result is recorded in current_sensing_integration_Source.latest_completed_normal."
   },
   "historical_76b96b_compile_lint_failure": {
     "state": "FULL_NORMAL_FAILED_KEEP_GOING_COMPILE_LINT_BEFORE_TESTS",
@@ -28051,7 +28130,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "current_wave_projection_scope": "The current headless suite closed with ten failures; renderer checks continue and the overall normal exit is unknown. Six fixture/witness corrections are Source reviewed but untested. Independent Python Source, lock, metadata and zero-delta formatting are reviewed; its own normal is held.",
+  "current_wave_projection_scope": "The full normal retired unsuccessfully after both profiles: 32 unique failed cases across 36 observations, including four shared Contact failures. Corrections remain unverified. Independent Python Source/static audits are ready; its own normal is uninvoked and fully bound and Source reviewed, but held solely for SSD admission.",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -28365,5 +28444,14 @@
       "bytes": 16213
     },
     "scope": "The ec3d attempt failed at the timed receive Option API before Python or product tests. The corrected current normal is separate; its final outcome is unknown."
+  },
+  "current_tracker_visual_inspection": {
+    "attempted": true,
+    "visual_inspection": false,
+    "browser_inspection_blocked": true,
+    "reason": "Root existing tracker tab attempt was rejected by saved site permission for gazebosim-rs.github.io; no workaround or alternate access attempted.",
+    "owner_authorization_already_recorded": true,
+    "repeated_owner_question": false,
+    "deployed_visual_proof": false
   }
 }
