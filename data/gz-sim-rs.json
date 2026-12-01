@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-11-30T23:52:13.166571Z",
+  "updated_at": "2026-12-01T12:30:28Z",
   "state": "active",
-  "summary": "Combined sensor/asset source and final census cleared review; full verification is capacity-held. Reviewed Kinetic and worker source are being integrated. All seven stages remain incomplete.",
+  "summary": "BBox/cache source, formatting and static DATA review cleared:692 authored controls/808 target bindings. Full verification is capacity-held; all seven stages remain incomplete.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Combined source reviewed; full verification held",
-      "detail": "All component, shared, guide, formatter-equivalence and final metadata reviews cleared. The 628 authored controls, 744 union declarations and selected verification obligations are not passes. No full check is running."
+      "title": "Current BBox/cache Source reviewed; normal capacity-held",
+      "detail": "Current e2a8 BBox/cache source, four-path formatter and complete static inventory cleared independent review. H1055/R823/P560/24 are required observations, not passes; full normal is uninvoked."
     },
     {
       "id": "migration-sensors",
-      "title": "Kinetic and segmentation-worker integration",
-      "detail": "KineticEnergyMonitor and segmentation-worker source cleared review after their complete finding batches. Their integration is starting separately from the frozen candidate; ForceTorque library work is Source-only."
+      "title": "Separate Thermal/RGBD/NavSat Source and FT decision",
+      "detail": "Thermal, paired RGBD and the NavSat absence-path fix are independently Source-reviewed for the next candidate. Shared integration is completing. Physical ForceTorque still needs the Rapier observer decision."
     }
   ],
   "accepted_slices": [
@@ -1030,13 +1030,13 @@
     }
   ],
   "remaining": [
-    "Merge the reviewed Kinetic and segmentation-worker source, then finish one bounded final verification cycle when capacity allows.",
-    "Restore the unchanged 129 GiB SSD and 14 GiB shared-memory starting reserves; the owner space request remains pending.",
-    "Complete same-candidate local, hosted, official, release, browser and lifecycle proof. All seven migration stages remain incomplete."
+    "Restore capacity without eviction, bind the current candidate procedure and run every retained normal/coverage/native gate.",
+    "Finish the shared Thermal/RGBD/NavSat integration and its consolidated final cycle; await the physical ForceTorque dependency decision.",
+    "Finish same-candidate local, hosted, official, release, browser and lifecycle evidence. All seven migration stages remain incomplete."
   ],
   "blockers": [
-    "Full checks are held: the latest inventory found 35.5 GiB SSD and 10.6 GiB shared memory, below the 129/14 GiB reserves. The space request remains pending; no eviction is authorized. Browser policy hold persists; the protected demo stays live.",
-    "Browser navigation remains policy-denied; no new attempt or repeated owner question. The protected no-expiry demo remains running; formal browser and owner-stop evidence is still missing."
+    "Full checks remain held below129 GiB SSD and14 GiB SHM. The retained fc691f host read, bounded by12:23 UTC, found31.1 GiB SSD and10.6 GiB SHM; its exact timestamp and allocation cause are unknown. The space request is pending; no eviction is authorized. Browser policy hold and protected demo remain.",
+    "Browser navigation remains policy-denied. Latest poll3c6fb2 found protected no-expiry demo27870 still running without signals. Formal browser/lifecycle evidence remains open."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1087,7 +1087,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted M76 numerical quality and historical evidence remain unchanged. The combined source, formatter equivalence and final census cleared review; its full normal has not run. Current control declarations are obligations, not passes. Initial SSD/shared-memory reserves are unmet. Reviewed Kinetic/worker successors and ForceTorque library work have no runtime qualification. Browser and lifecycle proof remain open.",
+    "note": "Accepted M76 numeric quality and historical evidence are unchanged. Current e2a8 source, formatter equivalence and complete static DATA review cleared; registrations are not passes. Normal is uninvoked below unchanged129/14 reserves. Thermal/RGBD/NavSat remain separate Source; physical ForceTorque and browser/lifecycle proof remain open.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1166,8 +1166,8 @@
       "bytes": 1988
     },
     "current_candidate": {
-      "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
-      "staged_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+      "state": "INDEPENDENT_INTEGRATED_SOURCE_FORMAT_AND_STATIC_INVENTORY_REVIEW_CLEAR_NORMAL_CAPACITY_HELD",
+      "staged_tree": "4bb2d96c17fa634388afae9d9b988c6c191a7200",
       "source_only": true,
       "formatted": true,
       "correction_Source_review_clear": true,
@@ -1180,7 +1180,7 @@
       "accepted": false,
       "qualification_inherited": false,
       "authoritative_current_role": "current_sensing_integration_Source",
-      "scope": "Current sensor/asset source and formatter equivalence are reviewed; final metadata review is clear; full normal verification remains capacity-held. Full normal is uninvoked and capacity-held. Separate Kinetic/worker successors have no results."
+      "scope": "Energy/worker/ForceTorque library code, shared joins, formatter equivalence and retained static inventory are independently reviewed. Full normal remains uninvoked and capacity-held."
     },
     "installed_finite_scope": "Own current package passed the same 47 plain finite worlds in three distinct setup runs with separate DATA. Distinct census stays 47; current camera recapture, browser runtime and acceptance remain pending.",
     "historical_release_build_active_current_candidate": {
@@ -18911,8 +18911,8 @@
     "owner_app_access_question_pending": false,
     "old_port_observation_preserved": true,
     "browser_retry_or_workaround_authorized": false,
-    "latest_read_only_poll_tool": "36c5af",
-    "latest_read_only_poll_result": "Root observed protected session27870 running with no signal; no browser attempt, restart or stop."
+    "latest_read_only_poll_tool": "3c6fb2",
+    "latest_read_only_poll_result": "Actual latest read-only poll found protected session27870 still running without output; no signal, stop or restart."
   },
   "historical_pre_native27_correction_reported_test_failures": {
     "as_of": "2026-11-20T18:46:16.511800+00:00",
@@ -19028,16 +19028,20 @@
     "predecessor_fully_qualified": false,
     "historical_standalone_state": "SOURCE_REVIEW_CLEAR_AWAITING_QUALIFIED_PREDECESSOR_ADOPTION",
     "observation_role": "The M122 mixed-camera authoring snapshot is retained history. Its formatter, check and adoption flags describe that standalone tree only; current integrated execution is authoritative in current_completion_wave.",
-    "current_completion_wave_authoritative": true,
-    "current_integrated_source_tree": "0d19cdd0685f9ed592bfee8594b88526f6f8665f",
+    "current_completion_wave_authoritative": false,
+    "current_integrated_source_tree": "e2a8a522ac00bd8f1a3bb05edb8c2ef95a990efd",
     "current_integrated_formatter_run": true,
-    "current_integrated_normal_running": true,
+    "current_integrated_normal_running": false,
     "historical_faff_integrated_observation": {
       "current_integrated_source_tree": "faff0305fd1e6a87a30ac84c94abcbb160e4096e",
       "current_integrated_formatter_run": true,
       "current_integrated_normal_running": true
     },
-    "current_integrated_formatter_actual": null,
+    "current_integrated_formatter_actual": {
+      "filename": "formatter-result.json",
+      "sha256": "3f54e72a1d80e538e67ef19a7d27bae49980f355f0290a2d3b0afa96ac843173",
+      "bytes": 277
+    },
     "current_integrated_normal_result": null,
     "historical_complete93_integrated_observation": {
       "current_integrated_source_tree": "96afd25ccc5644a0c0438e3ea0a53bf3660754d1",
@@ -19081,7 +19085,7 @@
       },
       "current_integrated_normal_result": null
     },
-    "current_integration_role": "Carried unqualified Source in the active consolidated normal; standalone authoring flags remain historical."
+    "current_integration_role": "Current e2a8 Source-only alias; current_sensing_integration_Source is authoritative. The failed terminal normal remains historical, and no current simulator normal is running."
   },
   "historical_before_seven_stage_closure_active_cards": [
     {
@@ -19112,7 +19116,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "The four-component source, formatting and final metadata reviews are clear. Full verification is uninvoked and held by both initial reserves. Reviewed Kinetic/worker successors are being integrated; ForceTorque library work is Source-only.",
+    "current_action": "Qualify reviewed e2a8 when capacity is restored; complete the separate Source-reviewed Thermal/RGBD/NavSat integration. The physical ForceTorque dependency choice remains pending.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -19318,7 +19322,7 @@
     },
     "browser_actor_live": true,
     "browser_policy_denied": true,
-    "current_combined_Source_qualification_scope": "Qualified parent ee9 evidence remains separate. Current coordinate-format correction normal1810 failed product tests; neither its observations nor reviewed successor Source transfer qualification."
+    "current_combined_Source_qualification_scope": "Current e2a8 Source is unqualified. Accepted predecessor evidence remains bound to its original revision; no transfer to BBox/cache or separate Thermal/RGBD/NavSat work."
   },
   "current_fixed_joint_Source": {
     "state": "HISTORICAL_STANDALONE_SOURCE_ORIGIN_CURRENT_STATE_IN_CURRENT_COMPLETION_WAVE",
@@ -19737,7 +19741,8 @@
       "scope": "Intervening original failure packets remain retained; this compact summary is not a replacement failure inventory or a product pass.",
       "current_normal_result": null
     },
-    "observation_role": "Last terminal simulator normal, retained unchanged as failed history; current simulator Source is in current_sensing_integration_Source and the active producer operation is separate."
+    "observation_role": "Last terminal simulator normal retained as failed history; current simulator Source is in current_sensing_integration_Source. No current simulator normal or producer operation is running.",
+    "current_action": "Qualify reviewed e2a8 when capacity is restored; complete the separate Source-reviewed Thermal/RGBD/NavSat integration. The physical ForceTorque dependency choice remains pending."
   },
   "current_camera_rate_wave": {
     "state": "NORMAL_LOCAL_EXACT_CI_OFFICIAL_PASSED_FORMAL_BROWSER_PENDING",
@@ -20441,29 +20446,29 @@
     }
   },
   "next_combined_source_candidate": {
-    "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
+    "state": "INDEPENDENT_INTEGRATED_SOURCE_FORMAT_AND_STATIC_INVENTORY_REVIEW_CLEAR_NORMAL_CAPACITY_HELD",
     "authoritative_scope": "current_sensing_integration_Source",
-    "final_source_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
-    "current_Source_file_count": 2254,
+    "final_source_tree": "e2a8a522ac00bd8f1a3bb05edb8c2ef95a990efd",
+    "current_Source_file_count": 2288,
     "Source_snapshot": {
       "filename": "final-source-snapshot.json",
-      "sha256": "b833687a8d55f4518c58b7f7ac0e3ffc9ce2c9b8a57e07b3789b5a1824596d7b",
-      "bytes": 649398
+      "sha256": "d67aaf4c89b5eb5a0149d988c05b2f396b81de2981ff43ff68385c68cbd9db8c",
+      "bytes": 659200
     },
     "Source_census": {
       "filename": "current-final-static-source-census.json",
-      "sha256": "95dadedaaae6360b760f3e1b0017029e4a4e55aabe727247c5f443ce702a812e",
-      "bytes": 31543
+      "sha256": "72ff72f771d51b5dd1f10b887185b764cb46190c44e1d9c119f8f487ac43bb78",
+      "bytes": 31217
     },
     "Source_roster": {
       "filename": "current-final-static-declarations-and-harness-roster.json",
-      "sha256": "f8825ff03b52596dce655d7e6b2db00506e4185f693ebacfb7b07654b439c8f9",
-      "bytes": 1085007
+      "sha256": "7de66496adf2d461b50921e08b2b9bbae2751a3a2691f90c5574cb6bb9fbe49e",
+      "bytes": 1170906
     },
     "final_Source_review": {
       "filename": "final-source-review.json",
-      "sha256": "9d5d589f6dde445e0c9034507ab16d68ce8ceb5c2cceb1fc514ff0ded5130e97",
-      "bytes": 2425
+      "sha256": "cc225f084fa26c898d5f4a4890c7e264d0c2d3f1dbf86854ef75be45863389ee",
+      "bytes": 2712
     },
     "independent_final_metadata_review_clear": true,
     "normal_released": false,
@@ -20814,8 +20819,8 @@
     "gz_sim_normal_running": false,
     "Root_session": null,
     "normal_result": null,
-    "current_staged_Source_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
-    "current_Source_count": 2254,
+    "current_staged_Source_tree": "e2a8a522ac00bd8f1a3bb05edb8c2ef95a990efd",
+    "current_Source_count": 2288,
     "source_review_clear": true,
     "controller_Source_review_clear": null,
     "normal_invoked": false,
@@ -20824,15 +20829,16 @@
     "global_growth_cap_GiB": 120,
     "last_capacity_observation": {
       "at": null,
-      "timestamp_role": "Inventory result retains no observation timestamp; report update time is not substituted.",
-      "SSD_free_bytes": 38076129280,
-      "SHM_free_bytes": 11338944512,
+      "observed_clock_UTC_minute": "2026-12-01T12:23Z",
+      "timestamp_role": "Host read fc691f is bounded by a separate 12:23 UTC clock observation; no exact same-instant timestamp is claimed.",
+      "observation_tool": "fc691f",
+      "SSD_free_bytes": 33435963392,
+      "SHM_free_bytes": 11337539584,
       "runtime_free_bytes": 6731243520,
-      "MemAvailable_bytes": 38994481152,
+      "MemAvailable_KiB": 40650336,
       "initial_SSD_met": false,
       "initial_SHM_met": false,
-      "four_operating_floors_held": true,
-      "basis": "Retained corrected static inventory resources_before; no new host probe, eviction or cause inference."
+      "basis": "Actual retained Root host read; not a new probe, allocation attribution or permission to lower reserves."
     },
     "cause_of_capacity_loss": "UNKNOWN",
     "automatic_eviction_authorized": false,
@@ -20847,6 +20853,11 @@
       "sufficient_for_launch_gap": false,
       "role": "Read-only bounded analysis; no cleanup approval, removal or cause inference.",
       "eviction_authorized": false
+    },
+    "historical_capacity_guard_observation": {
+      "prior_full_normal_SSD_fall_GB": 87.6,
+      "cause": "UNATTRIBUTED",
+      "role": "Actual historical aggregate host observation; not a per-product consumption attribution or permission to lower the unchanged 129 GiB launch reserve."
     }
   },
   "current_contact_consumer_integration": {
@@ -22021,35 +22032,44 @@
     "current_completion_wave_authoritative": true
   },
   "current_parallel_Source": {
-    "state": "SEPARATE_REVIEWED_SOURCE_BATCHES_NOT_IN_CURRENT_412_CANDIDATE",
-    "scope": "Kinetic monitor and fixed segmentation worker source continue separately; no declaration or review transfers a test result.",
-    "KineticEnergy": {
-      "state": "WHOLE_CORE_SERVER_PUBLIC_CPP_AND_REGISTRATION_SOURCE_CLEAR_AFTER_TWO_SERVER_CORRECTIONS",
-      "Scene_core_controls": 11,
-      "public_canonical_CPP_controls": 5,
-      "core_and_public_independent_Source_review_clear": true,
-      "Root_Server_private_controls": 13,
-      "Root_Server_Python_controls": 3,
-      "Root_Server_Source_complete": true,
-      "Root_Server_independent_whole_Source_review_clear": true,
+    "state": "THERMAL_NAVSAT_SOURCE_CLEAR_RGBD_COMPLETE_REVIEW_ACTIVE",
+    "scope": "Current e2a8 includes reviewed/formatted BBox and compiler-cache source. The following bounded Source lanes are separate and do not extend its census or qualification.",
+    "Thermal_library": {
+      "state": "WHOLE_LIBRARY_AND_GPU_INTEGRATION_SOURCE_REVIEW_CLEAR_UNFORMATTED",
+      "Source_basis_tree": "34b990347bd48e7727c0f6991a662ef984095696",
+      "separate_integration_tree": "71503fa245a2eca4b174aa9de195ebc42d5e14e0",
+      "owned_paths": 7,
+      "whole_Source_review_clear": true,
+      "GPU_union_Source_review_clear": true,
       "formatted": false,
+      "included_in_current_candidate": false,
       "checks_run": false,
       "qualified": false
     },
-    "Segmentation_worker": {
-      "state": "WHOLE_SOURCE_CLEAR_AFTER_ONE_CORRELATION_CORRECTION",
-      "owned_paths": 19,
-      "new_renderer_only_controls": 12,
-      "full_identity_correlation_correction_review_clear": true,
-      "formatted": false,
+    "RGBD_library": {
+      "state": "COMPLETE_LIBRARY_INDEPENDENT_WHOLE_SOURCE_REVIEW_CLEAR_UNFORMATTED",
+      "implementation_complete": true,
+      "included_in_current_candidate": false,
       "checks_run": false,
-      "qualified": false
+      "qualified": false,
+      "whole_Source_review_clear": true
     },
-    "included_in_current_412_candidate": false,
+    "physical_ForceTorque": {
+      "state": "UPSTREAM_PHYSICAL_OBSERVER_CHOICE_PENDING",
+      "scope": "ForceTorque library/codecs do not prove Scene joint-sensor transmitted-wrench witnesses or original simulator weight cases.",
+      "implementation_released": false,
+      "checks_run": false,
+      "qualified": false,
+      "owner_observer_choice_pending": true,
+      "continue_is_dependency_approval": false
+    },
     "all_seven_migration_stages_complete": false,
-    "ForceTorque_library": {
-      "state": "SOURCE_IMPLEMENTATION_ACTIVE",
-      "scope": "Native sensor-library frame/sign/noise and pure canonical codec; no Scene sensor or transmitted-wrench witness claim.",
+    "NavSat_absent_streams": {
+      "state": "COMPLETE_ROOT_WHOLE_SOURCE_REVIEW_CLEAR_UNFORMATTED",
+      "owned_paths": 4,
+      "new_private_controls": 1,
+      "scope": "O(1) absent CPU-stream hot path; active/cold/reset ownership and generic terminal faults retained.",
+      "included_in_current_candidate": false,
       "checks_run": false,
       "qualified": false
     }
@@ -22301,7 +22321,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Integrate the reviewed Kinetic and segmentation-worker source while completing bounded ForceTorque library work. Full verification remains capacity-held.",
+  "current_development_task": "Qualify reviewed e2a8 when capacity is restored; complete the separate Source-reviewed Thermal/RGBD/NavSat integration. The physical ForceTorque dependency choice remains pending.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -23758,25 +23778,46 @@
     "old_Python_target": 545
   },
   "current_sensing_integration_Source": {
-    "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
-    "worktree_name": "gz-sim-migration-navsat-light-segmentation-combined",
+    "state": "INDEPENDENT_INTEGRATED_SOURCE_FORMAT_AND_STATIC_INVENTORY_REVIEW_CLEAR_NORMAL_CAPACITY_HELD",
+    "worktree_name": "gz-sim-migration-bounding-box-library",
     "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-    "final_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
-    "current_Source_count": 2254,
-    "current_Source_bytes": 64455812,
-    "authored_Rust_control_declarations": 628,
-    "union_Rust_declarations": 744,
-    "required_selected_headless_including_separate_helpers": 1010,
-    "required_selected_renderer_including_separate_helpers": 791,
-    "Python_declarations": 554,
+    "final_tree": "e2a8a522ac00bd8f1a3bb05edb8c2ef95a990efd",
+    "current_Source_count": 2288,
+    "current_Source_bytes": 64821005,
+    "authored_Rust_control_declarations": 692,
+    "authored_profile_declarations": {
+      "headless": 573,
+      "renderer": 373,
+      "shared": 254,
+      "public": 346,
+      "private": 346
+    },
+    "union_Rust_declarations": 808,
+    "union_profile_declarations": {
+      "headless": 605,
+      "renderer": 471,
+      "shared": 269,
+      "public": 397,
+      "private": 411
+    },
+    "required_primary_headless_controls": 1045,
+    "required_primary_renderer_controls": 821,
+    "separate_helper_observations": {
+      "headless": 10,
+      "renderer": 2
+    },
+    "required_selected_headless_including_separate_helpers": 1055,
+    "required_selected_renderer_including_separate_helpers": 823,
+    "Python_declarations": 560,
     "strict_bases": 24,
-    "Source_counts_role": "Static declarations and profile obligations, not executed passes.",
+    "Source_counts_role": "Actual static declarations/profile obligations from the retained reader; not runtime passes.",
     "components": [
-      "Inherited reviewed combined DVL, assemblies, nested-model and LiftDrag source",
-      "NavSat and real collider-free inertial bodies",
-      "Light commands",
-      "GPU segmentation library",
-      "Native named-DAE comparison source"
+      "Inherited reviewed DVL, assemblies, NavSat, light, segmentation library and DAE comparison source",
+      "KineticEnergyMonitor core, canonical Server, public/C++ and registration source",
+      "Fixed full-image segmentation worker/client/protocol source",
+      "ForceTorque sensor library and pure canonical Wrench codec",
+      "Visible2D bounding-box renderer library with nine original/regression controls",
+      "Ordinary caller-owned coverage compiler-cache path with three Python controls; fresh proof still mandatory"
     ],
     "component_Source_reviews_clear": true,
     "shared_Source_review_clear": true,
@@ -23785,37 +23826,37 @@
     "independent_final_metadata_review": "CLEAR",
     "final_Source_snapshot": {
       "filename": "final-source-snapshot.json",
-      "sha256": "b833687a8d55f4518c58b7f7ac0e3ffc9ce2c9b8a57e07b3789b5a1824596d7b",
-      "bytes": 649398
+      "sha256": "d67aaf4c89b5eb5a0149d988c05b2f396b81de2981ff43ff68385c68cbd9db8c",
+      "bytes": 659200
     },
     "final_Source_census": {
       "filename": "current-final-static-source-census.json",
-      "sha256": "95dadedaaae6360b760f3e1b0017029e4a4e55aabe727247c5f443ce702a812e",
-      "bytes": 31543
+      "sha256": "72ff72f771d51b5dd1f10b887185b764cb46190c44e1d9c119f8f487ac43bb78",
+      "bytes": 31217
     },
     "final_Source_roster": {
       "filename": "current-final-static-declarations-and-harness-roster.json",
-      "sha256": "f8825ff03b52596dce655d7e6b2db00506e4185f693ebacfb7b07654b439c8f9",
-      "bytes": 1085007
+      "sha256": "7de66496adf2d461b50921e08b2b9bbae2751a3a2691f90c5574cb6bb9fbe49e",
+      "bytes": 1170906
     },
     "final_Source_review": {
       "filename": "final-source-review.json",
-      "sha256": "9d5d589f6dde445e0c9034507ab16d68ce8ceb5c2cceb1fc514ff0ded5130e97",
-      "bytes": 2425
+      "sha256": "cc225f084fa26c898d5f4a4890c7e264d0c2d3f1dbf86854ef75be45863389ee",
+      "bytes": 2712
     },
-    "final_Source_review_role": "Independent retained Source and metadata review clear; runtime and acceptance remain false.",
+    "final_Source_review_role": "Actual independent whole retained-output review by release_review; no parser/test/Cargo replay and no runtime qualification.",
     "formatter": {
       "filename": "formatter-result.json",
-      "sha256": "626ab3ab6085b5c5af6d3cd956352826f21d0b7b5e75be3901fe6892cf1b0f27",
-      "bytes": 3001
+      "sha256": "3f54e72a1d80e538e67ef19a7d27bae49980f355f0290a2d3b0afa96ac843173",
+      "bytes": 277
     },
     "formatter_actual_exit_code": 0,
-    "formatter_elapsed_seconds": 3.0180398389929906,
-    "formatter_changed_Rust_paths": 47,
+    "formatter_elapsed_seconds": 0.16402610699879006,
+    "formatter_changed_Rust_paths": 4,
     "formatter_Source_equivalence_review_clear": true,
     "workspace_target_discovery": {
       "actual_exit": 0,
-      "seconds": 0.03206056100316346,
+      "seconds": 0.03185513603966683,
       "no_deps": true,
       "offline": true,
       "locked": true,
@@ -23824,18 +23865,18 @@
     },
     "static_inventory": {
       "actual_exit": 0,
-      "seconds": 3.364320753957145,
+      "seconds": 3.6189761999994516,
       "result": {
         "filename": "inventory-result.json",
-        "sha256": "2b1df87055fae7765d0715f69ebcd7e066a22e852accd63ecd0a465a5019edbb",
-        "bytes": 282
+        "sha256": "95df808e340ab3fb1f201844e1821fab752c8b62dfc30791fcaf9f5d644881dd",
+        "bytes": 191
       },
-      "prior_method_exit": 1,
-      "prior_method_failure_preserved": true,
-      "product_verification": false
+      "projection_comparison_matches": true,
+      "product_verification": false,
+      "independent_retained_output_review": "release_review whole CLEAR"
     },
     "normal_controller_Source_review_clear": null,
-    "normal_controller_scope": "Current procedure binding remains uninvoked; the broader reviewed successor is being integrated. Earlier controller reviews remain historical.",
+    "normal_controller_scope": "Current e2a8 bindings remain held; the independently reviewed frozen4bb procedure is not transferred to this successor.",
     "normal_invoked": false,
     "normal_released": false,
     "normal_running": false,
@@ -24417,23 +24458,26 @@
     }
   },
   "current_tracker_publication": {
-    "state": "PRIOR_PUBLICATION_EXACT_NEW_DRAFT_UNREVIEWED_UNPUBLISHED",
-    "current_Main": "0d3600bf36d222d3be317925d819948fe90c5139",
-    "current_owned_status": "f6210adbaa98c93a7391b941c7a94f3ba9d426b3",
+    "state": "PUBLISHED_MAIN_25E0_AND_OWNED_STATUS_294_NEW_DRAFT_UNPUBLISHED",
+    "current_Main": "25e0f0d77453bcddc547a9711508079c24288e61",
+    "current_owned_status": "294ebc13ff09701dc1be1fc8949472e0c512effe",
     "prior_exact_readback": true,
-    "prior_Pages_built_exact_Main": true,
+    "Main_payload_readback_tool": "734ec7",
+    "prior_Pages_built_exact_Main": null,
+    "historical_prior_built_Main": "db64f6ba819e2921182e8cc2816decbac553b0c9",
+    "historical_prior_Pages_built_exact_Main": true,
+    "retained_Pages_query_state": "HTTP403_RETAINED_NO_CURRENT_PAGES_RESULT",
+    "current_Pages_state": "UNKNOWN_UNTIL_ROOT_READBACK",
+    "API_recovery": {
+      "observation_tool": "aa08d2",
+      "Core_remaining": 1301,
+      "old_HTTP403_history_preserved": true,
+      "new_Pages_query_or_new_draft_publication_inferred": false
+    },
     "browser_visual_claim": false,
     "current_new_draft_QA_or_publication_run": false,
     "current_new_draft_exact_readback": null,
-    "prior_updater_quota_failure_and_recovery": {
-      "first_actual_exit": 1,
-      "first_tool": "f3b928",
-      "remaining_Core": 0,
-      "recovery_remaining_Core": 4888,
-      "recovery_observation_tool": "1cd5ce",
-      "recovery_updater_actual_exit": 0,
-      "recovery_updater_tool": "cee428/3cdf7a"
-    }
+    "role": "Main25e0 delivery/forecast readback is retained. The newer A683 owned-status draft was held; published owned status remains294. API recovery alone does not establish Pages or this draft publication."
   },
   "historical_before_combined560_current_fields": {
     "current_sensing_integration_Source": {
@@ -25666,6 +25710,232 @@
       "browser_retry_or_workaround_authorized": false,
       "latest_read_only_poll_tool": "6fa65e",
       "latest_read_only_poll_result": "Root reports original session27870 still running; no new browser attempt or stop permission."
+    }
+  },
+  "historical_before_energy_worker_integration_current_fields": {
+    "current_sensing_integration_Source": {
+      "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
+      "worktree_name": "gz-sim-migration-navsat-light-segmentation-combined",
+      "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "final_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+      "current_Source_count": 2254,
+      "current_Source_bytes": 64455812,
+      "authored_Rust_control_declarations": 628,
+      "union_Rust_declarations": 744,
+      "required_selected_headless_including_separate_helpers": 1010,
+      "required_selected_renderer_including_separate_helpers": 791,
+      "Python_declarations": 554,
+      "strict_bases": 24,
+      "Source_counts_role": "Static declarations and profile obligations, not executed passes.",
+      "components": [
+        "Inherited reviewed combined DVL, assemblies, nested-model and LiftDrag source",
+        "NavSat and real collider-free inertial bodies",
+        "Light commands",
+        "GPU segmentation library",
+        "Native named-DAE comparison source"
+      ],
+      "component_Source_reviews_clear": true,
+      "shared_Source_review_clear": true,
+      "guide_Source_reviews_clear": true,
+      "final_Source_census_review_clear": true,
+      "independent_final_metadata_review": "CLEAR",
+      "final_Source_snapshot": {
+        "filename": "final-source-snapshot.json",
+        "sha256": "b833687a8d55f4518c58b7f7ac0e3ffc9ce2c9b8a57e07b3789b5a1824596d7b",
+        "bytes": 649398
+      },
+      "final_Source_census": {
+        "filename": "current-final-static-source-census.json",
+        "sha256": "95dadedaaae6360b760f3e1b0017029e4a4e55aabe727247c5f443ce702a812e",
+        "bytes": 31543
+      },
+      "final_Source_roster": {
+        "filename": "current-final-static-declarations-and-harness-roster.json",
+        "sha256": "f8825ff03b52596dce655d7e6b2db00506e4185f693ebacfb7b07654b439c8f9",
+        "bytes": 1085007
+      },
+      "final_Source_review": {
+        "filename": "final-source-review.json",
+        "sha256": "9d5d589f6dde445e0c9034507ab16d68ce8ceb5c2cceb1fc514ff0ded5130e97",
+        "bytes": 2425
+      },
+      "final_Source_review_role": "Independent retained Source and metadata review clear; runtime and acceptance remain false.",
+      "formatter": {
+        "filename": "formatter-result.json",
+        "sha256": "626ab3ab6085b5c5af6d3cd956352826f21d0b7b5e75be3901fe6892cf1b0f27",
+        "bytes": 3001
+      },
+      "formatter_actual_exit_code": 0,
+      "formatter_elapsed_seconds": 3.0180398389929906,
+      "formatter_changed_Rust_paths": 47,
+      "formatter_Source_equivalence_review_clear": true,
+      "workspace_target_discovery": {
+        "actual_exit": 0,
+        "seconds": 0.03206056100316346,
+        "no_deps": true,
+        "offline": true,
+        "locked": true,
+        "builds_or_tests_run": false,
+        "complete_dependency_graph_replayed": false
+      },
+      "static_inventory": {
+        "actual_exit": 0,
+        "seconds": 3.364320753957145,
+        "result": {
+          "filename": "inventory-result.json",
+          "sha256": "2b1df87055fae7765d0715f69ebcd7e066a22e852accd63ecd0a465a5019edbb",
+          "bytes": 282
+        },
+        "prior_method_exit": 1,
+        "prior_method_failure_preserved": true,
+        "product_verification": false
+      },
+      "normal_controller_Source_review_clear": null,
+      "normal_controller_scope": "Current procedure binding remains uninvoked; the broader reviewed successor is being integrated. Earlier controller reviews remain historical.",
+      "normal_invoked": false,
+      "normal_released": false,
+      "normal_running": false,
+      "normal_actual": null,
+      "local_DATA": null,
+      "hosted": null,
+      "official": null,
+      "native_DAE_comparison_invoked": false,
+      "native_interoperability_run": false,
+      "qualified": false,
+      "accepted": false,
+      "qualification_inherited": false,
+      "all_seven_stages_complete": false
+    },
+    "current_parallel_Source": {
+      "state": "SEPARATE_REVIEWED_SOURCE_BATCHES_NOT_IN_CURRENT_412_CANDIDATE",
+      "scope": "Kinetic monitor and fixed segmentation worker source continue separately; no declaration or review transfers a test result.",
+      "KineticEnergy": {
+        "state": "WHOLE_CORE_SERVER_PUBLIC_CPP_AND_REGISTRATION_SOURCE_CLEAR_AFTER_TWO_SERVER_CORRECTIONS",
+        "Scene_core_controls": 11,
+        "public_canonical_CPP_controls": 5,
+        "core_and_public_independent_Source_review_clear": true,
+        "Root_Server_private_controls": 13,
+        "Root_Server_Python_controls": 3,
+        "Root_Server_Source_complete": true,
+        "Root_Server_independent_whole_Source_review_clear": true,
+        "formatted": false,
+        "checks_run": false,
+        "qualified": false
+      },
+      "Segmentation_worker": {
+        "state": "WHOLE_SOURCE_CLEAR_AFTER_ONE_CORRELATION_CORRECTION",
+        "owned_paths": 19,
+        "new_renderer_only_controls": 12,
+        "full_identity_correlation_correction_review_clear": true,
+        "formatted": false,
+        "checks_run": false,
+        "qualified": false
+      },
+      "included_in_current_412_candidate": false,
+      "all_seven_migration_stages_complete": false,
+      "ForceTorque_library": {
+        "state": "SOURCE_IMPLEMENTATION_ACTIVE",
+        "scope": "Native sensor-library frame/sign/noise and pure canonical codec; no Scene sensor or transmitted-wrench witness claim.",
+        "checks_run": false,
+        "qualified": false
+      }
+    },
+    "current_verification_operation": {
+      "state": "FULL_NORMAL_UNINVOKED_SSD_AND_SHM_CAPACITY_HELD",
+      "repository": "gz-sim-rs",
+      "running": false,
+      "heavy_job_active": false,
+      "local_heavy_job_active": false,
+      "gz_sim_normal_running": false,
+      "Root_session": null,
+      "normal_result": null,
+      "current_staged_Source_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+      "current_Source_count": 2254,
+      "source_review_clear": true,
+      "controller_Source_review_clear": null,
+      "normal_invoked": false,
+      "initial_SSD_required_GiB": 129,
+      "initial_SHM_required_GiB": 14,
+      "global_growth_cap_GiB": 120,
+      "last_capacity_observation": {
+        "at": null,
+        "timestamp_role": "Inventory result retains no observation timestamp; report update time is not substituted.",
+        "SSD_free_bytes": 38076129280,
+        "SHM_free_bytes": 11338944512,
+        "runtime_free_bytes": 6731243520,
+        "MemAvailable_bytes": 38994481152,
+        "initial_SSD_met": false,
+        "initial_SHM_met": false,
+        "four_operating_floors_held": true,
+        "basis": "Retained corrected static inventory resources_before; no new host probe, eviction or cause inference."
+      },
+      "cause_of_capacity_loss": "UNKNOWN",
+      "automatic_eviction_authorized": false,
+      "owner_requested_SSD_capacity_GiB": 140,
+      "owner_capacity_request_pending": true,
+      "protected_idle_demo_session": 27870,
+      "qualification_inherited": false,
+      "final_metadata_review_clear": true,
+      "bounded_capacity_analysis": {
+        "known_SSD_target_bytes_approx": 18900000000,
+        "known_metadata_bytes_approx": 3260000000,
+        "sufficient_for_launch_gap": false,
+        "role": "Read-only bounded analysis; no cleanup approval, removal or cause inference.",
+        "eviction_authorized": false
+      }
+    },
+    "next_combined_source_candidate": {
+      "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
+      "authoritative_scope": "current_sensing_integration_Source",
+      "final_source_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+      "current_Source_file_count": 2254,
+      "Source_snapshot": {
+        "filename": "final-source-snapshot.json",
+        "sha256": "b833687a8d55f4518c58b7f7ac0e3ffc9ce2c9b8a57e07b3789b5a1824596d7b",
+        "bytes": 649398
+      },
+      "Source_census": {
+        "filename": "current-final-static-source-census.json",
+        "sha256": "95dadedaaae6360b760f3e1b0017029e4a4e55aabe727247c5f443ce702a812e",
+        "bytes": 31543
+      },
+      "Source_roster": {
+        "filename": "current-final-static-declarations-and-harness-roster.json",
+        "sha256": "f8825ff03b52596dce655d7e6b2db00506e4185f693ebacfb7b07654b439c8f9",
+        "bytes": 1085007
+      },
+      "final_Source_review": {
+        "filename": "final-source-review.json",
+        "sha256": "9d5d589f6dde445e0c9034507ab16d68ce8ceb5c2cceb1fc514ff0ded5130e97",
+        "bytes": 2425
+      },
+      "independent_final_metadata_review_clear": true,
+      "normal_released": false,
+      "normal_running": false,
+      "normal_result": null,
+      "normal_passed": false,
+      "accepted": false,
+      "qualified": false
+    },
+    "current_development_task": "Integrate the reviewed Kinetic and segmentation-worker source while completing bounded ForceTorque library work. Full verification remains capacity-held.",
+    "current_tracker_publication": {
+      "state": "PRIOR_PUBLICATION_EXACT_NEW_DRAFT_UNREVIEWED_UNPUBLISHED",
+      "current_Main": "0d3600bf36d222d3be317925d819948fe90c5139",
+      "current_owned_status": "f6210adbaa98c93a7391b941c7a94f3ba9d426b3",
+      "prior_exact_readback": true,
+      "prior_Pages_built_exact_Main": true,
+      "browser_visual_claim": false,
+      "current_new_draft_QA_or_publication_run": false,
+      "current_new_draft_exact_readback": null,
+      "prior_updater_quota_failure_and_recovery": {
+        "first_actual_exit": 1,
+        "first_tool": "f3b928",
+        "remaining_Core": 0,
+        "recovery_remaining_Core": 4888,
+        "recovery_observation_tool": "1cd5ce",
+        "recovery_updater_actual_exit": 0,
+        "recovery_updater_tool": "cee428/3cdf7a"
+      }
     }
   }
 }
