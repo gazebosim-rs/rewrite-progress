@@ -23039,18 +23039,18 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-12-01T22:25:29Z",
+    "updated_at": "2026-12-01T22:51:38Z",
     "current": {
       "title": "Full verification failed; Python checks wait for disk space",
       "items": [
         "Both test profiles finished with failures. The full normal exited unsuccessfully; no heavy verification job is active.",
-        "The original Contact mismatch remains open. Fixture, witness and renderer corrections are Source reviewed but remain unverified.",
+        "The original Contact mismatch now reproduces through upstream-only Rapier APIs. Corrections remain unverified; the solver cause is unproven. Report ready; posting awaits owner approval.",
         "Independent Python Source and its fully bound normal procedure are reviewed. Full verification is uninvoked and held solely for the SSD reserve."
       ]
     },
     "done": [
       "Retained complete headless and renderer outcomes, including shared failures, without changing physical or numerical oracles.",
-      "Completed independent Python Source, lock, metadata, formatting and static-output reviews; no product result transfers."
+      "Reproduced the recorded Contact trajectory and counts through upstream-only APIs; the original four-pair oracle still failed."
     ],
     "next": [
       "Batch all terminal failures and verify correction coverage; keep the larger rerun held until remaining concrete findings are addressed.",
@@ -23058,7 +23058,7 @@
       "Resolve original Contact and other retained cases, then complete coverage, hosted, installed, browser, lifecycle and performance gates."
     ],
     "blocker": {
-      "text": "Disk admission is held: about 108 GiB SSD is free versus 129 GiB required. The owner request to reach 150 GiB is pending. Original Contact and other runtime failures remain unqualified. No new cleanup is authorized; full verification waits for the required reserve.",
+      "text": "Python verification waits for the unchanged 129 GiB SSD reserve (about 108 GiB free); the request to reach 150 GiB is pending. Posting the reviewed Contact report awaits owner approval. Other Source work can continue; no new cleanup is authorized.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -24292,7 +24292,7 @@
       "accepted": false,
       "tree_prefix": "c966612f"
     },
-    "scope": "Original Contact physical mismatch remains open. Paired-witness, Server-routing, ModelPose and renderer corrections have Source review but remain unverified. No larger rerun is released."
+    "scope": "The same 32 unique full-normal failures remain. Original Contact mismatch now reproduces through upstream-only Rapier APIs with exact recorded trajectory/counts; its cause is unproven. Reviewed corrections remain unverified and no larger rerun is released."
   },
   "historical_compile_fix_Source_before_test_input_corrections": {
     "state": "historical_compile_fix_launch_observation_now_retired",
@@ -36974,7 +36974,7 @@
     },
     "Main_promoted": false
   },
-  "current_wave_projection_scope": "The full normal retired unsuccessfully after both profiles: 32 unique failed cases across 36 observations, including four shared Contact failures. Corrections remain unverified. Independent Python Source/static audits are ready; its own normal is uninvoked and fully bound and Source reviewed, but held solely for SSD admission.",
+  "current_wave_projection_scope": "The full normal remains failed with 32 unique cases. A separate upstream-only Rapier reproduction matches the retained Contact trajectory and counts but fails the original four-pair oracle; solver cause and qualification remain unproven. Corrections are unverified; independent Python is fully bound and SSD-held.",
   "public_path_projection": {
     "pointer_count": 226,
     "historical_delivery_private_leaf_count": 183,
@@ -44905,7 +44905,7 @@
   },
   "current_parallel_Source": {
     "state": "FULL_NORMAL_FAILED_CORRECTIONS_UNVERIFIED_PYTHON_SOURCE_READY_HELD",
-    "scope": "The full normal retired unsuccessfully after both profiles: 32 unique failed cases across 36 observations, including four shared Contact failures. Corrections remain unverified. Independent Python Source/static audits are ready; its own normal is uninvoked and fully bound and Source reviewed, but held solely for SSD admission.",
+    "scope": "The full normal remains failed with 32 unique cases. A separate upstream-only Rapier reproduction matches the retained Contact trajectory and counts but fails the original four-pair oracle; solver cause and qualification remain unproven. Corrections are unverified; independent Python is fully bound and SSD-held.",
     "physical_ForceTorque": {
       "state": "UPSTREAM_PHYSICAL_OBSERVER_CHOICE_PENDING",
       "scope": "ForceTorque library/codecs do not prove Scene joint-sensor transmitted-wrench witnesses or original simulator weight cases.",
@@ -45335,7 +45335,8 @@
       "qualified": false,
       "accepted": false,
       "tree_prefix": "c966612f"
-    }
+    },
+    "Contact_reproduction_scope": "current_contact_standalone_reproduction; original physical mismatch remains open and no cause, bug or qualification is inferred."
   },
   "historical_pre219_product_failure_reported_test_failures": {
     "as_of": "2026-11-20T18:46:16.511800+00:00",
@@ -47012,7 +47013,7 @@
       "native27_modified": false,
       "actual_admission_pass_is_not_test_or_runtime_pass": true
     },
-    "observation_role": "The complete normal failed after both profiles; all retained failures and custody are independently reviewed. No aggregate coverage/native qualification or accepted result is inferred. Successor corrections and independent Python require their own verification.",
+    "observation_role": "The complete normal remains failed and all prior outcomes retain their own scopes. Separate upstream-only Contact reproduction matches recorded states/counts but fails the original oracle; no causal, aggregate coverage/native or accepted result is inferred.",
     "current_normal_progress": {
       "observed_at": "2026-12-01T22:25:29Z",
       "observed_at_role": "Tracker authoring timestamp; actual terminal and complete retained profile results reported by Root, no extra job poll.",
@@ -50783,7 +50784,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-01T22:25:29Z",
+  "updated_at": "2026-12-01T22:51:38Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -51106,5 +51107,74 @@
     "owner_authorization_already_recorded": true,
     "repeated_owner_question": false,
     "deployed_visual_proof": false
+  },
+  "current_contact_standalone_reproduction": {
+    "state": "UPSTREAM_ONLY_RECORDED_CONTACT_MISMATCH_REPRODUCED_ORIGINAL_ORACLE_FAILED",
+    "diagnostic_only": true,
+    "Root_launch_tool": "02bd72",
+    "Root_session": 5587,
+    "Root_terminal_tool": "5a4b31",
+    "actual_Root_exit_code": 1,
+    "elapsed_seconds": 3.709208311047405,
+    "actual_compile_exit_code": 0,
+    "actual_direct_exit_code": 1,
+    "actual_comparator_exit_code": 0,
+    "method_completed": true,
+    "errors": [],
+    "resource_faults": [],
+    "result": {
+      "filename": "result.json",
+      "sha256": "59b8e3c5b5728f2322508b2c2e168d488f53da946f5af00524657ec5eff5eece",
+      "bytes": 8608
+    },
+    "trace": {
+      "filename": "direct.trace.le",
+      "sha256": "245c17f730fa9793a7434aaf1671fe11ca92266bf3adec295caa068a47047fac",
+      "bytes": 336336,
+      "frames": 1001,
+      "finite_body_components_per_frame": 39,
+      "selected_pair_counts_per_frame": 2,
+      "all_recorded_body_words_and_counts_exact_retained_Scene": true,
+      "first_symmetry_event_step": 566,
+      "final_selected_pair_counts": [
+        1,
+        1
+      ]
+    },
+    "physical_policy": {
+      "upstream": "rapier3d-f64 0.36.1",
+      "features": "Existing defaults plus enhanced-determinism",
+      "outer_dt_seconds": 0.001,
+      "temporal_substeps": 4,
+      "PGS_sweeps": 8,
+      "friction_model": "Coulomb",
+      "contact_recycling": false,
+      "initial_rich_dt_scope": "The initial rich parameter record precedes the loop. The candidate explicitly sets .001 seconds before each actual step; exact retained trace equality is not a claim of 1/60-second stepping."
+    },
+    "original_four_pair_oracle_met": false,
+    "first_solver_cause_proven": false,
+    "upstream_bug_proven": false,
+    "independent_retained_DATA_review": "CLEAR",
+    "custody": {
+      "input_cards": 382,
+      "input_bytes": 992831190,
+      "library_fingerprints": 49,
+      "result_cards": 16,
+      "all_exact": true,
+      "floor_ledger_samples": 21,
+      "all_floors_held": true,
+      "maximum_owned_bytes": 17633280,
+      "allocation_cap_bytes": 536870912,
+      "no_sidecar": true,
+      "owned_tmp_removed": true
+    },
+    "scope": "A separately compiled candidate using only upstream Rapier public APIs reproduced all recorded Scene body-state bits and point-bearing counts through 1000 steps. The original four-pair oracle still failed. This demonstrates the recorded mismatch outside our Scene/backend construction, not its internal first solver cause, an upstream defect or qualification.",
+    "no_Scene_product_testsuite_native_helper_Cargo_network_or_parameter_trial_replay": true,
+    "issue_posted": false,
+    "external_posting_permission_requested": true,
+    "qualified": false,
+    "accepted": false,
+    "proposed_report_source_review": "CLEAR",
+    "posting_state": "OWNER_DECISION_PENDING_NOT_POSTED"
   }
 }
