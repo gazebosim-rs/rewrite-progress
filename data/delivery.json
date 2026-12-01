@@ -23039,25 +23039,25 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-11-30T22:44:20.824524Z",
+    "updated_at": "2026-11-30T23:52:13.166571Z",
     "current": {
-      "title": "Reviewed combined source; verification waits for capacity",
+      "title": "Combined sensor source reviewed; full verification held",
       "items": [
-        "The combined DVL, assemblies, nested-model and lift/drag source has cleared review, census and formatting. Final simulator verification is uninvoked and capacity-held.",
-        "NavSat and segmentation cleared source review. Light commands are complete and under review; native DAE comparison source is in progress. These have no test results."
+        "Combined NavSat, light, segmentation-library and DAE source, formatting and final census cleared review. Full verification has not run.",
+        "KineticEnergyMonitor and segmentation-worker source cleared review after their complete finding batches. Their integration is starting separately from the frozen candidate; ForceTorque library work is Source-only."
       ]
     },
     "done": [
-      "All four combined source batches and shared joins cleared independent review; one affected formatter completed with exit0. These are source results, not product passes.",
-      "The SDF prerequisite passed local, exact hosted and official review, was published to Main and adopted with the reviewed graph."
+      "All component, shared and guide source reviews cleared. The 47-path formatter and corrected inventory reader exited 0; formatter equivalence cleared review.",
+      "Kinetic and segmentation-worker Source review finding batches are closed. These are Source results, not product test passes."
     ],
     "next": [
-      "Restore the unchanged 129 GiB SSD and 14 GiB shared-memory starting reserves, then run the reviewed full verification procedure once.",
-      "Finish the parallel source reviews and DAE comparison implementation, then one consolidated cycle for the completed sensor/asset batch.",
-      "Complete same-candidate local, exact hosted/official and release/browser/lifecycle evidence. All seven migration stages remain incomplete."
+      "Merge the reviewed Kinetic and segmentation-worker source, then finish one bounded final verification cycle when capacity allows.",
+      "Restore the unchanged 129 GiB SSD and 14 GiB shared-memory starting reserves; the owner space request remains pending.",
+      "Complete same-candidate local, hosted, official, release, browser and lifecycle proof. All seven migration stages remain incomplete."
     ],
     "blocker": {
-      "text": "Full checks need 129 GiB SSD and 14 GiB shared memory. At 22:41 UTC, 38.1 GiB SSD and 10.6 GiB shared memory were free. The space request and browser policy hold remain; the protected demo stays live.",
+      "text": "Full checks are held: the latest inventory found 35.5 GiB SSD and 10.6 GiB shared memory, below the 129/14 GiB reserves. The space request remains pending; no eviction is authorized. Browser policy hold persists; the protected demo stays live.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23212,7 +23212,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Run the source-reviewed combined final procedure once when its unchanged capacity requirements are met; finish bounded parallel sensor source and review.",
+  "current_development_task": "Integrate the reviewed Kinetic and segmentation-worker source while completing bounded ForceTorque library work. Full verification remains capacity-held.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -37019,8 +37019,8 @@
     "owner_app_access_question_pending": false,
     "old_port_observation_preserved": true,
     "browser_retry_or_workaround_authorized": false,
-    "latest_read_only_poll_tool": "6fa65e",
-    "latest_read_only_poll_result": "Root reports original session27870 still running; no new browser attempt or stop permission."
+    "latest_read_only_poll_tool": "36c5af",
+    "latest_read_only_poll_result": "Root observed protected session27870 running with no signal; no browser attempt, restart or stop."
   },
   "current_M114_Source": {
     "state": "ALL_OWN_QUALIFICATION_CLEAR_UNACCEPTED_REVIEW_REFERENCE_ONLY",
@@ -38255,13 +38255,22 @@
   },
   "tracker_publication_current": {
     "state": "PRIOR_PUBLICATION_EXACT_NEW_DRAFT_UNREVIEWED_UNPUBLISHED",
-    "current_Main": "d7d51459cd3259fd2fc848ea82ff2453469a6119",
-    "current_owned_status": "4427ba85e470bd9b770faf64aa577127260c9444",
+    "current_Main": "0d3600bf36d222d3be317925d819948fe90c5139",
+    "current_owned_status": "f6210adbaa98c93a7391b941c7a94f3ba9d426b3",
     "prior_exact_readback": true,
     "prior_Pages_built_exact_Main": true,
     "browser_visual_claim": false,
     "current_new_draft_QA_or_publication_run": false,
-    "current_new_draft_exact_readback": null
+    "current_new_draft_exact_readback": null,
+    "prior_updater_quota_failure_and_recovery": {
+      "first_actual_exit": 1,
+      "first_tool": "f3b928",
+      "remaining_Core": 0,
+      "recovery_remaining_Core": 4888,
+      "recovery_observation_tool": "1cd5ce",
+      "recovery_updater_actual_exit": 0,
+      "recovery_updater_tool": "cee428/3cdf7a"
+    }
   },
   "current_M116_Source": {
     "id": "M116",
@@ -42023,7 +42032,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Complete independent review and merge the four bounded source batches into one candidate for one unchanged final verification cycle. Product verification remains capacity-held.",
+    "current_action": "The four-component source, formatting and final metadata reviews are clear. Full verification is uninvoked and held by both initial reserves. Reviewed Kinetic/worker successors are being integrated; ForceTorque library work is Source-only.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -43305,30 +43314,31 @@
     }
   },
   "next_combined_source_candidate": {
-    "state": "COMPLETE_INDEPENDENT_SOURCE_AND_FORMAT_REVIEW_CLEAR_NORMAL_UNINVOKED_CAPACITY_HELD",
+    "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
     "authoritative_scope": "current_sensing_integration_Source",
-    "final_source_tree": "74224d2f4b5bf13f483f59055440ac37cb3cb2c5",
-    "current_Source_file_count": 2219,
+    "final_source_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+    "current_Source_file_count": 2254,
     "Source_snapshot": {
       "filename": "final-source-snapshot.json",
-      "sha256": "19ae8c796ce00b6a11810a2cf40fa2f37faa44ca58b5755404410f0fe9f725fe",
-      "bytes": 639358
+      "sha256": "b833687a8d55f4518c58b7f7ac0e3ffc9ce2c9b8a57e07b3789b5a1824596d7b",
+      "bytes": 649398
     },
     "Source_census": {
       "filename": "current-final-static-source-census.json",
-      "sha256": "cb55483da605f252ba15f5b0fc2597eb7802e1594c43b69d8c22923d8da394e3",
-      "bytes": 17110
+      "sha256": "95dadedaaae6360b760f3e1b0017029e4a4e55aabe727247c5f443ce702a812e",
+      "bytes": 31543
     },
     "Source_roster": {
       "filename": "current-final-static-declarations-and-harness-roster.json",
-      "sha256": "9ad2abdd2112795a20786ca2ab625e2270a782606baa82bceb3a9a96a2011ec0",
-      "bytes": 877940
+      "sha256": "f8825ff03b52596dce655d7e6b2db00506e4185f693ebacfb7b07654b439c8f9",
+      "bytes": 1085007
     },
     "final_Source_review": {
       "filename": "final-source-review.json",
-      "sha256": "7b8f8da2765951d4c3c9e0b9460f2a7b668c1552594f1225f5924e7a4077e6e1",
-      "bytes": 3146
+      "sha256": "9d5d589f6dde445e0c9034507ab16d68ce8ceb5c2cceb1fc514ff0ded5130e97",
+      "bytes": 2425
     },
+    "independent_final_metadata_review_clear": true,
     "normal_released": false,
     "normal_running": false,
     "normal_result": null,
@@ -43669,7 +43679,7 @@
     }
   },
   "current_verification_operation": {
-    "state": "FULL_NORMAL_UNINVOKED_INITIAL_CAPACITY_HELD",
+    "state": "FULL_NORMAL_UNINVOKED_SSD_AND_SHM_CAPACITY_HELD",
     "repository": "gz-sim-rs",
     "running": false,
     "heavy_job_active": false,
@@ -43677,29 +43687,40 @@
     "gz_sim_normal_running": false,
     "Root_session": null,
     "normal_result": null,
-    "current_staged_Source_tree": "74224d2f4b5bf13f483f59055440ac37cb3cb2c5",
-    "current_Source_count": 2219,
+    "current_staged_Source_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+    "current_Source_count": 2254,
     "source_review_clear": true,
-    "controller_Source_review_clear": true,
+    "controller_Source_review_clear": null,
     "normal_invoked": false,
     "initial_SSD_required_GiB": 129,
     "initial_SHM_required_GiB": 14,
     "global_growth_cap_GiB": 120,
     "last_capacity_observation": {
-      "at": "2026-11-30T22:41:03.092575Z",
-      "SSD_free_bytes": 40911093760,
-      "SHM_free_bytes": 11338575872,
+      "at": null,
+      "timestamp_role": "Inventory result retains no observation timestamp; report update time is not substituted.",
+      "SSD_free_bytes": 38076129280,
+      "SHM_free_bytes": 11338944512,
+      "runtime_free_bytes": 6731243520,
+      "MemAvailable_bytes": 38994481152,
       "initial_SSD_met": false,
       "initial_SHM_met": false,
       "four_operating_floors_held": true,
-      "basis": "Actual Root host read; no inferred recovery or eviction."
+      "basis": "Retained corrected static inventory resources_before; no new host probe, eviction or cause inference."
     },
     "cause_of_capacity_loss": "UNKNOWN",
     "automatic_eviction_authorized": false,
     "owner_requested_SSD_capacity_GiB": 140,
     "owner_capacity_request_pending": true,
     "protected_idle_demo_session": 27870,
-    "qualification_inherited": false
+    "qualification_inherited": false,
+    "final_metadata_review_clear": true,
+    "bounded_capacity_analysis": {
+      "known_SSD_target_bytes_approx": 18900000000,
+      "known_metadata_bytes_approx": 3260000000,
+      "sufficient_for_launch_gap": false,
+      "role": "Read-only bounded analysis; no cleanup approval, removal or cause inference.",
+      "eviction_authorized": false
+    }
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -44873,34 +44894,35 @@
     "current_completion_wave_authoritative": true
   },
   "current_parallel_Source": {
-    "state": "BOUNDED_PARALLEL_SENSOR_SOURCE_NO_CHECKS",
-    "scope": "Disjoint source implementation proceeds while the complete combined candidate waits for qualification capacity.",
-    "NavSat": {
-      "state": "CORE_SERVER_PUBLIC_CPP_AND_REGISTRATION_INDEPENDENT_SOURCE_REVIEW_CLEAR_UNRUN",
+    "state": "SEPARATE_REVIEWED_SOURCE_BATCHES_NOT_IN_CURRENT_412_CANDIDATE",
+    "scope": "Kinetic monitor and fixed segmentation worker source continue separately; no declaration or review transfers a test result.",
+    "KineticEnergy": {
+      "state": "WHOLE_CORE_SERVER_PUBLIC_CPP_AND_REGISTRATION_SOURCE_CLEAR_AFTER_TWO_SERVER_CORRECTIONS",
+      "Scene_core_controls": 11,
+      "public_canonical_CPP_controls": 5,
+      "core_and_public_independent_Source_review_clear": true,
+      "Root_Server_private_controls": 13,
+      "Root_Server_Python_controls": 3,
+      "Root_Server_Source_complete": true,
+      "Root_Server_independent_whole_Source_review_clear": true,
+      "formatted": false,
       "checks_run": false,
       "qualified": false
     },
-    "Light": {
-      "state": "COMPLETE_FROZEN_INDEPENDENT_WHOLE_SOURCE_REVIEW_ACTIVE",
+    "Segmentation_worker": {
+      "state": "WHOLE_SOURCE_CLEAR_AFTER_ONE_CORRELATION_CORRECTION",
+      "owned_paths": 19,
+      "new_renderer_only_controls": 12,
+      "full_identity_correlation_correction_review_clear": true,
+      "formatted": false,
       "checks_run": false,
       "qualified": false
     },
-    "Segmentation": {
-      "state": "COMPLETE_INDEPENDENT_WHOLE_SOURCE_REVIEW_CLEAR_UNRUN",
-      "scope": "GPU box semantic/panoptic library only; no Scene/worker/IPC widening.",
-      "new_Rust_declarations": 9,
-      "headless": 0,
-      "renderer": 9,
-      "public": 6,
-      "private": 3,
-      "checks_run": false,
-      "qualified": false
-    },
-    "included_in_frozen560_candidate": false,
+    "included_in_current_412_candidate": false,
     "all_seven_migration_stages_complete": false,
-    "DAE_comparison": {
+    "ForceTorque_library": {
       "state": "SOURCE_IMPLEMENTATION_ACTIVE",
-      "scope": "Separate local four-part named-corner comparison using explicitly selected retained MeshManager binaries and current runtime closure; no native SDK change.",
+      "scope": "Native sensor-library frame/sign/noise and pure canonical codec; no Scene sensor or transmitted-wrench witness claim.",
       "checks_run": false,
       "qualified": false
     }
@@ -46411,60 +46433,84 @@
     "old_Python_target": 545
   },
   "current_sensing_integration_Source": {
-    "state": "COMPLETE_INDEPENDENT_SOURCE_AND_FORMAT_REVIEW_CLEAR_NORMAL_UNINVOKED_CAPACITY_HELD",
-    "worktree_name": "gz-sim-migration-lift-drag-combined",
+    "state": "INDEPENDENT_SOURCE_FORMAT_AND_METADATA_REVIEW_CLEAR_FULL_NORMAL_CAPACITY_HELD",
+    "worktree_name": "gz-sim-migration-navsat-light-segmentation-combined",
     "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-    "final_tree": "74224d2f4b5bf13f483f59055440ac37cb3cb2c5",
-    "current_Source_count": 2219,
-    "current_Source_bytes": 64063786,
-    "authored_Rust_control_declarations": 560,
-    "union_Rust_declarations": 676,
-    "required_selected_headless_including_separate_helpers": 947,
-    "required_selected_renderer_including_separate_helpers": 766,
-    "Python_declarations": 548,
+    "final_tree": "4120705a4b1f152ba7817719f6f76eae3bf85f3a",
+    "current_Source_count": 2254,
+    "current_Source_bytes": 64455812,
+    "authored_Rust_control_declarations": 628,
+    "union_Rust_declarations": 744,
+    "required_selected_headless_including_separate_helpers": 1010,
+    "required_selected_renderer_including_separate_helpers": 791,
+    "Python_declarations": 554,
     "strict_bases": 24,
-    "Source_counts_role": "Static declarations and profile obligations, not test passes.",
+    "Source_counts_role": "Static declarations and profile obligations, not executed passes.",
     "components": [
-      "DVL demand retirement",
-      "World-prismatic/fixed assembly and real prismatic effort",
-      "Nested leaf model construction",
-      "LiftDrag native math and real pre-physics caller"
+      "Inherited reviewed combined DVL, assemblies, nested-model and LiftDrag source",
+      "NavSat and real collider-free inertial bodies",
+      "Light commands",
+      "GPU segmentation library",
+      "Native named-DAE comparison source"
     ],
     "component_Source_reviews_clear": true,
     "shared_Source_review_clear": true,
+    "guide_Source_reviews_clear": true,
     "final_Source_census_review_clear": true,
+    "independent_final_metadata_review": "CLEAR",
     "final_Source_snapshot": {
       "filename": "final-source-snapshot.json",
-      "sha256": "19ae8c796ce00b6a11810a2cf40fa2f37faa44ca58b5755404410f0fe9f725fe",
-      "bytes": 639358
+      "sha256": "b833687a8d55f4518c58b7f7ac0e3ffc9ce2c9b8a57e07b3789b5a1824596d7b",
+      "bytes": 649398
     },
     "final_Source_census": {
       "filename": "current-final-static-source-census.json",
-      "sha256": "cb55483da605f252ba15f5b0fc2597eb7802e1594c43b69d8c22923d8da394e3",
-      "bytes": 17110
+      "sha256": "95dadedaaae6360b760f3e1b0017029e4a4e55aabe727247c5f443ce702a812e",
+      "bytes": 31543
     },
     "final_Source_roster": {
       "filename": "current-final-static-declarations-and-harness-roster.json",
-      "sha256": "9ad2abdd2112795a20786ca2ab625e2270a782606baa82bceb3a9a96a2011ec0",
-      "bytes": 877940
+      "sha256": "f8825ff03b52596dce655d7e6b2db00506e4185f693ebacfb7b07654b439c8f9",
+      "bytes": 1085007
     },
     "final_Source_review": {
       "filename": "final-source-review.json",
-      "sha256": "7b8f8da2765951d4c3c9e0b9460f2a7b668c1552594f1225f5924e7a4077e6e1",
-      "bytes": 3146
+      "sha256": "9d5d589f6dde445e0c9034507ab16d68ce8ceb5c2cceb1fc514ff0ded5130e97",
+      "bytes": 2425
     },
+    "final_Source_review_role": "Independent retained Source and metadata review clear; runtime and acceptance remain false.",
     "formatter": {
       "filename": "formatter-result.json",
-      "sha256": "afb71febb9545247778216678495d9c73aa25cbeef3ea5ebf6523198029c75a0",
-      "bytes": 1941
+      "sha256": "626ab3ab6085b5c5af6d3cd956352826f21d0b7b5e75be3901fe6892cf1b0f27",
+      "bytes": 3001
     },
     "formatter_actual_exit_code": 0,
-    "formatter_elapsed_seconds": 1.4992262609885074,
-    "formatter_changed_Rust_paths": 23,
+    "formatter_elapsed_seconds": 3.0180398389929906,
+    "formatter_changed_Rust_paths": 47,
     "formatter_Source_equivalence_review_clear": true,
-    "normal_controller_Source_review_clear": true,
-    "normal_controller_review_prefix": "5b0b3a17",
-    "normal_controller_prefix_role": "Root-reported held Source review prefix; no invented full card or execution result.",
+    "workspace_target_discovery": {
+      "actual_exit": 0,
+      "seconds": 0.03206056100316346,
+      "no_deps": true,
+      "offline": true,
+      "locked": true,
+      "builds_or_tests_run": false,
+      "complete_dependency_graph_replayed": false
+    },
+    "static_inventory": {
+      "actual_exit": 0,
+      "seconds": 3.364320753957145,
+      "result": {
+        "filename": "inventory-result.json",
+        "sha256": "2b1df87055fae7765d0715f69ebcd7e066a22e852accd63ecd0a465a5019edbb",
+        "bytes": 282
+      },
+      "prior_method_exit": 1,
+      "prior_method_failure_preserved": true,
+      "product_verification": false
+    },
+    "normal_controller_Source_review_clear": null,
+    "normal_controller_scope": "Current procedure binding remains uninvoked; the broader reviewed successor is being integrated. Earlier controller reviews remain historical.",
     "normal_invoked": false,
     "normal_released": false,
     "normal_running": false,
@@ -46472,6 +46518,8 @@
     "local_DATA": null,
     "hosted": null,
     "official": null,
+    "native_DAE_comparison_invoked": false,
+    "native_interoperability_run": false,
     "qualified": false,
     "accepted": false,
     "qualification_inherited": false,
@@ -48070,6 +48118,210 @@
       "formal_browser_proof": false,
       "owner_app_access_question_pending": true,
       "old_port_observation_preserved": true
+    }
+  },
+  "historical_before_combined628_current_fields": {
+    "current_sensing_integration_Source": {
+      "state": "COMPLETE_INDEPENDENT_SOURCE_AND_FORMAT_REVIEW_CLEAR_NORMAL_UNINVOKED_CAPACITY_HELD",
+      "worktree_name": "gz-sim-migration-lift-drag-combined",
+      "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
+      "final_tree": "74224d2f4b5bf13f483f59055440ac37cb3cb2c5",
+      "current_Source_count": 2219,
+      "current_Source_bytes": 64063786,
+      "authored_Rust_control_declarations": 560,
+      "union_Rust_declarations": 676,
+      "required_selected_headless_including_separate_helpers": 947,
+      "required_selected_renderer_including_separate_helpers": 766,
+      "Python_declarations": 548,
+      "strict_bases": 24,
+      "Source_counts_role": "Static declarations and profile obligations, not test passes.",
+      "components": [
+        "DVL demand retirement",
+        "World-prismatic/fixed assembly and real prismatic effort",
+        "Nested leaf model construction",
+        "LiftDrag native math and real pre-physics caller"
+      ],
+      "component_Source_reviews_clear": true,
+      "shared_Source_review_clear": true,
+      "final_Source_census_review_clear": true,
+      "final_Source_snapshot": {
+        "filename": "final-source-snapshot.json",
+        "sha256": "19ae8c796ce00b6a11810a2cf40fa2f37faa44ca58b5755404410f0fe9f725fe",
+        "bytes": 639358
+      },
+      "final_Source_census": {
+        "filename": "current-final-static-source-census.json",
+        "sha256": "cb55483da605f252ba15f5b0fc2597eb7802e1594c43b69d8c22923d8da394e3",
+        "bytes": 17110
+      },
+      "final_Source_roster": {
+        "filename": "current-final-static-declarations-and-harness-roster.json",
+        "sha256": "9ad2abdd2112795a20786ca2ab625e2270a782606baa82bceb3a9a96a2011ec0",
+        "bytes": 877940
+      },
+      "final_Source_review": {
+        "filename": "final-source-review.json",
+        "sha256": "7b8f8da2765951d4c3c9e0b9460f2a7b668c1552594f1225f5924e7a4077e6e1",
+        "bytes": 3146
+      },
+      "formatter": {
+        "filename": "formatter-result.json",
+        "sha256": "afb71febb9545247778216678495d9c73aa25cbeef3ea5ebf6523198029c75a0",
+        "bytes": 1941
+      },
+      "formatter_actual_exit_code": 0,
+      "formatter_elapsed_seconds": 1.4992262609885074,
+      "formatter_changed_Rust_paths": 23,
+      "formatter_Source_equivalence_review_clear": true,
+      "normal_controller_Source_review_clear": true,
+      "normal_controller_review_prefix": "5b0b3a17",
+      "normal_controller_prefix_role": "Root-reported held Source review prefix; no invented full card or execution result.",
+      "normal_invoked": false,
+      "normal_released": false,
+      "normal_running": false,
+      "normal_actual": null,
+      "local_DATA": null,
+      "hosted": null,
+      "official": null,
+      "qualified": false,
+      "accepted": false,
+      "qualification_inherited": false,
+      "all_seven_stages_complete": false
+    },
+    "current_parallel_Source": {
+      "state": "BOUNDED_PARALLEL_SENSOR_SOURCE_NO_CHECKS",
+      "scope": "Disjoint source implementation proceeds while the complete combined candidate waits for qualification capacity.",
+      "NavSat": {
+        "state": "CORE_SERVER_PUBLIC_CPP_AND_REGISTRATION_INDEPENDENT_SOURCE_REVIEW_CLEAR_UNRUN",
+        "checks_run": false,
+        "qualified": false
+      },
+      "Light": {
+        "state": "COMPLETE_FROZEN_INDEPENDENT_WHOLE_SOURCE_REVIEW_ACTIVE",
+        "checks_run": false,
+        "qualified": false
+      },
+      "Segmentation": {
+        "state": "COMPLETE_INDEPENDENT_WHOLE_SOURCE_REVIEW_CLEAR_UNRUN",
+        "scope": "GPU box semantic/panoptic library only; no Scene/worker/IPC widening.",
+        "new_Rust_declarations": 9,
+        "headless": 0,
+        "renderer": 9,
+        "public": 6,
+        "private": 3,
+        "checks_run": false,
+        "qualified": false
+      },
+      "included_in_frozen560_candidate": false,
+      "all_seven_migration_stages_complete": false,
+      "DAE_comparison": {
+        "state": "SOURCE_IMPLEMENTATION_ACTIVE",
+        "scope": "Separate local four-part named-corner comparison using explicitly selected retained MeshManager binaries and current runtime closure; no native SDK change.",
+        "checks_run": false,
+        "qualified": false
+      }
+    },
+    "current_verification_operation": {
+      "state": "FULL_NORMAL_UNINVOKED_INITIAL_CAPACITY_HELD",
+      "repository": "gz-sim-rs",
+      "running": false,
+      "heavy_job_active": false,
+      "local_heavy_job_active": false,
+      "gz_sim_normal_running": false,
+      "Root_session": null,
+      "normal_result": null,
+      "current_staged_Source_tree": "74224d2f4b5bf13f483f59055440ac37cb3cb2c5",
+      "current_Source_count": 2219,
+      "source_review_clear": true,
+      "controller_Source_review_clear": true,
+      "normal_invoked": false,
+      "initial_SSD_required_GiB": 129,
+      "initial_SHM_required_GiB": 14,
+      "global_growth_cap_GiB": 120,
+      "last_capacity_observation": {
+        "at": "2026-11-30T22:41:03.092575Z",
+        "SSD_free_bytes": 40911093760,
+        "SHM_free_bytes": 11338575872,
+        "initial_SSD_met": false,
+        "initial_SHM_met": false,
+        "four_operating_floors_held": true,
+        "basis": "Actual Root host read; no inferred recovery or eviction."
+      },
+      "cause_of_capacity_loss": "UNKNOWN",
+      "automatic_eviction_authorized": false,
+      "owner_requested_SSD_capacity_GiB": 140,
+      "owner_capacity_request_pending": true,
+      "protected_idle_demo_session": 27870,
+      "qualification_inherited": false
+    },
+    "next_combined_source_candidate": {
+      "state": "COMPLETE_INDEPENDENT_SOURCE_AND_FORMAT_REVIEW_CLEAR_NORMAL_UNINVOKED_CAPACITY_HELD",
+      "authoritative_scope": "current_sensing_integration_Source",
+      "final_source_tree": "74224d2f4b5bf13f483f59055440ac37cb3cb2c5",
+      "current_Source_file_count": 2219,
+      "Source_snapshot": {
+        "filename": "final-source-snapshot.json",
+        "sha256": "19ae8c796ce00b6a11810a2cf40fa2f37faa44ca58b5755404410f0fe9f725fe",
+        "bytes": 639358
+      },
+      "Source_census": {
+        "filename": "current-final-static-source-census.json",
+        "sha256": "cb55483da605f252ba15f5b0fc2597eb7802e1594c43b69d8c22923d8da394e3",
+        "bytes": 17110
+      },
+      "Source_roster": {
+        "filename": "current-final-static-declarations-and-harness-roster.json",
+        "sha256": "9ad2abdd2112795a20786ca2ab625e2270a782606baa82bceb3a9a96a2011ec0",
+        "bytes": 877940
+      },
+      "final_Source_review": {
+        "filename": "final-source-review.json",
+        "sha256": "7b8f8da2765951d4c3c9e0b9460f2a7b668c1552594f1225f5924e7a4077e6e1",
+        "bytes": 3146
+      },
+      "normal_released": false,
+      "normal_running": false,
+      "normal_result": null,
+      "normal_passed": false,
+      "accepted": false,
+      "qualified": false
+    },
+    "current_development_task": "Run the source-reviewed combined final procedure once when its unchanged capacity requirements are met; finish bounded parallel sensor source and review.",
+    "tracker_publication_current": {
+      "state": "PRIOR_PUBLICATION_EXACT_NEW_DRAFT_UNREVIEWED_UNPUBLISHED",
+      "current_Main": "d7d51459cd3259fd2fc848ea82ff2453469a6119",
+      "current_owned_status": "4427ba85e470bd9b770faf64aa577127260c9444",
+      "prior_exact_readback": true,
+      "prior_Pages_built_exact_Main": true,
+      "browser_visual_claim": false,
+      "current_new_draft_QA_or_publication_run": false,
+      "current_new_draft_exact_readback": null
+    },
+    "persistent_demo_current": {
+      "state": "CURRENT_EE9_NO_EXPIRY_DEMO_ACTUALLY_LIVE_AUTOMATED_BROWSER_POLICY_DENIED",
+      "ready": {
+        "filename": "ready.json",
+        "sha256": "21089e9f618d0b05a20277f47f5d46f5220f286297a44764af38873d8d426c9e",
+        "bytes": 2609,
+        "mode": 436
+      },
+      "Root_session": 27870,
+      "launch_tool": "228c04",
+      "browser_navigation_rejection": {
+        "filename": "browser-navigation-rejection-actual.json",
+        "sha256": "25f3c26c4f78cee7f36c55d847773851565b3cc4617e3b91316a3aba6034ecd9",
+        "bytes": 891,
+        "mode": 436
+      },
+      "browser_navigation_succeeded": false,
+      "automatic_session_expiry": false,
+      "owner_stop_recorded": false,
+      "formal_browser_proof": false,
+      "owner_app_access_question_pending": false,
+      "old_port_observation_preserved": true,
+      "browser_retry_or_workaround_authorized": false,
+      "latest_read_only_poll_tool": "6fa65e",
+      "latest_read_only_poll_result": "Root reports original session27870 still running; no new browser attempt or stop permission."
     }
   }
 }
