@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-02T01:19:58Z",
+  "updated_at": "2026-12-02T11:16:38Z",
   "state": "active",
-  "summary": "Audited metadata cleanup restored disk reserve. Independent Python full verification is running with no final result; the larger simulator correction batch remains unverified and Contact/report approval remains open.",
+  "summary": "Both Rust test profiles and the Python suite passed, but the full normal failed strict Python-binding region coverage. Meaningful regressions are being prepared; no release is qualified. Larger Contact work and posting approval remain open.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-python",
-      "title": "Independent Python verification running",
-      "detail": "Independent Python full verification is running after fresh resource admission. No final result, product test count or qualification is available."
+      "title": "Python region coverage correction",
+      "detail": "Both Rust test profiles and the Python suite passed, but the full normal failed the strict Python-binding region coverage gate. No functional test failures were reported."
     },
     {
       "id": "migration-core",
-      "title": "Authorized disk cleanup complete",
-      "detail": "Authorized cleanup removed only regenerable inactive Rust metadata and restored disk reserve. Sources, libraries, evidence and the demo were preserved."
+      "title": "Meaningful regression Source preparation",
+      "detail": "Root and Depth are identifying meaningful uncovered behavior and preparing a complete regression-test batch before independent review and affected verification."
     },
     {
       "id": "migration-sensors",
-      "title": "Larger corrections remain unverified",
-      "detail": "The larger correction batch is Source reviewed but unverified; four Contact cases remain open. Posting the reviewed upstream report still awaits owner approval."
+      "title": "Larger simulator scope remains unverified",
+      "detail": "The larger simulator correction batch is Source reviewed but unrun. Four Contact cases remain open; upstream report posting awaits owner approval."
     }
   ],
   "accepted_slices": [
@@ -1035,12 +1035,12 @@
     }
   ],
   "remaining": [
-    "Finish the Python full normal and audit every outcome before claiming qualification or accepting the slice.",
-    "Keep the larger correction batch unverified until remaining concrete failures and required checks are addressed.",
-    "Resolve Contact and complete remaining hosted, installed, browser, lifecycle and performance gates; upstream posting still needs owner approval."
+    "Finish meaningful Python coverage regressions and documentation, then complete independent Source review before one affected verification cycle.",
+    "Complete Python qualification, hosted and installed-package/lifecycle evidence before acceptance.",
+    "Keep larger simulator corrections unverified until original Contact and remaining formal migration gates are resolved."
   ],
   "blockers": [
-    "Independent Python full verification is still running, so qualification is unproven. The larger simulator batch has unresolved Contact behavior; upstream report posting awaits owner approval. No further cleanup is scheduled."
+    "The Python binding must exceed 95% region coverage; its first full normal measured 885 of 952 regions. Functional tests passed, but no release is qualified. The correction must cover meaningful uncovered behavior without weakening the gate."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -1091,7 +1091,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/44681392983"
     },
-    "note": "Accepted metrics retain their original revision. Audited, explicitly authorized metadata cleanup restored the disk target. One independently admitted Python full normal is running, with no final result or product pass count yet. The larger R correction batch remains unverified and Contact stays open; no qualification or test result transfers.",
+    "note": "Accepted metrics retain their original revision. Independent Python normal failed strict headless region coverage (885/952), although both Rust profiles and the 546-test Python suite had no failed tests. Failure DATA and custody are clear; headless changed-line/evidence and aggregate qualification were not completed. Meaningful coverage regressions are being batched; no acceptance is inherited.",
     "renderer_coverage": {
       "lines": [
         21567,
@@ -1170,21 +1170,21 @@
       "bytes": 1988
     },
     "current_candidate": {
-      "state": "INDEPENDENT_PYTHON_FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+      "state": "FIRST_PYTHON_FULL_NORMAL_RETIRED_STRICT_REGION_COVERAGE_FAILED",
       "staged_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
       "source_only": false,
       "formatted": true,
       "correction_Source_review_clear": true,
-      "consumer_normal_running": true,
-      "normal_running": true,
-      "active_owned_job": true,
-      "heavy_job_active": true,
+      "consumer_normal_running": false,
+      "normal_running": false,
+      "active_owned_job": false,
+      "heavy_job_active": false,
       "normal_released": true,
       "qualified": false,
       "accepted": false,
       "qualification_inherited": false,
       "authoritative_current_role": "current_parallel_Source.independent_Python_Source",
-      "scope": "The separate independent Python Source and bound procedure are reviewed. Its own one full normal is active after audited cleanup and fresh admission; no product pass count, final result or qualification is available. The larger simulation corrections remain unverified."
+      "scope": "The first independent Python normal completed both test profiles and Python suite with no failed tests, then failed headless per-crate region coverage. Retained failure DATA is clear; regression Source is in progress and no release is qualified."
     },
     "installed_finite_scope": "Own current package passed the same 47 plain finite worlds in three distinct setup runs with separate DATA. Distinct census stays 47; current camera recapture, browser runtime and acceptance remain pending.",
     "historical_release_build_active_current_candidate": {
@@ -17486,60 +17486,25 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-01T22:25:29Z",
-    "state": "RETAINED_SIMULATOR_FAILURES_INDEPENDENT_PYTHON_RUN_SEPARATE",
-    "candidate_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
-    "count": 32,
-    "count_scope": "Unique failed cases across both complete profiles; 36 failed observations include four shared Contact cases.",
-    "headless": {
-      "passed": 2836,
-      "failed": 10,
-      "ignored": 2,
-      "summary_rows": 278
-    },
-    "renderer": {
-      "passed": 2177,
-      "failed": 26,
-      "ignored": 2,
-      "summary_rows": 260
-    },
-    "failed_profile_observations": 36,
-    "shared_failed_cases": 4,
+    "as_of": "2026-12-02T11:16:38Z",
+    "state": "CURRENT_PYTHON_REGION_COVERAGE_FAILURE_NO_FUNCTIONAL_TEST_FAILURES",
+    "candidate_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
+    "count": 0,
+    "count_scope": "Reported functional test failures in the two complete independent-Python Rust profiles and Python suite. Retained R32 failures are separate historical evidence, not erased or fixed.",
     "normal_Root_exit_code": 1,
     "normal_Git_exit_code": 1,
-    "elapsed_seconds": 5040.791187937022,
+    "elapsed_seconds": 4613.963225518935,
     "result": {
       "filename": "result.json",
-      "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
-      "bytes": 19566
+      "sha256": "1c18d99befb104b1bcff32ec6ab798bd888e31edc860e42c843615f4d23576a9",
+      "bytes": 24242
     },
     "independent_retained_failure_DATA_review": "CLEAR",
     "qualified_commit": null,
-    "correction_scope": {
-      "state": "SIX_CASE_FIXTURE_AND_WITNESS_CORRECTIONS_SOURCE_REVIEWED_UNTESTED",
-      "affected_failed_cases": 6,
-      "generic_force_witness_cases": 1,
-      "DVL_routing_fixture_cases": 4,
-      "WorldIO_invalid_key_fixture_cases": 1,
-      "Source_review_clear": true,
-      "tests_run": false,
-      "included_in_running_R": false,
-      "routing_fixture_tree": "1bcbb2867d2d8ac09556146a68af4e3902e69ed2",
-      "scope": "Use canonical ServerOptions keys for four DVL controls, keep the valid empty-partition clock positive and use a genuinely malformed negative key. The force witness uses a matched no-effort reference plus unchanged absolute momentum and anchor bounds. Original contact counts/tolerances remain unchanged and unresolved.",
-      "qualified": false,
-      "accepted": false
-    },
-    "renderer_correction_scope": {
-      "state": "FOUR_CLASS_RENDERER_CORRECTION_WHOLE_SOURCE_REVIEW_CLEAR_UNVERIFIED",
-      "implementation_complete": true,
-      "whole_independent_Source_review_clear": true,
-      "product_checks_run": false,
-      "scope": "Complete renderer correction donor has whole Root and Release Source review CLEAR; no formatter, checks, retry or successful product correction is inferred.",
-      "qualified": false,
-      "accepted": false,
-      "tree_prefix": "c966612f"
-    },
-    "scope": "The retained R full normal still has 32 unique failures. Its 14-path Source-class correction integration is reviewed but unverified, with four original Contact cases unchanged. The separate independent Python normal is active and has no final or product-test result yet."
+    "scope": "Functional test aggregates passed; the full normal failed strict per-crate region coverage. Meaningful regression Source is in progress. No aggregate coverage or release qualification is inferred.",
+    "test_aggregates_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.test_aggregates",
+    "coverage_failure_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.reported_blocker",
+    "correction_Source_authority": "current_parallel_Source.Python_region_coverage_correction_Source"
   },
   "historical_pre_M88_M89_active_work_cards": [
     {
@@ -19113,7 +19078,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Complete and audit the independent Python full normal under unchanged mandatory gates. Keep the larger correction batch unverified while remaining concrete failures are addressed; Contact report posting awaits outstanding owner approval.",
+    "current_action": "Batch meaningful uncovered Python behavior regressions and documentation, then complete independent Source review before one affected verification. Preserve all strict gates and failed evidence; larger simulator Contact work and upstream report approval remain separate.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20788,14 +20753,18 @@
     }
   },
   "current_verification_operation": {
-    "state": "INDEPENDENT_PYTHON_FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+    "state": "INDEPENDENT_PYTHON_FULL_NORMAL_RETIRED_STRICT_REGION_COVERAGE_FAILED",
     "repository": "gz-sim-rs",
-    "running": true,
-    "heavy_job_active": true,
-    "local_heavy_job_active": true,
-    "gz_sim_normal_running": true,
+    "running": false,
+    "heavy_job_active": false,
+    "local_heavy_job_active": false,
+    "gz_sim_normal_running": false,
     "Root_session": 67338,
-    "normal_result": null,
+    "normal_result": {
+      "filename": "result.json",
+      "sha256": "1c18d99befb104b1bcff32ec6ab798bd888e31edc860e42c843615f4d23576a9",
+      "bytes": 24242
+    },
     "current_staged_Source_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
     "current_Source_count": 1931,
     "source_review_clear": true,
@@ -20806,15 +20775,21 @@
     "global_growth_cap_GiB": 120,
     "last_capacity_observation": {
       "at": null,
-      "timestamp_role": "Actual Root fresh prelaunch sample; exact wall-clock measurement time not supplied. Tracker timestamp is authoring time.",
-      "SSD_free_bytes": 161123823616,
+      "timestamp_role": "Actual retired Python final resource snapshot; not a fresh host probe.",
+      "observation_record": {
+        "filename": "result.json",
+        "sha256": "1c18d99befb104b1bcff32ec6ab798bd888e31edc860e42c843615f4d23576a9",
+        "bytes": 24242
+      },
+      "SSD_free_bytes": 160306200576,
       "SHM_free_bytes": 30934855680,
       "runtime_free_bytes": 6731239424,
-      "MemAvailable_bytes": 59320889344,
+      "MemAvailable_bytes": 59864489984,
       "initial_SSD_met": true,
       "initial_SHM_met": true,
       "all_initial_floors_met": true,
-      "basis": "Fresh admission for the one current independent Python normal; no promise that later floors cannot change."
+      "capacity_faults": [],
+      "basis": "The completed run held all floors with no capacity fault; any next verification still needs fresh admission."
     },
     "cause_of_capacity_loss": "UNKNOWN",
     "automatic_eviction_authorized": false,
@@ -20831,21 +20806,21 @@
     "owner_SSD_capacity_request_fulfilled": true,
     "remaining_resource_admission_blocker": null,
     "generated_metadata_cleanup_completed": true,
-    "actual_Git_exit_code": null,
-    "actual_controller_exit_code": null,
-    "elapsed_seconds": null,
+    "actual_Git_exit_code": 1,
+    "actual_controller_exit_code": 1,
+    "elapsed_seconds": 4613.963225518935,
     "commit": null,
     "resource_launch_admission_completed": true,
-    "current_blocker": "CURRENT_INDEPENDENT_PYTHON_FULL_NORMAL_PENDING",
+    "current_blocker": "HEADLESS_PYTHON_STRICT_REGION_COVERAGE_BELOW_GATE",
     "Root_launch_tool": "a8cc19",
     "current_compiler_target_written": true,
-    "latest_retired_compiler_writer_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
+    "latest_retired_compiler_writer_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
     "compiler_cache_qualification_reused": false,
-    "observation_role": "One independent Python full normal is actually running after audited cleanup and fresh resource admission. Root is solewatch; no final profile, whole-cycle or qualification outcome is available. The failed R run remains separate retained evidence.",
+    "observation_role": "The first independent Python normal retired Root/Git exit 1 with no commit or capacity fault. Both Rust profiles and Python suite reported zero failed tests; the sole reported blocker is strict headless Python region coverage. Complete retained failure DATA review is CLEAR; no heavy job or release qualification is active.",
     "Root_terminal_tool": null,
     "progress_record": "current_parallel_Source.independent_Python_Source.current_normal_progress",
     "planned_retirement": null,
-    "controller_retired": false,
+    "controller_retired": true,
     "historical_previous_capacity_request": {
       "requested_SSD_capacity_GiB": 140,
       "pending": false,
@@ -20887,6 +20862,18 @@
       "new_cleanup_performed": false,
       "Root_observation_tool": "10d360",
       "integration_tree": "d765c11215830b4173f865dd2aaa4f10ece6f78f"
+    },
+    "historical_current_Python_prelaunch_capacity_observation": {
+      "at": null,
+      "timestamp_role": "Actual Root fresh prelaunch sample; exact wall-clock measurement time not supplied. Tracker timestamp is authoring time.",
+      "SSD_free_bytes": 161123823616,
+      "SHM_free_bytes": 30934855680,
+      "runtime_free_bytes": 6731239424,
+      "MemAvailable_bytes": 59320889344,
+      "initial_SSD_met": true,
+      "initial_SHM_met": true,
+      "all_initial_floors_met": true,
+      "basis": "Fresh admission for the one current independent Python normal; no promise that later floors cannot change."
     }
   },
   "current_contact_consumer_integration": {
@@ -22061,8 +22048,8 @@
     "current_completion_wave_authoritative": true
   },
   "current_parallel_Source": {
-    "state": "REVIEWED_CORRECTIONS_UNVERIFIED_INDEPENDENT_PYTHON_FULL_NORMAL_RUNNING",
-    "scope": "Authorized metadata cleanup restored the requested disk target with independent DATA review CLEAR. One separately admitted independent Python full normal is actually running with no result. The larger 14-path correction integration remains Source reviewed but unverified, with four Contact cases open.",
+    "state": "PYTHON_FIRST_NORMAL_REGION_COVERAGE_FAILED_REGRESSION_SOURCE_IN_PROGRESS",
+    "scope": "The first independent Python full normal retired with exit 1: both Rust profiles and the Python suite reported no failed tests, but headless Python region coverage was 885/952 below the unchanged strict gate. Failure DATA is clear; meaningful coverage regression Source is being batched. Larger simulator corrections remain unverified.",
     "physical_ForceTorque": {
       "state": "UPSTREAM_PHYSICAL_OBSERVER_CHOICE_PENDING",
       "scope": "ForceTorque library/codecs do not prove Scene joint-sensor transmitted-wrench witnesses or original simulator weight cases.",
@@ -22411,7 +22398,7 @@
       "accepted": false
     },
     "independent_Python_Source": {
-      "state": "SOURCE_AND_BOUND_PROCEDURE_REVIEW_CLEAR_FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+      "state": "FIRST_FULL_NORMAL_TEST_AGGREGATES_PASS_REGION_COVERAGE_FAILED_UNQUALIFIED",
       "worktree_name": "gz-sim-migration-python-independent-delivery",
       "actual_qualified_Git_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
       "final_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
@@ -22453,8 +22440,12 @@
         "independent_retained_review_clear": true
       },
       "normal_invoked": true,
-      "normal_running": true,
-      "normal_result": null,
+      "normal_running": false,
+      "normal_result": {
+        "filename": "result.json",
+        "sha256": "1c18d99befb104b1bcff32ec6ab798bd888e31edc860e42c843615f4d23576a9",
+        "bytes": 24242
+      },
       "full_normal_held_reason": null,
       "builds_or_product_tests_run": true,
       "installed_import_run": false,
@@ -22505,19 +22496,23 @@
         }
       },
       "current_normal_progress": {
-        "state": "ACTUAL_INDEPENDENT_PYTHON_FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN",
+        "state": "ACTUAL_INDEPENDENT_PYTHON_FULL_NORMAL_RETIRED_REGION_COVERAGE_FAILURE",
         "Root_launch_tool": "a8cc19",
         "Root_session": 67338,
         "source_tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
         "controller_sha256": "7088172805f568758c1236c58edde149f66dc9a7063069d8a1238e70d69ff5db",
         "actual_qualified_parent": "ee9d92c8ab7bc452cca9651501f967f63d510602",
-        "normal_active": true,
+        "normal_active": false,
         "initial_outer_result": "RUNNING_EXIT_UNKNOWN",
-        "actual_controller_exit_code": null,
-        "actual_Git_exit_code": null,
-        "normal_result": null,
+        "actual_controller_exit_code": 1,
+        "actual_Git_exit_code": 1,
+        "normal_result": {
+          "filename": "result.json",
+          "sha256": "1c18d99befb104b1bcff32ec6ab798bd888e31edc860e42c843615f4d23576a9",
+          "bytes": 24242
+        },
         "commit": null,
-        "observed_phase": "Full normal is running; no final profile, whole-cycle or qualification outcome has been reported.",
+        "observed_phase": "Both profiles and the Python suite completed without failed tests; strict headless Python region coverage failed.",
         "product_pass_count": null,
         "whole_normal_pass_claimed": false,
         "prior_R_passes_inherited": false,
@@ -22541,8 +22536,80 @@
         },
         "Root_solewatch": true,
         "qualified": false,
+        "accepted": false,
+        "elapsed_seconds": 4613.963225518935,
+        "independent_retained_failure_DATA_review": "CLEAR",
+        "test_aggregates_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.test_aggregates",
+        "reported_blocker_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.reported_blocker"
+      },
+      "latest_completed_normal": {
+        "state": "FIRST_INDEPENDENT_PYTHON_FULL_NORMAL_FAILED_REGION_COVERAGE",
+        "tree": "747ad509dd92d7db6c5b20d40e49d28ef7ad0378",
+        "Root_session": 67338,
+        "Root_launch_tool": "a8cc19",
+        "actual_controller_exit_code": 1,
+        "actual_Git_exit_code": 1,
+        "elapsed_seconds": 4613.963225518935,
+        "commit": null,
+        "result": {
+          "filename": "result.json",
+          "sha256": "1c18d99befb104b1bcff32ec6ab798bd888e31edc860e42c843615f4d23576a9",
+          "bytes": 24242
+        },
+        "test_aggregates": {
+          "headless": {
+            "passed": 2244,
+            "failed": 0,
+            "ignored": 2,
+            "summary_rows": 216
+          },
+          "renderer": {
+            "passed": 1796,
+            "failed": 0,
+            "ignored": 2,
+            "summary_rows": 211
+          },
+          "Python": {
+            "tests_run": 546,
+            "result": "OK",
+            "reported_seconds": 74.633,
+            "per_case_pass_records_invented": false
+          },
+          "both_Clippy_commands_completed": true,
+          "profile_totals_are_not_a_unique_union": true
+        },
+        "reported_blocker": {
+          "state": "HEADLESS_PYTHON_CRATE_STRICT_REGION_GATE_FAILED",
+          "crate": "gz-sim-python",
+          "profile": "headless",
+          "regions_covered": 885,
+          "regions_total": 952,
+          "strict_requirement": "Greater than 95 percent, unchanged",
+          "region_gate_passed": false,
+          "lines_covered": 632,
+          "lines_total": 651,
+          "line_gate_passed": true,
+          "functional_test_failure_reported": false,
+          "headless_changed_lines_and_evidence_completed": false,
+          "aggregate_profile_union_qualified": false,
+          "renderer_summary_and_evidence_complete": true,
+          "overall_qualified": false
+        },
+        "independent_retained_DATA": {
+          "state": "INDEPENDENT_RETAINED_FAILURE_DATA_CLEAR_NOT_QUALIFICATION",
+          "non_RAW_files_verified": 526,
+          "non_RAW_bytes_verified": 478912718,
+          "RAW_files_untouched": 1580,
+          "Source_files_preserved": 1931,
+          "Source_modes_index_native_cache_unchanged": true,
+          "all_resource_floors_held": true,
+          "capacity_faults": [],
+          "product_replay": false
+        },
+        "qualified": false,
         "accepted": false
-      }
+      },
+      "coverage_regression_Source_authority": "current_parallel_Source.Python_region_coverage_correction_Source"
     },
     "renderer_runtime_corrections": {
       "state": "FOUR_CLASS_RENDERER_CORRECTION_WHOLE_SOURCE_REVIEW_CLEAR_UNVERIFIED",
@@ -22555,7 +22622,17 @@
       "tree_prefix": "c966612f"
     },
     "Contact_reproduction_scope": "current_contact_standalone_reproduction; original physical mismatch remains open and no cause, bug or qualification is inferred.",
-    "current_integration_authority": "current_reviewed_failure_integration_Source"
+    "current_integration_authority": "current_reviewed_failure_integration_Source",
+    "Python_region_coverage_correction_Source": {
+      "state": "IDENTIFYING_MEANINGFUL_UNCOVERED_BEHAVIOR_REGRESSION_SOURCE_IN_PROGRESS",
+      "scope": "Root and Depth are identifying meaningful uncovered Python-binding behavior and batching regression-test Source plus documentation. Complete independent Source review precedes one affected verification cycle; coverage thresholds, original assertions and required gates remain unchanged.",
+      "implementation_complete": false,
+      "independent_whole_Source_review_clear": false,
+      "tests_lint_or_verification_run": false,
+      "new_declaration_count": null,
+      "qualified": false,
+      "accepted": false
+    }
   },
   "historical_pre219_product_failure_reported_test_failures": {
     "state": "HISTORICAL_ORIGINAL_NINE_CASE_FAILURE_CORRECTED_FULL_NORMAL_NOW_PASSED",
@@ -22804,7 +22881,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete and audit the independent Python full normal under unchanged mandatory gates. Keep the larger correction batch unverified while remaining concrete failures are addressed; Contact report posting awaits outstanding owner approval.",
+  "current_development_task": "Batch meaningful uncovered Python behavior regressions and documentation, then complete independent Source review before one affected verification. Preserve all strict gates and failed evidence; larger simulator Contact work and upstream report approval remain separate.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -28216,7 +28293,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "current_wave_projection_scope": "Authorized metadata cleanup restored the requested disk target with independent DATA review CLEAR. One separately admitted independent Python full normal is actually running with no result. The larger 14-path correction integration remains Source reviewed but unverified, with four Contact cases open.",
+  "current_wave_projection_scope": "The first independent Python full normal retired with exit 1: both Rust profiles and the Python suite reported no failed tests, but headless Python region coverage was 885/952 below the unchanged strict gate. Failure DATA is clear; meaningful coverage regression Source is being batched. Larger simulator corrections remain unverified.",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -28691,5 +28768,61 @@
     "product_checks_run": false,
     "phase_acceptance_inferred": false,
     "additional_cleanup_scheduled": false
+  },
+  "historical_R_reported_test_failures_before_Python_terminal": {
+    "as_of": "2026-12-01T22:25:29Z",
+    "state": "RETAINED_SIMULATOR_FAILURES_INDEPENDENT_PYTHON_RUN_SEPARATE",
+    "candidate_tree": "6b7385490315f5561f4aa1c52bcc5bfcd1785b71",
+    "count": 32,
+    "count_scope": "Unique failed cases across both complete profiles; 36 failed observations include four shared Contact cases.",
+    "headless": {
+      "passed": 2836,
+      "failed": 10,
+      "ignored": 2,
+      "summary_rows": 278
+    },
+    "renderer": {
+      "passed": 2177,
+      "failed": 26,
+      "ignored": 2,
+      "summary_rows": 260
+    },
+    "failed_profile_observations": 36,
+    "shared_failed_cases": 4,
+    "normal_Root_exit_code": 1,
+    "normal_Git_exit_code": 1,
+    "elapsed_seconds": 5040.791187937022,
+    "result": {
+      "filename": "result.json",
+      "sha256": "9adf184a07dbf6497c96f881478d8e1c212fdc664d5b8a8b0ad9d5cff961c1b9",
+      "bytes": 19566
+    },
+    "independent_retained_failure_DATA_review": "CLEAR",
+    "qualified_commit": null,
+    "correction_scope": {
+      "state": "SIX_CASE_FIXTURE_AND_WITNESS_CORRECTIONS_SOURCE_REVIEWED_UNTESTED",
+      "affected_failed_cases": 6,
+      "generic_force_witness_cases": 1,
+      "DVL_routing_fixture_cases": 4,
+      "WorldIO_invalid_key_fixture_cases": 1,
+      "Source_review_clear": true,
+      "tests_run": false,
+      "included_in_running_R": false,
+      "routing_fixture_tree": "1bcbb2867d2d8ac09556146a68af4e3902e69ed2",
+      "scope": "Use canonical ServerOptions keys for four DVL controls, keep the valid empty-partition clock positive and use a genuinely malformed negative key. The force witness uses a matched no-effort reference plus unchanged absolute momentum and anchor bounds. Original contact counts/tolerances remain unchanged and unresolved.",
+      "qualified": false,
+      "accepted": false
+    },
+    "renderer_correction_scope": {
+      "state": "FOUR_CLASS_RENDERER_CORRECTION_WHOLE_SOURCE_REVIEW_CLEAR_UNVERIFIED",
+      "implementation_complete": true,
+      "whole_independent_Source_review_clear": true,
+      "product_checks_run": false,
+      "scope": "Complete renderer correction donor has whole Root and Release Source review CLEAR; no formatter, checks, retry or successful product correction is inferred.",
+      "qualified": false,
+      "accepted": false,
+      "tree_prefix": "c966612f"
+    },
+    "scope": "The retained R full normal still has 32 unique failures. Its 14-path Source-class correction integration is reviewed but unverified, with four original Contact cases unchanged. The separate independent Python normal is active and has no final or product-test result yet."
   }
 }
