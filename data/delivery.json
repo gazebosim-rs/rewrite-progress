@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "execution_state": "active",
   "current_phase": "M122",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23039,25 +23039,25 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-12-06T00:46:47.958668+00:00",
+    "updated_at": "2026-12-06T01:52:56.100090+00:00",
     "current": {
-      "title": "Wire-only interoperability retirement under review",
+      "title": "Investigating five wire test failures",
       "items": [
-        "Retiring C++ API/SDK and dedicated provisioning requirements while keeping existing wire contracts over upstream Rust Zenoh.",
-        "Implementation Source is complete. Server review findings are being batched before the one consolidated verification cycle."
+        "Five odometry/wrench checks hit the same input-route lifetime deadline. Full tests are still running; the cause is unknown.",
+        "Both Clippy checks and 448 Python tests passed. Reviews and formatting are done; full results and coverage are still pending."
       ]
     },
     "done": [
-      "Reviewed camera, CLI, light, documentation and verifier changes; current Server findings remain to close.",
-      "Preserved protocol/numeric/lifecycle assertions and historical passes and failures. Cancelled C++ work is not counted as completed."
+      "Finished implementation reviews, compile/lint fixes and formatting.",
+      "Kept wire, numeric and lifecycle checks. C++ API/SDK obligations are cancelled, not counted as completed."
     ],
     "next": [
-      "Close batched Source findings, then run one consolidated verification with the retained strict coverage gates.",
-      "Complete exact hosted, applicable package/install and official closeout for this wire-only delivery.",
-      "After this delivery is complete, set up the queued bounded1.0 milestone while retaining broader migration obligations."
+      "Collect the remaining test results and find the shared route-lifetime cause.",
+      "Review the complete fixes, then rerun affected checks with the existing strict coverage gates.",
+      "Finish hosted CI, package/install and official checks; establish the 1.0 milestone after current delivery."
     ],
     "blocker": {
-      "text": "Server Source findings and consolidated verification remain; no job or owner-approval block is active. The linked public parent predates wire-only changes and is not a current check result.",
+      "text": "Five observed wire-lifetime failures need diagnosis while full tests run. No approval or capacity block is reported. The linked public commit is the pre-wire parent, not a current result.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/f68770063cf5521ff1b65b1cdd12bb876a7c56d6"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23212,7 +23212,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Close the batched Source findings, then complete one consolidated wire-only verification and exact hosted/package/official closeout. Set up the queued bounded1.0 milestone only after this current delivery is complete.",
+  "current_development_task": "Collect the remaining test results and find the shared route-lifetime cause. Review all fixes before affected checks and hosted/package/official closeout; establish the queued 1.0 milestone only after current delivery.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -24238,13 +24238,31 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-06T00:46:47.958668+00:00",
-    "state": "CURRENT_W_SOURCE_UNEXECUTED_PRIOR_N_HOSTED_FAILURES_PRESERVED",
-    "count": null,
-    "count_scope": "No W product verification has run; Source review finding classes are not runtime test failures or passes.",
-    "current_Source_role": "current_wire_interoperability_Source",
+    "as_of": "2026-12-06T01:42:59.559847+00:00",
+    "state": "FIVE_FUNCTIONAL_TARGET_FAILURES_OBSERVED_NORMAL_STILL_ACTIVE",
+    "count": 5,
+    "count_scope": "Observed failed targets in available primary blocks only; not a final unique-case or all-group census.",
+    "failed_targets": [
+      "odometry_3d",
+      "odometry_noise",
+      "odometry_rotation_offsets",
+      "odometry_translation_offsets",
+      "wrench_odometry"
+    ],
+    "shared_observation": "wire_peer.rs:436 actual input route lifetime deadline for qualified /world/default/wrench",
+    "cause": "UNKNOWN; independent Source trace in progress",
+    "observation_record": {
+      "filename": "normal-root-wire-failure-observation.json",
+      "sha256": "23e2649f68e641d282efa7faabe126ac550a7efa37f41f8e23c38d8e582ef9b2",
+      "bytes": 862,
+      "mode": 436
+    },
+    "whole_normal_result": null,
+    "actual_exit_code": null,
+    "current_Source_role": "current_wire_interoperability_Source.current_normal",
+    "historical_wire_compile_lint_failure_role": "historical_wire_only_failed_normal_attempts",
     "historical_N_hosted_failure_role": "current_Main_integration_Source.hosted_failure",
-    "scope": "Prior exact N local passes and hosted failures remain real; D34 cancellation does not relabel them. No new functional result is inferred."
+    "scope": "Bounded actual completed failure blocks observed in still-active primary output; no final all-group result, runtime cause or correction/pass inferred."
   },
   "historical_compile_fix_Source_before_test_input_corrections": {
     "state": "historical_compile_fix_launch_observation_now_retired",
@@ -36926,7 +36944,7 @@
     },
     "Main_promoted": false
   },
-  "current_wave_projection_scope": "The owner cancelled C++ interoperability API/ABI, client SDK and dedicated provisioning/process qualification; cancelled work is not completed. W implementation Source is complete, with five Server Source-review finding classes being batched. Camera/CLI/light/docs/boundary/verifier Source reviews are clear. No W formatting, tests, build, hosted retry, publication or acceptance has occurred. Retained wire/Rust physics/Python/GPU gates remain; bounded1.0 setup follows current delivery.",
+  "current_wave_projection_scope": "All wire-only implementation reviews, compile/lint fixes and formatting are complete. The check cycle remains active after both Clippy checks and 448 Python cases passed; five odometry/wrench targets hit a shared input-route lifetime deadline, cause unknown. Full results, coverage and required hosted/package/official closeout remain open. C++ API/SDK obligations are cancelled, not completed. The queued 1.0 milestone follows current delivery.",
   "public_path_projection": {
     "pointer_count": 226,
     "historical_delivery_private_leaf_count": 183,
@@ -41979,7 +41997,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Close the batched Source findings, then complete one consolidated wire-only verification and exact hosted/package/official closeout. Set up the queued bounded1.0 milestone only after this current delivery is complete.",
+    "current_action": "Collect the remaining test results and find the shared route-lifetime cause. Review all fixes before affected checks and hosted/package/official closeout; establish the queued 1.0 milestone only after current delivery.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -43606,15 +43624,15 @@
     }
   },
   "current_verification_operation": {
-    "state": "WIRE_ONLY_IMPLEMENTATION_SOURCE_COMPLETE_REVIEW_FINDINGS_BEING_BATCHED_UNVERIFIED",
+    "state": "WIRE_ONLY_NORMAL_ACTIVE_FIVE_SHARED_ROUTE_FAILURES_OBSERVED_CAUSE_UNKNOWN",
     "repository": "gz-sim-rs",
-    "running": false,
-    "heavy_job_active": false,
-    "local_heavy_job_active": false,
-    "gz_sim_normal_running": false,
+    "running": true,
+    "heavy_job_active": true,
+    "local_heavy_job_active": true,
+    "gz_sim_normal_running": true,
     "remote_CI_running": false,
-    "Root_session": null,
-    "Root_launch_tool": null,
+    "Root_session": 90676,
+    "Root_launch_tool": "7986f0",
     "Root_terminal_tool": null,
     "actual_Git_exit_code": null,
     "actual_controller_exit_code": null,
@@ -43622,14 +43640,14 @@
     "commit": null,
     "current_Main_basis": "d3bc936a023cdfff73ae60b7ec333f73d609ca09",
     "basis_tree": null,
-    "current_staged_Source_tree": null,
-    "current_Source_count": null,
-    "normal_invoked": false,
-    "source_review_clear": false,
-    "component_Source_reviews_clear": false,
-    "shared_Root_Source_joins_complete": false,
-    "progress_record": "current_wire_interoperability_Source",
-    "current_blocker": "BATCH_SERVER_SOURCE_FINDINGS_THEN_VERIFY_RETAINED_WIRE_SCOPE",
+    "current_staged_Source_tree": "6ce575a5c8527adc7b905fe18a05045185567fa6",
+    "current_Source_count": 4320,
+    "normal_invoked": true,
+    "source_review_clear": true,
+    "component_Source_reviews_clear": true,
+    "shared_Root_Source_joins_complete": true,
+    "progress_record": "current_wire_interoperability_Source.current_normal",
+    "current_blocker": "FIVE_OBSERVED_SHARED_WIRE_ROUTE_LIFETIME_FAILURES_CAUSE_UNKNOWN",
     "qualification_inherited": false,
     "qualified": false,
     "accepted": false,
@@ -43650,8 +43668,8 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "The owner cancelled C++ interoperability API/ABI, client SDK and dedicated provisioning/process qualification; cancelled work is not completed. W implementation Source is complete, with five Server Source-review finding classes being batched. Camera/CLI/light/docs/boundary/verifier Source reviews are clear. No W formatting, tests, build, hosted retry, publication or acceptance has occurred. Retained wire/Rust physics/Python/GPU gates remain; bounded1.0 setup follows current delivery.",
-    "current_Source_bytes": null,
+    "observation_role": "All implementation/Server/compile/lint Source reviews and formatting completed. The actual corrected normal remains active after observed Clippy/Python448 substeps. Five functional targets now show a shared wire-route lifetime deadline; runtime cause is unknown and independent Source tracing is in progress, with no correction or rerun applied. C++ API/SDK obligations stay cancelled, not completed. Full results, strict coverage, independent DATA, hosted/package/official closeout and acceptance remain open.",
+    "current_Source_bytes": 152654794,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
       "Root_launch_tool": "e9a117",
@@ -43683,7 +43701,7 @@
       "scope": "Genuine first launcher method failure; result remains failed. No product/test outcome was produced."
     },
     "Root_actual": null,
-    "latest_executed_normal_role": "Historical N/f687 normal and separate local DATA passed; both exact hosted jobs failed. Current W has no execution result.",
+    "latest_executed_normal_role": "Current C3 normal still active with five observed functional failed targets; last completed W/C2 normals failed at Clippy and remain historical. No current terminal or whole-cycle result.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -43825,12 +43843,21 @@
       },
       "independent_failure_DATA_review": "Not separately supplied; actual Root terminal/result and observed failure bound."
     },
-    "current_method_scope": "Source implementation/review only. Five Server finding classes are being batched; no W runtime command or result exists.",
-    "launch_Root_actual": null,
+    "current_method_scope": "Same one active normal collects remaining groups while Release+Depth trace the shared route-lifetime observation. No Source edit, rerun or causal conclusion is claimed.",
+    "launch_Root_actual": {
+      "filename": "normal-root-launch.json",
+      "sha256": "e239e3c96336543ef6fc3f6e1a8d8e3046e8b0da23fb76dc66d9e3a8390f84b2",
+      "bytes": 814,
+      "mode": 436
+    },
     "current_method_result": null,
     "older_L_hosted_operation_role": "current_parallel_Source.independent_Python_Source.current_review_publication.hosted",
-    "method_source": null,
-    "watcher_actual_scope": "No active hosted watcher or W job. Exact prior N failed hosted evidence remains historical.",
+    "method_source": {
+      "filename": "run-normal-root-released.py",
+      "sha256": "d9d804ea33b4704de5bc8d5386797b94af3560198d4995157116cda863eb6b73",
+      "bytes": 23930
+    },
+    "watcher_actual_scope": "Root alone watches active normal90676; no other product job or active remote CI.",
     "historical_predecessor_current_normal": {
       "state": "ACTUAL_N_FULL_NORMAL_AND_SEPARATE_LOCAL_DATA_CLEAR",
       "Root_launch_tool": "efd9b5",
@@ -44062,7 +44089,58 @@
     },
     "source_base_commit": "f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
     "current_Source_private": true,
-    "scope_decision": "D34 C++ interoperability cancelled; retained wire/product gates require fresh applicable proof."
+    "scope_decision": "D34 C++ interoperability cancelled; retained wire/product gates require fresh applicable proof.",
+    "observed_substeps": {
+      "Clippy_both_completed": true,
+      "workspace_Clippy_observation": "completed; Finished dev1m02s",
+      "renderer_feature_Clippy_observation": "completed; Finished dev55.49s",
+      "Python_tests": 448,
+      "Python_seconds": 60.455,
+      "Python_result": "OK",
+      "current_observed_phase": "Normal still active and collecting groups; five completed primary failure blocks observed.",
+      "observation_basis": "Root bounded live-output observation only, not independent DATA or complete-normal qualification.",
+      "observation_record": {
+        "filename": "normal-root-progress-observation.json",
+        "sha256": "dcd5e4a297a3d28246838df765a999a68fb95b09118f308971dd3327d90efda8",
+        "bytes": 858,
+        "mode": 436
+      },
+      "substep_observation_tool": "a9e017",
+      "phase_observation_tool": "516b1f"
+    },
+    "current_runtime_failure_observation": {
+      "state": "FIVE_WIRE_TEST_FAILURES_OBSERVED_FULL_NORMAL_STILL_ACTIVE",
+      "launch_tool": "7986f0",
+      "session_id": 90676,
+      "source_tree": "6ce575a5c8527adc7b905fe18a05045185567fa6",
+      "observation_tools": [
+        "daf421",
+        "3a96b6"
+      ],
+      "failed_targets": [
+        "odometry_3d",
+        "odometry_noise",
+        "odometry_rotation_offsets",
+        "odometry_translation_offsets",
+        "wrench_odometry"
+      ],
+      "observed_failure_target_count": 5,
+      "shared_observation": "wire_peer.rs:436 actual input route lifetime deadline for qualified /world/default/wrench",
+      "cause": "UNKNOWN; independent Source trace in progress",
+      "whole_normal_result": null,
+      "actual_exit_code": null,
+      "accepted": false,
+      "scope": "Bounded actual completed failure blocks observed in still-active primary output; no final all-group result, runtime cause or correction/pass inferred.",
+      "observation_record": {
+        "filename": "normal-root-wire-failure-observation.json",
+        "sha256": "23e2649f68e641d282efa7faabe126ac550a7efa37f41f8e23c38d8e582ef9b2",
+        "bytes": 862,
+        "mode": 436
+      },
+      "runtime_cause_known": false,
+      "Source_correction_applied": false,
+      "rerun_invoked": false
+    }
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -55657,7 +55735,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-06T00:46:47.958668+00:00",
+  "updated_at": "2026-12-06T01:52:56.100090+00:00",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -57498,6 +57576,232 @@
     "retained_scope_cancelled": false
   },
   "current_wire_interoperability_Source": {
+    "state": "WIRE_ONLY_NORMAL_ACTIVE_FIVE_SHARED_ROUTE_FAILURES_OBSERVED_CAUSE_UNKNOWN",
+    "worktree_name": "gz-sim-wire-only-lint-correction-20261205",
+    "source_base_commit": "f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
+    "verified_public_parent_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
+    "parent_link_role": "Public predecessor before wire-only changes, not W check/qualification result.",
+    "owner_decision": "D34",
+    "owner_instruction": "Let's drop c++ interoperability completely. We will only support interoperability at the wire protocol",
+    "cancelled_cpp_scope": [
+      "C++ API/ABI/client compatibility",
+      "Gazebo C++ client SDK and dedicated provisioning",
+      "Native C++ peer/process interoperability qualification"
+    ],
+    "cancelled_work_counted_as_completed": false,
+    "retained_wire_scope": [
+      "Existing protobuf schemas/type identities and golden payloads",
+      "Canonical keys/remaps/discovery/encoding",
+      "Service/pubsub/cadence/timestamp/negative admission/lifecycle behavior",
+      "Unmodified upstream Rust Zenoh"
+    ],
+    "retained_product_scope": [
+      "Rust physics/numeric/rendering and meaningful wire controls",
+      "Independent Python7 signed security/header/runtime/link/package ownership and metadata custody",
+      "Supported headless/renderer/GPU/sandbox profiles, strict production/shipping coverage, staged/hosted/official/applicable package/install gates"
+    ],
+    "implementation_Source_complete": true,
+    "whole_Source_review_complete": true,
+    "review_findings": {
+      "state": "ALL_SOURCE_FINDINGS_AND_COMPILE_LINT_CORRECTIONS_CLOSED",
+      "scope": "Complete implementation, five batched Server Source-review classes and all subsequent compile/lint corrections independently Source CLEAR; no whole-cycle pass inferred."
+    },
+    "component_Source_review": {
+      "camera_CLI_light": "CLEAR",
+      "documentation_and_owner_boundary": "CLEAR",
+      "verifier_provisioning_Python_regressions": "CLEAR",
+      "Server_finding_batch": "All five finding classes closed; integrated Source/ledger CLEAR",
+      "compile_and_lint_corrections": "Root+independent Source CLEAR"
+    },
+    "final_staged_tree": "6ce575a5c8527adc7b905fe18a05045185567fa6",
+    "current_Source_files": 4320,
+    "current_Source_bytes": 152654794,
+    "format_run": true,
+    "tests_or_lint_run": true,
+    "product_build_run": true,
+    "normal_invoked": true,
+    "normal_result": null,
+    "hosted_retry_invoked": false,
+    "current_hosted_run": null,
+    "Source_publication_performed": false,
+    "Source_private": true,
+    "qualified": false,
+    "accepted": false,
+    "Main_promoted": false,
+    "local_heavy_job_active": true,
+    "remote_CI_active": false,
+    "owner_approval_block_reported": false,
+    "capacity_hold_reported": false,
+    "resource_admission_for_W": null,
+    "historical_predecessor_proof_role": "current_Main_integration_Source: exact N/f687 local normal and DATA passed; both hosted verify jobs failed. No outcome is transferred or relabelled.",
+    "current_quality_scope": "Existing quality metrics retain their historical qualified-source scope; none is W qualification.",
+    "queue_1_0": "After current delivery completion only; not created or accepted.",
+    "protected_demo_and_Fuel_untouched": true,
+    "scope": "All implementation/Server/compile/lint Source reviews and formatting completed. The actual corrected normal remains active after observed Clippy/Python448 substeps. Five functional targets now show a shared wire-route lifetime deadline; runtime cause is unknown and independent Source tracing is in progress, with no correction or rerun applied. C++ API/SDK obligations stay cancelled, not completed. Full results, strict coverage, independent DATA, hosted/package/official closeout and acceptance remain open.",
+    "current_Source_state_card": {
+      "filename": "staged-source-state.json",
+      "sha256": "be404e0c7a6ca85ef9baf15a124e91ddddd6c9d92b169c2a011006d8e5395d58",
+      "bytes": 269,
+      "mode": 436
+    },
+    "format_actual_exit_code": 0,
+    "format_Source_delta": false,
+    "product_build_scope": "Instrumented normal compilation/test execution only; no release build or package output is claimed.",
+    "current_normal": {
+      "state": "ACTUAL_NORMAL_STILL_ACTIVE_WITH_FIVE_OBSERVED_WIRE_LIFETIME_FAILURES",
+      "Root_launch_tool": "7986f0",
+      "Root_session": 90676,
+      "running": true,
+      "Root_solewatch": true,
+      "Root_terminal_tool": null,
+      "actual_Root_exit_code": null,
+      "actual_Git_exit_code": null,
+      "result": null,
+      "commit": null,
+      "coverage_result": null,
+      "launch_record": {
+        "filename": "normal-root-launch.json",
+        "sha256": "e239e3c96336543ef6fc3f6e1a8d8e3046e8b0da23fb76dc66d9e3a8390f84b2",
+        "bytes": 814,
+        "mode": 436
+      },
+      "source": {
+        "filename": "run-normal-root-released.py",
+        "sha256": "d9d804ea33b4704de5bc8d5386797b94af3560198d4995157116cda863eb6b73",
+        "bytes": 23930
+      },
+      "tree": "6ce575a5c8527adc7b905fe18a05045185567fa6",
+      "parent": "f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
+      "observed_substeps": {
+        "Clippy_both_completed": true,
+        "workspace_Clippy_observation": "completed; Finished dev1m02s",
+        "renderer_feature_Clippy_observation": "completed; Finished dev55.49s",
+        "Python_tests": 448,
+        "Python_seconds": 60.455,
+        "Python_result": "OK",
+        "current_observed_phase": "Normal still active and collecting groups; five completed primary failure blocks observed.",
+        "observation_basis": "Root bounded live-output observation only, not independent DATA or complete-normal qualification.",
+        "observation_record": {
+          "filename": "normal-root-progress-observation.json",
+          "sha256": "dcd5e4a297a3d28246838df765a999a68fb95b09118f308971dd3327d90efda8",
+          "bytes": 858,
+          "mode": 436
+        },
+        "substep_observation_tool": "a9e017",
+        "phase_observation_tool": "516b1f"
+      },
+      "qualified": false,
+      "accepted": false,
+      "scope": "Both Clippy commands and448Python cases completed. Five available primary targets failed at one shared world-wrench route lifetime deadline; cause unknown. Root continues the same normal to collect groups. No final result/exit/commit/coverage or qualification is inferred.",
+      "current_runtime_failure_observation": {
+        "state": "FIVE_WIRE_TEST_FAILURES_OBSERVED_FULL_NORMAL_STILL_ACTIVE",
+        "launch_tool": "7986f0",
+        "session_id": 90676,
+        "source_tree": "6ce575a5c8527adc7b905fe18a05045185567fa6",
+        "observation_tools": [
+          "daf421",
+          "3a96b6"
+        ],
+        "failed_targets": [
+          "odometry_3d",
+          "odometry_noise",
+          "odometry_rotation_offsets",
+          "odometry_translation_offsets",
+          "wrench_odometry"
+        ],
+        "observed_failure_target_count": 5,
+        "shared_observation": "wire_peer.rs:436 actual input route lifetime deadline for qualified /world/default/wrench",
+        "cause": "UNKNOWN; independent Source trace in progress",
+        "whole_normal_result": null,
+        "actual_exit_code": null,
+        "accepted": false,
+        "scope": "Bounded actual completed failure blocks observed in still-active primary output; no final all-group result, runtime cause or correction/pass inferred.",
+        "observation_record": {
+          "filename": "normal-root-wire-failure-observation.json",
+          "sha256": "23e2649f68e641d282efa7faabe126ac550a7efa37f41f8e23c38d8e582ef9b2",
+          "bytes": 862,
+          "mode": 436
+        },
+        "runtime_cause_known": false,
+        "Source_correction_applied": false,
+        "rerun_invoked": false
+      }
+    },
+    "current_observed_substeps": {
+      "Clippy_both_completed": true,
+      "workspace_Clippy_observation": "completed; Finished dev1m02s",
+      "renderer_feature_Clippy_observation": "completed; Finished dev55.49s",
+      "Python_tests": 448,
+      "Python_seconds": 60.455,
+      "Python_result": "OK",
+      "current_observed_phase": "Normal still active and collecting groups; five completed primary failure blocks observed.",
+      "observation_basis": "Root bounded live-output observation only, not independent DATA or complete-normal qualification.",
+      "observation_record": {
+        "filename": "normal-root-progress-observation.json",
+        "sha256": "dcd5e4a297a3d28246838df765a999a68fb95b09118f308971dd3327d90efda8",
+        "bytes": 858,
+        "mode": 436
+      },
+      "substep_observation_tool": "a9e017",
+      "phase_observation_tool": "516b1f"
+    },
+    "current_runtime_failure_observation": {
+      "state": "FIVE_WIRE_TEST_FAILURES_OBSERVED_FULL_NORMAL_STILL_ACTIVE",
+      "launch_tool": "7986f0",
+      "session_id": 90676,
+      "source_tree": "6ce575a5c8527adc7b905fe18a05045185567fa6",
+      "observation_tools": [
+        "daf421",
+        "3a96b6"
+      ],
+      "failed_targets": [
+        "odometry_3d",
+        "odometry_noise",
+        "odometry_rotation_offsets",
+        "odometry_translation_offsets",
+        "wrench_odometry"
+      ],
+      "observed_failure_target_count": 5,
+      "shared_observation": "wire_peer.rs:436 actual input route lifetime deadline for qualified /world/default/wrench",
+      "cause": "UNKNOWN; independent Source trace in progress",
+      "whole_normal_result": null,
+      "actual_exit_code": null,
+      "accepted": false,
+      "scope": "Bounded actual completed failure blocks observed in still-active primary output; no final all-group result, runtime cause or correction/pass inferred.",
+      "observation_record": {
+        "filename": "normal-root-wire-failure-observation.json",
+        "sha256": "23e2649f68e641d282efa7faabe126ac550a7efa37f41f8e23c38d8e582ef9b2",
+        "bytes": 862,
+        "mode": 436
+      },
+      "runtime_cause_known": false,
+      "Source_correction_applied": false,
+      "rerun_invoked": false
+    }
+  },
+  "historical_reported_test_failures_before_wire_only_transition": {
+    "as_of": "2026-12-02T14:34:58Z",
+    "state": "CURRENT_NORMAL_FINAL_HOST_ADMISSION_FAILURE_NO_FUNCTIONAL_FAILURES",
+    "candidate_tree": "366483ca4c22edec6299440d97fe0ad0bdfdc81f",
+    "count": 0,
+    "count_scope": "Reported functional test failures in the two complete independent-Python Rust profiles and Python suite. Retained R32 failures are separate historical evidence, not erased or fixed.",
+    "normal_Root_exit_code": 1,
+    "normal_Git_exit_code": 1,
+    "elapsed_seconds": 4578.025585763971,
+    "result": {
+      "filename": "result.json",
+      "sha256": "eb471e3e12c87935278abea23839a38e50d55593a8b6f9518d06401c69a64f03",
+      "bytes": 33626
+    },
+    "independent_retained_failure_DATA_review": "Release retained failure DATA CLEAR: 515 non-RAW files / 430152637 bytes; 1578 RAW roles untouched; source/SDK/cache/target/resource custody clear; actual failed outcome remains unqualified.",
+    "qualified_commit": null,
+    "scope": "Current normal failed final host-package admission, not functional tests. Observed shipping coverage exceeds strict thresholds but final independent shipping RAW audit is unrun; no corrected reference or qualification is claimed.",
+    "test_aggregates_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.test_aggregates",
+    "correction_Source_authority": "current_parallel_Source.native_host_pin_investigation",
+    "reported_blocker_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.reported_blocker",
+    "observed_shipping_coverage_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.observed_shipping_coverage"
+  },
+  "historical_wire_only_transition_Source_before_normal_attempts": {
     "state": "WIRE_ONLY_IMPLEMENTATION_SOURCE_COMPLETE_REVIEW_FINDINGS_BEING_BATCHED_UNVERIFIED",
     "worktree_name": "gz-sim-wire-only-interop-20261205",
     "source_base_commit": "f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
@@ -57562,26 +57866,66 @@
     "protected_demo_and_Fuel_untouched": true,
     "scope": "The owner cancelled C++ interoperability API/ABI, client SDK and dedicated provisioning/process qualification; cancelled work is not completed. W implementation Source is complete, with five Server Source-review finding classes being batched. Camera/CLI/light/docs/boundary/verifier Source reviews are clear. No W formatting, tests, build, hosted retry, publication or acceptance has occurred. Retained wire/Rust physics/Python/GPU gates remain; bounded1.0 setup follows current delivery."
   },
-  "historical_reported_test_failures_before_wire_only_transition": {
-    "as_of": "2026-12-02T14:34:58Z",
-    "state": "CURRENT_NORMAL_FINAL_HOST_ADMISSION_FAILURE_NO_FUNCTIONAL_FAILURES",
-    "candidate_tree": "366483ca4c22edec6299440d97fe0ad0bdfdc81f",
-    "count": 0,
-    "count_scope": "Reported functional test failures in the two complete independent-Python Rust profiles and Python suite. Retained R32 failures are separate historical evidence, not erased or fixed.",
-    "normal_Root_exit_code": 1,
-    "normal_Git_exit_code": 1,
-    "elapsed_seconds": 4578.025585763971,
-    "result": {
-      "filename": "result.json",
-      "sha256": "eb471e3e12c87935278abea23839a38e50d55593a8b6f9518d06401c69a64f03",
-      "bytes": 33626
+  "historical_wire_only_failed_normal_attempts": {
+    "wire_only_compile_failure": {
+      "state": "ACTUAL_FAILED_NORMAL_PRESERVED_NOT_RELABELED",
+      "tree": "377aad596af2c9b5fb8fb0c0a4990ba562026ba2",
+      "parent": "f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
+      "Root_launch_tool": "60cf78",
+      "Root_session": 82295,
+      "Root_terminal_tool": "a326ea",
+      "actual_Root_exit_code": 1,
+      "actual_Git_exit_code": 1,
+      "child_reaped": true,
+      "elapsed_seconds": 71.04519376892131,
+      "result": {
+        "filename": "result.json",
+        "sha256": "204e808600c8bfa631e5a0243c3c7965cd22027fd68025f33035377c21afc03b",
+        "bytes": 8465,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "normal-root-actual.json",
+        "sha256": "abdb66ff4212ee981b8798d491632e26cb7c7b9c437e7a181aef97de91b9d3d2",
+        "bytes": 996,
+        "mode": 436
+      },
+      "commit": null,
+      "capacity_faults": [],
+      "Source_index_before_after_exact": true,
+      "writer_basis_before_after_exact": true,
+      "product_tests_or_coverage_reached": false,
+      "scope": "Actual mandatory full-normal failed at keep-going Clippy; three compile classes, no Python/product test or coverage result. No capacity fault. The failed result remains failed."
     },
-    "independent_retained_failure_DATA_review": "Release retained failure DATA CLEAR: 515 non-RAW files / 430152637 bytes; 1578 RAW roles untouched; source/SDK/cache/target/resource custody clear; actual failed outcome remains unqualified.",
-    "qualified_commit": null,
-    "scope": "Current normal failed final host-package admission, not functional tests. Observed shipping coverage exceeds strict thresholds but final independent shipping RAW audit is unrun; no corrected reference or qualification is claimed.",
-    "test_aggregates_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.test_aggregates",
-    "correction_Source_authority": "current_parallel_Source.native_host_pin_investigation",
-    "reported_blocker_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.reported_blocker",
-    "observed_shipping_coverage_record": "current_parallel_Source.independent_Python_Source.latest_completed_normal.observed_shipping_coverage"
+    "compile_correction_lint_failure": {
+      "state": "ACTUAL_FAILED_NORMAL_PRESERVED_NOT_RELABELED",
+      "tree": "8aa21091d816402dbc9c314fc42f511598c5e44c",
+      "parent": "f68770063cf5521ff1b65b1cdd12bb876a7c56d6",
+      "Root_launch_tool": "896e89",
+      "Root_session": 24190,
+      "Root_terminal_tool": "4ea656",
+      "actual_Root_exit_code": 1,
+      "actual_Git_exit_code": 1,
+      "child_reaped": true,
+      "elapsed_seconds": 68.26022676704451,
+      "result": {
+        "filename": "result.json",
+        "sha256": "a17912d2ec0f668e88288de073faf516569eac588b174a81cb156d7f297ff5f4",
+        "bytes": 8643,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "normal-root-actual.json",
+        "sha256": "926a397d5cf2b3b608a5bdaba66024b11e7f485a7f15e3b3b6c1e433cb9c3466",
+        "bytes": 1031,
+        "mode": 436
+      },
+      "commit": null,
+      "capacity_faults": [],
+      "Source_index_before_after_exact": true,
+      "writer_basis_before_after_exact": true,
+      "product_tests_or_coverage_reached": false,
+      "scope": "Actual full normal failed at keep-going Clippy with two lint classes, no product tests/coverage. Type errors from prior attempt are absent; no failed result is relabelled."
+    }
   }
 }
