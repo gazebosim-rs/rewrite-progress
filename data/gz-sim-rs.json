@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-08T08:17:48+00:00",
+  "updated_at": "2026-12-08T09:44:02+00:00",
   "state": "active",
-  "summary": "The reviewed witness-history successor is running full local checks, with no result yet. The old renderer failure and active core run remain separate; strict assertions and original evidence are preserved. No acceptance.",
+  "summary": "Corrected-successor local checks remain active: headless finished and renderer tests are running. Predecessor hosted CI failed overall: Core passed, renderer failed once. No current whole result or acceptance.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-python",
-      "title": "Run full checks for the reviewed witness correction",
-      "detail": "Exact7a355/99ebe successor completed whole review and formatting. Root launched one full normal under session73726; exit, counts and qualification remain unknown."
+      "title": "Finish corrected-successor local checks",
+      "detail": "Headless finished with four wire cases and two pure controls observed OK; renderer build completed in11m19s and tests are RUNNING. These remain partial observations, not whole qualification."
     },
     {
       "id": "migration-core",
-      "title": "Keep predecessor evidence and finish exact qualification",
-      "detail": "The old renderer has one retained witness-history failure while core/whole CI remains active. New Source must pass its own gates; no predecessor pass or failure transfers."
+      "title": "Retain predecessor failure and qualify exact successor",
+      "detail": "Old CI48004428865 is terminal FAILURE: Core all steps SUCCESS, renderer one failed test. Matching metadata is retained; no success download/collector. Require the successor\u2019s own hosted and official proof."
     }
   ],
   "accepted_slices": [
@@ -1030,12 +1030,12 @@
     }
   ],
   "remaining": [
-    "Finish the running full normal and independently audit retained evidence on its exact Source.",
-    "Complete corrected-Source hosted/official proof and guarded Main merge, preserving predecessor failures.",
+    "Finish the running successor normal and independently audit its exact retained evidence.",
+    "Qualify the exact successor through hosted/official proof and guarded merge; retain success originals only after whole-CI success.",
     "Keep optional Python release separate; start queued 1.0 only after current delivery acceptance."
   ],
   "blockers": [
-    "The reviewed witness correction is running full local checks; no result yet. The old renderer failed and core is still active. The linked run is the predecessor, not a corrected result."
+    "Successor local checks are still running. The linked predecessor CI failed: Core passed, renderer had one failure. It is not a corrected result; successor proof and merge remain."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -17503,10 +17503,10 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-08T08:17:48+00:00",
-    "state": "SUCCESSOR_NORMAL_ACTIVE_PREDECESSOR_RENDERER_ONE_FAILURE_CORE_ACTIVE",
+    "as_of": "2026-12-08T09:44:02+00:00",
+    "state": "SUCCESSOR_NORMAL_ACTIVE_PREDECESSOR_CI_FAILED_RENDERER_ONE_CORE_SUCCESS",
     "count": 1,
-    "count_scope": "Exactly one predecessor renderer failed case/summary/target; current successor has no result/failure census, predecessor core/whole CI remains active.",
+    "count_scope": "Exactly one predecessor renderer failed case/summary/target; Core succeeded with no additional failed job. Current successor has no completed result or failure census.",
     "current_Source_role": "current_cpp_renderer_lifecycle_witness_correction_Source",
     "historical_C4_failure_role": "historical_C4_process_identity_failed_normal",
     "whole_normal_result": {
@@ -17516,17 +17516,25 @@
       "mode": 436
     },
     "actual_exit_code": null,
-    "scope": "Retained predecessor incomplete test-witness failure, not established product/Zenoh defect. Reviewed/formatted successor full normal is active; no qualified fix or current pass/failure count.",
-    "latest_completed_failure_role": "current_cpp_only_latest_Main_reintegration_Source.hosted_CI.renderer_retained_diagnosis",
+    "scope": "Whole predecessor run failed from exactly one retained renderer case; Core success does not qualify the failed run or corrected successor. No additional failed job; no success artifact/original collection, official proof or acceptance inferred.",
+    "latest_completed_failure_role": "current_cpp_only_latest_Main_reintegration_Source.hosted_CI.terminal_outcome",
     "hosted_watch_terminal": {
+      "filename": "watch-root-actual.json",
+      "sha256": "edefbc7f6b8c88f9b48c93baf861e4873effd13417e968eecd0e338f6ed42a6b",
+      "bytes": 968,
+      "mode": 436
+    },
+    "actual_exit_scope": "Predecessor48004428865 retired with Rootwatch1/childwatch1 and whole-CI FAILURE; plain metadata capture method0 and Core all-steps SUCCESS are separate. Current successor normal73726 is active with no exit yet.",
+    "local_passed_normal_role": "current_cpp_only_latest_Main_reintegration_Source.current_normal",
+    "current_CPP_normal_result": null,
+    "predecessor_watch_exit_code": 1,
+    "historical_prior_C7_hosted_watch_terminal": {
       "sha256": "a2f2072c69954022b7b29ca1a4ef897a1a5f20be7fdc2da67ada1d26b169c443",
       "bytes": 402,
       "mode": 436,
       "filename": "terminal.json"
     },
-    "actual_exit_scope": "No whole-CI terminal exit yet; existing watch active, local hook/DATA and checked publication remain passed.",
-    "local_passed_normal_role": "current_cpp_only_latest_Main_reintegration_Source.current_normal",
-    "current_CPP_normal_result": null
+    "hosted_watch_terminal_scope": "Genuine Root watch-terminal receipt for predecessor48004428865, not plain-capture method exit or current successor normal exit."
   },
   "historical_pre_M88_M89_active_work_cards": [
     {
@@ -19100,7 +19108,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Finish the running full normal on the reviewed lifecycle-witness successor, then strict retained DATA and exact corrected-Source hosted/official proof before guarded C++ merge. Preserve all predecessor evidence and original assertions; no pass or qualified fix yet.",
+    "current_action": "Finish the running corrected-successor full normal and independent retained DATA, then exact successor hosted/official proof and guarded C++ merge. Preserve the predecessor whole-CI failure and renderer evidence; Core success is not whole-run qualification.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20775,13 +20783,13 @@
     }
   },
   "current_verification_operation": {
-    "state": "SUCCESSOR_FULL_NORMAL_ACTIVE_PREDECESSOR_CI_CORE_ACTIVE",
+    "state": "SUCCESSOR_NORMAL_ACTIVE_PREDECESSOR_HOSTED_FAILURE",
     "repository": "gz-sim-rs",
     "running": true,
     "heavy_job_active": true,
     "local_heavy_job_active": true,
     "gz_sim_normal_running": true,
-    "remote_CI_running": true,
+    "remote_CI_running": false,
     "Root_session": 73726,
     "Root_launch_tool": "a1476a",
     "Root_terminal_tool": null,
@@ -20798,7 +20806,7 @@
     "component_Source_reviews_clear": true,
     "shared_Root_Source_joins_complete": true,
     "progress_record": "current_cpp_renderer_lifecycle_witness_correction_Source",
-    "current_blocker": "SUCCESSOR_FULL_NORMAL_RUNNING_OUTCOME_UNKNOWN_OLD_CORE_ACTIVE",
+    "current_blocker": "SUCCESSOR_NORMAL_RUNNING_PREDECESSOR_CI_FAILED",
     "qualification_inherited": false,
     "qualified": false,
     "accepted": false,
@@ -20819,7 +20827,7 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "The eight-path successor is fully reviewed and formatted; one unchanged full local normal is now running on exact7a355/99ebe Source, result unknown. The old checked99ebe renderer failure/core-active whole-CIunknown remains separate. Strict257/noeviction/FIFO/epoch/fullbytes/deadline predicates remain, with overflow fail-closed and no universal heading-loop fit claim.",
+    "observation_role": "Corrected witness successor full local normal is still running: headless finished, renderer build completed in11m19s and renderer tests are RUNNING, with no whole result. The old checked99ebe CI is terminal FAILURE from one renderer case; Core succeeded all steps. Its metadata/original failure evidence is retained, no success artifact download/collection. No result transfers or acceptance.",
     "current_Source_bytes": 157674775,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
@@ -20857,7 +20865,7 @@
       "bytes": 678,
       "mode": 436
     },
-    "latest_executed_normal_role": "Successor7a355 full normal now running with unknown outcome. Old99ebe localhook/DATA passed but its hosted renderer failed; none transfers to this successor.",
+    "latest_executed_normal_role": "Current corrected7a355 full normal is active with no final result. Predecessor99ebe local hook/DATA passed but its hosted CI failed overall from one renderer case; Core success does not transfer or qualify.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -20999,7 +21007,7 @@
       },
       "independent_failure_DATA_review": "Not separately supplied; actual Root terminal/result and observed failure bound."
     },
-    "current_method_scope": "One actual successor full normal after complete Source/format closure; Root separately watches old core CI. No inferred result or additional reporter jobs.",
+    "current_method_scope": "One actual successor full normal after complete Source/format closure. Predecessor CI watch has retired with whole-run FAILURE/Core SUCCESS/renderer onefailure. No inferred successor result or additional reporter jobs.",
     "current_method_result": null,
     "older_L_hosted_operation_role": "current_parallel_Source.independent_Python_Source.current_review_publication.hosted",
     "method_source": {
@@ -21007,7 +21015,7 @@
       "sha256": "1ca5e7335c34d994ac017dd30f49973e76f1cd762a9e345431d10f6f9a1f98c3",
       "bytes": 36704
     },
-    "watcher_actual_scope": "Root owns successor local session73726 and separate predecessor CI watch53561; no duplicate probe/watch.",
+    "watcher_actual_scope": "Root alone watches active successor local session73726; old remote53561 retired1 with whole-CI failure, Core success/renderer onefailure.",
     "historical_predecessor_current_normal": {
       "state": "ACTUAL_N_FULL_NORMAL_AND_SEPARATE_LOCAL_DATA_CLEAR",
       "Root_launch_tool": "efd9b5",
@@ -21306,8 +21314,8 @@
     "current_Source_role": "current_cpp_renderer_lifecycle_witness_correction_Source",
     "Source_identity_scope": "Exact reviewed/formatted successor7a355 parent99ebe/4255files157674775bytes, codeprivate and unqualified. Predecessor local/CI evidence remains Source-bound.",
     "Root_actual_role": "Genuine current successor local normal active receipt; predecessor CI watch active receipt explicitly retained separately.",
-    "current_CI_watch_session": 53561,
-    "current_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
+    "current_CI_watch_session": null,
+    "current_CI_run_url": null,
     "retained_normal_launch_actual": {
       "sha256": "d2d31278bbf5e9e8e7ac114b52b5346b0c7f395aaa80618a1268dc96b181ff21",
       "bytes": 774,
@@ -21383,7 +21391,9 @@
       "sha256": "7476eafb31d327c3a6e23b22232e762d15b7bed6488e3d2c018648fc116922e8",
       "bytes": 11669,
       "mode": 436
-    }
+    },
+    "predecessor_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
+    "predecessor_CI_terminal_role": "current_cpp_only_latest_Main_reintegration_Source.hosted_CI.terminal_outcome"
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -27777,7 +27787,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish the running full normal on the reviewed lifecycle-witness successor, then strict retained DATA and exact corrected-Source hosted/official proof before guarded C++ merge. Preserve all predecessor evidence and original assertions; no pass or qualified fix yet.",
+  "current_development_task": "Finish the running corrected-successor full normal and independent retained DATA, then exact successor hosted/official proof and guarded C++ merge. Preserve the predecessor whole-CI failure and renderer evidence; Core success is not whole-run qualification.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -33195,7 +33205,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "current_wave_projection_scope": "The eight-path successor is fully reviewed and formatted; one unchanged full local normal is now running on exact7a355/99ebe Source, result unknown. The old checked99ebe renderer failure/core-active whole-CIunknown remains separate. Strict257/noeviction/FIFO/epoch/fullbytes/deadline predicates remain, with overflow fail-closed and no universal heading-loop fit claim.",
+  "current_wave_projection_scope": "Corrected witness successor full local normal is still running: headless finished, renderer build completed in11m19s and renderer tests are RUNNING, with no whole result. The old checked99ebe CI is terminal FAILURE from one renderer case; Core succeeded all steps. Its metadata/original failure evidence is retained, no success artifact download/collection. No result transfers or acceptance.",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -37453,7 +37463,7 @@
     "scope": "New exact scope; prior cleanup authorization/scope not reused. Future admission stays mandatory."
   },
   "current_cpp_only_latest_Main_reintegration_Source": {
-    "state": "CPP_ONLY_LOCAL_HOOK_DATA_PASSED_REVIEW_PUBLIC_HOSTED_RUNNING",
+    "state": "LOCAL_HOOK_DATA_RETAINED_PREDECESSOR_HOSTED_FAILED",
     "recorded_at": "2026-12-08T03:56:07+00:00",
     "official_Main": {
       "commit": "738022576eb508d07881bc05c231160f71c8b1d8",
@@ -37479,7 +37489,7 @@
     "new_parent": "738022576eb508d07881bc05c231160f71c8b1d8",
     "preserve": "New Main physics and all existing retirement/wire requirements",
     "new_final_tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
-    "new_checks_or_outcomes": "LOCAL_HOOK_DATA_PASSED_HOSTED_IN_PROGRESS",
+    "new_checks_or_outcomes": "LOCAL_HOOK_DATA_PASSED_HOSTED_TERMINAL_FAILURE",
     "old_local_DATA_or_review_publication_executed": false,
     "old_followups": "HELD_TO_AVOID_SUPERSEDED_HOSTED_WORK",
     "coordination": {
@@ -37718,24 +37728,24 @@
       "scope": "Source code now public on exact checked review ref only, no Main/official/phase acceptance"
     },
     "hosted_CI": {
-      "state": "IN_PROGRESS_ONE_RENDERER_TEST_FAILED_CORE_ACTIVE",
+      "state": "COMPLETED_FAILURE_RENDERER_ONE_CORE_SUCCESS",
       "run_id": 48004428865,
       "attempt": 1,
       "head_commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
       "branch": "review/cpp-removal-main-738-20261207-checked",
       "workflow_path": "ci.yml",
       "event": "push",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
       "Root_discovery_tool": "052d74",
       "actual_discovery_exit_code": 0,
       "watch": {
-        "state": "ROOT_SOLE_READ_ONLY_CI_WATCH_ACTIVE",
+        "state": "ROOT_WATCH_RETIRED_FAILED_RUN",
         "Root_launch_tool": "3aca63",
         "Root_session": 53561,
-        "Root_terminal_tool": null,
-        "actual_exit_code": null,
+        "Root_terminal_tool": "56cdbf",
+        "actual_exit_code": 1,
         "Root_active_actual": {
           "filename": "watch-root-active.json",
           "sha256": "25f3337b311824b532f5c1c261df350f546f5d5766f4e5cdcc7f045c401f6389",
@@ -37746,12 +37756,21 @@
           "verify-core": 147267118031,
           "verify-renderer": 147267117582
         },
-        "bounded_observation": "Both jobs passed checkout/toolchain/shared APT/userns/Vulkan setup and entered scripts/verify.py; no terminal result",
+        "bounded_observation": "Both jobs terminal: Core SUCCESS all steps, renderer FAILURE verify.py; whole run FAILURE.",
         "rerun_or_dispatch": false,
-        "local_product_tests_running": false
+        "local_product_tests_running": false,
+        "Root_terminal_actual": {
+          "filename": "watch-root-actual.json",
+          "sha256": "edefbc7f6b8c88f9b48c93baf861e4873effd13417e968eecd0e338f6ed42a6b",
+          "bytes": 968,
+          "mode": 436
+        },
+        "elapsed_seconds": 10140.904567,
+        "errors": [],
+        "timeout": false
       },
       "rerun_or_dispatch": false,
-      "scope": "Predecessor renderer has one retained failed test and bounded job originals are retained. Core remains active and whole CI is unknown. Future official-success artifact collection stays held pending actual whole-run success; no retry, official proof or acceptance is inferred.",
+      "scope": "Whole predecessor run failed from exactly one retained renderer case; Core success does not qualify the failed run or corrected successor. No additional failed job; no success artifact/original collection, official proof or acceptance inferred.",
       "renderer_retained_diagnosis": {
         "state": "RENDERER_ONE_FAILURE_CENSUS_AND_TEST_EVIDENCE_GAP_SOURCE_CONFIRMED",
         "independent_retained_review": "Depth, Release and Root complete",
@@ -37770,12 +37789,97 @@
         "Source_finding": "Per-phase history discards real earlier acquisition witnesses; queued producer/transport bytes can outlive a newer CPU sample.",
         "failure_scope": "Incomplete test evidence; not an established Zenoh/transport/product defect.",
         "exact_scheduling": "UNKNOWN",
-        "core_state": "ACTIVE",
-        "whole_CI_status": "IN_PROGRESS",
-        "whole_CI_conclusion": null,
+        "core_state": "COMPLETED_SUCCESS",
+        "whole_CI_status": "COMPLETED",
+        "whole_CI_conclusion": "FAILURE",
         "global_failure_count": null,
         "no_test_retry_or_product_replay": true,
-        "recorded_at": "2026-12-08T08:05:09+00:00"
+        "recorded_at": "2026-12-08T08:05:09+00:00",
+        "terminal_recorded_at": "2026-12-08T09:37:28+00:00",
+        "scope": "Exactly one retained renderer failure; Core succeeded and no additional failed job. Incomplete test witness evidence is Source-confirmed, exact scheduling unknown; not an established product/Zenoh defect."
+      },
+      "terminal_outcome": {
+        "state": "PREDECESSOR_HOSTED_RUN_COMPLETED_FAILURE",
+        "run_id": 48004428865,
+        "attempt": 1,
+        "head_commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
+        "status": "completed",
+        "conclusion": "failure",
+        "jobs": {
+          "verify-core": {
+            "id": 147267118031,
+            "conclusion": "success",
+            "all_steps_success": true,
+            "started_utc": "2026-12-08T06:42:29Z",
+            "completed_utc": "2026-12-08T09:34:14Z"
+          },
+          "verify-renderer": {
+            "id": 147267117582,
+            "conclusion": "failure",
+            "failed_step": "scripts/verify.py",
+            "failed_case_count": 1,
+            "failed_summary_count": 1,
+            "failed_target_count": 1,
+            "target": "imu_custom_world"
+          }
+        },
+        "watch_terminal": {
+          "Root_launch_tool": "3aca63",
+          "Root_session": 53561,
+          "Root_terminal_tool": "56cdbf",
+          "actual_exit_code": 1,
+          "child_watch_exit_code": 1,
+          "elapsed_seconds": 10140.904567,
+          "errors": [],
+          "timeout": false,
+          "Root_actual": {
+            "filename": "watch-root-actual.json",
+            "sha256": "edefbc7f6b8c88f9b48c93baf861e4873effd13417e968eecd0e338f6ed42a6b",
+            "bytes": 968,
+            "mode": 436
+          }
+        },
+        "plain_capture": {
+          "Root_launch_tool": "54bdb1",
+          "Root_session": 1665,
+          "Root_terminal_tool": "57778e",
+          "actual_exit_code": 0,
+          "GETs": 3,
+          "all_GETs_zero_and_reaped": true,
+          "errors": [],
+          "source": {
+            "sha256_prefix": "ad19dbb6",
+            "bytes": 13586,
+            "held_sha256_prefix": "41904",
+            "release_difference": "Sole execution flag"
+          },
+          "capture_result": {
+            "filename": "capture-result.json",
+            "sha256": "6549c2f259d5d1094753e704b784b8eca6dd33e9fd0513e3aa940e0e481097f6",
+            "bytes": 6146,
+            "mode": 436
+          },
+          "terminal": {
+            "filename": "terminal.json",
+            "sha256": "2bf46ad08de20162488e294c4ddd5103901213b7c3820e379590fe7290b6c80b",
+            "bytes": 4079,
+            "mode": 436
+          },
+          "Root_actual": {
+            "filename": "plain-terminal-root-actual.json",
+            "sha256": "70bbb083dfa3dffaf5ca7a249cf7e260a7fc5f81b00ca5052a8a9bfb931c44d7",
+            "bytes": 1273,
+            "mode": 436
+          }
+        },
+        "artifact_metadata_compressed_sizes_bytes": [
+          853541907,
+          317021603
+        ],
+        "artifacts_downloaded": false,
+        "success_collectors_released": false,
+        "continuation_or_Core_failure_capture": "HELD_UNNEEDED",
+        "scope": "Whole predecessor run failed from exactly one retained renderer case; Core success does not qualify the failed run or corrected successor. No additional failed job; no success artifact/original collection, official proof or acceptance inferred."
       }
     },
     "merge": {
@@ -37823,7 +37927,21 @@
       "checks_passed": null,
       "scope": "Actual full unchanged normal launched on exact reviewed/formatted successor Source; no outcome, test count, coverage or qualified fix known.",
       "qualified": false,
-      "accepted": false
+      "accepted": false,
+      "Root_partial_observation": {
+        "state": "SUCCESSOR_PARTIAL_HEADLESS_OBSERVATIONS_NOT_FULL_RESULT",
+        "observation_basis": "Root interim attestation; no reporter active-output read",
+        "headless_profile_state": "FINISHED",
+        "renderer_profile_state": "TESTS_RUNNING",
+        "wire_cases_observed_OK": 4,
+        "pure_cases_observed_OK": 2,
+        "scope": "Partial current headless observations only; no full normal, strict aggregate coverage or qualification result",
+        "whole_normal_result": null,
+        "recorded_at": "2026-12-08T09:44:02+00:00",
+        "renderer_build_completed": true,
+        "renderer_build_elapsed": "11m19s",
+        "Root_direct_observation_times": "09:36/09:39 Root-provided observations"
+      }
     },
     "heavy_job_active": true,
     "qualified": false,
@@ -37860,7 +37978,7 @@
         "bytes": 678,
         "mode": 436
       },
-      "concurrency": "May overlap the existing old remote core job; no new early Source publication"
+      "concurrency": "Local normal overlapped predecessor core; that remote run has now retired FAILURE. Current local normal remains active."
     },
     "Source_files": 4255,
     "Source_bytes": 157674775,
