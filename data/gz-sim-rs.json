@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-08T04:23:12+00:00",
+  "updated_at": "2026-12-08T06:46:47+00:00",
   "state": "active",
-  "summary": "Full checks are running on the reviewed newer-Main C++-only integration; no result yet. Both owner questions remain unanswered, with no early publication approval. The prior local pass stays separate.",
+  "summary": "C++-only full local checks and independent DATA passed. The checked review is public and hosted CI is running, with no result yet. Official proof and guarded Main merge remain; no acceptance.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-python",
-      "title": "Run full checks for C++ removal on newer Main",
-      "detail": "Root launched the reviewed full staged hook on exact4a0/738 Source under existing local authority. Session99483 is active; result, exit and commit are unknown."
+      "title": "Finish exact hosted CI for the checked review",
+      "detail": "Exact99ebe/4a0 local hook and independent DATA passed; the review branch is public. Automatic push CI48004428865 attempt1 is in progress with unknown outcome."
     },
     {
       "id": "migration-core",
-      "title": "Complete exact qualification and coordinated merge",
-      "detail": "Strict retained DATA and exact hosted/official proof remain. Both owner questions are pending; no early draft approval, publication or merge is inferred. Optional Python release stays separate."
+      "title": "Complete official proof and guarded Main merge",
+      "detail": "Retain matching originals after actual whole-CI success, then official audit and merge guards. The early-publication exception was unused; optional Python release is separate."
     }
   ],
   "accepted_slices": [
@@ -1030,12 +1030,12 @@
     }
   ],
   "remaining": [
-    "Finish the running full hook and strict independent retained DATA.",
-    "Complete exact hosted/official proof and coordinated merge; no early draft publication without approval.",
+    "Finish exact hosted CI and retain originals after actual whole-run success.",
+    "Complete official retained proof and guarded Main merge; preserve newer physics and all mandatory gates.",
     "Keep optional Python release separate; start queued 1.0 only after current delivery acceptance."
   ],
   "blockers": [
-    "Full checks are running; no result yet. Both owner questions remain unanswered and no early publication is approved. The linked commit is the Main base, not a check result."
+    "Hosted CI is running; no result yet. Matching originals, official proof and guarded Main merge remain. Local passes and public review do not imply acceptance."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -17503,15 +17503,20 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-08T04:23:12+00:00",
-    "state": "CURRENT_FULL_HOOK_ACTIVE_OUTCOME_UNKNOWN",
+    "as_of": "2026-12-08T06:46:47+00:00",
+    "state": "LOCAL_HOOK_DATA_PASSED_HOSTED_OUTCOME_UNKNOWN",
     "count": null,
-    "count_scope": "No completed current cycle result or accepted/global metric; no failure or pass count inferred from launch.",
+    "count_scope": "No completed hosted outcome or global/accepted failure metric; local pass observations stay in exact independent DATA role.",
     "current_Source_role": "current_cpp_only_latest_Main_reintegration_Source",
     "historical_C4_failure_role": "historical_C4_process_identity_failed_normal",
-    "whole_normal_result": null,
+    "whole_normal_result": {
+      "filename": "result.json",
+      "sha256": "7476eafb31d327c3a6e23b22232e762d15b7bed6488e3d2c018648fc116922e8",
+      "bytes": 11669,
+      "mode": 436
+    },
     "actual_exit_code": null,
-    "scope": "Current reviewed738 Source has an active full hook with no result or failure/pass census. Exact prior f0a5 pass, C8 superseded cancellation and C7 hosted failure remain their own evidence.",
+    "scope": "Current exact local hook and independent DATA passed; scoped profiles overlap and are not accepted/global counts. Automatic hosted CI has no result yet. Earlier failures/cancellation remain separate.",
     "latest_completed_failure_role": "current_wire_port_selection_correction_Source.hosted_failure",
     "hosted_watch_terminal": {
       "sha256": "a2f2072c69954022b7b29ca1a4ef897a1a5f20be7fdc2da67ada1d26b169c443",
@@ -17519,8 +17524,8 @@
       "mode": 436,
       "filename": "terminal.json"
     },
-    "actual_exit_scope": "No current integration execution; retained prior CPP-only normal exit0 and older hosted failure exit1 remain separate.",
-    "local_passed_normal_role": "current_cpp_only_Main_integration_Source.current_normal",
+    "actual_exit_scope": "Current local hook and checked publication exit0; hosted outcome unknown, older failure exits retained separately.",
+    "local_passed_normal_role": "current_cpp_only_latest_Main_reintegration_Source.current_normal",
     "current_CPP_normal_result": null
   },
   "historical_pre_M88_M89_active_work_cards": [
@@ -19095,7 +19100,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Finish the running full staged hook on reviewed newer-Main Source, then strict retained DATA and exact hosted/official proof before coordinated merge. Both owner questions remain unanswered; no early draft publication is approved.",
+    "current_action": "Finish exact hosted CI for the checked public C++ review, then retain matching originals, complete official proof and guarded Main merge. The ordinary serial path used no early-publication exception; optional Python release and queued 1.0 stay separate.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20770,20 +20775,25 @@
     }
   },
   "current_verification_operation": {
-    "state": "CPP_ONLY_NEWER_MAIN_FULL_STAGED_HOOK_ACTIVE",
+    "state": "CPP_CHECKED_REVIEW_PUBLIC_HOSTED_CI_RUNNING",
     "repository": "gz-sim-rs",
     "running": true,
-    "heavy_job_active": true,
-    "local_heavy_job_active": true,
-    "gz_sim_normal_running": true,
-    "remote_CI_running": false,
-    "Root_session": 99483,
-    "Root_launch_tool": "a60e61",
+    "heavy_job_active": false,
+    "local_heavy_job_active": false,
+    "gz_sim_normal_running": false,
+    "remote_CI_running": true,
+    "Root_session": 53561,
+    "Root_launch_tool": "3aca63",
     "Root_terminal_tool": null,
     "actual_Git_exit_code": null,
     "actual_controller_exit_code": null,
-    "normal_result": null,
-    "commit": null,
+    "normal_result": {
+      "filename": "result.json",
+      "sha256": "7476eafb31d327c3a6e23b22232e762d15b7bed6488e3d2c018648fc116922e8",
+      "bytes": 11669,
+      "mode": 436
+    },
+    "commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
     "current_Main_basis": "738022576eb508d07881bc05c231160f71c8b1d8",
     "basis_tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
     "current_staged_Source_tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
@@ -20793,7 +20803,7 @@
     "component_Source_reviews_clear": true,
     "shared_Root_Source_joins_complete": true,
     "progress_record": "current_cpp_only_latest_Main_reintegration_Source",
-    "current_blocker": "FULL_HOOK_RUNNING_OUTCOME_UNKNOWN_OWNER_QUESTIONS_PENDING",
+    "current_blocker": "HOSTED_CI_RUNNING_OFFICIAL_AND_MERGE_PENDING",
     "qualification_inherited": false,
     "qualified": false,
     "accepted": false,
@@ -20814,7 +20824,7 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "Reviewed newer-Main C++-only Source is now running the full staged hook under existing local authority. Its result, exit, commit and qualification are unknown. Both owner questions remain pending; no early draft approval or publication is inferred. The prior f0a5 local pass remains Source-bound and separate.",
+    "observation_role": "Exact newer-Main C++-only Source passed full hook and independent retained DATA, then was published as a checked review ref. Automatic push CI is in progress with unknown outcome. Early-draft questions remain unanswered but the unused exception is not a blocker for this serial path. No Main/official/phase acceptance is claimed.",
     "current_Source_bytes": 157659395,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
@@ -20847,12 +20857,12 @@
       "scope": "Genuine first launcher method failure; result remains failed. No product/test outcome was produced."
     },
     "Root_actual": {
-      "filename": "hook-normal-root-active.json",
-      "sha256": "e6c1f9d8f7dd86de57b4769176f8dfca6bd2a4d21a601ff9042e26b45cd5c32a",
-      "bytes": 707,
+      "filename": "watch-root-active.json",
+      "sha256": "25f3337b311824b532f5c1c261df350f546f5d5766f4e5cdcc7f045c401f6389",
+      "bytes": 938,
       "mode": 436
     },
-    "latest_executed_normal_role": "Current reviewed738/4a0 full hook is actually running; no final outcome. Exact prior f0a5 pass remains unchanged/unaccepted and is not inherited.",
+    "latest_executed_normal_role": "Current99ebe/4a0/738 full hook PASSED through serial commit/adoption; independent retained DATA PASSED. Exact checked review is public and its hosted CI is in progress, not accepted.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -20994,16 +21004,11 @@
       },
       "independent_failure_DATA_review": "Not separately supplied; actual Root terminal/result and observed failure bound."
     },
-    "current_method_scope": "Actual full staged hook under existing local authority. Pending early-draft exception is not approved; no Source commit or publication before ordinary passing-hook conditions absent approval.",
+    "current_method_scope": "One Root read-only gh CI watch on exact automatic run; no local product tests, retry or dispatch. Checked publication completed through ordinary serial local-pass path.",
     "current_method_result": null,
     "older_L_hosted_operation_role": "current_parallel_Source.independent_Python_Source.current_review_publication.hosted",
-    "method_source": {
-      "filename": "run-hook-normal-root-released.py",
-      "sha256": "2812e1122f89537d3191b1eef25a20f248c7305b60d3ba2539c45b146fc43281",
-      "bytes": 36310,
-      "mode": 436
-    },
-    "watcher_actual_scope": "Root alone watches full hook session99483; no duplicate reporter job.",
+    "method_source": null,
+    "watcher_actual_scope": "Root alone watches CI session53561; both jobs entered verify.py after setup. Whole result unknown; no reporter watch.",
     "historical_predecessor_current_normal": {
       "state": "ACTUAL_N_FULL_NORMAL_AND_SEPARATE_LOCAL_DATA_CLEAR",
       "Root_launch_tool": "efd9b5",
@@ -21234,7 +21239,7 @@
       "Main_promoted": false
     },
     "source_base_commit": "738022576eb508d07881bc05c231160f71c8b1d8",
-    "current_Source_private": true,
+    "current_Source_private": false,
     "scope_decision": "Expanded D34 removes all owned C++ source and dedicated infrastructure; retained wire/product gates require fresh applicable proof.",
     "historical_C3_runtime_failure_observation": {
       "state": "FIVE_WIRE_TEST_FAILURES_OBSERVED_FULL_NORMAL_STILL_ACTIVE",
@@ -21298,12 +21303,12 @@
       "missing_final_renderer_or_coverage_roles": 35,
       "scope": "Confirmed selector refusal is distinct from unresolved LLVM warning cause. Available transcripts do not supply complete qualification; C6 whole cycle remains FAILED."
     },
-    "latest_completed_cycle_Source_tree": "90804c97b602c4159cf024f5725dad470b4a2843",
+    "latest_completed_cycle_Source_tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
     "current_Source_role": "current_cpp_only_latest_Main_reintegration_Source",
     "Source_identity_scope": "Reviewed current Main738 integration tree4a0bb242/4255files157659395bytes; exact newer physics and retired Source preserved, no productionRust/Pythonfeaturedelta. No current qualification.",
-    "Root_actual_role": "Genuine current full staged hook active receipt; exact completed b739 normal actual remains explicitly retained.",
-    "current_CI_watch_session": null,
-    "current_CI_run_url": null,
+    "Root_actual_role": "Genuine current sole read-only hosted CI watch active receipt; completed checked-publication actual/result/source explicitly retained.",
+    "current_CI_watch_session": 53561,
+    "current_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
     "retained_normal_launch_actual": {
       "sha256": "d2d31278bbf5e9e8e7ac114b52b5346b0c7f395aaa80618a1268dc96b181ff21",
       "bytes": 774,
@@ -21338,6 +21343,30 @@
       "filename": "normal-root-actual.json",
       "sha256": "ec70658e1bc7088dff1211a048004162f383d6931cea4fd1f9c6e0a9a9fd869c",
       "bytes": 835,
+      "mode": 436
+    },
+    "retained_current_full_hook_active_actual": {
+      "filename": "hook-normal-root-active.json",
+      "sha256": "e6c1f9d8f7dd86de57b4769176f8dfca6bd2a4d21a601ff9042e26b45cd5c32a",
+      "bytes": 707,
+      "mode": 436
+    },
+    "retained_checked_review_publication_actual": {
+      "filename": "publication-root-actual.json",
+      "sha256": "6d0b63b613e86b99978d4f45453c957834f35c6c8f9162685bca31cace1134b4",
+      "bytes": 906,
+      "mode": 436
+    },
+    "retained_checked_review_publication_result": {
+      "filename": "result.json",
+      "sha256": "3066eb0ace2e7db84e8fa7982c478c5c0b0a9d9714630cd662ebe04908af0551",
+      "bytes": 31001,
+      "mode": 436
+    },
+    "retained_checked_review_publication_source": {
+      "filename": "publish-checked-cpp-review-ref-root-released.py",
+      "sha256": "3193827a0ca0d028df8caac5a9b5089b36aec57ec6bf4fbd3727a55bb5c5eece",
+      "bytes": 24961,
       "mode": 436
     }
   },
@@ -27733,7 +27762,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish the running full staged hook on reviewed newer-Main Source, then strict retained DATA and exact hosted/official proof before coordinated merge. Both owner questions remain unanswered; no early draft publication is approved.",
+  "current_development_task": "Finish exact hosted CI for the checked public C++ review, then retain matching originals, complete official proof and guarded Main merge. The ordinary serial path used no early-publication exception; optional Python release and queued 1.0 stay separate.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -33151,7 +33180,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "current_wave_projection_scope": "Reviewed newer-Main C++-only Source is now running the full staged hook under existing local authority. Its result, exit, commit and qualification are unknown. Both owner questions remain pending; no early draft approval or publication is inferred. The prior f0a5 local pass remains Source-bound and separate.",
+  "current_wave_projection_scope": "Exact newer-Main C++-only Source passed full hook and independent retained DATA, then was published as a checked review ref. Automatic push CI is in progress with unknown outcome. Early-draft questions remain unanswered but the unused exception is not a blocker for this serial path. No Main/official/phase acceptance is claimed.",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -37409,7 +37438,7 @@
     "scope": "New exact scope; prior cleanup authorization/scope not reused. Future admission stays mandatory."
   },
   "current_cpp_only_latest_Main_reintegration_Source": {
-    "state": "CPP_ONLY_NEWER_MAIN_FULL_STAGED_HOOK_ACTIVE",
+    "state": "CPP_ONLY_LOCAL_HOOK_DATA_PASSED_REVIEW_PUBLIC_HOSTED_RUNNING",
     "recorded_at": "2026-12-08T03:56:07+00:00",
     "official_Main": {
       "commit": "738022576eb508d07881bc05c231160f71c8b1d8",
@@ -37435,7 +37464,7 @@
     "new_parent": "738022576eb508d07881bc05c231160f71c8b1d8",
     "preserve": "New Main physics and all existing retirement/wire requirements",
     "new_final_tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
-    "new_checks_or_outcomes": "RUNNING_NO_RESULT",
+    "new_checks_or_outcomes": "LOCAL_HOOK_DATA_PASSED_HOSTED_IN_PROGRESS",
     "old_local_DATA_or_review_publication_executed": false,
     "old_followups": "HELD_TO_AVOID_SUPERSEDED_HOSTED_WORK",
     "coordination": {
@@ -37445,56 +37474,20 @@
     },
     "parallel_local_CI_draft_publication_exception": {
       "state": "SOURCE_PREPARATION_ONLY_NOT_APPROVED_OR_RELEASED",
-      "current_rule": "AGENTS pre-publication verification remains applicable"
+      "current_rule": "AGENTS pre-publication verification remains applicable",
+      "disposition": "Unanswered but unused/moot for this serial checked-publication path; no new approval required or inferred"
     },
-    "heavy_job_active": true,
+    "heavy_job_active": false,
     "qualified": false,
     "accepted": false,
     "merged": false,
-    "worktree_name": "gz-sim-cpp-removal-main-738-integration-20261207",
-    "HEAD": "738022576eb508d07881bc05c231160f71c8b1d8",
+    "HEAD": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
     "final_staged_tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
-    "whole_Source_review_complete": true,
-    "normal_invoked": true,
-    "current_normal": {
-      "state": "FULL_STAGED_HOOK_RUNNING_OUTCOME_UNKNOWN",
-      "Root_launch_tool": "a60e61",
-      "Root_session": 99483,
-      "Root_terminal_tool": null,
-      "source": {
-        "filename": "run-hook-normal-root-released.py",
-        "sha256": "2812e1122f89537d3191b1eef25a20f248c7305b60d3ba2539c45b146fc43281",
-        "bytes": 36310,
-        "mode": 436
-      },
-      "tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
-      "parent": "738022576eb508d07881bc05c231160f71c8b1d8",
-      "Root_active_actual": {
-        "filename": "hook-normal-root-active.json",
-        "sha256": "e6c1f9d8f7dd86de57b4769176f8dfca6bd2a4d21a601ff9042e26b45cd5c32a",
-        "bytes": 707,
-        "mode": 436
-      },
-      "running": true,
-      "result": null,
-      "actual_exit_code": null,
-      "actual_Git_exit_code": null,
-      "commit": null,
-      "early_draft_exception_approved": false,
-      "scope": "Actual full hook launch on reviewed Source. No final outcome, pass/coverage count, Source commit, publication or qualification is known.",
-      "qualified": false,
-      "accepted": false
-    },
-    "Source_path_comparison": {
-      "new_Main_paths": 30,
-      "retirement_delta_paths": 272,
-      "overlap": 0,
-      "basis": "Release Source inventory; path separation only, no semantic or qualification transfer"
-    },
     "Source_index_sha256": "e0af06db22355cc9055deae1ce30630a1cb34547ac1e320ceb655c8f0efcce9d",
     "Source_bytes_sha256": "92467400eca65658d5fb64e3d897c9c4af0d32dabeeca06082e91bb2a53b0198",
     "Source_files": 4255,
     "Source_bytes": 157659395,
+    "whole_Source_review_complete": true,
     "whole_Source_review": "Root and Depth CLEAR",
     "formatter": {
       "Root_launch_tool": "4a5c68",
@@ -37510,8 +37503,65 @@
       "production_Rust_delta": false,
       "Python_feature_delta": false
     },
+    "normal_invoked": true,
+    "current_normal": {
+      "state": "CPP_ONLY_FULL_HOOK_PASSED_SERIAL_COMMIT_ADOPTED_DATA_PASSED",
+      "Root_launch_tool": "a60e61",
+      "Root_session": 99483,
+      "Root_terminal_tool": "20fe1f",
+      "source": {
+        "filename": "run-hook-normal-root-released.py",
+        "sha256": "2812e1122f89537d3191b1eef25a20f248c7305b60d3ba2539c45b146fc43281",
+        "bytes": 36310,
+        "mode": 436
+      },
+      "tree": "4a0bb242e5eec245a53b1e0d6cd62faa3422b63f",
+      "parent": "738022576eb508d07881bc05c231160f71c8b1d8",
+      "Root_active_actual": {
+        "filename": "hook-normal-root-active.json",
+        "sha256": "e6c1f9d8f7dd86de57b4769176f8dfca6bd2a4d21a601ff9042e26b45cd5c32a",
+        "bytes": 707,
+        "mode": 436
+      },
+      "running": false,
+      "result": {
+        "filename": "result.json",
+        "sha256": "7476eafb31d327c3a6e23b22232e762d15b7bed6488e3d2c018648fc116922e8",
+        "bytes": 11669,
+        "mode": 436
+      },
+      "actual_exit_code": 0,
+      "commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
+      "early_draft_exception_approved": false,
+      "scope": "Required full hook and independent retained DATA passed on exact99ebe/4a0/738. H4016/R3374 are overlapping profile passes, not global/accepted counts; general Python323. Hosted/official proof and guarded Main merge remain pending; no acceptance.",
+      "qualified": false,
+      "accepted": false,
+      "actual_hook_exit_code": 0,
+      "child_reaped": true,
+      "Root_actual": {
+        "filename": "hook-normal-root-actual.json",
+        "sha256": "62d9b4439968760a33bc449e6c026a175d237ad88c7f0fc757af6891128d40ae",
+        "bytes": 856,
+        "mode": 436
+      },
+      "elapsed_seconds": 7695.6164935329,
+      "serial_posthook_commit_creation_exit_code": 0,
+      "serial_adoption_exit_code": 0,
+      "Source_and_basis_closure": true,
+      "errors": [],
+      "capacity_faults": [],
+      "sidecar": false,
+      "final_resources": {
+        "SSD_free_bytes": 143874805760,
+        "SHM_free_bytes": 30936674304,
+        "runtime_free_bytes": 6731243520,
+        "MemAvailable_bytes": 60125261824,
+        "scope": "Actual final run sample, not fresh future admission"
+      },
+      "early_publication_used": false
+    },
     "normal_procedure": {
-      "state": "SOURCE_REVIEWED_RELEASED_FULL_HOOK_RUNNING",
+      "state": "FULL_HOOK_PASSED_SERIAL_COMMIT_ADOPTED_DATA_PASSED",
       "source": {
         "filename": "run-hook-normal-root-released.py",
         "sha256": "2812e1122f89537d3191b1eef25a20f248c7305b60d3ba2539c45b146fc43281",
@@ -37519,13 +37569,19 @@
         "mode": 436
       },
       "actual": {
+        "filename": "hook-normal-root-actual.json",
+        "sha256": "62d9b4439968760a33bc449e6c026a175d237ad88c7f0fc757af6891128d40ae",
+        "bytes": 856,
+        "mode": 436
+      },
+      "can_run_without_early_publication": true,
+      "commit_adoption_after_pass_if_no_approved_draft": true,
+      "launch_actual": {
         "filename": "hook-normal-root-active.json",
         "sha256": "e6c1f9d8f7dd86de57b4769176f8dfca6bd2a4d21a601ff9042e26b45cd5c32a",
         "bytes": 707,
         "mode": 436
-      },
-      "can_run_without_early_publication": true,
-      "commit_adoption_after_pass_if_no_approved_draft": true
+      }
     },
     "draft_publisher": {
       "state": "HELD_SOURCE_PREPARATION",
@@ -37548,10 +37604,145 @@
       "existing_local_check_authority": "Local full checks may proceed after reviewed admission without early publication; post-hook commit/adoption only after pass absent approved draft exception"
     },
     "snapshot": {
+      "filename": "staged-source-state.json",
       "sha256": "c8f1df08e41023c4f82cc9ac91863352a7fcbaaba899874561c6d889949954b3",
       "bytes": 269,
-      "mode": 436,
-      "filename": "staged-source-state.json"
-    }
+      "mode": 436
+    },
+    "local_commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
+    "independent_retained_DATA": {
+      "state": "INDEPENDENT_RETAINED_DATA_PASSED",
+      "Root_launch_tool": "35fb99",
+      "Root_session": 80472,
+      "Root_terminal_tool": "ff99f4",
+      "actual_exit_code": 0,
+      "elapsed_seconds": 30.912523,
+      "Source": {
+        "sha256_prefix": "549758e8",
+        "bytes": 72663,
+        "held_sha256_prefix": "07c0",
+        "held_bytes": 72664,
+        "release_difference": "Sole execution flag inverse"
+      },
+      "report": {
+        "filename": "cpp-only-retained-audit.json",
+        "sha256": "a2b0f7179a295f0d576c14664573e51c39e9611adee2bb44efff00620409f890",
+        "bytes": 807461,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "cpp-only-retained-audit-root-actual.json",
+        "sha256": "a87ee88531d06278b56eea5b7558b5cfc532074136bbd1483f95361ffa34003a",
+        "bytes": 876,
+        "mode": 436
+      },
+      "Root_actual_state": "CPP_ONLY_RETAINED_DATA_ROOT_TERMINAL",
+      "RAW_groups_once": [
+        1353,
+        1764,
+        57,
+        168
+      ],
+      "all_four_RAW_byte_exact": true,
+      "post_closure": true,
+      "profile_passes": {
+        "headless": 4016,
+        "renderer": 3374,
+        "scope": "Per-profile passing observations overlap; not a unique/global or accepted metric"
+      },
+      "general_Python_tests": 323,
+      "strict_Source_parent_coverage_gates": "CLEAR",
+      "products_replayed": false,
+      "Main_before_review_observation": {
+        "result_sha256_prefix": "ef709b",
+        "actual_exit_code": 0,
+        "Main": "738022576eb508d07881bc05c231160f71c8b1d8",
+        "scope": "Root actual Main-before-review-read/result.json attestation"
+      },
+      "qualified": false,
+      "accepted": false,
+      "scope": "Independent retained DATA passed for exact99ebe/4a0/738. Hosted CI, official proof and Main merge remain pending; no accepted quality transfer."
+    },
+    "review_publication": {
+      "state": "CHECKED_REVIEW_PUBLICATION_PASSED",
+      "Root_launch_tool": "f99a1b",
+      "Root_session": 35756,
+      "Root_terminal_tool": "df4ab9",
+      "actual_exit_code": 0,
+      "commands": 13,
+      "all_commands_zero_and_reaped": true,
+      "source": {
+        "filename": "publish-checked-cpp-review-ref-root-released.py",
+        "sha256": "3193827a0ca0d028df8caac5a9b5089b36aec57ec6bf4fbd3727a55bb5c5eece",
+        "bytes": 24961,
+        "mode": 436
+      },
+      "held_source": {
+        "sha256_prefix": "edaef216",
+        "bytes": 24962
+      },
+      "result": {
+        "filename": "result.json",
+        "sha256": "3066eb0ace2e7db84e8fa7982c478c5c0b0a9d9714630cd662ebe04908af0551",
+        "bytes": 31001,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "publication-root-actual.json",
+        "sha256": "6d0b63b613e86b99978d4f45453c957834f35c6c8f9162685bca31cace1134b4",
+        "bytes": 906,
+        "mode": 436
+      },
+      "review_branch": "review/cpp-removal-main-738-20261207-checked",
+      "commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
+      "review_url": "https://github.com/gazebosim-rs/gz-sim-rs/tree/review/cpp-removal-main-738-20261207-checked",
+      "early_publication_used": false,
+      "serial_path": "Full hook and independent retained DATA completed before exact review publication",
+      "Main_changed": false,
+      "accepted": false,
+      "scope": "Source code now public on exact checked review ref only, no Main/official/phase acceptance"
+    },
+    "hosted_CI": {
+      "state": "AUTOMATIC_PUSH_HOSTED_CI_IN_PROGRESS",
+      "run_id": 48004428865,
+      "attempt": 1,
+      "head_commit": "99ebe0bcd5ca86695a050c21fb9a265080bed5f8",
+      "branch": "review/cpp-removal-main-738-20261207-checked",
+      "workflow_path": "ci.yml",
+      "event": "push",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
+      "Root_discovery_tool": "052d74",
+      "actual_discovery_exit_code": 0,
+      "watch": {
+        "state": "ROOT_SOLE_READ_ONLY_CI_WATCH_ACTIVE",
+        "Root_launch_tool": "3aca63",
+        "Root_session": 53561,
+        "Root_terminal_tool": null,
+        "actual_exit_code": null,
+        "Root_active_actual": {
+          "filename": "watch-root-active.json",
+          "sha256": "25f3337b311824b532f5c1c261df350f546f5d5766f4e5cdcc7f045c401f6389",
+          "bytes": 938,
+          "mode": 436
+        },
+        "observed_jobs": {
+          "verify-core": 147267118031,
+          "verify-renderer": 147267117582
+        },
+        "bounded_observation": "Both jobs passed checkout/toolchain/shared APT/userns/Vulkan setup and entered scripts/verify.py; no terminal result",
+        "rerun_or_dispatch": false,
+        "local_product_tests_running": false
+      },
+      "rerun_or_dispatch": false,
+      "scope": "Actual automatic run discovered once; no hosted outcome, original retention or official proof yet"
+    },
+    "merge": {
+      "state": "HELD_PENDING_REQUIRED_PROOF",
+      "merged": false,
+      "accepted": false
+    },
+    "Source_private": false
   }
 }
