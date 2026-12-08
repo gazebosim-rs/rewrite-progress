@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-08T20:12:23+00:00",
+  "updated_at": "2026-12-08T22:46:18+00:00",
   "state": "active",
-  "summary": "The new full check cycle is running. Its 324-test Python substep passed; Rust/runtime checks and final gates continue. All 24 required registry declarations remain; no overall result, acceptance or merge.",
+  "summary": "Current local checks and independent DATA passed. The exact checked review is public and its automatic CI is running. Hosted/official proof and guarded Main merge remain; no acceptance.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-python",
-      "title": "Run full checks on the reviewed camera-registry correction",
-      "detail": "One Root-owned full check cycle is running. Its 324-test Python substep passed in 55.724 s; Rust/runtime checks continue, with no overall result or coverage yet."
+      "title": "Finish CI for the checked C++ removal review",
+      "detail": "Exact automatic CI 48178229195 attempt 1 is running for the checked review under Root\u2019s sole watch. No terminal result or job-step success is claimed."
     },
     {
       "id": "migration-core",
-      "title": "Preserve failed-run evidence and finish exact proof",
-      "detail": "C14 failed one registry consistency test before qualification. Current C15 results are unknown; independent audit, successful hosted/official proof and guarded Main merge remain."
+      "title": "Complete official proof and guarded Main merge",
+      "detail": "Only after actual whole-CI success retain matching originals for exact official audit. Local passes, public review and 24 required declarations do not imply acceptance."
     }
   ],
   "accepted_slices": [
@@ -1030,12 +1030,12 @@
     }
   ],
   "remaining": [
-    "Finish the full check cycle and independent retained audit on this exact source.",
-    "Complete checked review, successful hosted/official proof and guarded Main merge.",
+    "Finish exact hosted CI; retain matching originals only after actual whole-run success.",
+    "Complete official proof and fresh guarded Main merge before acceptance.",
     "Keep optional Python separate; start queued 1.0 after current delivery acceptance."
   ],
   "blockers": [
-    "Full checks are running; no result yet. The linked commit is this candidate\u2019s Main base, not a check result. Hosted/official proof and a guarded merge remain."
+    "Exact checked-review CI is running; no terminal result yet. Official proof and fresh guarded Main merge remain. Local passes and the public review do not imply acceptance."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -17503,15 +17503,20 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-08T20:12:23+00:00",
-    "state": "C15_FULL_NORMAL_ACTIVE_C14_FAILED_REGISTRY_CASE_RETAINED",
+    "as_of": "2026-12-08T22:46:18+00:00",
+    "state": "C15_LOCAL_PROOF_CHECKED_REVIEW_PASSED_CI_RUNNING_OUTCOME_UNKNOWN",
     "count": null,
-    "count_scope": "Current C15 fullnormal is active. Python substep observed324/55.724s/OK; no Rust/profile or full-cycle failure census yet. Retired C14 mandatoryPython323 had one registry mismatch24vs21; earlier hosted failures remain predecessor-only.",
+    "count_scope": "Exact current normal/DATA observe zero failed per-profile cases, with overlapping H4054/R3403/P324 counts, not accepted/global metrics. Current hosted outcome unknown; prior C14registry/C12hosted failures remain retained.",
     "current_Source_role": "current_camera_RGB_registry_correction_Source",
     "historical_C4_failure_role": "historical_C4_process_identity_failed_normal",
-    "whole_normal_result": null,
+    "whole_normal_result": {
+      "filename": "result.json",
+      "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+      "bytes": 12375,
+      "mode": 436
+    },
     "actual_exit_code": null,
-    "scope": "Current C15 check is unqualified and unknown. Preserve exact actual C14 normalfailure, unrun C13 and C12 hostedfailure separately; no pass transfer.",
+    "scope": "Current exact localnormal/strict/DATA and checkedpublication passed; new CI is activeunknown. No hosted, official, Main or acceptance inference.",
     "latest_completed_failure_role": "current_cpp_main_c538_reintegration_Source.current_normal",
     "hosted_watch_terminal": {
       "filename": "watch-root-actual.json",
@@ -17519,9 +17524,14 @@
       "bytes": 923,
       "mode": 436
     },
-    "actual_exit_scope": "C15 controller/session38374 active/noexit. C14 actualnormal1/reaped, noadopt/capfault; older C12 watch1/wholeCI failure and capturemethods0/1 remain separate.",
-    "local_passed_normal_role": "current_cpp_main_c572_reintegration_Source.current_normal",
-    "current_CPP_normal_result": null,
+    "actual_exit_scope": "Current localnormal0/DATAmethod2=0/checkedpublication0; newCIwatch1332 active/noexit. Method1preflight1 and initial0da schema-draft preserved without auditreplay.",
+    "local_passed_normal_role": "current_camera_RGB_registry_correction_Source.current_normal",
+    "current_CPP_normal_result": {
+      "filename": "result.json",
+      "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+      "bytes": 12375,
+      "mode": 436
+    },
     "predecessor_watch_exit_code": 1,
     "historical_prior_C7_hosted_watch_terminal": {
       "sha256": "a2f2072c69954022b7b29ca1a4ef897a1a5f20be7fdc2da67ada1d26b169c443",
@@ -17530,7 +17540,12 @@
       "filename": "terminal.json"
     },
     "hosted_watch_terminal_scope": "Genuine current C12 predecessor watchterminal ee95dc06, not old4800watch edef nor neutralcapturemethod0.",
-    "current_normal_result": null,
+    "current_normal_result": {
+      "filename": "result.json",
+      "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+      "bytes": 12375,
+      "mode": 436
+    },
     "predecessor_CI_failed_case_count": 1,
     "predecessor_C10_whole_normal_result": {
       "filename": "result.json",
@@ -17540,7 +17555,7 @@
     },
     "predecessor_C10_local_normal_role": "current_cpp_only_latest_Main_reintegration_Source.current_normal",
     "predecessor_C11_local_passed_normal_role": "current_cpp_renderer_lifecycle_witness_correction_Source.current_normal",
-    "current_normal_alias_scope": "Current C15 result pointers staynull until actualterminal; explicit C14failednormal and predecessor C12passednormal remain retained.",
+    "current_normal_alias_scope": "All current normal pointers identify passed C15normal3821 only; older C12 localpass and C14failure remain explicit predecessor roles.",
     "predecessor_C12_passed_normal_result": {
       "filename": "result.json",
       "sha256": "01563dbd5c2fc5fb8438954bbdf73a7c242601ce5609ec39911e6118b9397ac8",
@@ -17598,6 +17613,14 @@
       "mode": 436
     },
     "current_partial_progress": {
+      "state": "LOCAL_NORMAL_DATA_AND_CHECKED_PUBLICATION_PASSED_CI_ACTIVE_UNKNOWN",
+      "local_normal_role": "current_camera_RGB_registry_correction_Source.current_normal",
+      "DATA_role": "current_camera_RGB_registry_correction_Source.independent_retained_DATA",
+      "publication_role": "current_camera_RGB_registry_correction_Source.review_publication",
+      "CI_role": "current_camera_RGB_registry_correction_Source.hosted_CI",
+      "whole_CI_result": null
+    },
+    "historical_C15_active_normal_partial_progress": {
       "state": "PYTHON_SUBSTEP_SUMMARY_OK_RUST_RUNTIME_CONTINUING_WHOLE_NORMAL_UNKNOWN",
       "Python_substep": {
         "tests": 324,
@@ -17608,7 +17631,8 @@
       "observation_basis": "Root supplied retained stderr observation; reporting agent did not read active outputs.",
       "whole_normal_result": null,
       "current_normal_still_active": true
-    }
+    },
+    "latest_failed_audit_method_role": "current_camera_RGB_registry_correction_Source.independent_DATA_method_history[0]"
   },
   "historical_pre_M88_M89_active_work_cards": [
     {
@@ -19182,7 +19206,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Finish the current full check cycle and exact independent audit, then checked review, successful whole hosted/official proof and guarded Main merge. Keep optional Python separate and queued 1.0 after current delivery acceptance.",
+    "current_action": "Finish exact checked-review CI; after actual whole-run success retain matching originals for official audit, then fresh guarded Main merge before acceptance. Optional Python remains separate; queued 1.0 follows current delivery acceptance.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -20857,20 +20881,25 @@
     }
   },
   "current_verification_operation": {
-    "state": "C15_REVIEWED_REGISTRY_SYNC_FULL_NORMAL_RUNNING",
+    "state": "C15_EXACT_CHECKED_REVIEW_CI_RUNNING",
     "repository": "gz-sim-rs",
     "running": true,
-    "heavy_job_active": true,
-    "local_heavy_job_active": true,
-    "gz_sim_normal_running": true,
-    "remote_CI_running": false,
-    "Root_session": 38374,
-    "Root_launch_tool": "c226b8",
+    "heavy_job_active": false,
+    "local_heavy_job_active": false,
+    "gz_sim_normal_running": false,
+    "remote_CI_running": true,
+    "Root_session": 1332,
+    "Root_launch_tool": "d6b4d2",
     "Root_terminal_tool": null,
     "actual_Git_exit_code": null,
     "actual_controller_exit_code": null,
-    "normal_result": null,
-    "commit": null,
+    "normal_result": {
+      "filename": "result.json",
+      "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+      "bytes": 12375,
+      "mode": 436
+    },
+    "commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
     "current_Main_basis": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
     "basis_tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
     "current_staged_Source_tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
@@ -20880,7 +20909,7 @@
     "component_Source_reviews_clear": true,
     "shared_Root_Source_joins_complete": true,
     "progress_record": "current_camera_RGB_registry_correction_Source",
-    "current_blocker": "FULL_NORMAL_RUNNING_NO_RESULT",
+    "current_blocker": "EXACT_CHECKED_CI_RUNNING_OFFICIAL_AND_MAIN_GUARDS_PENDING",
     "qualification_inherited": false,
     "qualified": false,
     "accepted": false,
@@ -20901,7 +20930,7 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "The reviewed registry correction keeps all 21 prior RGB cases plus 3 mandatory port controls: 24 declarations, not passes. One actual full check runs under Root session 38374; results and coverage are unknown. Authorized cleanup and fresh admission restored reserve. C14 registry failure, unrun C13 and C12 hosted failure remain separate; no acceptance or merge.",
+    "observation_role": "Exact C15 full local checks and strict gates passed, independent method2 DATA passed, and the checked review is public. Automatic CI 48178229195 attempt1 on exact 2a05 is running under Root sole watch 1332, with no outcome yet. All 24 RGB declarations stay required; actual profile counts overlap and are not accepted/global metrics. No hosted/official/Main acceptance.",
     "current_Source_bytes": 161650601,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
@@ -20934,12 +20963,12 @@
       "scope": "Genuine first launcher method failure; result remains failed. No product/test outcome was produced."
     },
     "Root_actual": {
-      "filename": "normal-active.json",
-      "sha256": "aafb8fd45050347c22c4b0963abb9ae6d37bbe2b63dcbc2b0d1884d729bafb87",
-      "bytes": 732,
+      "filename": "watch-root-active.json",
+      "sha256": "50c93c6a2568f7e646b1a17ba95995000bd0a5be273a812d5c53f11681d0aab9",
+      "bytes": 1235,
       "mode": 436
     },
-    "latest_executed_normal_role": "Latest finished C14 normal FAILED one mandatoryPython registryassertion24vs21; current C15 fullnormal active unknown. Older C12 local normal/DATA passed only on predecessor Source.",
+    "latest_executed_normal_role": "C15 exact local fullnormal/strict and independentDATA method2 PASSED; checkedreview published, currenthostedCI activeunknown. C14failure retained separately.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -21081,16 +21110,11 @@
       },
       "independent_failure_DATA_review": "Not separately supplied; actual Root terminal/result and observed failure bound."
     },
-    "current_method_scope": "Root-only C15 fullnormal38374 active on reviewed56dbSource. Python324 in55.724s summaryOK observed; Rust/runtime checks continue, no whole outcome.",
+    "current_method_scope": "Root sole inline read-only watch1332 observes exactautomaticCI after localnormal/DATA/checkedpub0. Actual watchresult absent and outcomeunknown; no job IDs or step results claimed.",
     "current_method_result": null,
     "older_L_hosted_operation_role": "current_parallel_Source.independent_Python_Source.current_review_publication.hosted",
-    "method_source": {
-      "filename": "run-hook-normal-root-released.py",
-      "sha256": "9f0723b6409505064bced5456d26701bf2918a33c5130eb5097aee76468653a7",
-      "bytes": 37250,
-      "mode": 436
-    },
-    "watcher_actual_scope": "Root sole current normal38374 active. C14 normalretired1 and C12 wholehostedfailure remain retained, no remoteCI or duplicate watch.",
+    "method_source": null,
+    "watcher_actual_scope": "Root only watches exactC15 CI48178229195 under session1332; no localheavyjob, rerun or dispatch. Outcomeunknown.",
     "historical_predecessor_current_normal": {
       "state": "ACTUAL_N_FULL_NORMAL_AND_SEPARATE_LOCAL_DATA_CLEAR",
       "Root_launch_tool": "efd9b5",
@@ -21321,7 +21345,7 @@
       "Main_promoted": false
     },
     "source_base_commit": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
-    "current_Source_private": true,
+    "current_Source_private": false,
     "scope_decision": "Expanded D34 removes all owned C++ source and dedicated infrastructure; retained wire/product gates require fresh applicable proof.",
     "historical_C3_runtime_failure_observation": {
       "state": "FIVE_WIRE_TEST_FAILURES_OBSERVED_FULL_NORMAL_STILL_ACTIVE",
@@ -21379,12 +21403,12 @@
       "missing_final_renderer_or_coverage_roles": 35,
       "scope": "Confirmed selector refusal is distinct from unresolved LLVM warning cause. Available transcripts do not supply complete qualification; C6 whole cycle remains FAILED."
     },
-    "latest_completed_cycle_Source_tree": "d5c0c49b916350d0a143d4268d97be175bdaa482",
+    "latest_completed_cycle_Source_tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
     "current_Source_role": "current_camera_RGB_registry_correction_Source",
-    "Source_identity_scope": "Exact reviewed private C15 tree56db4ad4/parentc538/4282files161650601bytes; fullnormal active unknown.",
-    "Root_actual_role": "Genuine current C15 fullnormal active receipt, not retired C14 or a terminal result.",
-    "current_CI_watch_session": null,
-    "current_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48067593656",
+    "Source_identity_scope": "Exact checked public2a05/56db/parentc538/4282files161650601bytes; localnormal+DATA clear, hostedunknown, no Main/phaseacceptance.",
+    "Root_actual_role": "Genuine current sole C15 inline CIwatch active receipt; localnormal/publication terminalcards explicitretained, no separate caller Source file claimed.",
+    "current_CI_watch_session": 1332,
+    "current_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195",
     "retained_normal_launch_actual": {
       "sha256": "d2d31278bbf5e9e8e7ac114b52b5346b0c7f395aaa80618a1268dc96b181ff21",
       "bytes": 774,
@@ -21446,23 +21470,23 @@
       "mode": 436
     },
     "proposed_Source_base_commit": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
-    "watched_checked_Source_role": "current_cpp_main_c572_reintegration_Source",
-    "watched_checked_commit": "b6e302b9fbddd72f115528ef153b51f3c7e75a49",
+    "watched_checked_Source_role": "current_camera_RGB_registry_correction_Source",
+    "watched_checked_commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
     "retained_predecessor_CI_watch_active_actual": {
       "filename": "watch-root-active.json",
       "sha256": "25f3337b311824b532f5c1c261df350f546f5d5766f4e5cdcc7f045c401f6389",
       "bytes": 938,
       "mode": 436
     },
-    "current_CI_run_is_predecessor": true,
+    "current_CI_run_is_predecessor": false,
     "retained_predecessor_normal_result": {
       "filename": "result.json",
       "sha256": "7476eafb31d327c3a6e23b22232e762d15b7bed6488e3d2c018648fc116922e8",
       "bytes": 11669,
       "mode": 436
     },
-    "predecessor_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
-    "predecessor_CI_terminal_role": "current_cpp_only_latest_Main_reintegration_Source.hosted_CI.terminal_outcome",
+    "predecessor_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48067593656",
+    "predecessor_CI_terminal_role": "current_cpp_main_c572_reintegration_Source.hosted_CI.formal_terminal",
     "retained_C11_normal_active_actual": {
       "filename": "hook-normal-root-active.json",
       "sha256": "c802575beb13d44e9f2d20f771c57a8211498b581beaa37a916fa81ac942b438",
@@ -21644,12 +21668,94 @@
       "bytes": 6104,
       "mode": 436
     },
-    "current_active_normal": {
-      "state": "C15_FULL_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
-      "running": true,
+    "current_active_normal": null,
+    "retained_C14_normal_active_actual": {
+      "filename": "normal-active.json",
+      "sha256": "b1d8118a41d138efe56e8ad8919ab8d713a22f3b0ad504439b0b20f7a73c6a1a",
+      "bytes": 722,
+      "mode": 436
+    },
+    "retained_C14_failed_normal_actual": {
+      "filename": "hook-normal-root-actual.json",
+      "sha256": "a9a5d17f56275742b27715df6f92fb78aeacd92f29629ac6117355c2242a5b37",
+      "bytes": 848,
+      "mode": 436
+    },
+    "retained_C14_failed_normal_result": {
+      "filename": "result.json",
+      "sha256": "f29b8899b41cea9d67b0d7842f35208039e3800b071a3be83499a13bb856e8de",
+      "bytes": 9649,
+      "mode": 436
+    },
+    "latest_completed_cycle_scope": "Latest completed cycle is C15 localnormalPASSED on56db; independentDATA passed separately. C14failedcycle remains retained historical.",
+    "current_partial_progress": {
+      "state": "LOCAL_NORMAL_DATA_AND_CHECKED_PUBLICATION_PASSED_CI_ACTIVE_UNKNOWN",
+      "local_normal_role": "current_camera_RGB_registry_correction_Source.current_normal",
+      "DATA_role": "current_camera_RGB_registry_correction_Source.independent_retained_DATA",
+      "publication_role": "current_camera_RGB_registry_correction_Source.review_publication",
+      "CI_role": "current_camera_RGB_registry_correction_Source.hosted_CI",
+      "whole_CI_result": null
+    },
+    "retained_C15_normal_active_actual": {
+      "filename": "normal-active.json",
+      "sha256": "aafb8fd45050347c22c4b0963abb9ae6d37bbe2b63dcbc2b0d1884d729bafb87",
+      "bytes": 732,
+      "mode": 436
+    },
+    "retained_C15_normal_source": {
+      "filename": "run-hook-normal-root-released.py",
+      "sha256": "9f0723b6409505064bced5456d26701bf2918a33c5130eb5097aee76468653a7",
+      "bytes": 37250,
+      "mode": 436
+    },
+    "retained_C15_passed_normal_result": {
+      "filename": "result.json",
+      "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+      "bytes": 12375,
+      "mode": 436
+    },
+    "retained_C15_passed_normal_actual": {
+      "filename": "hook-normal-root-actual.json",
+      "sha256": "db668c205c6a414c4b90cd5b4573ff866e25a70be9a857f3b9c15d6082463798",
+      "bytes": 870,
+      "mode": 436
+    },
+    "retained_C15_active_normal_Python_substep_progress": {
+      "state": "PYTHON_SUBSTEP_SUMMARY_OK_RUST_RUNTIME_CONTINUING_WHOLE_NORMAL_UNKNOWN",
+      "Python_substep": {
+        "tests": 324,
+        "elapsed_seconds": 55.724,
+        "summary": "OK",
+        "scope": "Root genuine retained hook.stderr lines388\u2013392, followed by Rust compilation. Observed substep only, not a fullnormal/coverage/DATA or accepted metric."
+      },
+      "observation_basis": "Root supplied retained stderr observation; reporting agent did not read active outputs.",
+      "whole_normal_result": null,
+      "current_normal_still_active": true
+    },
+    "retained_C15_checked_publication_actual": {
+      "filename": "publication-root-actual.json",
+      "sha256": "c1ae735893f99e6e404ca9ff8f7dea1b08ecbe847e6230c1fadfa7de65692811",
+      "bytes": 909,
+      "mode": 436
+    },
+    "retained_C15_checked_publication_result": {
+      "filename": "result.json",
+      "sha256": "a9744d8f9a433ff2a0fda52549da9a6640f98ed0165e3660425d4bbeaafbfb38",
+      "bytes": 31621,
+      "mode": 436
+    },
+    "retained_C15_checked_publication_source": {
+      "filename": "publish-checked-review-ref-root-released.py",
+      "sha256": "d56cedf5ea0fc00a518ff2309e8f91c4a3ea6ec28093239d6263045ac5d1a90b",
+      "bytes": 25195,
+      "mode": 436
+    },
+    "retained_completed_normal": {
+      "state": "C15_FULL_NORMAL_AND_INDEPENDENT_DATA_PASSED",
+      "running": false,
       "Root_launch_tool": "c226b8",
       "Root_session": 38374,
-      "Root_terminal_tool": null,
+      "Root_terminal_tool": "4cc260",
       "source": {
         "filename": "run-hook-normal-root-released.py",
         "sha256": "9f0723b6409505064bced5456d26701bf2918a33c5130eb5097aee76468653a7",
@@ -21671,12 +21777,31 @@
       },
       "source_base_commit": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
       "tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
-      "result": null,
-      "actual_exit_code": null,
-      "commit": null,
-      "profile_counts": null,
-      "Python_suite_count": null,
-      "coverage_result": null,
+      "result": {
+        "filename": "result.json",
+        "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+        "bytes": 12375,
+        "mode": 436
+      },
+      "actual_exit_code": 0,
+      "commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
+      "profile_counts": {
+        "headless": {
+          "passed": 4054,
+          "failed": 0,
+          "ignored": 44,
+          "summary_rows": 670
+        },
+        "renderer": {
+          "passed": 3403,
+          "failed": 0,
+          "ignored": 135,
+          "summary_rows": 654
+        },
+        "scope": "Actual per-profile observations validated by current DATA; profiles overlap and are not unique/global or accepted metrics."
+      },
+      "Python_suite_count": 324,
+      "coverage_result": "WHOLE_STRICT_GATE_AND_CURRENT_INDEPENDENT_DATA_CLEAR",
       "previous_target_writer": {
         "scope": "Retired FAILED C14 custody only, not qualification",
         "Source_tree": "d5c0c49b916350d0a143d4268d97be175bdaa482",
@@ -21696,8 +21821,29 @@
         "held_sha256": "f65f17089cc9a41a36ea9c1dcaa63ff874c9247181b6085f49430e50149f07ea",
         "actual_exit_code": 1
       },
-      "scope": "One actual C15 fullnormal active under Root-only watch38374. Observed Python324/55.724s summaryOK, followed by Rust/runtime compilation/checks; no whole result, profile coverage, commit, DATA or acceptance inferred.",
-      "partial_progress": {
+      "scope": "Exact C15 fullnormal0/adopted2a05 and independentDATA0 passed; P324/H4054/R3403 auditedprofile observations overlap and are not unique/globalacceptedmetrics. Checkedreview public; exactnewhostedCI activeunknown, official/Mainacceptance pending.",
+      "child_reaped": true,
+      "elapsed_seconds": 7757.180508444086,
+      "Root_actual": {
+        "filename": "hook-normal-root-actual.json",
+        "sha256": "db668c205c6a414c4b90cd5b4573ff866e25a70be9a857f3b9c15d6082463798",
+        "bytes": 870,
+        "mode": 436
+      },
+      "adopted": true,
+      "Source_basis_prepost_exact": true,
+      "errors": [],
+      "capacity_faults": [],
+      "no_sidecar": true,
+      "checks_passed": true,
+      "independent_DATA_result": {
+        "filename": "cpp-only-retained-audit.json",
+        "sha256": "bfcc714e999c704584926f4e223156969ddd26684638cef0d378a46577a479d6",
+        "bytes": 814793,
+        "mode": 436
+      },
+      "metadata_inventory_result": null,
+      "historical_active_Python_substep_observation": {
         "state": "PYTHON_SUBSTEP_SUMMARY_OK_RUST_RUNTIME_CONTINUING_WHOLE_NORMAL_UNKNOWN",
         "Python_substep": {
           "tests": 324,
@@ -21708,39 +21854,23 @@
         "observation_basis": "Root supplied retained stderr observation; reporting agent did not read active outputs.",
         "whole_normal_result": null,
         "current_normal_still_active": true
+      },
+      "RAW_group_counts": [
+        1356,
+        1767,
+        57,
+        169
+      ],
+      "independent_DATA_Root_actual": {
+        "filename": "cpp-only-retained-audit-root-actual-method2-report.json",
+        "sha256": "84d1eab4680b54f67d2cd80c12d0802e29f43ef57b792db52ca0db9b6e1d30c4",
+        "bytes": 913,
+        "mode": 436
       }
     },
-    "retained_C14_normal_active_actual": {
-      "filename": "normal-active.json",
-      "sha256": "b1d8118a41d138efe56e8ad8919ab8d713a22f3b0ad504439b0b20f7a73c6a1a",
-      "bytes": 722,
-      "mode": 436
-    },
-    "retained_C14_failed_normal_actual": {
-      "filename": "hook-normal-root-actual.json",
-      "sha256": "a9a5d17f56275742b27715df6f92fb78aeacd92f29629ac6117355c2242a5b37",
-      "bytes": 848,
-      "mode": 436
-    },
-    "retained_C14_failed_normal_result": {
-      "filename": "result.json",
-      "sha256": "f29b8899b41cea9d67b0d7842f35208039e3800b071a3be83499a13bb856e8de",
-      "bytes": 9649,
-      "mode": 436
-    },
-    "latest_completed_cycle_scope": "Latest completed cycle is actual FAILED C14d5c0; prior passedC12normal remains separatelySource-bound in local_passed_normal_role/retained_C12_passed_normal_result.",
-    "current_partial_progress": {
-      "state": "PYTHON_SUBSTEP_SUMMARY_OK_RUST_RUNTIME_CONTINUING_WHOLE_NORMAL_UNKNOWN",
-      "Python_substep": {
-        "tests": 324,
-        "elapsed_seconds": 55.724,
-        "summary": "OK",
-        "scope": "Root genuine retained hook.stderr lines388\u2013392, followed by Rust compilation. Observed substep only, not a fullnormal/coverage/DATA or accepted metric."
-      },
-      "observation_basis": "Root supplied retained stderr observation; reporting agent did not read active outputs.",
-      "whole_normal_result": null,
-      "current_normal_still_active": true
-    }
+    "historical_prior_predecessor_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48004428865",
+    "historical_prior_predecessor_CI_terminal_role": "current_cpp_only_latest_Main_reintegration_Source.hosted_CI.terminal_outcome",
+    "caller_Source_file": null
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -28134,7 +28264,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish the current full check cycle and exact independent audit, then checked review, successful whole hosted/official proof and guarded Main merge. Keep optional Python separate and queued 1.0 after current delivery acceptance.",
+  "current_development_task": "Finish exact checked-review CI; after actual whole-run success retain matching originals for official audit, then fresh guarded Main merge before acceptance. Optional Python remains separate; queued 1.0 follows current delivery acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -33552,7 +33682,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "current_wave_projection_scope": "Reviewed registry correction retains all 21 prior RGB cases plus 3 mandatory port controls: 24 declarations, not passes. Current full check remains active; its 324-test Python substep passed in 55.724 s and Rust/runtime checks continue. No overall result, coverage, acceptance or merge. C14 failure, unrun C13 and failed C12 hosted run remain separate.",
+  "current_wave_projection_scope": "Exact C15 full local checks and strict gates passed, independent method2 DATA passed, and the checked review is public. Automatic CI 48178229195 attempt1 on exact 2a05 is running under Root sole watch 1332, with no outcome yet. All 24 RGB declarations stay required; actual profile counts overlap and are not accepted/global metrics. No hosted/official/Main acceptance.",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -39173,7 +39303,7 @@
     "optional_Python_feature_included": false,
     "accepted": false,
     "Main_promoted": false,
-    "scope": "Retained C14 latestMain integration Source; actual fullnormal failed one mandatoryPython registrycase24vs21. C15 newcheck outcome unknown, no qualification transfer.",
+    "scope": "Retained failed C14 latestMainintegration Source and mandatoryPython registryfailure24vs21; no qualification transfer. CurrentC15 source/proof/CI record is authoritative.",
     "heavy_job_active": false
   },
   "current_cpp_camera_port_capacity_recovery": {
@@ -39203,9 +39333,9 @@
   },
   "current_camera_listener_port_fixture_Source_scope": "Frozen historical C13 Source checkpoint, full normal never invoked. New C14 integration and current authorized cleanup/admission supersede its as-of capacity hold; no old record rewritten.",
   "current_camera_RGB_registry_correction_Source": {
-    "state": "C15_REVIEWED_REGISTRY_SYNC_SOURCE_FULL_NORMAL_ACTIVE_UNQUALIFIED",
+    "state": "C15_LOCAL_NORMAL_DATA_CHECKED_REVIEW_PASSED_EXACT_HOSTED_RUNNING",
     "worktree_name": "gz-sim-cpp-removal-camera-registry-sync-20261208",
-    "HEAD": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
+    "HEAD": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
     "source_base_commit": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
     "parent": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
     "final_staged_tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
@@ -39251,11 +39381,11 @@
       "mode": 436
     },
     "current_normal": {
-      "state": "C15_FULL_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
-      "running": true,
+      "state": "C15_FULL_NORMAL_AND_INDEPENDENT_DATA_PASSED",
+      "running": false,
       "Root_launch_tool": "c226b8",
       "Root_session": 38374,
-      "Root_terminal_tool": null,
+      "Root_terminal_tool": "4cc260",
       "source": {
         "filename": "run-hook-normal-root-released.py",
         "sha256": "9f0723b6409505064bced5456d26701bf2918a33c5130eb5097aee76468653a7",
@@ -39277,12 +39407,31 @@
       },
       "source_base_commit": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
       "tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
-      "result": null,
-      "actual_exit_code": null,
-      "commit": null,
-      "profile_counts": null,
-      "Python_suite_count": null,
-      "coverage_result": null,
+      "result": {
+        "filename": "result.json",
+        "sha256": "3821ff21bf891d668db0092ee606b262bcd2dc86108fbca5a9193568d770ef20",
+        "bytes": 12375,
+        "mode": 436
+      },
+      "actual_exit_code": 0,
+      "commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
+      "profile_counts": {
+        "headless": {
+          "passed": 4054,
+          "failed": 0,
+          "ignored": 44,
+          "summary_rows": 670
+        },
+        "renderer": {
+          "passed": 3403,
+          "failed": 0,
+          "ignored": 135,
+          "summary_rows": 654
+        },
+        "scope": "Actual per-profile observations validated by current DATA; profiles overlap and are not unique/global or accepted metrics."
+      },
+      "Python_suite_count": 324,
+      "coverage_result": "WHOLE_STRICT_GATE_AND_CURRENT_INDEPENDENT_DATA_CLEAR",
       "previous_target_writer": {
         "scope": "Retired FAILED C14 custody only, not qualification",
         "Source_tree": "d5c0c49b916350d0a143d4268d97be175bdaa482",
@@ -39302,8 +39451,29 @@
         "held_sha256": "f65f17089cc9a41a36ea9c1dcaa63ff874c9247181b6085f49430e50149f07ea",
         "actual_exit_code": 1
       },
-      "scope": "One actual C15 fullnormal active under Root-only watch38374. Observed Python324/55.724s summaryOK, followed by Rust/runtime compilation/checks; no whole result, profile coverage, commit, DATA or acceptance inferred.",
-      "partial_progress": {
+      "scope": "Exact C15 fullnormal0/adopted2a05 and independentDATA0 passed; P324/H4054/R3403 auditedprofile observations overlap and are not unique/globalacceptedmetrics. Checkedreview public; exactnewhostedCI activeunknown, official/Mainacceptance pending.",
+      "child_reaped": true,
+      "elapsed_seconds": 7757.180508444086,
+      "Root_actual": {
+        "filename": "hook-normal-root-actual.json",
+        "sha256": "db668c205c6a414c4b90cd5b4573ff866e25a70be9a857f3b9c15d6082463798",
+        "bytes": 870,
+        "mode": 436
+      },
+      "adopted": true,
+      "Source_basis_prepost_exact": true,
+      "errors": [],
+      "capacity_faults": [],
+      "no_sidecar": true,
+      "checks_passed": true,
+      "independent_DATA_result": {
+        "filename": "cpp-only-retained-audit.json",
+        "sha256": "bfcc714e999c704584926f4e223156969ddd26684638cef0d378a46577a479d6",
+        "bytes": 814793,
+        "mode": 436
+      },
+      "metadata_inventory_result": null,
+      "historical_active_Python_substep_observation": {
         "state": "PYTHON_SUBSTEP_SUMMARY_OK_RUST_RUNTIME_CONTINUING_WHOLE_NORMAL_UNKNOWN",
         "Python_substep": {
           "tests": 324,
@@ -39314,16 +39484,309 @@
         "observation_basis": "Root supplied retained stderr observation; reporting agent did not read active outputs.",
         "whole_normal_result": null,
         "current_normal_still_active": true
+      },
+      "RAW_group_counts": [
+        1356,
+        1767,
+        57,
+        169
+      ],
+      "independent_DATA_Root_actual": {
+        "filename": "cpp-only-retained-audit-root-actual-method2-report.json",
+        "sha256": "84d1eab4680b54f67d2cd80c12d0802e29f43ef57b792db52ca0db9b6e1d30c4",
+        "bytes": 913,
+        "mode": 436
       }
     },
     "checks_invoked": true,
-    "Source_private": true,
+    "Source_private": false,
     "qualification_transferred": false,
     "optional_Python_feature_included": false,
     "accepted": false,
     "Main_promoted": false,
-    "scope": "Reviewed registry bookkeeping correction on latestMain c538 after actual C14 registryfailure. One fullnormal active/unknown; C14failure/C13unrun/C12wholeCI failure retained separately, no resulttransfer.",
-    "staging_actual_exit_code": 0
+    "scope": "Exact C15 localnormal/strictgates and method2DATA passed on2a05/56db/parentc538; all24RGB registry declarations retained and audited profilecounts scoped. Checkedreview is public, newexactCI48178229195 running under Root1332; no hosted/official/Main acceptance. Method1failure and initial0da schema-draft preserved.",
+    "staging_actual_exit_code": 0,
+    "local_commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
+    "heavy_job_active": false,
+    "independent_DATA_method_history": [
+      {
+        "attempt": 1,
+        "state": "AUDIT_METHOD_PREFLIGHT_FAILED_BEFORE_COMMANDS_OR_RAW",
+        "Root_tool": "4fac6d",
+        "Root_session": null,
+        "actual_exit_code": 1,
+        "elapsed_seconds": 0.010872032959014177,
+        "read_bytes": 163797,
+        "commands_invoked": 0,
+        "RAW_comparisons": 0,
+        "report": {
+          "filename": "cpp-only-retained-audit.json",
+          "sha256": "4d78626bac5e24c6d2ae67dd97975a9240371f2607dbea13a6819808e4c1d1b5",
+          "bytes": 2665,
+          "mode": 436
+        },
+        "stopped": {
+          "filename": "cpp-only-retained-audit.stopped.json",
+          "sha256": "0272096099a427756a0eeffd08c451ff8c2c4985e04e389e38ce3f0b7f8d7cec",
+          "bytes": 131,
+          "mode": 436
+        },
+        "Root_actual": {
+          "filename": "cpp-only-retained-audit-root-actual-failure.json",
+          "sha256": "036e0808498260f77d85e3d70c3ada7f666aae2b4483f70a7294bd2732ddebfd",
+          "bytes": 975,
+          "mode": 436
+        },
+        "scope": "Reader carried an obsolete exact commit-message literal that mismatched the genuine adopted C15 title in passed normal3821. Actual method1 remains failed; no workload/build/host query or RAW/product replay, fullnormal PASS unchanged.",
+        "next_method_preparation": {
+          "state": "CORRECTED_TITLE_AND_FRESH_OUTPUT_SOURCE_HELD_PEER_REVIEW_PENDING",
+          "held_source_sha256_prefix": "da52f09d",
+          "held_source_bytes": 72710,
+          "same_budget_and_caps": true,
+          "execution_outcome": null
+        },
+        "recorded_at": "2026-12-08T22:29:42+00:00"
+      },
+      {
+        "attempt": 2,
+        "state": "CPP_ONLY_PRODUCTION_RETAINED_AUDIT_CLEAR",
+        "Root_launch_tool": "1b3597",
+        "Root_session": 46901,
+        "Root_terminal_tool": "27d4f3",
+        "actual_exit_code": 0,
+        "elapsed_seconds": 30.436473404057324,
+        "report": {
+          "filename": "cpp-only-retained-audit.json",
+          "sha256": "bfcc714e999c704584926f4e223156969ddd26684638cef0d378a46577a479d6",
+          "bytes": 814793,
+          "mode": 436
+        },
+        "Root_actual": {
+          "filename": "cpp-only-retained-audit-root-actual-method2-report.json",
+          "sha256": "84d1eab4680b54f67d2cd80c12d0802e29f43ef57b792db52ca0db9b6e1d30c4",
+          "bytes": 913,
+          "mode": 436
+        },
+        "details_role": "independent_retained_DATA",
+        "historical_initial_Root_actual_schema_draft": {
+          "filename": "cpp-only-retained-audit-root-actual-method2.json",
+          "sha256": "0da1c093fde8772cb87329407f74635c0b06df30bb2cff5d32497dce9d081664",
+          "bytes": 913,
+          "mode": 436
+        }
+      }
+    ],
+    "independent_retained_DATA": {
+      "state": "CPP_ONLY_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "attempt": 2,
+      "Root_launch_tool": "1b3597",
+      "Root_session": 46901,
+      "Root_terminal_tool": "27d4f3",
+      "actual_exit_code": 0,
+      "elapsed_seconds": 30.436473404057324,
+      "read_bytes": 11316208046,
+      "source": {
+        "filename": "audit-cpp-camera-registry-retained-method2-root-released.py",
+        "sha256": "3fbc15b13c1b35368f077568275684b44db2e4f2c188fd3aec29eeed50a6e314",
+        "bytes": 72709,
+        "mode": 436
+      },
+      "held_source": {
+        "sha256_prefix": "da52f09d",
+        "bytes": 72710,
+        "release_difference": "Sole execution flag"
+      },
+      "report": {
+        "filename": "cpp-only-retained-audit.json",
+        "sha256": "bfcc714e999c704584926f4e223156969ddd26684638cef0d378a46577a479d6",
+        "bytes": 814793,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "cpp-only-retained-audit-root-actual-method2-report.json",
+        "sha256": "84d1eab4680b54f67d2cd80c12d0802e29f43ef57b792db52ca0db9b6e1d30c4",
+        "bytes": 913,
+        "mode": 436
+      },
+      "commands": 30,
+      "all_commands_exit0_reaped": true,
+      "RAW_groups": [
+        {
+          "group": "headless",
+          "files": 1356,
+          "byte_exact": true,
+          "merge_command_once": true
+        },
+        {
+          "group": "renderer",
+          "files": 1767,
+          "byte_exact": true,
+          "merge_command_once": true
+        },
+        {
+          "group": "rapier-runtime",
+          "files": 57,
+          "byte_exact": true,
+          "merge_command_once": true
+        },
+        {
+          "group": "rgb-camera",
+          "files": 169,
+          "byte_exact": true,
+          "merge_command_once": true
+        }
+      ],
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_Source_index_evidence_target_resource_closure": true,
+      "profile_counts": {
+        "headless": {
+          "passed": 4054,
+          "failed": 0,
+          "ignored": 44,
+          "summary_rows": 670
+        },
+        "renderer": {
+          "passed": 3403,
+          "failed": 0,
+          "ignored": 135,
+          "summary_rows": 654
+        },
+        "scope": "Actual per-profile observations validated by current DATA; profiles overlap and are not unique/global or accepted metrics."
+      },
+      "Python_suite_count": 324,
+      "errors": [],
+      "signal": null,
+      "no_sidecar": true,
+      "workloads_or_builds_replayed": false,
+      "host_queries_replayed": false,
+      "retained_consistency_review": null,
+      "scope": "Actual method2 DATA passed exact2a05/56db/parentc538; method1 preflight failure permanently preserved. No tests/builds/product replay or hosted/Main/phaseacceptance.",
+      "historical_initial_Root_actual_schema_draft": {
+        "filename": "cpp-only-retained-audit-root-actual-method2.json",
+        "sha256": "0da1c093fde8772cb87329407f74635c0b06df30bb2cff5d32497dce9d081664",
+        "bytes": 913,
+        "mode": 436
+      },
+      "Root_actual_schema_correction": {
+        "record": {
+          "filename": "method2-root-receipt-schema-correction.json",
+          "sha256": "e21688acc22114b4c9159d170cfd5ad0749d178a80d469e839161bbe94a23cbb",
+          "bytes": 666,
+          "mode": 436
+        },
+        "only_change": "Original result key renamed report to match established downstream schema; identical Source/report/actualtoolbasis/exit0, no audit replay."
+      }
+    },
+    "review_publication": {
+      "state": "CHECKED_REVIEW_PUBLICATION_PASSED_PENDING_HOSTED_OFFICIAL",
+      "Root_launch_tool": "2c9c82",
+      "Root_session": 8551,
+      "Root_terminal_tool": "5f7fa5",
+      "actual_exit_code": 0,
+      "source": {
+        "filename": "publish-checked-review-ref-root-released.py",
+        "sha256": "d56cedf5ea0fc00a518ff2309e8f91c4a3ea6ec28093239d6263045ac5d1a90b",
+        "bytes": 25195,
+        "mode": 436
+      },
+      "held_source": {
+        "sha256_prefix": "793a836f",
+        "bytes": 25196,
+        "release_difference": "Sole execution flag"
+      },
+      "result": {
+        "filename": "result.json",
+        "sha256": "a9744d8f9a433ff2a0fda52549da9a6640f98ed0165e3660425d4bbeaafbfb38",
+        "bytes": 31621,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "publication-root-actual.json",
+        "sha256": "c1ae735893f99e6e404ca9ff8f7dea1b08ecbe847e6230c1fadfa7de65692811",
+        "bytes": 909,
+        "mode": 436
+      },
+      "commands": 13,
+      "all_commands_exit0_reaped": true,
+      "ref_before": "absent",
+      "ref_after": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
+      "branch": "review/cpp-removal-camera-registry-20261208-checked",
+      "review_url": "https://github.com/gazebosim-rs/gz-sim-rs/tree/review/cpp-removal-camera-registry-20261208-checked",
+      "source_proof_closure": true,
+      "errors": [],
+      "capacity_faults": [],
+      "Main_promoted": false,
+      "accepted": false,
+      "scope": "Exact checked review published once after current localnormal/DATA passed. No Main change, retry, PR or dispatch; hosted/official outcome not inferred."
+    },
+    "hosted_CI": {
+      "state": "EXACT_AUTOMATIC_PUSH_CI_IN_PROGRESS",
+      "run_id": 48178229195,
+      "attempt": 1,
+      "head_commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
+      "tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
+      "branch": "review/cpp-removal-camera-registry-20261208-checked",
+      "event": "push",
+      "workflow": ".github/workflows/ci.yml",
+      "repo": "gazebosim-rs/gz-sim-rs",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195",
+      "discovery": {
+        "Root_tool": "889519",
+        "Root_session": null,
+        "actual_exit_code": 0,
+        "single_GET": true,
+        "result": {
+          "filename": "result.json",
+          "sha256": "b1a54e07fd3d5344e8281fc4da78cdb1b283c09afa9cf63077b1f646820152f1",
+          "bytes": 16311,
+          "mode": 436
+        },
+        "Root_actual": {
+          "filename": "discovery-root-actual.json",
+          "sha256": "70f576a72a6e966d83a4faa9609df7f57e719102544cf74f79e135b545b5628b",
+          "bytes": 992,
+          "mode": 436
+        },
+        "caller_Source_file": null,
+        "scope": "Actual direct Root single discovery GET; no separately retained caller file or repeat discovery."
+      },
+      "watch": {
+        "state": "ROOT_SOLE_INLINE_WATCH_ACTIVE",
+        "Root_launch_tool": "d6b4d2",
+        "Root_session": 1332,
+        "Root_terminal_tool": null,
+        "actual_exit_code": null,
+        "Root_active_actual": {
+          "filename": "watch-root-active.json",
+          "sha256": "50c93c6a2568f7e646b1a17ba95995000bd0a5be273a812d5c53f11681d0aab9",
+          "bytes": 1235,
+          "mode": 436
+        },
+        "held_context": {
+          "filename": "WATCH_CONTEXT_DISCOVERED_BOUND_HELD.json",
+          "sha256": "dd2cdd6e1db44ed733952a7b4fa6a66cc76dc18d869bd39085b45530dba3b907",
+          "bytes": 3073,
+          "mode": 436
+        },
+        "released_context": {
+          "filename": "WATCH_CONTEXT_ROOT_RELEASED.json",
+          "sha256": "de81c430155584fb358fdae057b83e4ce739749d8840e161092c822c2e096af9",
+          "bytes": 3072,
+          "mode": 436
+        },
+        "caller_Source_file": null,
+        "result": null,
+        "whole_CI_success": null,
+        "rerun_or_dispatch": false,
+        "scope": "Genuine active receipt only. Watch result does not yet exist; no job IDs, steps or terminal outcome invented."
+      },
+      "formal_terminal": null,
+      "formal_jobs": null,
+      "artifacts": null,
+      "scope": "Exact automatic push CI running; local passes/public review do not imply hosted, official, Main or phase acceptance. Originals/official success collection only after actual whole-run success."
+    }
   },
   "current_cpp_main_c538_reintegration_Source_scope": "Retired failed C14 source/normal context. Current C15 Source and actual normal are authoritative; initial active observations remain only in preserved preterminal reporting bundle."
 }
