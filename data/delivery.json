@@ -23039,25 +23039,25 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-12-09T00:29:22+00:00",
+    "updated_at": "2026-12-09T01:10:24+00:00",
     "current": {
-      "title": "Verify the reviewed IMU retirement correction",
+      "title": "Run full checks on the reviewed retirement-sync correction",
       "items": [
-        "The correction on new Main is reviewed, formatted and staged; no tests have run on it.",
-        "Earlier CI has one confirmed renderer failure; Core and the whole result remain pending."
+        "The new full check cycle is running on the exact reviewed source; no result is known yet.",
+        "It uses a reviewed resource budget; no extra cache preservation, deletion or storage gain occurred."
       ]
     },
     "done": [
-      "Retained exact earlier local-check/audit/review-publication passes and the failed renderer capture.",
-      "Completed independent review, formatting and staging of the bounded fixture correction."
+      "Completed independent review, formatting and staging of the bounded correction on new Main.",
+      "Preserved earlier local passes and complete failed-renderer evidence without transferring qualification."
     ],
     "next": [
-      "Review the finite lossless proposal and restore the unchanged reserve before final checks.",
-      "Run full checks, independent audit and exact hosted/official proof before guarded Main merge.",
+      "Finish the full check cycle and independent retained audit on this exact source.",
+      "Publish a checked review after local proof, then complete hosted/official checks and guarded Main merge.",
       "Keep optional Python separate; start queued 1.0 after current delivery acceptance."
     ],
     "blocker": {
-      "text": "Final checks await the unchanged 129 GiB reserve; a lossless proposal is under review, with no recovery yet. The linked earlier CI has one renderer failure; Core and whole result are pending.",
+      "text": "Full checks are running; no result yet. The linked earlier CI has one renderer failure; Core and its whole result remain pending. New-source hosted/official proof and guarded merge remain.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195/job/147873881691"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23212,7 +23212,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Review the finite lossless cache proposal and restore the unchanged reserve before exact full checks; then independent audit, successful hosted/official proof and fresh guarded Main merge. Optional Python stays separate; queued 1.0 follows current delivery acceptance.",
+  "current_development_task": "Finish the current full check cycle and independent audit, then publish a checked review after local proof and complete exact hosted/official checks before guarded Main merge. Optional Python stays separate; queued 1.0 follows current delivery acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -24238,18 +24238,18 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-09T00:29:22+00:00",
-    "state": "C16_UNCHECKED_C15_ONE_RENDERER_FAILURE_CORE_WHOLE_PENDING",
+    "as_of": "2026-12-09T01:10:24+00:00",
+    "state": "C16_FULL_NORMAL_ACTIVE_PRIOR_C15_RENDERER_FAILURE_CORE_PENDING",
     "count": null,
-    "count_scope": "Current C16 has no test/case/fullnormal result. C15 rendereronefailedcase; scoped656summary occurrences3412/1/135 are not unique/global acceptedmetrics. Core/wholepending; localC15auditedpasses stay predecessor-only.",
+    "count_scope": "Current C16 fullnormal is active with no test/case/fullresult yet. Earlier C15 one renderer failure and scoped transcript counts remain predecessor-only; no globalacceptedmetric or pass transfer.",
     "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
     "historical_C4_failure_role": "historical_C4_process_identity_failed_normal",
     "whole_normal_result": null,
     "actual_exit_code": null,
-    "scope": "New C16 Source-only correction unqualified; exact predecessorC15 localpass and confirmedrendererfailure retained, no inheritedqualification.",
+    "scope": "Current exact newSource check is active/unqualified. Prior C15 localproof and rendererfailure remain separate, Core/wholepending; no acceptance.",
     "latest_completed_failure_role": "current_camera_RGB_registry_correction_Source.hosted_CI.retained_renderer_failure_census",
     "hosted_watch_terminal": null,
-    "actual_exit_scope": "Current C16 normal uninvoked. C15 renderercapture0/censuscomplete and knownjobfailure, RootCIwatch1332 stillactive/noexit; Core and wholepending.",
+    "actual_exit_scope": "Current C16 normal81833 active/noexit. OldC15renderer capture0/censuscomplete/jobfailure and Corewatch1332 pending remain separate.",
     "local_passed_normal_role": "current_camera_RGB_registry_correction_Source.current_normal",
     "current_CPP_normal_result": null,
     "predecessor_watch_exit_code": 1,
@@ -24328,11 +24328,10 @@
       "mode": 436
     },
     "current_partial_progress": {
-      "state": "CURRENT_SOURCE_READY_CAPACITY_HELD_PRIOR_CI_CORE_PENDING",
+      "state": "CURRENT_LOCAL_FULL_NORMAL_ACTIVE_PRIOR_CI_CORE_PENDING",
       "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
       "current_normal_result": null,
       "watched_predecessor_Source_role": "current_camera_RGB_registry_correction_Source",
-      "renderer_census_role": "current_camera_RGB_registry_correction_Source.hosted_CI.retained_renderer_failure_census",
       "whole_CI_result": null
     },
     "historical_C15_active_normal_partial_progress": {
@@ -37102,7 +37101,7 @@
     },
     "Main_promoted": false
   },
-  "current_wave_projection_scope": "Earlier exact C15 local checks, independent DATA and checked publication passed, but its renderer has one confirmed IMU retirement failure; Core and whole CI remain pending. New C16 on Main 8e/a155 is independently reviewed, formatted and staged, not checked. The unchanged 129 GiB reserve is held near 127 GiB; a finite 95-library lossless proposal is under review, with no actor or recovery gain. No qualification transfer or acceptance.",
+  "current_wave_projection_scope": "C16 full checks are running on the reviewed correction with no result yet. Its reviewed allocation budget preserves the same 9 GiB headroom and 8 GiB active floor, with a tighter maximum global decrease; strict and other resource gates remain. No extra cache operation or gain occurred. Earlier CI has one renderer failure; Core and whole result remain pending.",
   "public_path_projection": {
     "pointer_count": 226,
     "historical_delivery_private_leaf_count": 183,
@@ -42155,7 +42154,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Review the finite lossless cache proposal and restore the unchanged reserve before exact full checks; then independent audit, successful hosted/official proof and fresh guarded Main merge. Optional Python stays separate; queued 1.0 follows current delivery acceptance.",
+    "current_action": "Finish the current full check cycle and independent audit, then publish a checked review after local proof and complete exact hosted/official checks before guarded Main merge. Optional Python stays separate; queued 1.0 follows current delivery acceptance.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -43782,15 +43781,15 @@
     }
   },
   "current_verification_operation": {
-    "state": "C16_SOURCE_READY_CAPACITY_HELD_C15_RENDERER_FAILED_CORE_PENDING",
+    "state": "C16_REVIEWED_FROZEN_SOURCE_FULL_NORMAL_RUNNING",
     "repository": "gz-sim-rs",
     "running": true,
-    "heavy_job_active": false,
-    "local_heavy_job_active": false,
-    "gz_sim_normal_running": false,
+    "heavy_job_active": true,
+    "local_heavy_job_active": true,
+    "gz_sim_normal_running": true,
     "remote_CI_running": true,
-    "Root_session": 1332,
-    "Root_launch_tool": "d6b4d2",
+    "Root_session": 81833,
+    "Root_launch_tool": "9fb5fb",
     "Root_terminal_tool": null,
     "actual_Git_exit_code": null,
     "actual_controller_exit_code": null,
@@ -43800,12 +43799,12 @@
     "basis_tree": null,
     "current_staged_Source_tree": "a1556141f1bb894d168927abe66e2fee17788fa2",
     "current_Source_count": 4292,
-    "normal_invoked": false,
+    "normal_invoked": true,
     "source_review_clear": true,
     "component_Source_reviews_clear": true,
     "shared_Root_Source_joins_complete": true,
     "progress_record": "current_IMU_retirement_sync_Main_integration_Source",
-    "current_blocker": "INITIAL_129GIB_RESERVE_HELD_FINITE_LOSSLESS_PROPOSAL_NOT_EXECUTED",
+    "current_blocker": "FULL_NORMAL_RUNNING_NO_RESULT",
     "qualification_inherited": false,
     "qualified": false,
     "accepted": false,
@@ -43826,7 +43825,7 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "Earlier exact C15 local checks, independent DATA and checked publication passed, but its renderer has one confirmed IMU retirement failure; Core and whole CI remain pending. New C16 on Main 8e/a155 is independently reviewed, formatted and staged, not checked. The unchanged 129 GiB reserve is held near 127 GiB; a finite 95-library lossless proposal is under review, with no actor or recovery gain. No qualification transfer or acceptance.",
+    "observation_role": "C16 full checks are running on the reviewed correction with no result yet. Its reviewed allocation budget preserves the same 9 GiB headroom and 8 GiB active floor, with a tighter maximum global decrease; strict and other resource gates remain. No extra cache operation or gain occurred. Earlier CI has one renderer failure; Core and whole result remain pending.",
     "current_Source_bytes": 162482813,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
@@ -43859,12 +43858,12 @@
       "scope": "Genuine first launcher method failure; result remains failed. No product/test outcome was produced."
     },
     "Root_actual": {
-      "filename": "watch-root-active.json",
-      "sha256": "50c93c6a2568f7e646b1a17ba95995000bd0a5be273a812d5c53f11681d0aab9",
-      "bytes": 1235,
+      "filename": "hook-normal-root-active.json",
+      "sha256": "fc3a6aac7c9b4dd20a051d72a3c26413164a76cb8b9ab56ef88b9e0fc346ce94",
+      "bytes": 722,
       "mode": 436
     },
-    "latest_executed_normal_role": "Retained C15 exactlocalnormal/strict/DATA passed, thencheckedreviewpublic. Its rendererfailedonecase/Corewholepending. NewC16notchecked and no qualificationtransfer.",
+    "latest_executed_normal_role": "Current C16 fullnormal activeunknown. Retained C15 exactlocalnormal/DATA passed only on predecessor Source; its rendererfailedonecase/Corewholepending.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -44006,11 +44005,16 @@
       },
       "independent_failure_DATA_review": "Not separately supplied; actual Root terminal/result and observed failure bound."
     },
-    "current_method_scope": "Existing Rootwatch1332 follows predecessorC15 CI with one capturedrendererIMU failure, Core/wholepending. C16 Source ready/uninvoked under129GiB initialreserve hold.",
+    "current_method_scope": "Root sole currentC16 fullnormal81833 active using independently reviewed126/117 allocation. No test/pass/overallresult known; priorC15Corewatch1332 separate.",
     "current_method_result": null,
     "older_L_hosted_operation_role": "current_parallel_Source.independent_Python_Source.current_review_publication.hosted",
-    "method_source": null,
-    "watcher_actual_scope": "Root alone watches C15oldCI1332; rendereroneknownfailure/Corepending. No newC16localjob or CI, no retry/dispatch.",
+    "method_source": {
+      "filename": "run-hook-normal-root-released.py",
+      "sha256": "aaf20eeca6b0cacd25f0b51481662740a98703207a22a58c63d31eb79addafa6",
+      "bytes": 37377,
+      "mode": 436
+    },
+    "watcher_actual_scope": "Root only watches currentlocal81833 and separately oldC15remoteCore1332; no duplicatejob/query. Currentnormal and oldwholeCI outcomesunknown.",
     "historical_predecessor_current_normal": {
       "state": "ACTUAL_N_FULL_NORMAL_AND_SEPARATE_LOCAL_DATA_CLEAR",
       "Root_launch_tool": "efd9b5",
@@ -44301,8 +44305,8 @@
     },
     "latest_completed_cycle_Source_tree": "56db4ad4f5384d50eaed9d54e474d043e69607f1",
     "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
-    "Source_identity_scope": "Current private C16 a155/Main8e/4292files162482813bytes, reviewed/formatted/staged but untested. C15localpasses do not qualify this differentSource.",
-    "Root_actual_role": "Genuine existing predecessor C15 sole CIwatch1332 active receipt; no currentC16 normal invocation or result.",
+    "Source_identity_scope": "Current private C16 a155/Main8e, 4,292 files and 162,482,813 bytes is under Root's full normal 81833; outcome is unknown.",
+    "Root_actual_role": "Genuine currentC16 fullnormal active receipt, not priorC15watch or terminalresult.",
     "current_CI_watch_session": 1332,
     "current_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195",
     "retained_normal_launch_actual": {
@@ -44426,14 +44430,35 @@
       "mode": 436
     },
     "current_capacity_hold": {
-      "state": "C16_INITIAL_129GIB_SSD_RESERVE_HOLD_LOSSLESS_CACHE_PROPOSAL_SOURCE_REVIEW_PENDING",
-      "active": true,
-      "recorded_SSD_free_GiB_approx": 127,
-      "required_SSD_initial_GiB": 129,
-      "required_SSD_initial_bytes": 138512695296,
-      "observation_basis": "Root supplied approximate latest host checkpoint; no agent resource query or guessed exact byte value.",
+      "state": "REVIEWED_CANDIDATE_ALLOCATION_MODEL_NORMAL_ACTIVE_NO_RECOVERY_OPERATION",
+      "active": false,
       "owner_question_pending": false,
-      "proposal": {
+      "normal_released": true,
+      "allocation_model": {
+        "state": "PER_CANDIDATE_ALLOCATION_MODEL_SOURCE_REVIEW_CLEAR",
+        "current_initial_SSD_GiB": 126,
+        "current_max_global_SSD_decrease_GiB": 117,
+        "preserved_headroom_GiB": 9,
+        "preserved_active_SSD_floor_GiB": 8,
+        "max_global_decrease_tightened_GiB": 3,
+        "historical_previous_launcher_allocation_model": {
+          "initial_SSD_GiB": 129,
+          "max_global_SSD_decrease_GiB": 120,
+          "headroom_GiB": 9,
+          "active_SSD_floor_GiB": 8
+        },
+        "Source_review": "Root final model and Depth+Release final narrow Source/binding CLEAR",
+        "repository_acceptance_or_strict_coverage_gates_changed": false,
+        "all_other_fullnormal_resource_and_native_SHM14_GiB_guards_unchanged": true,
+        "scope": "Reviewed per-candidate launcher allocation budget, not a repository quality gate. Same9GiB headroom and8GiB activefloor, maximum allowed globaldecrease tighter by3GiB; no guard bypass or storage recovery claimed."
+      },
+      "fresh_Root_resources": {
+        "SSD_free_bytes": 136452595712,
+        "SHM_free_bytes": 30928592896,
+        "runtime_free_bytes": 6731239424,
+        "basis": "Root supplied fresh prelaunch observation; normal independently enforces all actual guards. No reporting-agent host/target query or separate full admission result invented."
+      },
+      "prior_lossless_proposal": {
         "scope": "Current-target lossless cache preservation proposal",
         "state": "SOURCE_REVIEW_ONLY_NOT_EXECUTED",
         "cleanup_or_preservation_invoked": false,
@@ -44442,9 +44467,18 @@
         "lossless": true,
         "finite_scope": true,
         "actor_invoked": false,
-        "actual_recovery_gain_bytes": null
+        "actual_recovery_gain_bytes": null,
+        "pre_execution_Source_review_update": {
+          "operational_stages": 3,
+          "merged_finding_classes": 5,
+          "state": "SET_ASIDE_UNFIXED_HELD_NOT_EXECUTED",
+          "operation_or_admission_performed": false,
+          "scope": "Root supplied current Source-review status, not a runtime/product failure or recovery result."
+        }
       },
-      "scope": "Separate unexecuted reviewed recovery proposal; no cleanup, deletion, verification release or floor reduction. Previous authorized721cleanup remains completed/consumed history."
+      "additional_cache_preservation_or_forward_or_deletion_performed": false,
+      "actual_additional_recovery_gain_bytes": null,
+      "scope": "Launch uses reviewed126initial/117maxdecrease model with same9headroom+8activefloor. Prior95librarylossless proposal not invoked or used to claim recovery; prior721actualcleanup remains consumedhistory."
     },
     "historical_resource_hold_record_before_C13": {
       "sha256": "7154b10b8694b5f16f3623666902e28fc196be1cd60fa12f096e13226c02d310",
@@ -44524,7 +44558,65 @@
       "bytes": 6104,
       "mode": 436
     },
-    "current_active_normal": null,
+    "current_active_normal": {
+      "state": "C16_FULL_NORMAL_ROOT_ACTIVE_OUTCOME_UNKNOWN",
+      "running": true,
+      "Root_launch_tool": "9fb5fb",
+      "Root_session": 81833,
+      "Root_terminal_tool": null,
+      "actual_exit_code": null,
+      "source": {
+        "filename": "run-hook-normal-root-released.py",
+        "sha256": "aaf20eeca6b0cacd25f0b51481662740a98703207a22a58c63d31eb79addafa6",
+        "bytes": 37377,
+        "mode": 436
+      },
+      "held_source": {
+        "filename": "run-hook-normal-final-bound-held.py",
+        "sha256": "d0a1b181eb78378fe103498f8572dbc406ea26541603d1bf3f7a4247206e1e4f",
+        "bytes": 37378,
+        "mode": 436
+      },
+      "release_difference": "Sole False-to-True execution flag after final Source clearance",
+      "Root_active_actual": {
+        "filename": "hook-normal-root-active.json",
+        "sha256": "fc3a6aac7c9b4dd20a051d72a3c26413164a76cb8b9ab56ef88b9e0fc346ce94",
+        "bytes": 722,
+        "mode": 436
+      },
+      "source_base_commit": "8e2da06e0872998640a4e7f24c06c00dbe04959d",
+      "tree": "a1556141f1bb894d168927abe66e2fee17788fa2",
+      "result": null,
+      "commit": null,
+      "Python_suite_count": null,
+      "profile_counts": null,
+      "coverage_result": null,
+      "allocation_model": {
+        "state": "PER_CANDIDATE_ALLOCATION_MODEL_SOURCE_REVIEW_CLEAR",
+        "current_initial_SSD_GiB": 126,
+        "current_max_global_SSD_decrease_GiB": 117,
+        "preserved_headroom_GiB": 9,
+        "preserved_active_SSD_floor_GiB": 8,
+        "max_global_decrease_tightened_GiB": 3,
+        "historical_previous_launcher_allocation_model": {
+          "initial_SSD_GiB": 129,
+          "max_global_SSD_decrease_GiB": 120,
+          "headroom_GiB": 9,
+          "active_SSD_floor_GiB": 8
+        },
+        "Source_review": "Root final model and Depth+Release final narrow Source/binding CLEAR",
+        "repository_acceptance_or_strict_coverage_gates_changed": false,
+        "all_other_fullnormal_resource_and_native_SHM14_GiB_guards_unchanged": true,
+        "scope": "Reviewed per-candidate launcher allocation budget, not a repository quality gate. Same9GiB headroom and8GiB activefloor, maximum allowed globaldecrease tighter by3GiB; no guard bypass or storage recovery claimed."
+      },
+      "fresh_Root_resources": {
+        "SSD_free_bytes": 136452595712,
+        "SHM_free_bytes": 30928592896,
+        "runtime_free_bytes": 6731239424,
+        "basis": "Root supplied fresh prelaunch observation; normal independently enforces all actual guards. No reporting-agent host/target query or separate full admission result invented."
+      },
+      "scope": "Actual one C16 fullnormal launched on exact frozena155/198c Source. Root solewatch81833; active receipt only, no test/count/pass/profile/coverage/commit/acceptance inferred."
+    },
     "retained_C14_normal_active_actual": {
       "filename": "normal-active.json",
       "sha256": "b1d8118a41d138efe56e8ad8919ab8d713a22f3b0ad504439b0b20f7a73c6a1a",
@@ -44545,11 +44637,10 @@
     },
     "latest_completed_cycle_scope": "Latest completed cycle is C15 localnormalPASSED on56db; independentDATA passed separately. C14failedcycle remains retained historical.",
     "current_partial_progress": {
-      "state": "CURRENT_SOURCE_READY_CAPACITY_HELD_PRIOR_CI_CORE_PENDING",
+      "state": "CURRENT_LOCAL_FULL_NORMAL_ACTIVE_PRIOR_CI_CORE_PENDING",
       "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
       "current_normal_result": null,
       "watched_predecessor_Source_role": "current_camera_RGB_registry_correction_Source",
-      "renderer_census_role": "current_camera_RGB_registry_correction_Source.hosted_CI.retained_renderer_failure_census",
       "whole_CI_result": null
     },
     "retained_C15_normal_active_actual": {
@@ -44787,6 +44878,12 @@
       "Core_outcome": null,
       "product_or_request_replayed": false,
       "scope": "Remote renderer transcript-summary occurrences, not unique/global accepted metrics; one failed case/target confirmed. Core/whole still pending under Root1332."
+    },
+    "retained_predecessor_C15_CI_watch_active_actual": {
+      "filename": "watch-root-active.json",
+      "sha256": "50c93c6a2568f7e646b1a17ba95995000bd0a5be273a812d5c53f11681d0aab9",
+      "bytes": 1235,
+      "mode": 436
     }
   },
   "current_contact_consumer_integration": {
@@ -56382,7 +56479,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-09T00:29:22+00:00",
+  "updated_at": "2026-12-09T01:10:24+00:00",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -62513,7 +62610,7 @@
   },
   "current_cpp_main_c538_reintegration_Source_scope": "Retired failed C14 source/normal context. Current C15 Source and actual normal are authoritative; initial active observations remain only in preserved preterminal reporting bundle.",
   "current_IMU_retirement_sync_Main_integration_Source": {
-    "state": "C16_MAIN_8E_IMU_RETIREMENT_FIXTURE_SOURCE_REVIEW_FORMAT_STAGE_CLEAR_CAPACITY_HELD",
+    "state": "C16_REVIEWED_FROZEN_SOURCE_FULL_NORMAL_ACTIVE_UNQUALIFIED",
     "worktree_name": "gz-sim-cpp-removal-imu-retirement-sync-20261208",
     "HEAD": "8e2da06e0872998640a4e7f24c06c00dbe04959d",
     "source_base_commit": "8e2da06e0872998640a4e7f24c06c00dbe04959d",
@@ -62587,15 +62684,65 @@
       }
     ],
     "fixture_scope": "First customworld absence site now observes same-sender callbacktrue then newerfalse+snapshots under one5s deadline; existing16x10ms/20ms acquisition/counter/history/FIFO/numeric oracles unchanged. No production transport guarantee or exact hosted schedule claimed.",
-    "normal_invoked": false,
+    "normal_invoked": true,
     "current_normal": {
-      "state": "C16_NOT_INVOKED_CAPACITY_HELD",
-      "running": false,
-      "result": null,
+      "state": "C16_FULL_NORMAL_ROOT_ACTIVE_OUTCOME_UNKNOWN",
+      "running": true,
+      "Root_launch_tool": "9fb5fb",
+      "Root_session": 81833,
+      "Root_terminal_tool": null,
       "actual_exit_code": null,
+      "source": {
+        "filename": "run-hook-normal-root-released.py",
+        "sha256": "aaf20eeca6b0cacd25f0b51481662740a98703207a22a58c63d31eb79addafa6",
+        "bytes": 37377,
+        "mode": 436
+      },
+      "held_source": {
+        "filename": "run-hook-normal-final-bound-held.py",
+        "sha256": "d0a1b181eb78378fe103498f8572dbc406ea26541603d1bf3f7a4247206e1e4f",
+        "bytes": 37378,
+        "mode": 436
+      },
+      "release_difference": "Sole False-to-True execution flag after final Source clearance",
+      "Root_active_actual": {
+        "filename": "hook-normal-root-active.json",
+        "sha256": "fc3a6aac7c9b4dd20a051d72a3c26413164a76cb8b9ab56ef88b9e0fc346ce94",
+        "bytes": 722,
+        "mode": 436
+      },
+      "source_base_commit": "8e2da06e0872998640a4e7f24c06c00dbe04959d",
+      "tree": "a1556141f1bb894d168927abe66e2fee17788fa2",
+      "result": null,
       "commit": null,
       "Python_suite_count": null,
-      "profile_counts": null
+      "profile_counts": null,
+      "coverage_result": null,
+      "allocation_model": {
+        "state": "PER_CANDIDATE_ALLOCATION_MODEL_SOURCE_REVIEW_CLEAR",
+        "current_initial_SSD_GiB": 126,
+        "current_max_global_SSD_decrease_GiB": 117,
+        "preserved_headroom_GiB": 9,
+        "preserved_active_SSD_floor_GiB": 8,
+        "max_global_decrease_tightened_GiB": 3,
+        "historical_previous_launcher_allocation_model": {
+          "initial_SSD_GiB": 129,
+          "max_global_SSD_decrease_GiB": 120,
+          "headroom_GiB": 9,
+          "active_SSD_floor_GiB": 8
+        },
+        "Source_review": "Root final model and Depth+Release final narrow Source/binding CLEAR",
+        "repository_acceptance_or_strict_coverage_gates_changed": false,
+        "all_other_fullnormal_resource_and_native_SHM14_GiB_guards_unchanged": true,
+        "scope": "Reviewed per-candidate launcher allocation budget, not a repository quality gate. Same9GiB headroom and8GiB activefloor, maximum allowed globaldecrease tighter by3GiB; no guard bypass or storage recovery claimed."
+      },
+      "fresh_Root_resources": {
+        "SSD_free_bytes": 136452595712,
+        "SHM_free_bytes": 30928592896,
+        "runtime_free_bytes": 6731239424,
+        "basis": "Root supplied fresh prelaunch observation; normal independently enforces all actual guards. No reporting-agent host/target query or separate full admission result invented."
+      },
+      "scope": "Actual one C16 fullnormal launched on exact frozena155/198c Source. Root solewatch81833; active receipt only, no test/count/pass/profile/coverage/commit/acceptance inferred."
     },
     "new_commit": null,
     "review_publication": null,
@@ -62604,8 +62751,10 @@
     "qualification_transferred": false,
     "accepted": false,
     "Main_promoted": false,
-    "scope": "NewMain8e with exactC15codeoverlay277 and reviewed fixturecorrection; oldC15normal/DATA/pub remain ownSource only. No newtests/lint/fullnormal/qualification/publication; priorCI Core/whole pending separately.",
-    "Source_private": true
+    "scope": "Exact reviewed/formatted/stageda155/Main8e/4292/162482813 nowunderoneRootfullnormal81833 using reviewed126/117 candidateallocation. Outcomeunknown; no cachepreservation/deletion/gain. PriorC15rendererfailure/Corewholepending and ownSource localpasses remain separate.",
+    "Source_private": true,
+    "checks_invoked": true,
+    "heavy_job_active": true
   },
   "current_camera_RGB_registry_correction_Source_scope": "Predecessor C15 exact localnormal/DATA/checkedpub passes and knownrendererfailure remain Source-bound; oldCore/wholeCI pending. CurrentSourceisC16andunverified."
 }
