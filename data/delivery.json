@@ -23039,17 +23039,17 @@
   ],
   "current_development_phase": "M122",
   "board": {
-    "updated_at": "2026-12-09T01:10:24+00:00",
+    "updated_at": "2026-12-09T01:32:25+00:00",
     "current": {
       "title": "Run full checks on the reviewed retirement-sync correction",
       "items": [
         "The new full check cycle is running on the exact reviewed source; no result is known yet.",
-        "It uses a reviewed resource budget; no extra cache preservation, deletion or storage gain occurred."
+        "Earlier CI finished failed with one renderer case; Core passed. Those outcomes do not qualify this new run."
       ]
     },
     "done": [
       "Completed independent review, formatting and staging of the bounded correction on new Main.",
-      "Preserved earlier local passes and complete failed-renderer evidence without transferring qualification."
+      "Preserved earlier local passes and completed the failed-run terminal metadata capture."
     ],
     "next": [
       "Finish the full check cycle and independent retained audit on this exact source.",
@@ -23057,8 +23057,8 @@
       "Keep optional Python separate; start queued 1.0 after current delivery acceptance."
     ],
     "blocker": {
-      "text": "Full checks are running; no result yet. The linked earlier CI has one renderer failure; Core and its whole result remain pending. New-source hosted/official proof and guarded merge remain.",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195/job/147873881691"
+      "text": "Current full checks are running; no result yet. The linked earlier CI finished failed: renderer one case, Core passed. Exact new-source hosted/official proof and guarded Main merge remain.",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
@@ -23212,7 +23212,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the current full check cycle and independent audit, then publish a checked review after local proof and complete exact hosted/official checks before guarded Main merge. Optional Python stays separate; queued 1.0 follows current delivery acceptance.",
+  "current_development_task": "Finish current full checks and independent audit, then publish the exact checked review and complete successful hosted/official proof before fresh guarded Main merge. Preserve the failed predecessor run; optional Python and queued 1.0 remain separate from this delivery.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -24238,18 +24238,23 @@
     }
   },
   "current_reported_test_failures": {
-    "as_of": "2026-12-09T01:10:24+00:00",
-    "state": "C16_FULL_NORMAL_ACTIVE_PRIOR_C15_RENDERER_FAILURE_CORE_PENDING",
+    "as_of": "2026-12-09T01:32:25+00:00",
+    "state": "C16_FULL_NORMAL_ACTIVE_C15_WHOLE_CI_FAILED_CORE_SUCCESS",
     "count": null,
-    "count_scope": "Current C16 fullnormal is active with no test/case/fullresult yet. Earlier C15 one renderer failure and scoped transcript counts remain predecessor-only; no globalacceptedmetric or pass transfer.",
+    "count_scope": "Current C16 fullnormal has no result/casecensus yet. PredecessorC15 rendereroneknowncase; CoreSUCCESS/allstepssuccess. WholeCI FAILED, scopedsummary occurrences not globalacceptedmetrics.",
     "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
     "historical_C4_failure_role": "historical_C4_process_identity_failed_normal",
     "whole_normal_result": null,
     "actual_exit_code": null,
-    "scope": "Current exact newSource check is active/unqualified. Prior C15 localproof and rendererfailure remain separate, Core/wholepending; no acceptance.",
+    "scope": "Current exactnewSource remains active/unqualified. C15localpasses and actualwholeCI failure remain separate; Core success does not qualify failedrun or currentSource.",
     "latest_completed_failure_role": "current_camera_RGB_registry_correction_Source.hosted_CI.retained_renderer_failure_census",
-    "hosted_watch_terminal": null,
-    "actual_exit_scope": "Current C16 normal81833 active/noexit. OldC15renderer capture0/censuscomplete/jobfailure and Corewatch1332 pending remain separate.",
+    "hosted_watch_terminal": {
+      "filename": "watch-root-actual.json",
+      "sha256": "46e743f4cb794fef6ecf907acca8a0cd81710bb1d2e6d73a667b45a5c2fd378b",
+      "bytes": 931,
+      "mode": 436
+    },
+    "actual_exit_scope": "Current C16normal81833 active/noexit. PriorC15watch1/wholeCI failure, neutral3GETmethod0; CoreSUCCESS/rendererFAILURE, no ZIP/successcollector/retry.",
     "local_passed_normal_role": "current_camera_RGB_registry_correction_Source.current_normal",
     "current_CPP_normal_result": null,
     "predecessor_watch_exit_code": 1,
@@ -24259,7 +24264,7 @@
       "mode": 436,
       "filename": "terminal.json"
     },
-    "hosted_watch_terminal_scope": "Watched C15 has no terminalreceipt yet. Historical C12 watchee95 retained under explicit historicalrole; not a current terminal.",
+    "hosted_watch_terminal_scope": "Genuine predecessor C15watch terminal46e743f4/931 actual1, not metadata method0 or currentC16 normalexit.",
     "current_normal_result": null,
     "predecessor_CI_failed_case_count": 1,
     "predecessor_C10_whole_normal_result": {
@@ -24328,11 +24333,17 @@
       "mode": 436
     },
     "current_partial_progress": {
-      "state": "CURRENT_LOCAL_FULL_NORMAL_ACTIVE_PRIOR_CI_CORE_PENDING",
+      "state": "CURRENT_LOCAL_FULL_NORMAL_ACTIVE_PRIOR_CI_WHOLE_FAILED_CORE_SUCCESS",
       "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
       "current_normal_result": null,
-      "watched_predecessor_Source_role": "current_camera_RGB_registry_correction_Source",
-      "whole_CI_result": null
+      "predecessor_Source_role": "current_camera_RGB_registry_correction_Source",
+      "predecessor_whole_CI_conclusion": "failure",
+      "predecessor_formal_terminal": {
+        "filename": "terminal.json",
+        "sha256": "e30c20bdae868668669ef311fd2f17abd05f344453a5e0ff44a0de2d4940c494",
+        "bytes": 4128,
+        "mode": 436
+      }
     },
     "historical_C15_active_normal_partial_progress": {
       "state": "PYTHON_SUBSTEP_SUMMARY_OK_RUST_RUNTIME_CONTINUING_WHOLE_NORMAL_UNKNOWN",
@@ -24360,7 +24371,7 @@
       "bytes": 923,
       "mode": 436
     },
-    "predecessor_watch_exit_code_scope": "Historical C12 retiredwatch exit1 only, not current watchedC15 or uninvokedC16.",
+    "predecessor_watch_exit_code_scope": "Actual predecessor C15watch retiredordinary1/not timeout; historical C12watch card remains separately retained.",
     "retained_C15_renderer_census": {
       "state": "RETAINED_RENDERER_FAILURE_CENSUS_COMPLETE_NOT_QUALIFICATION",
       "report": {
@@ -24418,7 +24429,18 @@
       "whole_run_outcome": null,
       "Core_outcome": null,
       "product_or_request_replayed": false,
-      "scope": "Remote renderer transcript-summary occurrences, not unique/global accepted metrics; one failed case/target confirmed. Core/whole still pending under Root1332."
+      "scope": "Historical renderer-capture/census checkpoint before Core/wholeterminal. Current predecessorformalterminal separately showsCoreSUCCESS and wholeFAILURE; countscope unchanged."
+    },
+    "predecessor_C15_formal_terminal": {
+      "filename": "terminal.json",
+      "sha256": "e30c20bdae868668669ef311fd2f17abd05f344453a5e0ff44a0de2d4940c494",
+      "bytes": 4128,
+      "mode": 436
+    },
+    "predecessor_C15_terminal_consistency": {
+      "status": "CLEAR",
+      "reviewer": "Depth",
+      "basis": "Message-only independent retained closure of actual watch/3GET/RAM-durable channels/Source inverse/terminal metadata. No new audit/report file or operation."
     }
   },
   "historical_compile_fix_Source_before_test_input_corrections": {
@@ -37101,7 +37123,7 @@
     },
     "Main_promoted": false
   },
-  "current_wave_projection_scope": "C16 full checks are running on the reviewed correction with no result yet. Its reviewed allocation budget preserves the same 9 GiB headroom and 8 GiB active floor, with a tighter maximum global decrease; strict and other resource gates remain. No extra cache operation or gain occurred. Earlier CI has one renderer failure; Core and whole result remain pending.",
+  "current_wave_projection_scope": "C16 full checks remain active on the reviewed frozen correction with no overall result. Earlier C15 CI completed failed: Core succeeded with all steps, renderer failed one IMU case. Watch exit 1 and neutral metadata capture exit 0 are separate; two artifact metadata records only, no ZIP or success collector. The 126/117 budget and no extra storage operation remain unchanged; no qualification transfer.",
   "public_path_projection": {
     "pointer_count": 226,
     "historical_delivery_private_leaf_count": 183,
@@ -42154,7 +42176,7 @@
       7
     ],
     "scope": "Complete retained migration stages in sustained bounded delivery, using parallel independent Source lanes and unchanged final gates.",
-    "current_action": "Finish the current full check cycle and independent audit, then publish a checked review after local proof and complete exact hosted/official checks before guarded Main merge. Optional Python stays separate; queued 1.0 follows current delivery acceptance.",
+    "current_action": "Finish current full checks and independent audit, then publish the exact checked review and complete successful hosted/official proof before fresh guarded Main merge. Preserve the failed predecessor run; optional Python and queued 1.0 remain separate from this delivery.",
     "P2_already_accepted": true,
     "all_stages_complete": false,
     "completion_percent": null,
@@ -43781,13 +43803,13 @@
     }
   },
   "current_verification_operation": {
-    "state": "C16_REVIEWED_FROZEN_SOURCE_FULL_NORMAL_RUNNING",
+    "state": "C16_FULL_NORMAL_RUNNING_PRIOR_C15_WHOLE_CI_FAILED_CORE_SUCCESS",
     "repository": "gz-sim-rs",
     "running": true,
     "heavy_job_active": true,
     "local_heavy_job_active": true,
     "gz_sim_normal_running": true,
-    "remote_CI_running": true,
+    "remote_CI_running": false,
     "Root_session": 81833,
     "Root_launch_tool": "9fb5fb",
     "Root_terminal_tool": null,
@@ -43825,7 +43847,7 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "C16 full checks are running on the reviewed correction with no result yet. Its reviewed allocation budget preserves the same 9 GiB headroom and 8 GiB active floor, with a tighter maximum global decrease; strict and other resource gates remain. No extra cache operation or gain occurred. Earlier CI has one renderer failure; Core and whole result remain pending.",
+    "observation_role": "C16 full checks remain active on the reviewed frozen correction with no overall result. Earlier C15 CI completed failed: Core succeeded with all steps, renderer failed one IMU case. Watch exit 1 and neutral metadata capture exit 0 are separate; two artifact metadata records only, no ZIP or success collector. The 126/117 budget and no extra storage operation remain unchanged; no qualification transfer.",
     "current_Source_bytes": 162482813,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
@@ -43863,7 +43885,7 @@
       "bytes": 722,
       "mode": 436
     },
-    "latest_executed_normal_role": "Current C16 fullnormal activeunknown. Retained C15 exactlocalnormal/DATA passed only on predecessor Source; its rendererfailedonecase/Corewholepending.",
+    "latest_executed_normal_role": "Current C16fullnormal activeunknown. Predecessor C15localnormal/DATA/checkedpub passed only ownSource; wholehostedCI FAILED despiteCoreSUCCESS, rendereroneknowncase.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -44005,7 +44027,7 @@
       },
       "independent_failure_DATA_review": "Not separately supplied; actual Root terminal/result and observed failure bound."
     },
-    "current_method_scope": "Root sole currentC16 fullnormal81833 active using independently reviewed126/117 allocation. No test/pass/overallresult known; priorC15Corewatch1332 separate.",
+    "current_method_scope": "Root sole C16fullnormal81833 active/unknown. PredecessorC15watch1332 retired1 and formalwholeCI failed/CoreSUCCESS; neutral3GETcapture0 is separate.",
     "current_method_result": null,
     "older_L_hosted_operation_role": "current_parallel_Source.independent_Python_Source.current_review_publication.hosted",
     "method_source": {
@@ -44014,7 +44036,7 @@
       "bytes": 37377,
       "mode": 436
     },
-    "watcher_actual_scope": "Root only watches currentlocal81833 and separately oldC15remoteCore1332; no duplicatejob/query. Currentnormal and oldwholeCI outcomesunknown.",
+    "watcher_actual_scope": "Root only watches currentlocal81833; oldC15watch1332 retiredordinary1/not timeout, CoreSUCCESS/rendererFAILURE/wholeFAILURE. No duplicatejob, retry or dispatch.",
     "historical_predecessor_current_normal": {
       "state": "ACTUAL_N_FULL_NORMAL_AND_SEPARATE_LOCAL_DATA_CLEAR",
       "Root_launch_tool": "efd9b5",
@@ -44307,7 +44329,7 @@
     "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
     "Source_identity_scope": "Current private C16 a155/Main8e, 4,292 files and 162,482,813 bytes is under Root's full normal 81833; outcome is unknown.",
     "Root_actual_role": "Genuine currentC16 fullnormal active receipt, not priorC15watch or terminalresult.",
-    "current_CI_watch_session": 1332,
+    "current_CI_watch_session": null,
     "current_CI_run_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195",
     "retained_normal_launch_actual": {
       "sha256": "d2d31278bbf5e9e8e7ac114b52b5346b0c7f395aaa80618a1268dc96b181ff21",
@@ -44637,11 +44659,17 @@
     },
     "latest_completed_cycle_scope": "Latest completed cycle is C15 localnormalPASSED on56db; independentDATA passed separately. C14failedcycle remains retained historical.",
     "current_partial_progress": {
-      "state": "CURRENT_LOCAL_FULL_NORMAL_ACTIVE_PRIOR_CI_CORE_PENDING",
+      "state": "CURRENT_LOCAL_FULL_NORMAL_ACTIVE_PRIOR_CI_WHOLE_FAILED_CORE_SUCCESS",
       "current_Source_role": "current_IMU_retirement_sync_Main_integration_Source",
       "current_normal_result": null,
-      "watched_predecessor_Source_role": "current_camera_RGB_registry_correction_Source",
-      "whole_CI_result": null
+      "predecessor_Source_role": "current_camera_RGB_registry_correction_Source",
+      "predecessor_whole_CI_conclusion": "failure",
+      "predecessor_formal_terminal": {
+        "filename": "terminal.json",
+        "sha256": "e30c20bdae868668669ef311fd2f17abd05f344453a5e0ff44a0de2d4940c494",
+        "bytes": 4128,
+        "mode": 436
+      }
     },
     "retained_C15_normal_active_actual": {
       "filename": "normal-active.json",
@@ -44768,7 +44796,7 @@
         "held_sha256": "f65f17089cc9a41a36ea9c1dcaa63ff874c9247181b6085f49430e50149f07ea",
         "actual_exit_code": 1
       },
-      "scope": "Exact C15 fullnormal0/adopted2a05 and independentDATA0 passed; P324/H4054/R3403 auditedprofile observations overlap and are not unique/globalacceptedmetrics. Checkedreview public; exactnewhostedCI activeunknown, official/Mainacceptance pending.",
+      "scope": "Exact C15 normal and independent DATA passed on 2a05/56db. P324/H4054/R3403 profile observations overlap; no accepted/global metrics. Its checked review is public, but whole hosted CI failed despite Core success. No C16 or Main acceptance transfers.",
       "child_reaped": true,
       "elapsed_seconds": 7757.180508444086,
       "Root_actual": {
@@ -44877,13 +44905,59 @@
       "whole_run_outcome": null,
       "Core_outcome": null,
       "product_or_request_replayed": false,
-      "scope": "Remote renderer transcript-summary occurrences, not unique/global accepted metrics; one failed case/target confirmed. Core/whole still pending under Root1332."
+      "scope": "Historical renderer-capture/census checkpoint before Core/wholeterminal; formalterminal now recorded separately, countscope unchanged."
     },
     "retained_predecessor_C15_CI_watch_active_actual": {
       "filename": "watch-root-active.json",
       "sha256": "50c93c6a2568f7e646b1a17ba95995000bd0a5be273a812d5c53f11681d0aab9",
       "bytes": 1235,
       "mode": 436
+    },
+    "retained_predecessor_C15_CI_watch_terminal_actual": {
+      "filename": "watch-root-actual.json",
+      "sha256": "46e743f4cb794fef6ecf907acca8a0cd81710bb1d2e6d73a667b45a5c2fd378b",
+      "bytes": 931,
+      "mode": 436
+    },
+    "retained_predecessor_C15_CI_watch_terminal_result": {
+      "filename": "result.json",
+      "sha256": "137723137369f0c69c96784323e911b7f8d878a517ae242dcd72563740d81798",
+      "bytes": 2583,
+      "mode": 436
+    },
+    "retained_predecessor_C15_plain_terminal_capture": {
+      "state": "PLAIN_TERMINAL_METADATA_CAPTURE_COMPLETE_WHOLE_CI_FAILURE",
+      "Root_launch_tool": "f9802f",
+      "Root_session": 15573,
+      "Root_terminal_tool": "60a3b1",
+      "actual_exit_code": 0,
+      "result": {
+        "filename": "capture-result.json",
+        "sha256": "010d633353c98b976adf385dfbae9eb55e5415a5f95ac6f73eb4e25abe0cea3d",
+        "bytes": 6206,
+        "mode": 436
+      },
+      "Root_actual": {
+        "filename": "plain-terminal-root-actual.json",
+        "sha256": "966e9bd52109459b56a271714c64e5738eb1609ad26104b6578e43ca042e7ade",
+        "bytes": 969,
+        "mode": 436
+      },
+      "terminal": {
+        "filename": "terminal.json",
+        "sha256": "e30c20bdae868668669ef311fd2f17abd05f344453a5e0ff44a0de2d4940c494",
+        "bytes": 4128,
+        "mode": 436
+      },
+      "requests": 3,
+      "all_GET_exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "all_reaped": true,
+      "whole_CI_success": false,
+      "scope": "Actual neutral metadata method0, separate from retiredwatch1 and actualwholeCI failure; no success qualification or artifactdownload."
     }
   },
   "current_contact_consumer_integration": {
@@ -56479,7 +56553,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-09T01:10:24+00:00",
+  "updated_at": "2026-12-09T01:32:25+00:00",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -62073,7 +62147,7 @@
   },
   "current_camera_listener_port_fixture_Source_scope": "Frozen historical C13 Source checkpoint, full normal never invoked. New C14 integration and current authorized cleanup/admission supersede its as-of capacity hold; no old record rewritten.",
   "current_camera_RGB_registry_correction_Source": {
-    "state": "C15_LOCAL_PROOF_PUBLIC_REVIEW_PASSED_RENDERER_ONE_FAILURE_CORE_ACTIVE",
+    "state": "C15_LOCAL_PROOF_CHECKED_PUBLICATION_PASSED_WHOLE_HOSTED_FAILED_CORE_SUCCESS",
     "worktree_name": "gz-sim-cpp-removal-camera-registry-sync-20261208",
     "HEAD": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
     "source_base_commit": "c53898c21a802bb2ce0c0ee33b03a3118e0534f5",
@@ -62191,7 +62265,7 @@
         "held_sha256": "f65f17089cc9a41a36ea9c1dcaa63ff874c9247181b6085f49430e50149f07ea",
         "actual_exit_code": 1
       },
-      "scope": "Exact C15 fullnormal0/adopted2a05 and independentDATA0 passed; P324/H4054/R3403 auditedprofile observations overlap and are not unique/globalacceptedmetrics. Checkedreview public; exactnewhostedCI activeunknown, official/Mainacceptance pending.",
+      "scope": "Exact C15 normal and independent DATA passed on 2a05/56db. P324/H4054/R3403 profile observations overlap; no accepted/global metrics. Its checked review is public, but whole hosted CI failed despite Core success. No C16 or Main acceptance transfers.",
       "child_reaped": true,
       "elapsed_seconds": 7757.180508444086,
       "Root_actual": {
@@ -62244,7 +62318,7 @@
     "optional_Python_feature_included": false,
     "accepted": false,
     "Main_promoted": false,
-    "scope": "C15exact2a05/56db/c538 normal/DATA/pub passes remain Source-bound; rendereroneconfirmed IMUretirement failure, Core/whole pending. Mainadvanced8e and newC16integration separate; no qualificationtransfer.",
+    "scope": "C15exact2a05/56db localnormal/DATA/checkedpub passes retained; actualwholehosted failure despite CoreSUCCESS, rendereroneIMUcase. NewC16privateSource fullnormal active and needs ownproof, no qualificationtransfer.",
     "staging_actual_exit_code": 0,
     "local_commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
     "heavy_job_active": false,
@@ -62460,7 +62534,7 @@
       "scope": "Exact checked review published once after current localnormal/DATA passed. No Main change, retry, PR or dispatch; hosted/official outcome not inferred."
     },
     "hosted_CI": {
-      "state": "IN_PROGRESS_RENDERER_ONE_CONFIRMED_IMU_RETIREMENT_FAILURE_CORE_ACTIVE",
+      "state": "COMPLETED_FAILURE_RENDERER_ONE_IMU_CASE_CORE_SUCCESS",
       "run_id": 48178229195,
       "attempt": 1,
       "head_commit": "2a05bf7347635dda0d39dc1c39d4b1acca79f91c",
@@ -62469,8 +62543,8 @@
       "event": "push",
       "workflow": ".github/workflows/ci.yml",
       "repo": "gazebosim-rs/gz-sim-rs",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48178229195",
       "discovery": {
         "Root_tool": "889519",
@@ -62493,11 +62567,11 @@
         "scope": "Actual direct Root single discovery GET; no separately retained caller file or repeat discovery."
       },
       "watch": {
-        "state": "ROOT_SOLE_INLINE_WATCH_ACTIVE",
+        "state": "ROOT_WATCH_RETIRED_EXIT1_ORDINARY_NOT_TIMEOUT",
         "Root_launch_tool": "d6b4d2",
         "Root_session": 1332,
-        "Root_terminal_tool": null,
-        "actual_exit_code": null,
+        "Root_terminal_tool": "1f9b23",
+        "actual_exit_code": 1,
         "Root_active_actual": {
           "filename": "watch-root-active.json",
           "sha256": "50c93c6a2568f7e646b1a17ba95995000bd0a5be273a812d5c53f11681d0aab9",
@@ -62517,16 +62591,44 @@
           "mode": 436
         },
         "caller_Source_file": null,
-        "result": null,
-        "whole_CI_success": null,
+        "result": {
+          "filename": "result.json",
+          "sha256": "137723137369f0c69c96784323e911b7f8d878a517ae242dcd72563740d81798",
+          "bytes": 2583,
+          "mode": 436
+        },
+        "whole_CI_success": false,
         "rerun_or_dispatch": false,
-        "scope": "Root's sole watch 1332 remains active. Renderer metadata and the case census are retained; the overall CI terminal result and watch exit remain unknown. No duplicate watch, retry or dispatch.",
-        "historical_initial_watch_scope": "Genuine active receipt only. Watch result does not yet exist; no job IDs, steps or terminal outcome invented."
+        "scope": "Actual predecessor C15 watch retiredordinary1/not timeout; wholeCI failed. Formal metadata: CoreSUCCESS/allstepssuccess, rendererFAILURE onlyverify step7 with retainedoneIMUcase. Not currentC16normal result.",
+        "historical_initial_watch_scope": "Genuine active receipt only. Watch result does not yet exist; no job IDs, steps or terminal outcome invented.",
+        "actual_watch_exit_code": 1,
+        "Root_actual": {
+          "filename": "watch-root-actual.json",
+          "sha256": "46e743f4cb794fef6ecf907acca8a0cd81710bb1d2e6d73a667b45a5c2fd378b",
+          "bytes": 931,
+          "mode": 436
+        },
+        "elapsed_seconds": 9703.393995356979
       },
-      "formal_terminal": null,
-      "formal_jobs": null,
-      "artifacts": null,
-      "scope": "Renderer one confirmed IMU retirement-absence failure before reconnect, captured/censused0; Runtimecause and167LLVMdiagnostic causesunknown. Source lacks retirementack before probes. Core/whole still pending underRoot1332; no retry/successcollector or hostedacceptance.",
+      "formal_terminal": {
+        "filename": "terminal.json",
+        "sha256": "e30c20bdae868668669ef311fd2f17abd05f344453a5e0ff44a0de2d4940c494",
+        "bytes": 4128,
+        "mode": 436
+      },
+      "formal_jobs": {
+        "filename": "jobs.json",
+        "sha256": "ded6aa482279de2571faf28fb6be78944613f56e034116c7e340170f4b37f281",
+        "bytes": 6024,
+        "mode": 436
+      },
+      "artifacts": {
+        "filename": "artifacts.json",
+        "sha256": "197ebff0b9412bea54e56ae3e9902d8c57065312ed5901b8b3e8c2dec8d2a36b",
+        "bytes": 1547,
+        "mode": 436
+      },
+      "scope": "Actual wholepredecessorCI failure, CoreSUCCESS/allstepssuccess and rendererFAILURE one known IMUcase. Neutral3GET method0/watch1 separate. Twoartifactmetadata only/noZIP/successcollector/retry. CurrentC16Source needs own exact proof; no Main/officialacceptance.",
       "partial_failure_observation": {
         "state": "ROOT_EXISTING_WATCH_RENDERER_VERIFY_FAILURE_CORE_ACTIVE",
         "recorded_at": "2026-12-08T23:48:14+00:00",
@@ -62545,7 +62647,8 @@
         "failure_cause": "UNKNOWN_RUNTIME_SOURCE_RETIREMENT_ACK_GAP_CONFIRMED",
         "basis": "Root supplied bounded read of existing owned watchstdout; no reporting-agent activeoutput/API/watch access.",
         "formal_metadata_or_census_captured": true,
-        "retry_dispatch_cancel_or_successcollector": false
+        "retry_dispatch_cancel_or_successcollector": false,
+        "record_scope": "Historical initial renderer-failure observation while Core/whole were pending; current formalterminal is separate."
       },
       "retained_renderer_failure_census": {
         "state": "RETAINED_RENDERER_FAILURE_CENSUS_COMPLETE_NOT_QUALIFICATION",
@@ -62604,7 +62707,66 @@
         "whole_run_outcome": null,
         "Core_outcome": null,
         "product_or_request_replayed": false,
-        "scope": "Remote renderer transcript-summary occurrences, not unique/global accepted metrics; one failed case/target confirmed. Core/whole still pending under Root1332."
+        "scope": "Historical renderer-capture/census checkpoint before Core/wholeterminal; scoped occurrences not acceptedglobalmetrics. Actual currentpredecessorwholeterminal is recorded separately."
+      },
+      "plain_terminal_capture": {
+        "state": "PLAIN_TERMINAL_METADATA_CAPTURE_COMPLETE_WHOLE_CI_FAILURE",
+        "Root_launch_tool": "f9802f",
+        "Root_session": 15573,
+        "Root_terminal_tool": "60a3b1",
+        "actual_exit_code": 0,
+        "result": {
+          "filename": "capture-result.json",
+          "sha256": "010d633353c98b976adf385dfbae9eb55e5415a5f95ac6f73eb4e25abe0cea3d",
+          "bytes": 6206,
+          "mode": 436
+        },
+        "Root_actual": {
+          "filename": "plain-terminal-root-actual.json",
+          "sha256": "966e9bd52109459b56a271714c64e5738eb1609ad26104b6578e43ca042e7ade",
+          "bytes": 969,
+          "mode": 436
+        },
+        "terminal": {
+          "filename": "terminal.json",
+          "sha256": "e30c20bdae868668669ef311fd2f17abd05f344453a5e0ff44a0de2d4940c494",
+          "bytes": 4128,
+          "mode": 436
+        },
+        "requests": 3,
+        "all_GET_exit_codes": [
+          0,
+          0,
+          0
+        ],
+        "all_reaped": true,
+        "whole_CI_success": false,
+        "scope": "Actual neutral metadata method0, separate from retiredwatch1 and actualwholeCI failure; no success qualification or artifactdownload."
+      },
+      "terminal_job_outcomes": {
+        "core": {
+          "job": 147873880917,
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-09T01:26:03Z",
+          "all_steps_success": true
+        },
+        "renderer": {
+          "job": 147873881691,
+          "status": "completed",
+          "conclusion": "failure",
+          "only_failed_step_number": 7,
+          "only_failed_step_name": "verify.py",
+          "known_unique_failed_cases": 1,
+          "census_role": "retained_renderer_failure_census"
+        }
+      },
+      "artifact_metadata_count": 2,
+      "artifact_bodies_or_ZIPs_downloaded": false,
+      "retained_terminal_consistency": {
+        "status": "CLEAR",
+        "reviewer": "Depth",
+        "basis": "Message-only independent retained closure of actual watch/3GET/RAM-durable channels/Source inverse/terminal metadata. No new audit/report file or operation."
       }
     }
   },
@@ -62751,10 +62913,10 @@
     "qualification_transferred": false,
     "accepted": false,
     "Main_promoted": false,
-    "scope": "Exact reviewed/formatted/stageda155/Main8e/4292/162482813 nowunderoneRootfullnormal81833 using reviewed126/117 candidateallocation. Outcomeunknown; no cachepreservation/deletion/gain. PriorC15rendererfailure/Corewholepending and ownSource localpasses remain separate.",
+    "scope": "Exact reviewed frozena155/Main8e/4292/162482813 underoneRootfullnormal81833 using reviewed126/117 allocation, outcomeunknown. OldC15wholeCI failed/CoreSUCCESS/rendereroneIMUcase; predecessorpasses do not qualify currentSource. No extra cache operation/gain.",
     "Source_private": true,
     "checks_invoked": true,
     "heavy_job_active": true
   },
-  "current_camera_RGB_registry_correction_Source_scope": "Predecessor C15 exact localnormal/DATA/checkedpub passes and knownrendererfailure remain Source-bound; oldCore/wholeCI pending. CurrentSourceisC16andunverified."
+  "current_camera_RGB_registry_correction_Source_scope": "Predecessor C15localnormal/DATA/checkedpub passes retained; actualwholehostedCI failed with CoreSUCCESS/rendereroneIMUfailure. CurrentC16 fullnormalactive and needs ownproof."
 }
