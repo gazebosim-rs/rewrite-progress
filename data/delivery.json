@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "execution_state": "active",
   "current_phase": "R1",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -21335,20 +21335,20 @@
     },
     {
       "id": "R1",
-      "title": "Supported 1.0 scope and current-oracle readiness",
+      "title": "Supported Gazebo Rust 1.0 release",
       "max_working_days": 5,
       "depends_on": [
         "Accepted C++ retirement on Main 8d29774eeaa89d8f923e184de52f758cb78c06bd",
         "Qualified primary adoption completed"
       ],
-      "scope": "Reconcile current entry points and supported Rapier f64/TPE wire-only and existing local CPU/multifidelity scope, current oracle intent and exact package-generation evidence. Review the completed Source audits and order the next bounded release work.",
-      "acceptance": "A concise independently reviewed current support/readiness matrix, confirmed blockers versus unknown/deferred intent, and a next bounded implementation/release issue order. All six 1.0 release criteria remain open; mandatory final verification remains required for later product and release changes.",
-      "excluded": "No new feature implementation or product tests in this Source readiness phase; no resumption or credit for parked M122 or optional Python release work, no cancelled C++ pass credit, no live-demo/Fuel changes, and no 1.0 release acceptance.",
+      "scope": "Release existing admitted behavior as v1.0.0 with a 20-binary Linux x86-64 CPU package and concise reviewed support guides. Keep Rapier f64, TPE, local multi-fidelity/XPBD and optional camera/GPU source profiles distinct from the selected binary payload.",
+      "acceptance": "Independently reviewed whole source; final staged hook, strict coverage and retained-data audit; exact hosted CI and official evidence; source-bound package/notices/relocation audits, clean installation and live browser controls; qualified Main, v1.0.0 tag, assets and public release readbacks. No inherited pass or C++ cancellation credit.",
+      "excluded": "No full-parity feature wave, new loaded ContactSensor wire support or historical mixed-weld Rapier qualification; retained intentions remain separate. Optional Python and parked migration work remain outside this release. No Fuel, frozen evidence or persistent-demo changes.",
       "basis_commit": "8d29774eeaa89d8f923e184de52f758cb78c06bd",
       "milestone_url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/1",
       "source_audits_completed": true,
-      "reviewed_matrix_complete": false,
-      "checks_run": false,
+      "reviewed_matrix_complete": true,
+      "checks_run": true,
       "accepted": false
     }
   ],
@@ -23052,31 +23052,31 @@
       "integration": "Disjoint application/private and public/two-depth-worker source lanes; Root integration and independent whole review. Source only on reviewed M120; actual qualified M120 adoption before checks."
     }
   ],
-  "acceptance_boundary": "Whole Source review is complete and the current-Main normal is actually running. No check result, commit, coverage or new hosted/official/acceptance outcome exists yet. Earlier U proofs and blocked original collection remain historical; no qualification transfers.",
+  "acceptance_boundary": "The whole 1.0 source batch has independent review and the final local verification is running. No new local pass, package/install/browser result, hosted/official outcome or release acceptance is claimed. Accepted C++ retirement and historical metrics remain unchanged.",
   "current_delivery_group": [
     "R1"
   ],
   "current_development_phase": "R1",
   "board": {
-    "updated_at": "2026-12-09T16:13:57+00:00",
+    "updated_at": "2026-12-09T16:56:02Z",
     "current": {
-      "title": "Prepare the supported 1.0 release",
+      "title": "Verify the supported 1.0 release",
       "items": [
-        "Reconcile current entry points and supported scope for Rapier/TPE and existing local CPU/multifidelity.",
-        "Review completed Source audits and order the next bounded release work; six milestone criteria remain open."
+        "Run the final local verification on the frozen, independently reviewed 1.0 source.",
+        "Retain the selected Linux CPU package and separate supported source profiles; no new full-parity feature scope."
       ]
     },
     "done": [
       "Accepted C++ removal on Main after local, hosted and official proof; retired checks stay cancelled.",
-      "Adopted qualified Main safely and created the 1.0 milestone; no 1.0 release is published."
+      "Reviewed the 1.0 version, support matrix, public guides and 20-binary package recipe."
     ],
     "next": [
-      "Finish the reviewed current support/readiness matrix and entry-point reconciliation.",
-      "Select the next bounded implementation/release scope and exact package-generation evidence.",
-      "Complete all six 1.0 release criteria and mandatory final gates before publishing 1.0."
+      "Finish final local verification and the independent retained-data audit.",
+      "Build and audit the 20-binary Linux CPU package, then prove clean installation and live browser controls.",
+      "Complete exact hosted CI, tag and public release checks before accepting 1.0."
     ],
     "blocker": {
-      "text": "The 1.0 support/readiness matrix and next bounded scope still need review; all six release criteria are open. Linked milestone tracks future release work, not a published 1.0 release.",
+      "text": "Release qualification is still running. The package, clean installation, browser proof, exact hosted CI and public release checks remain pending; no 1.0 package or release pass is claimed.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/1"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23231,7 +23231,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Complete the reviewed 1.0 support/readiness matrix and select the next bounded release work, preserving Rapier/TPE and existing local CPU/multifidelity scope. C++ removal is accepted; all six 1.0criteria remain open.",
+  "current_development_task": "Complete final verification of the independently reviewed 1.0 source, then qualify and publish the selected 20-binary Linux CPU package. Retained source profiles and unsupported feature intentions remain distinct.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -43900,12 +43900,12 @@
     }
   },
   "current_verification_operation": {
-    "state": "CPP_ACCEPTED_R1_SOURCE_READINESS_ACTIVE_NO_PRODUCT_JOB",
+    "state": "R1_FINAL_LOCAL_VERIFICATION_RUNNING_AFTER_WHOLE_SOURCE_REVIEW",
     "repository": "gz-sim-rs",
-    "running": false,
-    "heavy_job_active": false,
-    "local_heavy_job_active": false,
-    "gz_sim_normal_running": false,
+    "running": true,
+    "heavy_job_active": true,
+    "local_heavy_job_active": true,
+    "gz_sim_normal_running": true,
     "remote_CI_running": false,
     "Root_session": null,
     "Root_launch_tool": null,
@@ -43916,14 +43916,14 @@
     "commit": null,
     "current_Main_basis": "8d29774eeaa89d8f923e184de52f758cb78c06bd",
     "basis_tree": null,
-    "current_staged_Source_tree": "d0dc84e2618ad1742c58a7b3ab094c5e50f91c26",
+    "current_staged_Source_tree": "a0ce955a13950485e571973c047623335d5a0fe6",
     "current_Source_count": 4318,
-    "normal_invoked": false,
-    "source_review_clear": false,
+    "normal_invoked": true,
+    "source_review_clear": true,
     "component_Source_reviews_clear": true,
-    "shared_Root_Source_joins_complete": false,
+    "shared_Root_Source_joins_complete": true,
     "progress_record": "current_1_0_readiness_Source",
-    "current_blocker": "R1_REVIEWED_READINESS_MATRIX_AND_NEXT_BOUNDED_SCOPE_PENDING",
+    "current_blocker": "FINAL_LOCAL_PACKAGE_INSTALL_BROWSER_HOSTED_AND_PUBLICATION_GATES_PENDING",
     "qualification_inherited": false,
     "qualified": false,
     "accepted": false,
@@ -43944,7 +43944,7 @@
       "comparison_base_commit": "a6f6d20766748e0b9b46e2fc395841a2941b1a83",
       "comparison_head_commit": "12523bcf5dc994863521d1aec8279657552ba924"
     },
-    "observation_role": "C++ source and dedicated infrastructure retirement accepted on Main8d and primary safely adopted after local/DATA/exactCI/full official gates. Cancelled C++ checks are cancelled, not passes; historical/globalquality unchanged. Actual milestone1.0created with sixcriteriaopen/no release. SelectedR1 current entry-point/support/readiness Source reconciliation is active; no current solverfailure or historical-fixed claim, no new tests/code.",
+    "observation_role": "Root reports the actual final local hook running after independent whole-source review. The source is frozen; no terminal result, package pass or new release acceptance is inferred.",
     "current_Source_bytes": 164450150,
     "initial_launcher_failure": {
       "state": "ACTUAL_INITIAL_LAUNCHER_FAILURE_BEFORE_QUALIFICATION_GIT_OR_PRODUCT",
@@ -43977,7 +43977,7 @@
       "scope": "Genuine first launcher method failure; result remains failed. No product/test outcome was produced."
     },
     "Root_actual": null,
-    "latest_executed_normal_role": "Latest C18 normal/DATA/exactCI/official/Main/adoption gates completed for acceptedC++; R1 has no new product tests or qualification result.",
+    "latest_executed_normal_role": "R1 final local verification is active on the frozen staged source; accepted C++ evidence remains separate.",
     "failed_J_Source_accounting": {
       "tree": "b1cb6e9e0d78ad56c2f910c9c66ce38af2ca519d",
       "files": 4304,
@@ -45489,7 +45489,8 @@
       "sha256": "a0f39bac114ffb5a373411775cbd9a5593a75ea9eae8f83278098ad7b41ae8a5",
       "bytes": 1799,
       "mode": 436
-    }
+    },
+    "current_R1_session": "Root session 80516"
   },
   "current_contact_consumer_integration": {
     "state": "COMPLETE193_SOURCE_INTEGRATION_CENSUS_SHARED_METADATA_REVIEW_CLEAR_NO_OWN_CHECKS",
@@ -57084,7 +57085,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-09T16:13:57+00:00",
+  "updated_at": "2026-12-09T16:56:02Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -58899,11 +58900,11 @@
     "product_or_tests_run": false
   },
   "current_1_0_scope_boundary": {
-    "state": "CPP_ACCEPTED_ACTUAL_ONE_POINT_ZERO_MILESTONE_R1_SOURCE_ACTIVE",
+    "state": "R1_SOURCE_REVIEW_CLEAR_FINAL_LOCAL_VERIFICATION_RUNNING",
     "milestone_url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/1",
     "release_criteria_open": 6,
     "release_published": false,
-    "scope": "Owner sequence honored: C++ accepted first, actual milestone then selectedR1 Source audit. Original queued instruction remains exact;1.0notcomplete."
+    "scope": "R1 now qualifies the selected supported 1.0 release. Its version, support matrix and 20-binary CPU package recipe are reviewed; no package or release pass is claimed."
   },
   "owner_queued_successor_milestone": {
     "owner_instruction": "Once the current work is done. Then setup the 1.0 milestone.",
@@ -65068,7 +65069,7 @@
     "quality_provenance": "Existing 4979 quality numeric leaves/types, revisions, CI records and every other quality value unchanged; quality.note alone clarifies original dddf measurement scope and accepted C++ versus unqualified 1.0. Exact8d profile observations remain scoped overlapping evidence, not global distinct tests."
   },
   "current_1_0_readiness_Source": {
-    "state": "R1_SOURCE_READINESS_AUDIT_ACTIVE_AFTER_CPP_ACCEPTANCE",
+    "state": "R1_INDEPENDENT_SOURCE_REVIEW_CLEAR_FINAL_LOCAL_VERIFICATION_RUNNING",
     "milestone": {
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/1",
       "number": 1,
@@ -65090,14 +65091,14 @@
     },
     "basis_commit": "8d29774eeaa89d8f923e184de52f758cb78c06bd",
     "basis_tree": "d0dc84e2618ad1742c58a7b3ab094c5e50f91c26",
-    "scope": "Supported-scope/current-oracle readiness reconciliation, preserving Rapier f64/TPE wire-only and existing local CPU/multifidelity work. Concise current entry-point/support matrix and exact package-generation evidence, not new feature implementation.",
-    "dependencies": "C++ Main merge and primary adoption accepted/complete.",
-    "Source_audits": "Root/Deep/Release parallel Source audits completed; matrix/next bounded issue order review remains.",
-    "acceptance_criteria": "Reviewed concise current support matrix, confirmed blockers versus unknown/deferred intent, and next bounded implementation/release issue order with each phase at most five working days including mandatory gates.",
+    "scope": "Release existing admitted behavior as v1.0.0 with a 20-binary Linux x86-64 CPU package and concise reviewed support guides. Keep Rapier f64, TPE, local multi-fidelity/XPBD and optional camera/GPU source profiles distinct from the selected binary payload.",
+    "dependencies": "Accepted C++ retirement and primary adoption are complete. Final local verification is active; exact hosted, package, installation, browser and publication gates remain mandatory.",
+    "Source_audits": "The whole version, support documentation and maintained 20-binary package-guide batch passed independent source review.",
+    "acceptance_criteria": "Independently reviewed whole source; final staged hook, strict coverage and retained-data audit; exact hosted CI and official evidence; source-bound package/notices/relocation audits, clean installation and live browser controls; qualified Main, v1.0.0 tag, assets and public release readbacks. No inherited pass or C++ cancellation credit.",
     "readiness_scope_note": "No confirmed current solver defect. Unsupported loaded contracts and historical-oracle equivalence require explicit reconciliation; no historical failure declared fixed or current-failing.",
     "product_tests_or_new_code": false,
-    "reviewed_matrix_complete": false,
-    "next_implementation_or_package_scope_selected": false,
+    "reviewed_matrix_complete": true,
+    "next_implementation_or_package_scope_selected": true,
     "accepted": false,
     "release_published": false,
     "all_release_gates_future_mandatory": true
