@@ -21373,7 +21373,7 @@
       "accepted": false,
       "implementation_complete": true,
       "independent_source_review_complete": true,
-      "normal_state": "in_progress",
+      "normal_state": "correction_in_progress",
       "first_hook": {
         "exit_code": 1,
         "elapsed_seconds": 31.68045980297029,
@@ -21397,7 +21397,12 @@
       "current_check_observation": {
         "clippy_profiles_passed": 2,
         "python_tests_passed": 328,
-        "full_hook_passed": false
+        "full_hook_passed": false,
+        "actual_exit_code": 1,
+        "elapsed_seconds": 2877.2166385608725,
+        "rust_test_failures": 7,
+        "coverage_reached": false,
+        "renderer_reached": false
       }
     },
     {
@@ -21417,7 +21422,7 @@
       "accepted": false,
       "implementation_complete": true,
       "independent_source_review_complete": true,
-      "normal_state": "in_progress",
+      "normal_state": "correction_in_progress",
       "first_hook": {
         "exit_code": 1,
         "elapsed_seconds": 31.68045980297029,
@@ -21441,7 +21446,12 @@
       "current_check_observation": {
         "clippy_profiles_passed": 2,
         "python_tests_passed": 328,
-        "full_hook_passed": false
+        "full_hook_passed": false,
+        "actual_exit_code": 1,
+        "elapsed_seconds": 2877.2166385608725,
+        "rust_test_failures": 7,
+        "coverage_reached": false,
+        "renderer_reached": false
       }
     },
     {
@@ -21461,7 +21471,7 @@
       "accepted": false,
       "implementation_complete": true,
       "independent_source_review_complete": true,
-      "normal_state": "in_progress",
+      "normal_state": "correction_in_progress",
       "first_hook": {
         "exit_code": 1,
         "elapsed_seconds": 31.68045980297029,
@@ -21485,7 +21495,12 @@
       "current_check_observation": {
         "clippy_profiles_passed": 2,
         "python_tests_passed": 328,
-        "full_hook_passed": false
+        "full_hook_passed": false,
+        "actual_exit_code": 1,
+        "elapsed_seconds": 2877.2166385608725,
+        "rust_test_failures": 7,
+        "coverage_reached": false,
+        "renderer_reached": false
       }
     },
     {
@@ -21505,7 +21520,7 @@
       "accepted": false,
       "implementation_complete": true,
       "independent_source_review_complete": true,
-      "normal_state": "in_progress",
+      "normal_state": "correction_in_progress",
       "first_hook": {
         "exit_code": 1,
         "elapsed_seconds": 31.68045980297029,
@@ -21529,7 +21544,12 @@
       "current_check_observation": {
         "clippy_profiles_passed": 2,
         "python_tests_passed": 328,
-        "full_hook_passed": false
+        "full_hook_passed": false,
+        "actual_exit_code": 1,
+        "elapsed_seconds": 2877.2166385608725,
+        "rust_test_failures": 7,
+        "coverage_reached": false,
+        "renderer_reached": false
       }
     },
     {
@@ -21547,7 +21567,9 @@
       "checks_run": false,
       "accepted": false,
       "source_base": "f246d1523a7ae3bb5f5095edcfccc6e17a652403",
-      "qualification": "Independent Source review and mandatory producer/simulator gates precede acceptance; no inherited qualification."
+      "qualification": "Independent Source review and mandatory producer/simulator gates precede acceptance; no inherited qualification.",
+      "implementation_complete": true,
+      "independent_source_review_complete": true
     },
     {
       "id": "R7",
@@ -21564,7 +21586,9 @@
       "checks_run": false,
       "accepted": false,
       "source_base": "c929f5bb01693e3d0b28819279905a1415788517",
-      "qualification": "Independent Source review and mandatory producer/simulator gates precede acceptance; no inherited qualification."
+      "qualification": "Independent Source review and mandatory producer/simulator gates precede acceptance; no inherited qualification.",
+      "implementation_complete": true,
+      "independent_source_review_complete": true
     },
     {
       "id": "R8",
@@ -21582,7 +21606,9 @@
       "checks_run": false,
       "accepted": false,
       "source_base": "c929f5bb01693e3d0b28819279905a1415788517",
-      "qualification": "Independent Source review and mandatory producer/simulator gates precede acceptance; no inherited qualification."
+      "qualification": "Independent Source review and mandatory producer/simulator gates precede acceptance; no inherited qualification.",
+      "implementation_complete": true,
+      "independent_source_review_complete": true
     }
   ],
   "later_work": "Continue directly to the next useful named increment after accepting a phase while retained work remains. Each is bounded to at most five working days including independent review and mandatory checks. Independent increments may share a parallel source wave with one integrator. Full rewrite compatibility remains separate from accepted phase counts.",
@@ -23257,14 +23283,13 @@
   "current_delivery_group": "Next-major release: application workflows, wave 1",
   "current_development_phase": "R2\u2013R5",
   "board": {
-    "updated_at": "2026-12-10T03:35:25.894863+00:00",
+    "updated_at": "2026-12-10T04:25:19.822861+00:00",
     "current": {
-      "title": "Qualifying the first wave; three next tracks implementing",
+      "title": "Correcting first-wave verification; next three tracks reviewed",
       "items": [
-        "R2\u2013R5 passed both Clippy profiles and 328 Python checks; remaining Rust/coverage qualification is running. Three earlier pre-test failures are retained.",
-        "R6 extends the existing importer to bounded 32-link continuous-joint URDF trees, with a separate consumer pin/admission audit.",
-        "R7 adds scalar 320x240 RGB/depth with bounded worker replies; existing64x64 pairs stay unchanged.",
-        "R8 integrates the 20 CPU tools, pinned viewer and launcher into one verified installation profile."
+        "R2\u2013R5 passed both lint profiles and 328 Python tests. Rust verification found one obsolete Contact refusal and six publisher-family count expectations; corrections are being reviewed.",
+        "R6 implements bounded 32-link continuous-joint URDF trees. Producer qualification and the complete simulator pin audit remain pending.",
+        "R7 scalar 320x240 RGB/depth and R8 unified CPU/viewer installation have cleared source review. Their checks and application proofs are pending."
       ]
     },
     "done": [
@@ -23276,7 +23301,7 @@
       "Qualify the URDF producer before its simulator dependency pin, then integrate and verify the next complete source wave."
     ],
     "blocker": {
-      "text": "No blocking owner decision. Required qualification is still running; new Source work is unqualified and2.0 application criteria remain open.",
+      "text": "First-wave verification failed seven retained tests. Corrections and independent review are underway; no owner decision is needed.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/2"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23431,7 +23456,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Qualify the integrated R2\u2013R5 source while independent R6 URDF-tree, R7 scalar-camera and R8 CPU/viewer-installation implementation proceeds in isolated worktrees. No new phase acceptance.",
+  "current_development_task": "Correct the complete seven-test failure batch, independently review it, then rerun the mandatory first-wave check. Prepare the reviewed URDF producer qualification in parallel.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
