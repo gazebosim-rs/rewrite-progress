@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T07:09:04.809631+00:00",
+  "updated_at": "2026-12-10T07:57:45.749922+00:00",
   "state": "active",
-  "summary": "The URDF producer is shipped. Integrated R2\u2013R8 changes passed both lint profiles and 355 Python tests; full Rust and strict coverage checks are running. Package and application proof remain.",
+  "summary": "Reviewed R2\u2013R8 changes and incoming Main physics work are in a fresh full verification cycle. The URDF producer is shipped; package and application proof remain pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Combined verification running",
-      "detail": "The integrated candidate passed both Clippy profiles and 355 Python tests. Full Rust tests and strict coverage are in progress; exact hosted CI and independent audits follow. The contact oracle and mechanical compiler fixes preserve numerical bounds and assertions."
+      "title": "Current-Main integration in verification",
+      "detail": "The reviewed integration is based on Main c460. The previous cycle passed both lint profiles, 355 Python tests and 4,176 Rust tests but failed one stale camera expectation. Its correction preserves the original input, strict metadata/reset checks and unsupported-size refusal."
     },
     {
       "id": "migration-core",
@@ -1046,7 +1046,7 @@
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "Full combined Rust, strict coverage, hosted and independent audit qualification and installed application proof remain. No owner decision is needed."
+    "The integrated source still needs full local, strict coverage, exact hosted and independent audit qualification, followed by package and installed application proof. No owner decision is needed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
