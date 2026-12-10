@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T10:50:56.935674+00:00",
+  "updated_at": "2026-12-10T11:46:20.973877+00:00",
   "state": "active",
-  "summary": "R2\u2013R8 verification continues with live/replay regressions passing. R9 Python wire-client implementation runs independently on accepted1.0; its dependency/runtime proof remains pending.",
+  "summary": "Headless tests and strict coverage passed. The active renderer run has seven stale version/reply-limit test failures so far. R9 client tooling is under review; one combined correction/check cycle is next.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "next-major-core",
-      "title": "R2\u2013R8 full verification",
-      "detail": "The frozen retry passed both real live/replay regressions and all 3,469 tests in the primary Rust group. Remaining grouped checks, strict coverage, renderer, exact hosted CI and audits are pending. Earlier failed runs remain failed."
+      "title": "Renderer failures being batched",
+      "detail": "R2\u2013R8 passed both lint profiles, 355 Python tests, 4,194 ordinary headless Rust tests and strict headless coverage. Renderer qualification is active with seven known failures; no final pass is claimed. The prepared correction preserves strict errors and old payload checks."
     },
     {
       "id": "next-major-wire-client",
       "title": "R9 independent Python wire client",
-      "detail": "Implementing a thin direct Zenoh/protobuf example with pinned Python dependencies and eleven canonical schemas. It targets the already qualified 1.0 server for commands, paired clocks, physical poses and checked wire steps, so it can proceed without R8. No import or runtime proof yet."
+      "detail": "Client/preparation Source is reviewed. The qualifier and independent retained wire-data reader are finishing review; no dependency import or runtime check has run. R1 is the minimum-server prerequisite; R8 remains independent."
     },
     {
       "id": "next-major-install",
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Complete R2\u2013R8 exact-source coverage, renderer, hosted CI and independent audits.",
+    "Collect all renderer failures and complete R9 review; integrate one full R2\u2013R9 correction/check cycle.",
+    "Finish exact hosted CI, independent retained/official audits and new-client immutable 1.0 support proof.",
     "Build/audit the twenty-tool package; prove clean Ubuntu and actual packaged browser/control/shutdown.",
-    "Complete R9 Source/regressions/docs review, final gates and fresh independent Python-client runtime proof.",
     "Deliver bounded compound contact feedback, perception/clouds and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "R2\u2013R8 full coverage, renderer, hosted CI and package/application proof remain incomplete. R9 dependency imports, native closure and Python-to-Rust wire compatibility are unmeasured until its final check cycle."
+    "Seven observed renderer failures need the reviewed version/reply-limit fixture correction; the run is still collecting results. Complete R9 qualifier/data-reader review, then one combined R2\u2013R9 check, hosted audits and package/application proof."
   ],
   "plan_status": {
     "REF-01": "in_progress",
