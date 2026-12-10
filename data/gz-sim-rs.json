@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T04:59:48.574846+00:00",
+  "updated_at": "2026-12-10T06:01:17.655400+00:00",
   "state": "active",
-  "summary": "All seven corrected simulator tests now pass; full verification continues. The URDF producer needs a GraphMap type correction. Next-wave integration is source-reviewed and remains unqualified.",
+  "summary": "The URDF-tree producer is accepted and published. Simulator tests passed, but strict Rapier coverage needs the reviewed correction; consumer, camera and CPU/viewer qualification remain pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Integrated qualification",
-      "detail": "All seven earlier failures and the new Contact counter-isolation control pass; the primary Rust group has no failures. Remaining test groups, strict coverage, exact hosted CI and independent audits are pending."
+      "title": "Simulator coverage correction in verification",
+      "detail": "The previous full hook failed Rapier changed-line coverage at 62/84 after all test groups had zero failures. The complete four-path correction is independently reviewed and its mandatory full check is running; hosted CI and audits remain pending."
     },
     {
       "id": "migration-core",
-      "title": "Robot models and practical perception",
-      "detail": "The parser helper build failed on one missing GraphMap type annotation, confirmed by a bounded compile-only capture. The type fix and diagnostic retention are being corrected together before independent review and retry. Consumer source is reviewed; no new pin is adopted."
+      "title": "Producer accepted; consumer unqualified",
+      "detail": "The bounded 32-link continuous-joint URDF producer passed local, exact hosted and independent audits and was published as 9d9c8bb. Its simulator pin and consumer guards are integrated Source only; they remain unqualified."
     },
     {
       "id": "migration-core",
-      "title": "One installed CPU/viewer workflow",
-      "detail": "Scalar 320x240 cameras and the twenty-tool CPU/viewer profile are integrated and source-reviewed. Execution plans cover fresh build inputs, notices and clean Python3.12 installation. Actual installed application proof remains pending."
+      "title": "Camera and installed workflow integration",
+      "detail": "Scalar 320x240 RGB/depth and the twenty-tool CPU/viewer profile are source-reviewed in the next-wave candidate. Actual gates, package inputs, clean Python3.12 installation and installed browser/control proof remain pending."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Complete current local/hosted/audit gates and accept only exact qualified source.",
-    "Qualify and integrate the reviewed URDF-tree, scalar-camera and unified-installation batches.",
-    "Audit the complete new parser pin delta, including explicit handling of newly typed Bounce metadata.",
+    "Verify the complete simulator correction and finish exact hosted/audit gates.",
+    "Qualify the accepted parser pin and reviewed consumer, camera and installation integration.",
+    "Complete actual relocated package, clean Ubuntu/Python installation and real browser/control proof.",
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "The parser helper build failed on a missing GraphMap type annotation. Batched corrections and independent review precede retry; no owner decision is required."
+    "Required Rapier changed-line coverage failed at 62/84. The complete correction is source-reviewed; no owner decision is required."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -29029,7 +29029,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish simulator verification and the reviewed parser type/diagnostic-retention correction. Rerun affected gates, audit actual results, then publish and pin only the qualified producer before next-wave verification.",
+  "current_development_task": "Verify the complete simulator coverage correction, then qualify the accepted parser pin and next-wave integration. Preserve all failed attempts; no consumer, camera or package acceptance transfers from producer qualification.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
