@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T10:14:22.217942+00:00",
+  "updated_at": "2026-12-10T10:50:56.935674+00:00",
   "state": "active",
-  "summary": "The reviewed replay readiness correction is applied and a new full check is running. The prior run remains failed with 4,193 Rust tests passed and one startup failure. No new outcome is claimed; earlier failures remain recorded.",
+  "summary": "R2\u2013R8 verification continues with live/replay regressions passing. R9 Python wire-client implementation runs independently on accepted1.0; its dependency/runtime proof remains pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
-      "id": "migration-core",
-      "title": "Reviewed readiness correction in a new full check",
-      "detail": "The Source-reviewed readiness correction is applied and a new full staged hook is active. The preceding run exited 1 after 2,884.6635 seconds with 4,193 Rust tests passed, one startup failure and 44 ignored; both lint profiles and 355 Python tests passed. Coverage and renderer checks were not reached. Earlier Clippy and CLI coverage 217/250 failures remain failed; no new outcome is claimed."
+      "id": "next-major-core",
+      "title": "R2\u2013R8 full verification",
+      "detail": "The frozen retry passed both real live/replay regressions and all 3,469 tests in the primary Rust group. Remaining grouped checks, strict coverage, renderer, exact hosted CI and audits are pending. Earlier failed runs remain failed."
     },
     {
-      "id": "migration-core",
-      "title": "Producer accepted; consumer unqualified",
-      "detail": "The bounded 32-link continuous-joint URDF producer passed local, exact hosted and independent audits and was published as 9d9c8bb. The integrated simulator pin and admission guards need their own exact-source qualification."
+      "id": "next-major-wire-client",
+      "title": "R9 independent Python wire client",
+      "detail": "Implementing a thin direct Zenoh/protobuf example with pinned Python dependencies and eleven canonical schemas. It targets the already qualified 1.0 server for commands, paired clocks, physical poses and checked wire steps, so it can proceed without R8. No import or runtime proof yet."
     },
     {
-      "id": "migration-core",
-      "title": "Camera and installed workflow integration",
-      "detail": "Scalar 320x240 RGB/depth and the twenty-tool CPU/viewer profile are reviewed. Build, assembly, package DATA and clean Ubuntu procedures are independently source-clear. Their actual execution and browser/control proof remain pending."
+      "id": "next-major-install",
+      "title": "R8 package and application proof",
+      "detail": "Reviewed source-bound build, assembly, package DATA, clean Ubuntu and browser/control procedures are ready. Their actual execution waits for exact-source gates; no installation or browser acceptance is claimed."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Verify the complete live/replay coverage correction; finish exact hosted CI and independent audits.",
-    "Qualify the accepted parser pin and reviewed consumer, camera and installation integration.",
-    "Complete actual relocated package, clean Ubuntu/Python installation and real browser/control proof.",
-    "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
+    "Complete R2\u2013R8 exact-source coverage, renderer, hosted CI and independent audits.",
+    "Build/audit the twenty-tool package; prove clean Ubuntu and actual packaged browser/control/shutdown.",
+    "Complete R9 Source/regressions/docs review, final gates and fresh independent Python-client runtime proof.",
+    "Deliver bounded compound contact feedback, perception/clouds and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "The new full check is underway after the reviewed readiness correction. Its outcome is unknown; the previous readiness, Clippy and CLI coverage failures remain failed. Coverage, renderer, hosted CI and audits still require exact-source proof."
+    "R2\u2013R8 full coverage, renderer, hosted CI and package/application proof remain incomplete. R9 dependency imports, native closure and Python-to-Rust wire compatibility are unmeasured until its final check cycle."
   ],
   "plan_status": {
     "REF-01": "in_progress",
