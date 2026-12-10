@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T04:25:19.822861+00:00",
+  "updated_at": "2026-12-10T04:59:48.574846+00:00",
   "state": "active",
-  "summary": "First-wave verification found seven retained-test expectations to correct. Both lint profiles and 328 Python tests passed. The next three parallel implementation batches have cleared source review.",
+  "summary": "All seven corrected simulator tests now pass; full verification continues. The URDF producer needs a GraphMap type correction. Next-wave integration is source-reviewed and remains unqualified.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
       "title": "Integrated qualification",
-      "detail": "Contact sensing, explicit URDF, counted steps and truthful shutdown are implemented. The full hook found one obsolete Contact refusal and six publisher-family counts. Corrections and independent review precede the mandatory retry; coverage and renderer checks were not reached."
+      "detail": "All seven earlier failures and the new Contact counter-isolation control pass; the primary Rust group has no failures. Remaining test groups, strict coverage, exact hosted CI and independent audits are pending."
     },
     {
       "id": "migration-core",
       "title": "Robot models and practical perception",
-      "detail": "The bounded 32-link URDF-tree and scalar 320x240 RGB/depth batches have cleared source review. Producer qualification, the full parser pin audit and simulator verification remain pending."
+      "detail": "The parser helper build failed on one missing GraphMap type annotation, confirmed by a bounded compile-only capture. The type fix and diagnostic retention are being corrected together before independent review and retry. Consumer source is reviewed; no new pin is adopted."
     },
     {
       "id": "migration-core",
       "title": "One installed CPU/viewer workflow",
-      "detail": "The existing assembler and launcher now have a reviewed 20-tool CPU/viewer profile with complete notices, bounded archives and explicit loopback-origin admission. Qualification and installed application proof remain pending."
+      "detail": "Scalar 320x240 cameras and the twenty-tool CPU/viewer profile are integrated and source-reviewed. Execution plans cover fresh build inputs, notices and clean Python3.12 installation. Actual installed application proof remains pending."
     }
   ],
   "accepted_slices": [
@@ -1046,7 +1046,7 @@
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "Seven first-wave test expectations need correction before qualification can pass. No owner decision is required."
+    "The parser helper build failed on a missing GraphMap type annotation. Batched corrections and independent review precede retry; no owner decision is required."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -29029,7 +29029,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Correct the complete seven-test failure batch, independently review it, then rerun the mandatory first-wave check. Prepare the reviewed URDF producer qualification in parallel.",
+  "current_development_task": "Finish simulator verification and the reviewed parser type/diagnostic-retention correction. Rerun affected gates, audit actual results, then publish and pin only the qualified producer before next-wave verification.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
