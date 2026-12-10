@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T07:57:45.749922+00:00",
+  "updated_at": "2026-12-10T09:09:28.260254+00:00",
   "state": "active",
-  "summary": "Reviewed R2\u2013R8 changes and incoming Main physics work are in a fresh full verification cycle. The URDF producer is shipped; package and application proof remain pending.",
+  "summary": "Current-Main tests passed; strict CLI changed-line coverage is 217/250. Parallel live/replay regression work addresses the missing routes. The URDF producer is shipped; release proof remains pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Current-Main integration in verification",
-      "detail": "The reviewed integration is based on Main c460. The previous cycle passed both lint profiles, 355 Python tests and 4,176 Rust tests but failed one stale camera expectation. Its correction preserves the original input, strict metadata/reset checks and unsupported-size refusal."
+      "title": "CLI live/replay coverage correction",
+      "detail": "All 4,190 ordinary headless Rust tests, 355 Python tests, both lint profiles and physical pressure controls passed. The full report identifies one deficit: CLI changed lines 217/250. Real selected-origin live/replay tests are being completed without changing coverage thresholds."
     },
     {
       "id": "migration-core",
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Complete the combined mandatory hook, strict coverage, exact hosted CI and independent audits.",
+    "Verify the complete live/replay coverage correction; finish exact hosted CI and independent audits.",
     "Qualify the accepted parser pin and reviewed consumer, camera and installation integration.",
     "Complete actual relocated package, clean Ubuntu/Python installation and real browser/control proof.",
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "The integrated source still needs full local, strict coverage, exact hosted and independent audit qualification, followed by package and installed application proof. No owner decision is needed."
+    "CLI changed-line coverage is below the required threshold at 217/250. Meaningful public-route regression tests are being completed; no owner decision is needed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
