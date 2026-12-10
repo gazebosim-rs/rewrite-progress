@@ -23405,13 +23405,14 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R2\u2013R8",
   "board": {
-    "updated_at": "2026-12-10T09:44:14.973569+00:00",
+    "updated_at": "2026-12-10T10:14:22.217942+00:00",
     "current": {
-      "title": "Replay readiness failure under investigation",
+      "title": "Reviewed replay readiness correction under full verification",
       "items": [
-        "One replay regression failed during startup: a readiness probe received ConnectionReset rather than ConnectionRefused, before its replay assertions.",
-        "The full check is still collecting Rust results. There is no final exit, coverage or renderer outcome; a possible readiness race is being investigated from Source copies.",
-        "The previous Clippy exit 1 after 69.546 seconds and earlier CLI changed-line coverage failure at 217/250 remain failed."
+        "The reviewed readiness correction is applied to the frozen candidate. A new combined full staged hook is running; no new outcome is claimed.",
+        "The previous check remains failed after 2,884.6635 seconds: 4,193 Rust tests passed, one readiness failure and 44 ignored. Both lint profiles and 355 Python tests passed.",
+        "Coverage and renderer checks were not reached in that failed run. The earlier Clippy failure and CLI changed-line coverage failure at 217/250 remain failed.",
+        "Exact-source full verification, hosted CI and independent audits remain required before installation and application qualification."
       ]
     },
     "done": [
@@ -23423,7 +23424,7 @@
       "Build and audit the twenty-tool installation; prove clean Ubuntu and actual browser/control/shutdown behavior."
     ],
     "blocker": {
-      "text": "An observed replay-test readiness failure is under investigation while the full check continues collecting failures. No final qualification outcome is known; the earlier Clippy and CLI coverage failures remain failed.",
+      "text": "The new full check is underway after the reviewed readiness correction. Its outcome is unknown; the previous readiness, Clippy and CLI coverage failures remain failed. Coverage, renderer, hosted CI and audits still require exact-source proof.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/2"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -57433,7 +57434,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-10T09:44:14.973569+00:00",
+  "updated_at": "2026-12-10T10:14:22.217942+00:00",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
