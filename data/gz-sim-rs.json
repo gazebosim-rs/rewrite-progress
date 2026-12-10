@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T06:01:17.655400+00:00",
+  "updated_at": "2026-12-10T06:31:03.782599+00:00",
   "state": "active",
-  "summary": "The URDF-tree producer is accepted and published. Simulator tests passed, but strict Rapier coverage needs the reviewed correction; consumer, camera and CPU/viewer qualification remain pending.",
+  "summary": "The URDF-tree producer is shipped. A new contact-test oracle needs the reviewed full-pose correction; simulator, camera and CPU/viewer qualification continue.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Simulator coverage correction in verification",
-      "detail": "The previous full hook failed Rapier changed-line coverage at 62/84 after all test groups had zero failures. The complete four-path correction is independently reviewed and its mandatory full check is running; hosted CI and audits remain pending."
+      "title": "Contact test oracle correction reviewed",
+      "detail": "The active run found one failure in a new face-contact test. Its expected points ignored solved rotation and depended on tied-coordinate sort rank. The correction keeps the 1e-12 tolerance and exact order checks; remaining groups are finishing before a batched rerun."
     },
     {
       "id": "migration-core",
@@ -19,7 +19,7 @@
     {
       "id": "migration-core",
       "title": "Camera and installed workflow integration",
-      "detail": "Scalar 320x240 RGB/depth and the twenty-tool CPU/viewer profile are source-reviewed in the next-wave candidate. Actual gates, package inputs, clean Python3.12 installation and installed browser/control proof remain pending."
+      "detail": "Scalar 320x240 RGB/depth and the twenty-tool CPU/viewer profile are source-reviewed. Build, package DATA and clean Ubuntu procedures are prepared in parallel. Their actual gates, package and browser/control proofs remain pending."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Verify the complete simulator correction and finish exact hosted/audit gates.",
+    "Finish available failure inspection, verify the complete correction, and complete exact hosted/audit gates.",
     "Qualify the accepted parser pin and reviewed consumer, camera and installation integration.",
     "Complete actual relocated package, clean Ubuntu/Python installation and real browser/control proof.",
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "Required Rapier changed-line coverage failed at 62/84. The complete correction is source-reviewed; no owner decision is required."
+    "One new contact test has an incorrect geometry oracle. The correction is independently reviewed; the current run is finishing all available groups. No owner decision is required."
   ],
   "plan_status": {
     "REF-01": "in_progress",
