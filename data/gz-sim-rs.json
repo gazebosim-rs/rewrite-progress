@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T06:31:03.782599+00:00",
+  "updated_at": "2026-12-10T07:09:04.809631+00:00",
   "state": "active",
-  "summary": "The URDF-tree producer is shipped. A new contact-test oracle needs the reviewed full-pose correction; simulator, camera and CPU/viewer qualification continue.",
+  "summary": "The URDF producer is shipped. Integrated R2\u2013R8 changes passed both lint profiles and 355 Python tests; full Rust and strict coverage checks are running. Package and application proof remain.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Contact test oracle correction reviewed",
-      "detail": "The active run found one failure in a new face-contact test. Its expected points ignored solved rotation and depended on tied-coordinate sort rank. The correction keeps the 1e-12 tolerance and exact order checks; remaining groups are finishing before a batched rerun."
+      "title": "Combined verification running",
+      "detail": "The integrated candidate passed both Clippy profiles and 355 Python tests. Full Rust tests and strict coverage are in progress; exact hosted CI and independent audits follow. The contact oracle and mechanical compiler fixes preserve numerical bounds and assertions."
     },
     {
       "id": "migration-core",
       "title": "Producer accepted; consumer unqualified",
-      "detail": "The bounded 32-link continuous-joint URDF producer passed local, exact hosted and independent audits and was published as 9d9c8bb. Its simulator pin and consumer guards are integrated Source only; they remain unqualified."
+      "detail": "The bounded 32-link continuous-joint URDF producer passed local, exact hosted and independent audits and was published as 9d9c8bb. The integrated simulator pin and admission guards need their own exact-source qualification."
     },
     {
       "id": "migration-core",
       "title": "Camera and installed workflow integration",
-      "detail": "Scalar 320x240 RGB/depth and the twenty-tool CPU/viewer profile are source-reviewed. Build, package DATA and clean Ubuntu procedures are prepared in parallel. Their actual gates, package and browser/control proofs remain pending."
+      "detail": "Scalar 320x240 RGB/depth and the twenty-tool CPU/viewer profile are reviewed. Build, assembly, package DATA and clean Ubuntu procedures are independently source-clear. Their actual execution and browser/control proof remain pending."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Finish available failure inspection, verify the complete correction, and complete exact hosted/audit gates.",
+    "Complete the combined mandatory hook, strict coverage, exact hosted CI and independent audits.",
     "Qualify the accepted parser pin and reviewed consumer, camera and installation integration.",
     "Complete actual relocated package, clean Ubuntu/Python installation and real browser/control proof.",
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "One new contact test has an incorrect geometry oracle. The correction is independently reviewed; the current run is finishing all available groups. No owner decision is required."
+    "Full combined Rust, strict coverage, hosted and independent audit qualification and installed application proof remain. No owner decision is needed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
