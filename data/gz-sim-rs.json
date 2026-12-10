@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T03:35:25.894863+00:00",
+  "updated_at": "2026-12-10T04:25:19.822861+00:00",
   "state": "active",
-  "summary": "R2\u2013R5 cleared both Clippy profiles and 328 Python checks; full qualification continues. Parallel implementation is active for larger URDF trees, practical scalar cameras and one CPU/viewer installation.",
+  "summary": "First-wave verification found seven retained-test expectations to correct. Both lint profiles and 328 Python tests passed. The next three parallel implementation batches have cleared source review.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
       "title": "Integrated qualification",
-      "detail": "Contact sensing, explicit URDF input, counted steps and truthful shutdown are implemented and reviewed. Both Clippy profiles and 328 Python checks passed. Remaining Rust/coverage, exact hosted CI and independent audits are pending; three pre-test failures remain retained."
+      "detail": "Contact sensing, explicit URDF, counted steps and truthful shutdown are implemented. The full hook found one obsolete Contact refusal and six publisher-family counts. Corrections and independent review precede the mandatory retry; coverage and renderer checks were not reached."
     },
     {
       "id": "migration-core",
       "title": "Robot models and practical perception",
-      "detail": "R6 implements bounded 32-link continuous URDF trees in the independent parser. R7 adds scalar 320x240 RGB/depth, strict dimension correlation and bounded private worker replies; larger pairs stay refused. Source only; checks held."
+      "detail": "The bounded 32-link URDF-tree and scalar 320x240 RGB/depth batches have cleared source review. Producer qualification, the full parser pin audit and simulator verification remain pending."
     },
     {
       "id": "migration-core",
       "title": "One installed CPU/viewer workflow",
-      "detail": "R8 extends the existing assembler and launcher with a closed20-tool CPU/viewer profile, complete notices/manifests, configurable local transport and relocation. No new packaging framework or camera worker is selected."
+      "detail": "The existing assembler and launcher now have a reviewed 20-tool CPU/viewer profile with complete notices, bounded archives and explicit loopback-origin admission. Qualification and installed application proof remain pending."
     }
   ],
   "accepted_slices": [
@@ -1041,11 +1041,13 @@
   ],
   "remaining": [
     "Complete current local/hosted/audit gates and accept only exact qualified source.",
-    "Finish and independently review the URDF-tree, scalar-camera and unified-installation batches before consolidated checks.",
+    "Qualify and integrate the reviewed URDF-tree, scalar-camera and unified-installation batches.",
     "Audit the complete new parser pin delta, including explicit handling of newly typed Bounce metadata.",
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
-  "blockers": [],
+  "blockers": [
+    "Seven first-wave test expectations need correction before qualification can pass. No owner decision is required."
+  ],
   "plan_status": {
     "REF-01": "in_progress",
     "REF-02": "in_progress",
@@ -29027,7 +29029,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Qualify the integrated ContactSensor, explicit URDF, counted-control and shutdown wave while independent URDF-tree, scalar-camera and CPU/viewer-installation implementation proceeds.",
+  "current_development_task": "Correct the complete seven-test failure batch, independently review it, then rerun the mandatory first-wave check. Prepare the reviewed URDF producer qualification in parallel.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
