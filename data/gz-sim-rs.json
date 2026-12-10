@@ -1,11 +1,27 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-09T22:07:30Z",
-  "state": "idle",
-  "summary": "Gazebo Rust 1.0 is accepted and public Latest. All qualification gates and six anonymous asset readbacks passed for the supported Ubuntu CPU scope; broader retained work remains separate.",
+  "updated_at": "2026-12-10T02:55:45.247883+00:00",
+  "state": "active",
+  "summary": "1.0 is accepted and public. Next-major development is active in parallel: contact sensing, explicit URDF loading, verified multi-step control and truthful installed shutdown.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
-  "active": [],
+  "active": [
+    {
+      "id": "migration-core",
+      "title": "Robot loading and contact sensing",
+      "detail": "R2 implements demand-driven ContactSensor geometry; R3 activates explicit URDF input through the existing importer and admission rules. Isolated source candidates; qualification pending."
+    },
+    {
+      "id": "migration-core",
+      "title": "Automation and installed lifecycle",
+      "detail": "R4 adds verified consecutive steps using the existing operator protocol. R5 reports the actual simulator shutdown result. Implementation, regression source and guides precede final checks."
+    },
+    {
+      "id": "migration-core",
+      "title": "Integrated review and final qualification",
+      "detail": "Root merges the complete bounded wave, batches independent Source findings, then runs one consolidated mandatory check cycle. Released 1.0 assets and existing quality history stay unchanged."
+    }
+  ],
   "accepted_slices": [
     {
       "title": "Native-compatible runtime IMU rate control, bounded one-way services and real C++ reset clients",
@@ -1024,7 +1040,10 @@
     }
   ],
   "remaining": [
-    "Broader retained migration work remains separate from accepted 1.0 scope; no unrelated code phase is started."
+    "Complete and independently review the four source tracks before consolidated verification.",
+    "Pass staged hooks, strict coverage, exact hosted CI and independent audits before acceptance.",
+    "Deliver practical camera/RGBD installation and synchronized perception in later bounded increments.",
+    "Qualify external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [],
   "plan_status": {
