@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-10T09:23:09.473982+00:00",
+  "updated_at": "2026-12-10T09:44:14.973569+00:00",
   "state": "active",
-  "summary": "The reviewed replay-helper correction is in a new combined full check. The prior Clippy failure and CLI coverage failure at 217/250 remain recorded. No new test, coverage, renderer or qualification outcome is claimed.",
+  "summary": "The running full check has one observed replay-test startup failure: ConnectionReset during readiness. Failure collection continues; no final outcome is known. Earlier Clippy and CLI coverage failures remain failed.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "migration-core",
-      "title": "Combined verification after the Clippy correction",
-      "detail": "The boxed-error replay-helper correction and retry controller cleared independent Source review. A new full staged hook is running on the frozen corrected source. The prior Clippy exit 1 after 69.546 seconds and earlier CLI coverage failure at 217/250 remain failed; this active run has no outcome yet."
+      "title": "Replay readiness failure and ongoing collection",
+      "detail": "During the active full check, the new replay startup probe received ConnectionReset rather than ConnectionRefused, before replay assertions. Source-copy investigation and full failure collection continue. No final exit, coverage or renderer outcome is known. Prior Clippy exit 1 after 69.546 seconds and CLI coverage 217/250 remain failed."
     },
     {
       "id": "migration-core",
@@ -1046,7 +1046,7 @@
     "Deliver synchronized RGBD/point clouds, external robotics wire integration and repeatable mobile/manipulation applications."
   ],
   "blockers": [
-    "A new combined full check is underway after the retained replay-helper Clippy failure. The earlier CLI coverage failure at 217/250 remains failed; renderer, hosted CI and audits still await exact-source qualification."
+    "An observed replay-test readiness failure is under investigation while the full check continues collecting failures. No final qualification outcome is known; the earlier Clippy and CLI coverage failures remain failed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
