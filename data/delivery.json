@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-11T08:08:11.853980Z",
+  "as_of": "2026-12-11T12:41:56.723823Z",
   "execution_state": "active",
   "current_phase": "R2",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23441,13 +23441,13 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R9",
   "board": {
-    "updated_at": "2026-12-11T08:08:11.853980Z",
+    "updated_at": "2026-12-11T12:41:56.723823Z",
     "current": {
-      "title": "Reviewed integration held for required SSD capacity",
+      "title": "Capacity restored; reviewed full normal active",
       "items": [
-        "The bounded test-wait/receipt corrections and incoming Main 1.2 terrain/walking Source are integrated and reviewed. Original assertions, numerical bounds and all required gates remain unchanged.",
-        "No new normal job has started. Available SSD is about 63.9 GiB, below the unchanged 64 GiB initial floor; the capacity request is pending and no eviction or guard waiver occurred.",
-        "Old local passes and the earlier hosted failures remain historical. This combined source needs its own full qualification; incoming 1.2 publication does not accept this wave or qualify its assets."
+        "Owner-requested standard pip-cache cleanup returned 0 and recovered 4.44 GiB. Free SSD at cleanup was 68.318 GiB, restoring initial admission; compiler targets, evidence, Fuel and the demo were untouched.",
+        "The reviewed integration is under one active full normal check, with Clippy activity observed and overall outcome unknown. No new pass or acceptance is claimed.",
+        "Initial capacity admitted the job; unchanged dynamic resource guards apply during execution. Exact-source local/new hosted/official and package/application proofs remain required."
       ]
     },
     "done": [
@@ -23455,11 +23455,11 @@
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main."
     ],
     "next": [
-      "Meet the required SSD capacity before one complete normal/strict cycle. Final Source and pins are clear; keep the source frozen and do not duplicate jobs.",
-      "After its own gates, use a new nonforced review ref and complete exact local/hosted/official and package/installation/application proofs."
+      "Finish the existing full normal/strict cycle. Preserve and batch any genuine failures before affected reruns; do not duplicate the job or mutate its frozen source.",
+      "After its own gates, publish a new nonforced review ref and complete exact audits and package/installation/control/browser/lifecycle proof."
     ],
     "blocker": {
-      "text": "The required initial SSD floor is 64 GiB; about 63.9 GiB is available. A capacity request is pending. No gate is released below the floor, no eviction occurred, and no earlier qualification transfers to this source.",
+      "text": "Capacity is restored and the reviewed normal cycle is active with unknown outcome. Exact-source audits, new hosted CI and package/application proofs remain pending; no owner action is needed.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/2"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23614,7 +23614,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Meet the unchanged initial SSD floor before one full normal cycle on the complete reviewed integration; no job, new passing outcome, qualification transfer or acceptance is claimed.",
+  "current_development_task": "Complete the sole active reviewed full normal cycle after capacity restoration, then exact-source audits, new hosted CI and package/application proofs; preserve actual failures without duplicate jobs or qualification transfer.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57469,7 +57469,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-11T08:08:11.853980Z",
+  "updated_at": "2026-12-11T12:41:56.723823Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65603,8 +65603,8 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "REVIEWED_WIRE_WAIT_MAIN_INTEGRATION_CAPACITY_HELD",
-    "session": null,
+    "state": "CAPACITY_RESTORED_REVIEWED_FULL_NORMAL_ACTIVE",
+    "session": 28543,
     "tree": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1",
     "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
     "controller_sha256": "0d6fc158fc91e67cbd22e80577df51ab41af119023fba5dfa12641096b6222ab",
@@ -65620,22 +65620,8 @@
     "passed": null,
     "accepted": false,
     "qualification_transfer_claimed": false,
-    "heavy_job_active": false,
-    "full_normal_released": false,
-    "capacity_hold": {
-      "required_initial_SSD_GiB": 64,
-      "observed_available_SSD_GiB_approx": 63.9,
-      "owner_requested_available_GiB": 66,
-      "owner_response": null,
-      "eviction_performed": false,
-      "guard_waiver": false,
-      "observed_available_SSD_bytes": 68641902592,
-      "required_initial_SSD_bytes": 68719476736,
-      "observed_SHM_bytes": 26623684608,
-      "observed_runtime_bytes": 6731239424,
-      "observed_MemAvailable_bytes": 55006195712,
-      "other_resource_floors_held": true
-    },
+    "heavy_job_active": true,
+    "full_normal_released": true,
     "source_changes": "Reviewed canonical-wrench wait pacing and IMU matching-receipt controls preserve five-second bounds and original physical/absence/reset/lifecycle oracles; incoming Main 1.2 terrain/walking Source is integrated. Earlier hosted failure causes remain unproven.",
     "incoming_Main": {
       "commit": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
@@ -65648,8 +65634,8 @@
     },
     "future_review_ref": "review/next-major-r2-r9-wire-waits",
     "future_review_ref_published": false,
-    "current_outcome": "No verification outcome: the reviewed combined Source is complete, but its required normal gate is held below the unchanged initial SSD floor. No job or new pass is claimed.",
-    "remaining": "Meet required capacity before one full normal/strict cycle; final Source and pins are CLEAR. Then complete exact local/new hosted/official audits and package/install/application proofs without old qualification transfer.",
+    "current_outcome": "UNKNOWN: the reviewed full normal session is active after owner-authorized disposable pip-cache cleanup restored initial capacity. Clippy activity was observed; no new passing outcome or acceptance is claimed.",
+    "remaining": "Complete this active full normal/strict cycle, then exact-source local DATA, a new nonforced review CI, original official DATA and package/installation/application proofs.",
     "prior_candidate": {
       "state": "CORRECTED_NOTICE_SOURCE_FULL_NORMAL_ACTIVE",
       "session": 99558,
@@ -66176,6 +66162,39 @@
       "product_verification_failed_jobs": 2,
       "dependencies_and_artifact_retention_succeeded": true,
       "disposition": "Reviewed test-only wrench wait pacing and IMU callback receipt corrections; original causes remain unproven and the failed CI is not retried or relabeled."
+    },
+    "pre_cleanup_capacity_hold": {
+      "required_initial_SSD_GiB": 64,
+      "observed_available_SSD_GiB_approx": 63.9,
+      "owner_requested_available_GiB": 66,
+      "owner_response": null,
+      "eviction_performed": false,
+      "guard_waiver": false,
+      "observed_available_SSD_bytes": 68641902592,
+      "required_initial_SSD_bytes": 68719476736,
+      "observed_SHM_bytes": 26623684608,
+      "observed_runtime_bytes": 6731239424,
+      "observed_MemAvailable_bytes": 55006195712,
+      "other_resource_floors_held": true
+    },
+    "recorded_at": "2026-12-11T12:38:38.564985+00:00",
+    "initial_resource_admission_passed": true,
+    "capacity_restoration": {
+      "owner_instruction": "Free up disk space",
+      "scope": "Standard pip cache purge only; independently reviewed fresh owner scope.",
+      "actual_cleanup_exit_code": 0,
+      "removed_cache_files": 1564,
+      "net_SSD_recovered_bytes": 4765138944,
+      "net_SSD_recovered_GiB": 4.4378814697265625,
+      "SSD_free_at_cleanup_bytes": 73356263424,
+      "SSD_free_at_cleanup_GiB": 68.31834411621094,
+      "measured_at_cleanup": "2026-12-11T12:37:37.990390+00:00",
+      "initial_64GiB_floor_restored": true,
+      "requested_66GiB_capacity_met": true,
+      "protected_compiler_targets_evidence_offline_inputs_worktrees_Fuel_demo_untouched": true,
+      "old_cleanup_approval_reused": false,
+      "result_sha256": "f2965f9d95946af17b5237b3905754d5c223470af920c1292525b9f93dd800d9",
+      "scope_limitation": "Free space is the cleanup/admission observation, not a promise of live-job free space. Unchanged dynamic resource guards apply during the run."
     }
   }
 }
