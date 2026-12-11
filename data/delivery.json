@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-11T01:27:25.273380Z",
+  "as_of": "2026-12-11T04:14:41.681201Z",
   "execution_state": "active",
   "current_phase": "R2",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23441,13 +23441,14 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R9",
   "board": {
-    "updated_at": "2026-12-11T01:27:25.273380Z",
+    "updated_at": "2026-12-11T04:14:41.681201Z",
     "current": {
-      "title": "Reviewed successor full normal cycle active",
+      "title": "Local normal and independent DATA passed",
       "items": [
-        "One full R2–R9 normal cycle is active on the new Main successor after whole Source and controller review. Its outcome is unknown; no new passing result is claimed.",
-        "The prior 132-minute cycle remains failed on client and protocol coverage. Server regions and current-server R9 retained validation passed only for that source.",
-        "Immutable-1.0 client support, hosted qualification, independent audits and package/application proof remain required. Incoming Main’s 1.1 release does not accept this wave."
+        "The exact-source full normal and strict coverage passed after 144 minutes, with exit 0 and no resource faults. This is a local milestone, not release acceptance.",
+        "Headless 4,228 and renderer 3,536 tests passed with zero failures; 407 global Python checks and the current-server R9 course/retained proof also passed.",
+        "Independent local DATA passed, all four RAW groups byte-exact. Exact review CI is running; official DATA, immutable-1.0 support and package/application proofs remain pending.",
+        "One reviewed provisional R8 build is active from actual normal/local proofs. Its outcome is unknown and official qualification is deferred; no package pass is claimed."
       ]
     },
     "done": [
@@ -23455,12 +23456,12 @@
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main."
     ],
     "next": [
-      "Finish the active complete normal cycle and strict coverage; preserve and batch any actual failures before affected reruns.",
-      "After actual success, complete local audit, exact hosted CI and official audit, immutable-1.0 client proof, and package/install/browser proof."
+      "Finish exact hosted CI and the active provisional build. After builder retirement, run immutable-1.0 support; assembly still requires original official DATA.",
+      "Qualify immutable-1.0 client support and the twenty-tool package’s clean Ubuntu, installed control and browser/lifecycle proofs before acceptance."
     ],
     "blocker": {
-      "text": "The reviewed successor is under one active complete normal check. Strict gates, independent audits, immutable-1.0 support and package/application proof remain pending; no owner action is needed.",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/2"
+      "text": "Exact review CI and one provisional build are active after local normal/DATA passed. Official DATA, immutable-1.0 support and package/application proof still block acceptance; no owner action is needed.",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48711024096"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
@@ -23614,7 +23615,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Complete the active reviewed successor’s full normal cycle and strict coverage, then exact hosted CI, independent audits, immutable 1.0 client support and R8 package/application proofs.",
+  "current_development_task": "Complete exact hosted CI and the one provisional R8 build; after builder retirement qualify immutable-1.0 client support, then finish official DATA and all package/application gates before acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57469,7 +57470,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-11T01:27:25.273380Z",
+  "updated_at": "2026-12-11T04:14:41.681201Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65603,7 +65604,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "RUNNING_CLIENT_PROTOCOL_CORRECTION_ON_NEW_MAIN",
+    "state": "LOCAL_NORMAL_AND_DATA_PASSED_EXACT_HOSTED_CI_ACTIVE",
     "session": 29541,
     "tree": "c56228dfe85c6eafb900196d5b6c28a2786a8d60",
     "parent": "57e9bc15bf4ce3a4754b1d61e4ede2107672530c",
@@ -65613,13 +65614,13 @@
     "source_bytes": 175049421,
     "whole_source_review": "CLEAR",
     "final_controller_and_seam_review": "CLEAR",
-    "actual_exit_code": null,
-    "passed": null,
+    "actual_exit_code": 0,
+    "passed": true,
     "accepted": false,
     "qualification_transfer_claimed": false,
-    "heavy_job_active": true,
-    "current_outcome": "UNKNOWN: the sole full normal cycle is active; no new pass is claimed.",
-    "remaining": "Complete this active exact-source normal cycle and strict coverage, then independent local/official audits, exact hosted CI, immutable 1.0 client support and R8 package/application proofs.",
+    "heavy_job_active": false,
+    "current_outcome": "Full local normal/strict coverage and independent local DATA passed. Exact review hosted CI is in progress with no conclusion; official DATA, immutable-1.0 support and R8 proofs remain pending.",
+    "remaining": "Complete exact review CI, the active provisional build and original official DATA; after builder retirement run immutable-1.0 client support and complete R8 package/install/application proofs.",
     "prior_failed_cycle": {
       "state": "FAILED_CLIENT_AND_PROTOCOL_STRICT_COVERAGE",
       "session": 34419,
@@ -65837,6 +65838,123 @@
         "documentation_merge_conflicts": 2
       }
     },
-    "started_recorded_at": "2026-12-10T17:26:23.566055-08:00"
+    "started_recorded_at": "2026-12-10T17:26:23.566055-08:00",
+    "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+    "elapsed_seconds": 8621.415627966868,
+    "faults": [],
+    "strict_normal_gate_passed": true,
+    "ordinary_profile_results": {
+      "headless": {
+        "passed": 4228,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 682
+      },
+      "renderer": {
+        "passed": 3536,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 665
+      },
+      "global_python": {
+        "tests": 407,
+        "passed": true
+      }
+    },
+    "normal_result_sha256": "0ede7022ef17e4484e26165f58ae9c2d6ff368bcd2f882fa95ce8f6f3805bea7",
+    "binding_summary": {
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "actual_exit_code": 0,
+      "sha256": "d08a7e66a053e375026b07d786c49233e86a9cd269a13792a028ce631c9348d9",
+      "is_independent_audit": false
+    },
+    "packet": "c56228dfe85c6eafb900196d5b6c28a2786a8d60-taacm97e",
+    "R9_current_server_stages": {
+      "prepare_actual_exit_code": 0,
+      "unit_actual_exit_code": 0,
+      "course_actual_exit_code": 0,
+      "live_actual_exit_code": 0,
+      "reader_actual_exit_code": 0,
+      "server_actual_exit_code": 0,
+      "server_reaped": true,
+      "server_pid_and_listeners_retired": true,
+      "separate_unit_cases": 23,
+      "separate_live_cases": 5,
+      "immutable_1_0_support_claimed": false
+    },
+    "remaining_qualification": {
+      "local_DATA": "passed",
+      "hosted_CI": "in_progress",
+      "official_DATA": "not_started",
+      "immutable_1_0_client": "not_started",
+      "R8_package_install_application": "One provisional build is active with official qualification deferred; package/installation/application proofs remain pending."
+    },
+    "local_DATA": {
+      "session": 76076,
+      "actual_exit_code": 0,
+      "elapsed_seconds": 34.67185196606442,
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "sha256": "c6c1030e9ae3db5712652f40e5c3ae2c9bb18d47a1e692a583bcf77c2f4d3bf9",
+      "bytes": 839923,
+      "errors": [],
+      "signal": null,
+      "stopped_sidecar_present": false,
+      "post_closing_custody": true,
+      "RAW_groups": [
+        {
+          "group": "headless",
+          "raw_count": 1452,
+          "byte_exact": true
+        },
+        {
+          "group": "renderer",
+          "raw_count": 1868,
+          "byte_exact": true
+        },
+        {
+          "group": "rapier-runtime",
+          "raw_count": 57,
+          "byte_exact": true
+        },
+        {
+          "group": "rgb-camera",
+          "raw_count": 169,
+          "byte_exact": true
+        }
+      ]
+    },
+    "review_publication": {
+      "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "branch": "review/next-major-r2-r9",
+      "push_actual_exit_code": 0,
+      "readback_sha": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "Main_promoted": false,
+      "accepted": false
+    },
+    "hosted_CI": {
+      "run_id": 48711024096,
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null,
+      "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "branch": "review/next-major-r2-r9",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48711024096",
+      "run_started_at": "2026-12-11T04:08:49Z"
+    },
+    "R8_provisional_build": {
+      "session": 31732,
+      "state": "ACTIVE_OUTCOME_UNKNOWN",
+      "actual_exit_code": null,
+      "passed": null,
+      "source_sha256": "130c10779b1e796d39d9fb95ab5b37b524abcd119f2b22b37cbdb31978a51db5",
+      "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "provisional_local_only": true,
+      "official_deferred": true,
+      "package_qualified": false,
+      "heavy_job_active": true,
+      "recorded_at": "2026-12-10T20:13:19.588564-08:00",
+      "locator": "r8-prepared/build-active.json",
+      "no_result_claimed": true
+    }
   }
 }
