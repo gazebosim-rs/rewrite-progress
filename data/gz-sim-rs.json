@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-11T01:27:51.993050Z",
+  "updated_at": "2026-12-11T04:14:41.681201Z",
   "state": "active",
-  "summary": "One reviewed full normal cycle is active on the new Main successor; its outcome is unknown. The prior client/protocol coverage failure remains failed, and all later qualification/application proofs remain pending.",
+  "summary": "Local normal/strict coverage and independent local DATA passed. Exact review CI and one provisional R8 build are active; official DATA, immutable-1.0 support and package/application proofs remain pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "next-major-core",
-      "title": "Reviewed full normal cycle active",
-      "detail": "Session 29541 is the sole active full normal cycle on tree c56228df, parent 57e9bc1. Whole Source and controller/seam review cleared before release. Clippy is running; no new passing stage or overall outcome is claimed."
+      "title": "Local normal and strict coverage passed",
+      "detail": "Normal session 29541 passed exit 0 after 8,621.415628 seconds with no faults. Independent local DATA session 76076 passed exit 0 in 34.671852 seconds, all four RAW groups byte-exact with full closing custody. The source remains frozen at b2f0f149/tree c56228df."
     },
     {
       "id": "next-major-wire-client",
-      "title": "Earlier stage results remain source-specific",
-      "detail": "The prior normal retired exit 1 on client/protocol coverage. Its repaired server regions and current-server R9 runtime/retained validation passed, but do not qualify this successor or immutable-1.0 client support. All failed originals remain intact."
+      "title": "Current-server proof complete; baseline pending",
+      "detail": "Actual current-server preparation/unit/course/live/reader and server retirement passed. Fresh immutable-1.0 support remains mandatory; its separate controller is Source-cleared but unexecuted and waits for the provisional builder to retire."
     },
     {
       "id": "next-major-install",
-      "title": "Release and application proofs remain pending",
-      "detail": "After complete exact-source checks and audits, qualify the fresh client against immutable 1.0 and the package\u2019s clean Ubuntu/browser/control/shutdown proof. The owner demo is untouched; no package or installation outcome is claimed."
+      "title": "Exact CI and provisional build active",
+      "detail": "Review CI 48711024096 attempt 1 is in progress on b2f0f149. The sole local heavy job is provisional R8 build session 31732, active with unknown outcome and official qualification deferred. No package result is claimed; immutable-1.0 support waits for builder retirement."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Complete the active full normal cycle and strict coverage, then preserve and batch any actual failures before affected reruns.",
-    "Complete exact hosted CI and independent local/official audits; qualify fresh-client support against immutable 1.0.",
+    "Complete exact review CI and original official DATA; retire the active provisional build before the immutable-1.0 support run.",
+    "Qualify the fresh Python client against immutable 1.0; current-server proof does not establish that support boundary.",
     "Build/audit the twenty-tool package and prove clean Ubuntu plus actual packaged browser/control/shutdown.",
-    "Continue bounded contact, perception and mobile/manipulation application phases after qualification."
+    "Continue bounded contact, perception and mobile/manipulation application phases after acceptance."
   ],
   "blockers": [
-    "The reviewed successor is under one active complete normal check. Strict gates, independent audits, immutable-1.0 support and package/application proof remain pending; no owner action is needed."
+    "Exact review CI and one provisional build are active after local normal/DATA passed. Official DATA, immutable-1.0 support and package/application proof still block acceptance; no owner action is needed."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -29029,7 +29029,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete the active reviewed successor\u2019s full normal cycle and strict coverage, then exact hosted CI, independent audits, immutable 1.0 client support and R8 package/application proofs.",
+  "current_development_task": "Complete exact hosted CI and the one provisional R8 build; after builder retirement qualify immutable-1.0 client support, then finish official DATA and all package/application gates before acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42638,7 +42638,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "RUNNING_CLIENT_PROTOCOL_CORRECTION_ON_NEW_MAIN",
+    "state": "LOCAL_NORMAL_AND_DATA_PASSED_EXACT_HOSTED_CI_ACTIVE",
     "session": 29541,
     "tree": "c56228dfe85c6eafb900196d5b6c28a2786a8d60",
     "parent": "57e9bc15bf4ce3a4754b1d61e4ede2107672530c",
@@ -42648,13 +42648,13 @@
     "source_bytes": 175049421,
     "whole_source_review": "CLEAR",
     "final_controller_and_seam_review": "CLEAR",
-    "actual_exit_code": null,
-    "passed": null,
+    "actual_exit_code": 0,
+    "passed": true,
     "accepted": false,
     "qualification_transfer_claimed": false,
-    "heavy_job_active": true,
-    "current_outcome": "UNKNOWN: the sole full normal cycle is active; no new pass is claimed.",
-    "remaining": "Complete this active exact-source normal cycle and strict coverage, then independent local/official audits, exact hosted CI, immutable 1.0 client support and R8 package/application proofs.",
+    "heavy_job_active": false,
+    "current_outcome": "Full local normal/strict coverage and independent local DATA passed. Exact review hosted CI is in progress with no conclusion; official DATA, immutable-1.0 support and R8 proofs remain pending.",
+    "remaining": "Complete exact review CI, the active provisional build and original official DATA; after builder retirement run immutable-1.0 client support and complete R8 package/install/application proofs.",
     "prior_failed_cycle": {
       "state": "FAILED_CLIENT_AND_PROTOCOL_STRICT_COVERAGE",
       "session": 34419,
@@ -42872,7 +42872,124 @@
         "documentation_merge_conflicts": 2
       }
     },
-    "started_recorded_at": "2026-12-10T17:26:23.566055-08:00"
+    "started_recorded_at": "2026-12-10T17:26:23.566055-08:00",
+    "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+    "elapsed_seconds": 8621.415627966868,
+    "faults": [],
+    "strict_normal_gate_passed": true,
+    "ordinary_profile_results": {
+      "headless": {
+        "passed": 4228,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 682
+      },
+      "renderer": {
+        "passed": 3536,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 665
+      },
+      "global_python": {
+        "tests": 407,
+        "passed": true
+      }
+    },
+    "normal_result_sha256": "0ede7022ef17e4484e26165f58ae9c2d6ff368bcd2f882fa95ce8f6f3805bea7",
+    "binding_summary": {
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "actual_exit_code": 0,
+      "sha256": "d08a7e66a053e375026b07d786c49233e86a9cd269a13792a028ce631c9348d9",
+      "is_independent_audit": false
+    },
+    "packet": "c56228dfe85c6eafb900196d5b6c28a2786a8d60-taacm97e",
+    "R9_current_server_stages": {
+      "prepare_actual_exit_code": 0,
+      "unit_actual_exit_code": 0,
+      "course_actual_exit_code": 0,
+      "live_actual_exit_code": 0,
+      "reader_actual_exit_code": 0,
+      "server_actual_exit_code": 0,
+      "server_reaped": true,
+      "server_pid_and_listeners_retired": true,
+      "separate_unit_cases": 23,
+      "separate_live_cases": 5,
+      "immutable_1_0_support_claimed": false
+    },
+    "remaining_qualification": {
+      "local_DATA": "passed",
+      "hosted_CI": "in_progress",
+      "official_DATA": "not_started",
+      "immutable_1_0_client": "not_started",
+      "R8_package_install_application": "One provisional build is active with official qualification deferred; package/installation/application proofs remain pending."
+    },
+    "local_DATA": {
+      "session": 76076,
+      "actual_exit_code": 0,
+      "elapsed_seconds": 34.67185196606442,
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "sha256": "c6c1030e9ae3db5712652f40e5c3ae2c9bb18d47a1e692a583bcf77c2f4d3bf9",
+      "bytes": 839923,
+      "errors": [],
+      "signal": null,
+      "stopped_sidecar_present": false,
+      "post_closing_custody": true,
+      "RAW_groups": [
+        {
+          "group": "headless",
+          "raw_count": 1452,
+          "byte_exact": true
+        },
+        {
+          "group": "renderer",
+          "raw_count": 1868,
+          "byte_exact": true
+        },
+        {
+          "group": "rapier-runtime",
+          "raw_count": 57,
+          "byte_exact": true
+        },
+        {
+          "group": "rgb-camera",
+          "raw_count": 169,
+          "byte_exact": true
+        }
+      ]
+    },
+    "review_publication": {
+      "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "branch": "review/next-major-r2-r9",
+      "push_actual_exit_code": 0,
+      "readback_sha": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "Main_promoted": false,
+      "accepted": false
+    },
+    "hosted_CI": {
+      "run_id": 48711024096,
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null,
+      "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "branch": "review/next-major-r2-r9",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48711024096",
+      "run_started_at": "2026-12-11T04:08:49Z"
+    },
+    "R8_provisional_build": {
+      "session": 31732,
+      "state": "ACTIVE_OUTCOME_UNKNOWN",
+      "actual_exit_code": null,
+      "passed": null,
+      "source_sha256": "130c10779b1e796d39d9fb95ab5b37b524abcd119f2b22b37cbdb31978a51db5",
+      "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+      "provisional_local_only": true,
+      "official_deferred": true,
+      "package_qualified": false,
+      "heavy_job_active": true,
+      "recorded_at": "2026-12-10T20:13:19.588564-08:00",
+      "locator": "r8-prepared/build-active.json",
+      "no_result_claimed": true
+    }
   },
   "current_physics_v110": {
     "title": "Gazebo Rust 1.1.0 \u2022 articulated foot contact and level walking",
