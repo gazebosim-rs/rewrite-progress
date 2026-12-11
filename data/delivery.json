@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-11T18:59:45.980961Z",
+  "as_of": "2026-12-11T21:45:59.740260Z",
   "execution_state": "active",
   "current_phase": "R2",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23441,13 +23441,13 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R9",
   "board": {
-    "updated_at": "2026-12-11T18:59:45.980961Z",
+    "updated_at": "2026-12-11T21:45:59.740260Z",
     "current": {
-      "title": "Hosted renderer timed out; core CI still active",
+      "title": "Reviewed correction ready; full check capacity-held",
       "items": [
-        "The real parent waited/reaped controller exit 0 and the full normal/strict gate passed after 148 minutes, with no faults. The original outer 143/no-result attempt remains failed.",
-        "Independent local DATA passed: all 30 commands returned 0 and four RAW comparisons were byte-exact. Fresh headless 4,242, renderer 3,544 and global Python 407 passed; R9 unit 23/live 5 and server retirement passed.",
-        "Renderer hit its 3,600-second aggregate deadline; 634 completed summaries show no failures, but the suite is incomplete. Core CI is active. Grouped-command correction Source/regressions/docs are in progress."
+        "Grouped-renderer code, eight focused controls and docs are complete and independently Source-reviewed. Four paths are staged on Main acf8, tree5267608d; all normal and held-procedure bindings are CLEAR.",
+        "Both 4df CI jobs hit the same 3,600-second renderer command deadline. The full available failure batch is reviewed, with no additional confirmed correction class; partial tests remain incomplete.",
+        "Full check has not run: SSD 62.176 GiB is below the unchanged 64 GiB starting reserve. The same owner 70 GiB request is pending; no new eviction, commit or acceptance."
       ]
     },
     "done": [
@@ -23455,11 +23455,11 @@
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main."
     ],
     "next": [
-      "Finish core CI and grouped-renderer Source/regression/docs review; batch all available findings before one consolidated required check.",
-      "Hold official DATA and assembly until exact hosted success; package/install/control/browser proof and acceptance remain pending."
+      "Restore the unchanged 64 GiB initial reserve, then run one consolidated required cycle on the reviewed staged source.",
+      "After exact successor gates pass, complete independent local/official DATA and package/install/control/browser proof before acceptance."
     ],
     "blocker": {
-      "text": "Renderer exceeded the aggregate 3,600-second command budget; suite incomplete, no host cause established. Core CI and reviewed-scope grouped-renderer Source work continue. Official DATA and assembly remain held.",
+      "text": "Full check capacity-held: SSD 62.176 GiB < 64 GiB starting reserve; owner 70 GiB request pending. Source and normal bindings are CLEAR. No job or new eviction; prior hosted failures remain failed.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23614,7 +23614,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish existing core CI and the grouped-renderer Source/regression/docs batch; batch all available findings before one consolidated required check cycle. Official DATA and assembly remain held.",
+  "current_development_task": "Restore the unchanged 64 GiB starting reserve, then release one consolidated required full cycle for the reviewed staged correction. Preserve all failed predecessor evidence; no acceptance or transfer.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57469,7 +57469,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-11T18:59:45.980961Z",
+  "updated_at": "2026-12-11T21:45:59.740260Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65603,255 +65603,339 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "HOSTED_RENDERER_TIMEOUT_CORE_ACTIVE_LOCAL_PROOFS_PRESERVED",
-    "session": null,
-    "tree": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1",
+    "state": "REVIEWED_GROUPED_RENDERER_SUCCESSOR_CAPACITY_HELD",
+    "tree": "5267608d8e0d72e10843109c59b18525acd48d4e",
     "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
-    "controller_sha256": "7d9253e5c8ba6b0f573a4920082028dac17e38738d8d190d340bf922bb35d1d7",
-    "supervisor_pid": 508397,
-    "supervisor_start_ticks": 138570576,
-    "controller_pid": 508400,
-    "controller_start_ticks": 138570580,
-    "controller_direct_parent_pid": 508397,
-    "controller_owns_process_group": true,
-    "launch_tool": "351ebb",
-    "launcher_actual_exit_code": 0,
-    "launcher_exit_scope": "Launch only, not controller or qualification result.",
-    "controller_actual_exit_code": 0,
-    "actual_exit_code": 0,
-    "passed": true,
+    "commit": null,
+    "session": null,
+    "actual_exit_code": null,
+    "passed": null,
     "accepted": false,
     "qualification_transfer_claimed": false,
     "heavy_job_active": false,
-    "supervisor_result_present_at_launch": false,
-    "stop_marker_present_at_launch": false,
-    "current_outcome": "Hosted renderer failed at the unchanged 3600-second aggregate command deadline. Retained partial analysis supports a grouped-command scheduling correction; implementation/regression/docs Source work is in progress. Core CI remains active, the renderer suite is incomplete and no host cause is established. Local proofs remain stage-scoped; no acceptance.",
-    "fresh_launch_resources": {
-      "SSD_bytes": 69587976192,
-      "SHM_bytes": 26623684608,
-      "runtime_bytes": 6731239424,
-      "MemAvailable_bytes": 54898880512,
-      "initial_admission_passed": true
+    "source_files": 4415,
+    "source_bytes": 175360054,
+    "changed_paths_vs_Main": 129,
+    "reviewed_changed_paths_vs_4df": 4,
+    "all_other_4df_bytes_modes_preserved": true,
+    "no_unstaged_or_conflicts": true,
+    "original_4df_refs_preserved": true,
+    "formatter_run": false,
+    "tests_or_commit_run": false,
+    "integration": {
+      "tool": "30a8b6",
+      "session": 37389,
+      "terminal": "149bdc0"
     },
-    "prior_failed_attempt": {
-      "state": "OUTER_EXIT143_FAILED_RETIRED_RECOVERY_SOURCE_HELD",
-      "session": 28543,
+    "controller_sha256_prefix": "6500c1d1",
+    "supervisor_sha256_prefix": "a48e8238",
+    "controller_changes": "Parameter-only Source bindings independently CLEAR.",
+    "source_review": "Complete four-path code, eight focused regression controls and documentation independently CLEAR. Normal and held audit/collector/summary parameter bindings independently CLEAR; no procedure executed.",
+    "current_outcome": "Reviewed correction is staged on tree5267608d/Mainacf8, with all noncorrection4df bytes/modes preserved. No successor execution/commit/outcome exists. Full check is capacity-held at62.176 GiB versus unchanged64 GiB starting reserve; same owner70 GiB request pending.",
+    "next_full_check_admission": {
+      "sample_tool": "2b05e3",
+      "SSD_bytes": 66761248768,
+      "SSD_GiB_approx": 62.176,
+      "required_initial_SSD_bytes": 68719476736,
+      "SHM_bytes": 25424322560,
+      "runtime_bytes": 6731239424,
+      "MemAvailable_bytes": 53434916864,
+      "other_floors_held": true,
+      "owner_capacity_request_GiB": 70,
+      "owner_response": null,
+      "new_eviction_performed": false,
+      "state": "INITIAL_SSD_RESERVE_HELD"
+    },
+    "remaining": "Restore the unchanged64 GiB initial SSD reserve before one required consolidated cycle. Product and all normal/held-procedure Source bindings are CLEAR; no check, commit, new eviction or acceptance.",
+    "prior_candidate": {
+      "state": "HOSTED_BOTH_JOBS_RENDERER_COMMAND_TIMEOUT_FAILED",
+      "session": null,
       "tree": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1",
       "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
-      "controller_sha256": "0d6fc158fc91e67cbd22e80577df51ab41af119023fba5dfa12641096b6222ab",
-      "summary_source_sha256": "b7b5729d098c92b9e300c3a0a6c9a135295b8b310281be7764e080dfb119fbbd",
-      "source_files": 4415,
-      "source_bytes": 175337388,
-      "changed_paths": 129,
-      "bounded_implementation_regression_docs_review": "CLEAR",
-      "final_pin_review": "CLEAR",
-      "formatter_actual_exit_code": 0,
-      "no_additional_formatter_required": true,
-      "actual_exit_code": 143,
-      "passed": false,
+      "controller_sha256": "7d9253e5c8ba6b0f573a4920082028dac17e38738d8d190d340bf922bb35d1d7",
+      "supervisor_pid": 508397,
+      "supervisor_start_ticks": 138570576,
+      "controller_pid": 508400,
+      "controller_start_ticks": 138570580,
+      "controller_direct_parent_pid": 508397,
+      "controller_owns_process_group": true,
+      "launch_tool": "351ebb",
+      "launcher_actual_exit_code": 0,
+      "launcher_exit_scope": "Launch only, not controller or qualification result.",
+      "controller_actual_exit_code": 0,
+      "actual_exit_code": 0,
+      "passed": true,
       "accepted": false,
       "qualification_transfer_claimed": false,
       "heavy_job_active": false,
-      "full_normal_released": true,
-      "source_changes": "Reviewed canonical-wrench wait pacing and IMU matching-receipt controls preserve five-second bounds and original physical/absence/reset/lifecycle oracles; incoming Main 1.2 terrain/walking Source is integrated. Earlier hosted failure causes remain unproven.",
-      "incoming_Main": {
-        "commit": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
-        "external_release_tag": "v1.2.0",
-        "external_published_at": "2026-12-11T05:12:27Z",
-        "external_release_url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v1.2.0",
-        "root_asset_or_wave_acceptance_claimed": false,
-        "CPU_recipe_commands": 23,
-        "R8_closed_tools": 20
+      "supervisor_result_present_at_launch": false,
+      "stop_marker_present_at_launch": false,
+      "current_outcome": "Exact CI 48836690061 failed in both jobs: each log records the same renderer all-targets Cargo command reaching its 3600-second deadline. No other assertion failure is confirmed; host cause remains UNKNOWN and core artifact analysis is pending. Local stage proofs remain preserved; no acceptance.",
+      "fresh_launch_resources": {
+        "SSD_bytes": 69587976192,
+        "SHM_bytes": 26623684608,
+        "runtime_bytes": 6731239424,
+        "MemAvailable_bytes": 54898880512,
+        "initial_admission_passed": true
       },
-      "future_review_ref": "review/next-major-r2-r9-wire-waits",
-      "future_review_ref_published": false,
-      "current_outcome": "The outer normal invocation failed with143 and no final normal result; its controller disappeared and owned survivors were retired. Cause remains UNKNOWN, no product-test/coverage failure cause or qualification is inferred.",
-      "remaining": "Finish independent Source review of detached actual-parent-wait recovery and fresh resource admission before any new full normal attempt; preserve all failed/partial originals and do not run success adapters.",
-      "prior_candidate": {
-        "state": "CORRECTED_NOTICE_SOURCE_FULL_NORMAL_ACTIVE",
-        "session": 99558,
-        "tree": "c0b5be7ec19c21509d4dde54b774247dc561440b",
-        "parent": "b2f0f149bb768721a30d1283b2ba5becad370689",
-        "controller_sha256": "ddb2a52ccd9930bb18fd604860773c5c6e3976bd597ec999c6c9b6be406e9f73",
-        "source_files": 4406,
-        "source_bytes": 175049444,
-        "changed_paths": 1,
-        "whole_source_and_controller_review": "CLEAR",
-        "source_correction": {
-          "manifest": "tools/physics-audit/numerics/Cargo.toml",
-          "added_line": "license = \"Apache-2.0\"",
-          "added_bytes": 23,
-          "complete_selected_notice_review_IDs": 750,
-          "sole_product_correction": true,
-          "Rust_tests_workflows_dependencies_locks_or_assertions_changed": false
-        },
-        "actual_exit_code": null,
-        "passed": null,
+      "prior_failed_attempt": {
+        "state": "OUTER_EXIT143_FAILED_RETIRED_RECOVERY_SOURCE_HELD",
+        "session": 28543,
+        "tree": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1",
+        "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
+        "controller_sha256": "0d6fc158fc91e67cbd22e80577df51ab41af119023fba5dfa12641096b6222ab",
+        "summary_source_sha256": "b7b5729d098c92b9e300c3a0a6c9a135295b8b310281be7764e080dfb119fbbd",
+        "source_files": 4415,
+        "source_bytes": 175337388,
+        "changed_paths": 129,
+        "bounded_implementation_regression_docs_review": "CLEAR",
+        "final_pin_review": "CLEAR",
+        "formatter_actual_exit_code": 0,
+        "no_additional_formatter_required": true,
+        "actual_exit_code": 143,
+        "passed": false,
         "accepted": false,
         "qualification_transfer_claimed": false,
-        "heavy_job_active": true,
-        "recorded_at": "2026-12-10T21:07:43.737265-08:00",
-        "current_outcome": "UNKNOWN: one full normal cycle is active on the corrected source; Clippy activity was observed. No new stage pass or qualification is claimed.",
-        "remaining": "Complete this source’s full normal/strict coverage, independent local DATA, exact hosted CI and original official DATA, then exact-source package/installation/application proofs.",
+        "heavy_job_active": false,
+        "full_normal_released": true,
+        "source_changes": "Reviewed canonical-wrench wait pacing and IMU matching-receipt controls preserve five-second bounds and original physical/absence/reset/lifecycle oracles; incoming Main 1.2 terrain/walking Source is integrated. Earlier hosted failure causes remain unproven.",
+        "incoming_Main": {
+          "commit": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
+          "external_release_tag": "v1.2.0",
+          "external_published_at": "2026-12-11T05:12:27Z",
+          "external_release_url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v1.2.0",
+          "root_asset_or_wave_acceptance_claimed": false,
+          "CPU_recipe_commands": 23,
+          "R8_closed_tools": 20
+        },
+        "future_review_ref": "review/next-major-r2-r9-wire-waits",
+        "future_review_ref_published": false,
+        "current_outcome": "The outer normal invocation failed with143 and no final normal result; its controller disappeared and owned survivors were retired. Cause remains UNKNOWN, no product-test/coverage failure cause or qualification is inferred.",
+        "remaining": "Finish independent Source review of detached actual-parent-wait recovery and fresh resource admission before any new full normal attempt; preserve all failed/partial originals and do not run success adapters.",
         "prior_candidate": {
-          "state": "B2_LOCAL_PROOFS_AND_INPUTS_PASSED_ASSEMBLY_BLOCKED_NEW_SOURCE_REQUIRED",
-          "session": 29541,
-          "tree": "c56228dfe85c6eafb900196d5b6c28a2786a8d60",
-          "parent": "57e9bc15bf4ce3a4754b1d61e4ede2107672530c",
-          "controller_sha256": "24ae73e0594b957935eb531563df4935722c056814021042ba4c3bdc44d6dbc5",
-          "changed_paths": 125,
+          "state": "CORRECTED_NOTICE_SOURCE_FULL_NORMAL_ACTIVE",
+          "session": 99558,
+          "tree": "c0b5be7ec19c21509d4dde54b774247dc561440b",
+          "parent": "b2f0f149bb768721a30d1283b2ba5becad370689",
+          "controller_sha256": "ddb2a52ccd9930bb18fd604860773c5c6e3976bd597ec999c6c9b6be406e9f73",
           "source_files": 4406,
-          "source_bytes": 175049421,
-          "whole_source_review": "CLEAR",
-          "final_controller_and_seam_review": "CLEAR",
-          "actual_exit_code": 0,
-          "passed": true,
+          "source_bytes": 175049444,
+          "changed_paths": 1,
+          "whole_source_and_controller_review": "CLEAR",
+          "source_correction": {
+            "manifest": "tools/physics-audit/numerics/Cargo.toml",
+            "added_line": "license = \"Apache-2.0\"",
+            "added_bytes": 23,
+            "complete_selected_notice_review_IDs": 750,
+            "sole_product_correction": true,
+            "Rust_tests_workflows_dependencies_locks_or_assertions_changed": false
+          },
+          "actual_exit_code": null,
+          "passed": null,
           "accepted": false,
           "qualification_transfer_claimed": false,
-          "heavy_job_active": false,
-          "current_outcome": "Frozen b2 normal/local/minimum-1.0 client proofs and provisional 20-tool inputs remain passed; its exact CI continues. Strict assembly notice collection is blocked by missing owned Cargo license metadata; a changed candidate needs new full qualification.",
-          "remaining": "Complete the notice finding batch, independently review the minimal owned metadata correction and qualify its exact new source through full required gates, then package assembly/DATA and installation/application proofs. Preserve genuine b2 CI and all originals.",
-          "prior_failed_cycle": {
-            "state": "FAILED_CLIENT_AND_PROTOCOL_STRICT_COVERAGE",
-            "session": 34419,
-            "tree": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0",
-            "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
-            "controller_sha256": "642636edfc20b59423436c92f0744e12c4d505f109d74ba50070154f1bc5e441",
-            "whole_source_and_seam_review": "CLEAR",
-            "source_correction_paths": 6,
-            "correction_scope": "Meaningful render-client/server coverage regressions and bounded same-call retained-reader hashing reuse; all thresholds, tolerances and assertions preserved.",
-            "actual_exit_code": 1,
-            "passed": false,
+          "heavy_job_active": true,
+          "recorded_at": "2026-12-10T21:07:43.737265-08:00",
+          "current_outcome": "UNKNOWN: one full normal cycle is active on the corrected source; Clippy activity was observed. No new stage pass or qualification is claimed.",
+          "remaining": "Complete this source’s full normal/strict coverage, independent local DATA, exact hosted CI and original official DATA, then exact-source package/installation/application proofs.",
+          "prior_candidate": {
+            "state": "B2_LOCAL_PROOFS_AND_INPUTS_PASSED_ASSEMBLY_BLOCKED_NEW_SOURCE_REQUIRED",
+            "session": 29541,
+            "tree": "c56228dfe85c6eafb900196d5b6c28a2786a8d60",
+            "parent": "57e9bc15bf4ce3a4754b1d61e4ede2107672530c",
+            "controller_sha256": "24ae73e0594b957935eb531563df4935722c056814021042ba4c3bdc44d6dbc5",
+            "changed_paths": 125,
+            "source_files": 4406,
+            "source_bytes": 175049421,
+            "whole_source_review": "CLEAR",
+            "final_controller_and_seam_review": "CLEAR",
+            "actual_exit_code": 0,
+            "passed": true,
             "accepted": false,
             "qualification_transfer_claimed": false,
             "heavy_job_active": false,
-            "expected_global_python_declarations": 407,
-            "expected_separate_client_unit_declarations": 23,
-            "expected_separate_client_live_declarations": 5,
-            "current_outcome": "Failed strict render-client changed lines and render-protocol line/region/changed-line coverage. Ordinary tests, repaired server regions and current-server R9 retained validation passed; no release qualification.",
-            "resource_admission": "Fresh resource admission passed before the sole active normal job.",
-            "remaining": "Resolve and review the two successor documentation merges, bind final source and run one required normal cycle; local/official audits, exact hosted CI, immutable 1.0 support and R8 proofs remain pending.",
+            "current_outcome": "Frozen b2 normal/local/minimum-1.0 client proofs and provisional 20-tool inputs remain passed; its exact CI continues. Strict assembly notice collection is blocked by missing owned Cargo license metadata; a changed candidate needs new full qualification.",
+            "remaining": "Complete the notice finding batch, independently review the minimal owned metadata correction and qualify its exact new source through full required gates, then package assembly/DATA and installation/application proofs. Preserve genuine b2 CI and all originals.",
             "prior_failed_cycle": {
-              "state": "FAILED_STRICT_COVERAGE_AND_RETAINED_PACKET",
-              "session": 4596,
-              "tree": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2",
+              "state": "FAILED_CLIENT_AND_PROTOCOL_STRICT_COVERAGE",
+              "session": 34419,
+              "tree": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0",
               "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
-              "changed_paths": 123,
-              "source_files": 4384,
-              "source_bytes": 171886845,
-              "controller_sha256": "fbf84ac16eb7ee1077c2a7922910512df83aa1c9b6671d699d6381c9ba5faac8",
+              "controller_sha256": "642636edfc20b59423436c92f0744e12c4d505f109d74ba50070154f1bc5e441",
               "whole_source_and_seam_review": "CLEAR",
+              "source_correction_paths": 6,
+              "correction_scope": "Meaningful render-client/server coverage regressions and bounded same-call retained-reader hashing reuse; all thresholds, tolerances and assertions preserved.",
               "actual_exit_code": 1,
               "passed": false,
               "accepted": false,
               "qualification_transfer_claimed": false,
-              "expected_global_python_declarations": 404,
+              "heavy_job_active": false,
+              "expected_global_python_declarations": 407,
               "expected_separate_client_unit_declarations": 23,
+              "expected_separate_client_live_declarations": 5,
+              "current_outcome": "Failed strict render-client changed lines and render-protocol line/region/changed-line coverage. Ordinary tests, repaired server regions and current-server R9 retained validation passed; no release qualification.",
+              "resource_admission": "Fresh resource admission passed before the sole active normal job.",
+              "remaining": "Resolve and review the two successor documentation merges, bind final source and run one required normal cycle; local/official audits, exact hosted CI, immutable 1.0 support and R8 proofs remain pending.",
               "prior_failed_cycle": {
-                "state": "FAILED_FIRST_CLIENT_PHYSICAL_FORWARD_BOUND",
-                "session": 54332,
-                "tree": "b71d2255844448f0f294948a742f486baf06be6b",
+                "state": "FAILED_STRICT_COVERAGE_AND_RETAINED_PACKET",
+                "session": 4596,
+                "tree": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2",
                 "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
-                "changed_paths": 122,
+                "changed_paths": 123,
                 "source_files": 4384,
-                "source_bytes": 171866418,
-                "controller_sha256": "26795a53c1ba24c9c903ea24cafe612b424c9e22f8597c50dd2e53319080ef0c",
+                "source_bytes": 171886845,
+                "controller_sha256": "fbf84ac16eb7ee1077c2a7922910512df83aa1c9b6671d699d6381c9ba5faac8",
                 "whole_source_and_seam_review": "CLEAR",
                 "actual_exit_code": 1,
                 "passed": false,
                 "accepted": false,
                 "qualification_transfer_claimed": false,
-                "prior_cycle": {
-                  "session": 97346,
-                  "tree": "ecf55a44710aa220bd300839d40dc39c1b7534c5",
+                "expected_global_python_declarations": 404,
+                "expected_separate_client_unit_declarations": 23,
+                "prior_failed_cycle": {
+                  "state": "FAILED_FIRST_CLIENT_PHYSICAL_FORWARD_BOUND",
+                  "session": 54332,
+                  "tree": "b71d2255844448f0f294948a742f486baf06be6b",
+                  "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
+                  "changed_paths": 122,
+                  "source_files": 4384,
+                  "source_bytes": 171866418,
+                  "controller_sha256": "26795a53c1ba24c9c903ea24cafe612b424c9e22f8597c50dd2e53319080ef0c",
+                  "whole_source_and_seam_review": "CLEAR",
                   "actual_exit_code": 1,
-                  "elapsed_seconds": 6582.381691336166,
+                  "passed": false,
+                  "accepted": false,
+                  "qualification_transfer_claimed": false,
+                  "prior_cycle": {
+                    "session": 97346,
+                    "tree": "ecf55a44710aa220bd300839d40dc39c1b7534c5",
+                    "actual_exit_code": 1,
+                    "elapsed_seconds": 6582.381691336166,
+                    "faults": [],
+                    "ordinary_headless": {
+                      "passed": 4194,
+                      "failed": 0,
+                      "ignored": 44,
+                      "summary_rows": 679
+                    },
+                    "python_passed": 355,
+                    "headless_strict_coverage_passed": true,
+                    "renderer": {
+                      "passed": 3500,
+                      "failed": 7,
+                      "ignored": 135,
+                      "summary_rows": 662
+                    },
+                    "failure_disposition": "Seven stale version/reply-limit test and fixture controls were corrected and independently Source-reviewed before the new cycle. The original failed result remains failed.",
+                    "accepted": false,
+                    "cli_changed_lines": [
+                      250,
+                      250
+                    ]
+                  },
+                  "R9_source_complete": true,
+                  "remaining": "Actual current-server runtime, separate immutable 1.0 client support, exact hosted CI, independent local/official audits and R8 package/installation/application proofs remain pending.",
+                  "prior_combined_fixture_failure": {
+                    "session": 28702,
+                    "tree": "8c36eb95657c28b4c19f8003eaa556b7c4f01b49",
+                    "actual_exit_code": 1,
+                    "elapsed_seconds": 208.57526245014742,
+                    "faults": [],
+                    "lint_profiles_passed": 2,
+                    "global_python": {
+                      "tests": 397,
+                      "elapsed_seconds": 55.839,
+                      "failures": 4,
+                      "errors": 1,
+                      "passed": false
+                    },
+                    "failure_cause": "Incomplete selected_native_gate copied verifier fixture omitted mandatory R9 inputs before mocked profiles.",
+                    "dependency_preparation_reached": false,
+                    "client_runtime_reached": false,
+                    "rust_coverage_reached": false,
+                    "correction": "The complete three-path fixture and closing-input corrections were independently Source-reviewed and applied, including a new Source-drift control. No product guard was weakened.",
+                    "accepted": false,
+                    "original_failed_evidence_preserved": true
+                  },
+                  "elapsed_seconds": 520.3455480800476,
                   "faults": [],
-                  "ordinary_headless": {
+                  "global_python": {
+                    "tests": 398,
+                    "passed": true,
+                    "elapsed_seconds": 61.527
+                  },
+                  "client_unit_tests": 21,
+                  "client_course_passed": false,
+                  "server_actual_exit_code": 0,
+                  "braking_confirmed": false
+                },
+                "offline_originals_independently_byte_verified": true,
+                "failed_recovery_method": {
+                  "actual_exit_code": 1,
+                  "elapsed_seconds": 67.16045911610126,
+                  "state": "FAILED",
+                  "cause": "Recovered destinations incorrectly mapped as old packet inputs",
+                  "original_failed_evidence_preserved": true
+                },
+                "R8_timing": "Preparing authoritative fresh-cut proof; no wall-to-simulation rate assumption",
+                "remaining": "Full exact-source normal and local/official audits, hosted CI, immutable 1.0 client proof and R8 package/install/browser proof.",
+                "elapsed_seconds": 7906.731436376926,
+                "faults": [],
+                "heavy_job_active": false,
+                "ordinary_profile_results": {
+                  "headless": {
                     "passed": 4194,
                     "failed": 0,
                     "ignored": 44,
                     "summary_rows": 679
                   },
-                  "python_passed": 355,
-                  "headless_strict_coverage_passed": true,
                   "renderer": {
-                    "passed": 3500,
-                    "failed": 7,
+                    "passed": 3507,
+                    "failed": 0,
                     "ignored": 135,
                     "summary_rows": 662
                   },
-                  "failure_disposition": "Seven stale version/reply-limit test and fixture controls were corrected and independently Source-reviewed before the new cycle. The original failed result remains failed.",
-                  "accepted": false,
-                  "cli_changed_lines": [
-                    250,
-                    250
-                  ]
-                },
-                "R9_source_complete": true,
-                "remaining": "Actual current-server runtime, separate immutable 1.0 client support, exact hosted CI, independent local/official audits and R8 package/installation/application proofs remain pending.",
-                "prior_combined_fixture_failure": {
-                  "session": 28702,
-                  "tree": "8c36eb95657c28b4c19f8003eaa556b7c4f01b49",
-                  "actual_exit_code": 1,
-                  "elapsed_seconds": 208.57526245014742,
-                  "faults": [],
-                  "lint_profiles_passed": 2,
                   "global_python": {
-                    "tests": 397,
-                    "elapsed_seconds": 55.839,
-                    "failures": 4,
-                    "errors": 1,
-                    "passed": false
+                    "tests": 404,
+                    "passed": true
+                  }
+                },
+                "coverage_failures": {
+                  "gz-render-client": {
+                    "changed_lines_covered": 16,
+                    "changed_lines_total": 17
                   },
-                  "failure_cause": "Incomplete selected_native_gate copied verifier fixture omitted mandatory R9 inputs before mocked profiles.",
-                  "dependency_preparation_reached": false,
-                  "client_runtime_reached": false,
-                  "rust_coverage_reached": false,
-                  "correction": "The complete three-path fixture and closing-input corrections were independently Source-reviewed and applied, including a new Source-drift control. No product guard was weakened.",
-                  "accepted": false,
-                  "original_failed_evidence_preserved": true
+                  "gz-sim-server": {
+                    "production_regions_covered": 18186,
+                    "production_regions_total": 19145
+                  }
                 },
-                "elapsed_seconds": 520.3455480800476,
-                "faults": [],
-                "global_python": {
-                  "tests": 398,
-                  "passed": true,
-                  "elapsed_seconds": 61.527
-                },
-                "client_unit_tests": 21,
-                "client_course_passed": false,
-                "server_actual_exit_code": 0,
-                "braking_confirmed": false
+                "strict_thresholds_unchanged": true,
+                "R9_current_runtime_and_reader_passed": true,
+                "R9_retained_packet_complete": false,
+                "R9_retention_failure": "Retained read time/byte budget exceeded; redundant reads identified, elapsed contribution UNKNOWN",
+                "correction_state": "Three independent Source-only copies in preparation, frozen product tree unchanged",
+                "preservation_ref": "refs/qualification/r2-r9-region-coverage-failure-20261210",
+                "preservation_commit": "17309f6ee1ebd0ee4bb1a2d169a68d0599d7df25",
+                "packet": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2-dfizgg0m"
               },
-              "offline_originals_independently_byte_verified": true,
-              "failed_recovery_method": {
-                "actual_exit_code": 1,
-                "elapsed_seconds": 67.16045911610126,
-                "state": "FAILED",
-                "cause": "Recovered destinations incorrectly mapped as old packet inputs",
-                "original_failed_evidence_preserved": true
-              },
-              "R8_timing": "Preparing authoritative fresh-cut proof; no wall-to-simulation rate assumption",
-              "remaining": "Full exact-source normal and local/official audits, hosted CI, immutable 1.0 client proof and R8 package/install/browser proof.",
-              "elapsed_seconds": 7906.731436376926,
+              "elapsed_seconds": 7902.5412378341425,
               "faults": [],
-              "heavy_job_active": false,
               "ordinary_profile_results": {
                 "headless": {
-                  "passed": 4194,
+                  "passed": 4196,
                   "failed": 0,
                   "ignored": 44,
                   "summary_rows": 679
                 },
                 "renderer": {
-                  "passed": 3507,
+                  "passed": 3509,
                   "failed": 0,
                   "ignored": 135,
                   "summary_rows": 662
                 },
                 "global_python": {
-                  "tests": 404,
+                  "tests": 407,
                   "passed": true
                 }
               },
@@ -65860,681 +65944,754 @@
                   "changed_lines_covered": 16,
                   "changed_lines_total": 17
                 },
-                "gz-sim-server": {
-                  "production_regions_covered": 18186,
-                  "production_regions_total": 19145
+                "gz-render-protocol": {
+                  "production_lines_covered": 223,
+                  "production_lines_total": 240,
+                  "production_regions_covered": 323,
+                  "production_regions_total": 344,
+                  "changed_lines_covered": 44,
+                  "changed_lines_total": 58
                 }
               },
-              "strict_thresholds_unchanged": true,
+              "previous_server_region_deficit_repaired": {
+                "production_regions_covered": 18192,
+                "production_regions_total": 19145,
+                "strict_threshold_passed": true
+              },
               "R9_current_runtime_and_reader_passed": true,
-              "R9_retained_packet_complete": false,
-              "R9_retention_failure": "Retained read time/byte budget exceeded; redundant reads identified, elapsed contribution UNKNOWN",
-              "correction_state": "Three independent Source-only copies in preparation, frozen product tree unchanged",
-              "preservation_ref": "refs/qualification/r2-r9-region-coverage-failure-20261210",
-              "preservation_commit": "17309f6ee1ebd0ee4bb1a2d169a68d0599d7df25",
-              "packet": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2-dfizgg0m"
+              "R9_retention_validation_passed": true,
+              "current_server_stage_scope": "Current-server client preparation, 23 unit cases, finite course, five live cases, pure DATA and retained component validation passed. No immutable-1.0, hosted, package or release acceptance follows.",
+              "packet": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0-hlt2_68d",
+              "correction_preparation": {
+                "state": "CLIENT_AND_PROTOCOL_COPIES_APPLIED_DOCUMENTATION_MERGE_IN_REVIEW",
+                "product_integration_pass_claimed": false,
+                "new_Main_prefix": "57e9bc1",
+                "new_Main_delta_inspection": "New successor created; two documentation merge conflicts are being resolved and reviewed.",
+                "note": "Four cleared client/protocol correction paths are applied in the successor. Incoming Main version 1.1 is not this candidate’s acceptance; final source binding and the next complete normal cycle remain pending.",
+                "successor_worktree": "gz-sim-next-major-wave3-20261210",
+                "applied_correction_paths": 4,
+                "documentation_merge_conflicts": 2
+              }
             },
-            "elapsed_seconds": 7902.5412378341425,
+            "started_recorded_at": "2026-12-10T17:26:23.566055-08:00",
+            "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+            "elapsed_seconds": 8621.415627966868,
             "faults": [],
+            "strict_normal_gate_passed": true,
             "ordinary_profile_results": {
               "headless": {
-                "passed": 4196,
+                "passed": 4228,
                 "failed": 0,
                 "ignored": 44,
-                "summary_rows": 679
+                "summary_rows": 682
               },
               "renderer": {
-                "passed": 3509,
+                "passed": 3536,
                 "failed": 0,
                 "ignored": 135,
-                "summary_rows": 662
+                "summary_rows": 665
               },
               "global_python": {
                 "tests": 407,
                 "passed": true
               }
             },
-            "coverage_failures": {
-              "gz-render-client": {
-                "changed_lines_covered": 16,
-                "changed_lines_total": 17
+            "normal_result_sha256": "0ede7022ef17e4484e26165f58ae9c2d6ff368bcd2f882fa95ce8f6f3805bea7",
+            "binding_summary": {
+              "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+              "actual_exit_code": 0,
+              "sha256": "d08a7e66a053e375026b07d786c49233e86a9cd269a13792a028ce631c9348d9",
+              "is_independent_audit": false
+            },
+            "packet": "c56228dfe85c6eafb900196d5b6c28a2786a8d60-taacm97e",
+            "R9_current_server_stages": {
+              "prepare_actual_exit_code": 0,
+              "unit_actual_exit_code": 0,
+              "course_actual_exit_code": 0,
+              "live_actual_exit_code": 0,
+              "reader_actual_exit_code": 0,
+              "server_actual_exit_code": 0,
+              "server_reaped": true,
+              "server_pid_and_listeners_retired": true,
+              "separate_unit_cases": 23,
+              "separate_live_cases": 5,
+              "immutable_1_0_support_claimed": false
+            },
+            "remaining_qualification": {
+              "local_DATA": "passed",
+              "hosted_CI": "in_progress",
+              "official_DATA": "not_started",
+              "immutable_1_0_client": "passed: fresh bounded client course plus independent retained consistency CLEAR.",
+              "R8_package_install_application": "Blocked before assembly by owned Cargo license metadata; complete notice findings, review the minimal manifest fix and run full required gates for the new source before package qualification."
+            },
+            "local_DATA": {
+              "session": 76076,
+              "actual_exit_code": 0,
+              "elapsed_seconds": 34.67185196606442,
+              "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+              "sha256": "c6c1030e9ae3db5712652f40e5c3ae2c9bb18d47a1e692a583bcf77c2f4d3bf9",
+              "bytes": 839923,
+              "errors": [],
+              "signal": null,
+              "stopped_sidecar_present": false,
+              "post_closing_custody": true,
+              "RAW_groups": [
+                {
+                  "group": "headless",
+                  "raw_count": 1452,
+                  "byte_exact": true
+                },
+                {
+                  "group": "renderer",
+                  "raw_count": 1868,
+                  "byte_exact": true
+                },
+                {
+                  "group": "rapier-runtime",
+                  "raw_count": 57,
+                  "byte_exact": true
+                },
+                {
+                  "group": "rgb-camera",
+                  "raw_count": 169,
+                  "byte_exact": true
+                }
+              ]
+            },
+            "review_publication": {
+              "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+              "branch": "review/next-major-r2-r9",
+              "push_actual_exit_code": 0,
+              "readback_sha": "b2f0f149bb768721a30d1283b2ba5becad370689",
+              "Main_promoted": false,
+              "accepted": false
+            },
+            "hosted_CI": {
+              "run_id": 48711024096,
+              "attempt": 1,
+              "status": "in_progress",
+              "conclusion": null,
+              "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+              "branch": "review/next-major-r2-r9",
+              "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48711024096",
+              "run_started_at": "2026-12-11T04:08:49Z"
+            },
+            "R8_provisional_build": {
+              "session": 31732,
+              "state": "RETIRED_FAILED",
+              "actual_exit_code": 1,
+              "passed": false,
+              "source_sha256": "130c10779b1e796d39d9fb95ab5b37b524abcd119f2b22b37cbdb31978a51db5",
+              "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+              "provisional_local_only": true,
+              "official_deferred": true,
+              "package_qualified": false,
+              "heavy_job_active": false,
+              "recorded_at": "2026-12-10T20:13:19.588564-08:00",
+              "locator": "r8-prepared/build-active.json",
+              "no_result_claimed": false,
+              "elapsed_seconds": 147.2374938421417,
+              "faults": [],
+              "signal": null,
+              "result": {
+                "filename": "build-inputs-result.json",
+                "sha256": "ec51f402f78af05f1d9de96c246c8eb0df24331fb95c2d4c8a240957a7b4839a",
+                "bytes": 13471
               },
-              "gz-render-protocol": {
-                "production_lines_covered": 223,
-                "production_lines_total": 240,
-                "production_regions_covered": 323,
-                "production_regions_total": 344,
-                "changed_lines_covered": 44,
-                "changed_lines_total": 58
+              "cli_install_actual_exit_code": 0,
+              "installed_executables": 13,
+              "collected_binary_records": 0,
+              "metadata_records": 0,
+              "failure": "Wrapper input guard required one hardlink; first Cargo target executable has two owned hardlinks, installed copy one, with matching bytes/mode.",
+              "method_correction": "Whole Source-only correction batch under review; no retry released.",
+              "locator_correction": "Initial locator used result.json; actual maintained result is build-inputs-result.json. Locator error did not cause the assertion."
+            },
+            "baseline_client": {
+              "session": 81605,
+              "state": "R9_IMMUTABLE_1_0_NEW_CLIENT_SUPPORT_PROOF_CLEAR",
+              "source_sha256": "fa0323d009e7fc6cd29433c664b1bd8d0f6c963237cdaa81f07693731d693849",
+              "recorded_at": "2026-12-10T20:23:04.118718-08:00",
+              "actual_exit_code": 0,
+              "passed": true,
+              "heavy_job_active": false,
+              "sole_local_heavy_job": false,
+              "accepted_server_commit": "13d674dde599afb8f93580b9e2168053c55e05bb",
+              "locator": "baseline-client-active.json",
+              "elapsed_seconds": 58.95664064702578,
+              "errors": [],
+              "final_errors": [],
+              "faults": [],
+              "signal": null,
+              "stopped_sidecar_present": false,
+              "invocation_returned": true,
+              "reaped": true,
+              "outer_report": {
+                "sha256": "f2e1efd9838e03f51f1b5e7e96436113d9eb5818acb90acd28e1e23a0329544c",
+                "bytes": 17300
+              },
+              "inner_report": {
+                "sha256": "47b499b048fe34560178baaacbe32454d5425b0e4bfabffbc86f28f8259714c5",
+                "bytes": 95526
+              },
+              "retained_consistency_review": "Independently CLEAR without replay: 37 Source cards, prerequisites, accepted 13d binary/fixture/acceptance/metadata and all stage channels match.",
+              "unit_cases": 23,
+              "live_cases": 5,
+              "prepare_unit_course_live_reader_actual_exit_code": 0,
+              "server_actual_exit_code": 0,
+              "server_reaped": true,
+              "server_pid_and_listeners_retired": true,
+              "protected_listeners_unchanged": true,
+              "pure_DATA_state": "R9_PURE_WIRE_DATA_CLEAR",
+              "scope": "Fresh direct-upstream client bounded course against unchanged accepted 13d; no old manual replay or current-wave acceptance."
+            },
+            "R8_build_inputs": {
+              "session": 11185,
+              "state": "PROVISIONAL_TWENTY_TOOL_BUILD_INPUTS_READY",
+              "actual_exit_code": 0,
+              "passed": true,
+              "elapsed_seconds": 161.03482853295282,
+              "result": {
+                "sha256": "0346800559fcd1020d834d76b6b644545bf235ca73f975dd4cb72e0dfc82ad93",
+                "bytes": 180426
+              },
+              "binary_records": 20,
+              "metadata_records": 2,
+              "final_source_input_closure": true,
+              "faults": [],
+              "signal": null,
+              "stopped_sidecar_present": false,
+              "provisional_local_only": true,
+              "official_deferred": true,
+              "package_qualified": false,
+              "viewer_rebuilt": false,
+              "heavy_job_active": false,
+              "original_CLI_invocation_reused": true,
+              "original_installed_CLI_executables": 13,
+              "new_installs": 3,
+              "new_metadata_operations": 2,
+              "new_operations_actual_exit_code": 0,
+              "retained_consistency_review": "Independently CLEAR without replay: all 79 input cards, 20 target/copy/alias identities, original 13 copies, 87 Source catalogue hashes and transcript/metadata joins match.",
+              "guard_regressions": {
+                "cases": 12,
+                "actual_exit_code": 0,
+                "executed_before_continuation": true
               }
             },
-            "previous_server_region_deficit_repaired": {
-              "production_regions_covered": 18192,
-              "production_regions_total": 19145,
-              "strict_threshold_passed": true
-            },
-            "R9_current_runtime_and_reader_passed": true,
-            "R9_retention_validation_passed": true,
-            "current_server_stage_scope": "Current-server client preparation, 23 unit cases, finite course, five live cases, pure DATA and retained component validation passed. No immutable-1.0, hosted, package or release acceptance follows.",
-            "packet": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0-hlt2_68d",
-            "correction_preparation": {
-              "state": "CLIENT_AND_PROTOCOL_COPIES_APPLIED_DOCUMENTATION_MERGE_IN_REVIEW",
-              "product_integration_pass_claimed": false,
-              "new_Main_prefix": "57e9bc1",
-              "new_Main_delta_inspection": "New successor created; two documentation merge conflicts are being resolved and reviewed.",
-              "note": "Four cleared client/protocol correction paths are applied in the successor. Incoming Main version 1.1 is not this candidate’s acceptance; final source binding and the next complete normal cycle remain pending.",
-              "successor_worktree": "gz-sim-next-major-wave3-20261210",
-              "applied_correction_paths": 4,
-              "documentation_merge_conflicts": 2
+            "notice_metadata_blocker": {
+              "state": "BLOCKED_MISSING_OWNED_CARGO_LICENSE_METADATA",
+              "package": "gz-physics-audit-checks",
+              "package_version": "0.1.0",
+              "manifest": "tools/physics-audit/numerics/Cargo.toml",
+              "selected_package_IDs_reviewed_for_missing_declaration": 750,
+              "known_missing_license_and_license_file": 1,
+              "current_metadata_license": null,
+              "current_metadata_license_file": null,
+              "collector_behavior": "Strict notice collection rejects missing Cargo license metadata before extra-notice binding.",
+              "proposed_minimal_fix": "Declare the existing Apache-2.0 license in the owned package manifest; use the existing exact root LICENSE body.",
+              "complete_notice_text_and_provenance_review": "in_progress; all findings must be batched before one correction.",
+              "new_candidate": {
+                "worktree_name": "gz-sim-next-major-notice-metadata-20261210",
+                "base_commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+                "state": "UNEDITED_HELD",
+                "tree": null,
+                "controller_sha256": null,
+                "product_edit_or_new_check_claimed": false
+              },
+              "qualification_boundary": "The corrected source needs its own full required gates; no metadata-only reuse mode or inherited b2 qualification.",
+              "b2_provisional_inputs_remain_passed": true,
+              "assembly_invoked": false
             }
           },
-          "started_recorded_at": "2026-12-10T17:26:23.566055-08:00",
-          "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
-          "elapsed_seconds": 8621.415627966868,
-          "faults": [],
-          "strict_normal_gate_passed": true,
-          "ordinary_profile_results": {
-            "headless": {
-              "passed": 4228,
-              "failed": 0,
-              "ignored": 44,
-              "summary_rows": 682
-            },
-            "renderer": {
-              "passed": 3536,
-              "failed": 0,
-              "ignored": 135,
-              "summary_rows": 665
-            },
-            "global_python": {
-              "tests": 407,
-              "passed": true
-            }
-          },
-          "normal_result_sha256": "0ede7022ef17e4484e26165f58ae9c2d6ff368bcd2f882fa95ce8f6f3805bea7",
-          "binding_summary": {
-            "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+          "prior_candidate_scope": "Frozen b2 proofs and provisional inputs remain genuine historical evidence. Its old CI may finish; do not use b2 success collectors or blocked assembly to qualify this successor."
+        },
+        "prior_candidate_scope": "Previously published corrected-license candidate observations remain historical. 954 local normal/local DATA and earlier b2 evidence cannot qualify this new test/incoming-Main integration.",
+        "historical_954_local_passes": {
+          "commit": "95447d5f2faf0393b5f1f0087b8dad7ac4c5f8a3",
+          "tree": "c0b5be7ec19c21509d4dde54b774247dc561440b",
+          "normal": {
+            "session": 99558,
             "actual_exit_code": 0,
-            "sha256": "d08a7e66a053e375026b07d786c49233e86a9cd269a13792a028ce631c9348d9",
-            "is_independent_audit": false
-          },
-          "packet": "c56228dfe85c6eafb900196d5b6c28a2786a8d60-taacm97e",
-          "R9_current_server_stages": {
-            "prepare_actual_exit_code": 0,
-            "unit_actual_exit_code": 0,
-            "course_actual_exit_code": 0,
-            "live_actual_exit_code": 0,
-            "reader_actual_exit_code": 0,
-            "server_actual_exit_code": 0,
-            "server_reaped": true,
-            "server_pid_and_listeners_retired": true,
-            "separate_unit_cases": 23,
-            "separate_live_cases": 5,
-            "immutable_1_0_support_claimed": false
-          },
-          "remaining_qualification": {
-            "local_DATA": "passed",
-            "hosted_CI": "in_progress",
-            "official_DATA": "not_started",
-            "immutable_1_0_client": "passed: fresh bounded client course plus independent retained consistency CLEAR.",
-            "R8_package_install_application": "Blocked before assembly by owned Cargo license metadata; complete notice findings, review the minimal manifest fix and run full required gates for the new source before package qualification."
+            "elapsed_seconds": 8645.782852472039,
+            "sha256": "234666fc38ebae31f5240a5bd468b58a2c656528b60ad31eaf1ab794a223979e"
           },
           "local_DATA": {
-            "session": 76076,
+            "session": 52203,
             "actual_exit_code": 0,
-            "elapsed_seconds": 34.67185196606442,
-            "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
-            "sha256": "c6c1030e9ae3db5712652f40e5c3ae2c9bb18d47a1e692a583bcf77c2f4d3bf9",
-            "bytes": 839923,
-            "errors": [],
-            "signal": null,
-            "stopped_sidecar_present": false,
-            "post_closing_custody": true,
-            "RAW_groups": [
-              {
-                "group": "headless",
-                "raw_count": 1452,
-                "byte_exact": true
-              },
-              {
-                "group": "renderer",
-                "raw_count": 1868,
-                "byte_exact": true
-              },
-              {
-                "group": "rapier-runtime",
-                "raw_count": 57,
-                "byte_exact": true
-              },
-              {
-                "group": "rgb-camera",
-                "raw_count": 169,
-                "byte_exact": true
-              }
-            ]
+            "elapsed_seconds": 33.42635971889831,
+            "sha256": "b48e3b7f4da96b239e3fa211ea08be6f1efc405f6de0a06f1c5c65161e3b6272",
+            "bytes": 841033,
+            "RAW_group_counts": [
+              1452,
+              1868,
+              57,
+              169
+            ],
+            "all_byte_exact": true
           },
-          "review_publication": {
-            "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
-            "branch": "review/next-major-r2-r9",
-            "push_actual_exit_code": 0,
-            "readback_sha": "b2f0f149bb768721a30d1283b2ba5becad370689",
-            "Main_promoted": false,
-            "accepted": false
-          },
-          "hosted_CI": {
-            "run_id": 48711024096,
-            "attempt": 1,
-            "status": "in_progress",
-            "conclusion": null,
-            "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
-            "branch": "review/next-major-r2-r9",
-            "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48711024096",
-            "run_started_at": "2026-12-11T04:08:49Z"
-          },
-          "R8_provisional_build": {
-            "session": 31732,
-            "state": "RETIRED_FAILED",
-            "actual_exit_code": 1,
-            "passed": false,
-            "source_sha256": "130c10779b1e796d39d9fb95ab5b37b524abcd119f2b22b37cbdb31978a51db5",
-            "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
-            "provisional_local_only": true,
-            "official_deferred": true,
-            "package_qualified": false,
-            "heavy_job_active": false,
-            "recorded_at": "2026-12-10T20:13:19.588564-08:00",
-            "locator": "r8-prepared/build-active.json",
-            "no_result_claimed": false,
-            "elapsed_seconds": 147.2374938421417,
-            "faults": [],
-            "signal": null,
-            "result": {
-              "filename": "build-inputs-result.json",
-              "sha256": "ec51f402f78af05f1d9de96c246c8eb0df24331fb95c2d4c8a240957a7b4839a",
-              "bytes": 13471
-            },
-            "cli_install_actual_exit_code": 0,
-            "installed_executables": 13,
-            "collected_binary_records": 0,
-            "metadata_records": 0,
-            "failure": "Wrapper input guard required one hardlink; first Cargo target executable has two owned hardlinks, installed copy one, with matching bytes/mode.",
-            "method_correction": "Whole Source-only correction batch under review; no retry released.",
-            "locator_correction": "Initial locator used result.json; actual maintained result is build-inputs-result.json. Locator error did not cause the assertion."
-          },
-          "baseline_client": {
-            "session": 81605,
-            "state": "R9_IMMUTABLE_1_0_NEW_CLIENT_SUPPORT_PROOF_CLEAR",
-            "source_sha256": "fa0323d009e7fc6cd29433c664b1bd8d0f6c963237cdaa81f07693731d693849",
-            "recorded_at": "2026-12-10T20:23:04.118718-08:00",
-            "actual_exit_code": 0,
-            "passed": true,
-            "heavy_job_active": false,
-            "sole_local_heavy_job": false,
-            "accepted_server_commit": "13d674dde599afb8f93580b9e2168053c55e05bb",
-            "locator": "baseline-client-active.json",
-            "elapsed_seconds": 58.95664064702578,
-            "errors": [],
-            "final_errors": [],
-            "faults": [],
-            "signal": null,
-            "stopped_sidecar_present": false,
-            "invocation_returned": true,
-            "reaped": true,
-            "outer_report": {
-              "sha256": "f2e1efd9838e03f51f1b5e7e96436113d9eb5818acb90acd28e1e23a0329544c",
-              "bytes": 17300
-            },
-            "inner_report": {
-              "sha256": "47b499b048fe34560178baaacbe32454d5425b0e4bfabffbc86f28f8259714c5",
-              "bytes": 95526
-            },
-            "retained_consistency_review": "Independently CLEAR without replay: 37 Source cards, prerequisites, accepted 13d binary/fixture/acceptance/metadata and all stage channels match.",
-            "unit_cases": 23,
-            "live_cases": 5,
-            "prepare_unit_course_live_reader_actual_exit_code": 0,
-            "server_actual_exit_code": 0,
-            "server_reaped": true,
-            "server_pid_and_listeners_retired": true,
-            "protected_listeners_unchanged": true,
-            "pure_DATA_state": "R9_PURE_WIRE_DATA_CLEAR",
-            "scope": "Fresh direct-upstream client bounded course against unchanged accepted 13d; no old manual replay or current-wave acceptance."
-          },
-          "R8_build_inputs": {
-            "session": 11185,
-            "state": "PROVISIONAL_TWENTY_TOOL_BUILD_INPUTS_READY",
-            "actual_exit_code": 0,
-            "passed": true,
-            "elapsed_seconds": 161.03482853295282,
-            "result": {
-              "sha256": "0346800559fcd1020d834d76b6b644545bf235ca73f975dd4cb72e0dfc82ad93",
-              "bytes": 180426
-            },
-            "binary_records": 20,
-            "metadata_records": 2,
-            "final_source_input_closure": true,
-            "faults": [],
-            "signal": null,
-            "stopped_sidecar_present": false,
-            "provisional_local_only": true,
-            "official_deferred": true,
-            "package_qualified": false,
-            "viewer_rebuilt": false,
-            "heavy_job_active": false,
-            "original_CLI_invocation_reused": true,
-            "original_installed_CLI_executables": 13,
-            "new_installs": 3,
-            "new_metadata_operations": 2,
-            "new_operations_actual_exit_code": 0,
-            "retained_consistency_review": "Independently CLEAR without replay: all 79 input cards, 20 target/copy/alias identities, original 13 copies, 87 Source catalogue hashes and transcript/metadata joins match.",
-            "guard_regressions": {
-              "cases": 12,
-              "actual_exit_code": 0,
-              "executed_before_continuation": true
-            }
-          },
-          "notice_metadata_blocker": {
-            "state": "BLOCKED_MISSING_OWNED_CARGO_LICENSE_METADATA",
-            "package": "gz-physics-audit-checks",
-            "package_version": "0.1.0",
-            "manifest": "tools/physics-audit/numerics/Cargo.toml",
-            "selected_package_IDs_reviewed_for_missing_declaration": 750,
-            "known_missing_license_and_license_file": 1,
-            "current_metadata_license": null,
-            "current_metadata_license_file": null,
-            "collector_behavior": "Strict notice collection rejects missing Cargo license metadata before extra-notice binding.",
-            "proposed_minimal_fix": "Declare the existing Apache-2.0 license in the owned package manifest; use the existing exact root LICENSE body.",
-            "complete_notice_text_and_provenance_review": "in_progress; all findings must be batched before one correction.",
-            "new_candidate": {
-              "worktree_name": "gz-sim-next-major-notice-metadata-20261210",
-              "base_commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
-              "state": "UNEDITED_HELD",
-              "tree": null,
-              "controller_sha256": null,
-              "product_edit_or_new_check_claimed": false
-            },
-            "qualification_boundary": "The corrected source needs its own full required gates; no metadata-only reuse mode or inherited b2 qualification.",
-            "b2_provisional_inputs_remain_passed": true,
-            "assembly_invoked": false
-          }
+          "qualifies_current_source": false
         },
-        "prior_candidate_scope": "Frozen b2 proofs and provisional inputs remain genuine historical evidence. Its old CI may finish; do not use b2 success collectors or blocked assembly to qualify this successor."
-      },
-      "prior_candidate_scope": "Previously published corrected-license candidate observations remain historical. 954 local normal/local DATA and earlier b2 evidence cannot qualify this new test/incoming-Main integration.",
-      "historical_954_local_passes": {
-        "commit": "95447d5f2faf0393b5f1f0087b8dad7ac4c5f8a3",
-        "tree": "c0b5be7ec19c21509d4dde54b774247dc561440b",
-        "normal": {
-          "session": 99558,
+        "historical_b2_hosted_failure": {
+          "run_id": 48711024096,
+          "attempt": 1,
+          "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
+          "conclusion": "failure",
+          "product_verification_failed_jobs": 2,
+          "dependencies_and_artifact_retention_succeeded": true,
+          "disposition": "Reviewed test-only wrench wait pacing and IMU callback receipt corrections; original causes remain unproven and the failed CI is not retried or relabeled."
+        },
+        "pre_cleanup_capacity_hold": {
+          "required_initial_SSD_GiB": 64,
+          "observed_available_SSD_GiB_approx": 63.9,
+          "owner_requested_available_GiB": 66,
+          "owner_response": null,
+          "eviction_performed": false,
+          "guard_waiver": false,
+          "observed_available_SSD_bytes": 68641902592,
+          "required_initial_SSD_bytes": 68719476736,
+          "observed_SHM_bytes": 26623684608,
+          "observed_runtime_bytes": 6731239424,
+          "observed_MemAvailable_bytes": 55006195712,
+          "other_resource_floors_held": true
+        },
+        "recorded_at": "2026-12-11T12:38:38.564985+00:00",
+        "initial_resource_admission_passed": true,
+        "capacity_restoration": {
+          "owner_instruction": "Free up disk space",
+          "scope": "Standard pip cache purge only; independently reviewed fresh owner scope.",
+          "actual_cleanup_exit_code": 0,
+          "removed_cache_files": 1564,
+          "net_SSD_recovered_bytes": 4765138944,
+          "net_SSD_recovered_GiB": 4.4378814697265625,
+          "SSD_free_at_cleanup_bytes": 73356263424,
+          "SSD_free_at_cleanup_GiB": 68.31834411621094,
+          "measured_at_cleanup": "2026-12-11T12:37:37.990390+00:00",
+          "initial_64GiB_floor_restored": true,
+          "requested_66GiB_capacity_met": true,
+          "protected_compiler_targets_evidence_offline_inputs_worktrees_Fuel_demo_untouched": true,
+          "old_cleanup_approval_reused": false,
+          "result_sha256": "f2965f9d95946af17b5237b3905754d5c223470af920c1292525b9f93dd800d9",
+          "scope_limitation": "Free space is the cleanup/admission observation, not a promise of live-job free space. Unchanged dynamic resource guards apply during the run."
+        },
+        "exit_code_scope": "Original outer command only; controller/Git actual exit status remains UNKNOWN.",
+        "controller_actual_exit_code": null,
+        "git_actual_exit_code": null,
+        "normal_pass_claimed": false,
+        "normal_final_result_present": false,
+        "original_execution_log_bytes": 0,
+        "controller_loss": {
+          "controller_pid": 307057,
+          "controller_absent": true,
+          "original_parent_and_Cargo_survived_initial_loss": true,
+          "cause": "UNKNOWN",
+          "journal_query_established_cause": false
+        },
+        "owned_retirement": {
+          "session": 12243,
           "actual_exit_code": 0,
-          "elapsed_seconds": 8645.782852472039,
-          "sha256": "234666fc38ebae31f5240a5bd468b58a2c656528b60ad31eaf1ab794a223979e"
+          "source_sha256": "092c9249dbaeaba1a57bfd3325d927ca4296ebcd6ab0ac310a6efb4b68f92e80",
+          "one_held_pidfd_SIGTERM_inner_pid": 307121,
+          "second_signal_sent": false,
+          "both_held_pidfds_exit_observed": true,
+          "errors": [],
+          "retirement_report_sha256": "d14b7fd167e6abfc7d216d706a686d3d5d528d3de5bf53811b320f448eda0a6b",
+          "post_Source_process_scan": [],
+          "all_six_original_PIDs_absent": true,
+          "temporary_export_autocleaned": true,
+          "normal_success_claimed": false
         },
-        "local_DATA": {
-          "session": 52203,
-          "actual_exit_code": 0,
-          "elapsed_seconds": 33.42635971889831,
-          "sha256": "b48e3b7f4da96b239e3fa211ea08be6f1efc405f6de0a06f1c5c65161e3b6272",
-          "bytes": 841033,
-          "RAW_group_counts": [
-            1452,
-            1868,
-            57,
-            169
-          ],
-          "all_byte_exact": true
+        "failed_partial_packet": {
+          "name": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1-2h99e_or",
+          "stage_result_sha256": "2871f6f85df917759f8f417d9b18f86d4fdd3ec1eddfebd38a0ec2f74c34aad6",
+          "stage_result_bytes": 477999,
+          "checks_state": "checks_failed",
+          "evidence_state": "partial",
+          "retained_members": 3281,
+          "missing_members": 74,
+          "success_adapter_run": false
         },
-        "qualifies_current_source": false
+        "recovery_preparation": {
+          "state": "SOURCE_REVIEW_HELD_NO_RETRY_RELEASED",
+          "method": "Detached maintained controller with an actual-parent OS wait/reap receipt; launcher exit is not controller exit.",
+          "fresh_SSD_available_bytes": 69599825920,
+          "fresh_SSD_available_GiB_approx": 64.82,
+          "mandatory_initial_SSD_bytes": 68719476736,
+          "other_floors_hold": true,
+          "post_pip_Root_cleanup_or_deletion_performed": false,
+          "subsequent_capacity_increase_cause": "UNKNOWN",
+          "new_cleanup_authorized": false,
+          "retry_launched": false
+        }
       },
-      "historical_b2_hosted_failure": {
-        "run_id": 48711024096,
-        "attempt": 1,
-        "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
-        "conclusion": "failure",
-        "product_verification_failed_jobs": 2,
-        "dependencies_and_artifact_retention_succeeded": true,
-        "disposition": "Reviewed test-only wrench wait pacing and IMU callback receipt corrections; original causes remain unproven and the failed CI is not retried or relabeled."
-      },
-      "pre_cleanup_capacity_hold": {
-        "required_initial_SSD_GiB": 64,
-        "observed_available_SSD_GiB_approx": 63.9,
-        "owner_requested_available_GiB": 66,
-        "owner_response": null,
-        "eviction_performed": false,
-        "guard_waiver": false,
-        "observed_available_SSD_bytes": 68641902592,
-        "required_initial_SSD_bytes": 68719476736,
-        "observed_SHM_bytes": 26623684608,
-        "observed_runtime_bytes": 6731239424,
-        "observed_MemAvailable_bytes": 55006195712,
-        "other_resource_floors_held": true
-      },
-      "recorded_at": "2026-12-11T12:38:38.564985+00:00",
-      "initial_resource_admission_passed": true,
-      "capacity_restoration": {
-        "owner_instruction": "Free up disk space",
-        "scope": "Standard pip cache purge only; independently reviewed fresh owner scope.",
-        "actual_cleanup_exit_code": 0,
-        "removed_cache_files": 1564,
-        "net_SSD_recovered_bytes": 4765138944,
-        "net_SSD_recovered_GiB": 4.4378814697265625,
-        "SSD_free_at_cleanup_bytes": 73356263424,
-        "SSD_free_at_cleanup_GiB": 68.31834411621094,
-        "measured_at_cleanup": "2026-12-11T12:37:37.990390+00:00",
-        "initial_64GiB_floor_restored": true,
-        "requested_66GiB_capacity_met": true,
-        "protected_compiler_targets_evidence_offline_inputs_worktrees_Fuel_demo_untouched": true,
-        "old_cleanup_approval_reused": false,
-        "result_sha256": "f2965f9d95946af17b5237b3905754d5c223470af920c1292525b9f93dd800d9",
-        "scope_limitation": "Free space is the cleanup/admission observation, not a promise of live-job free space. Unchanged dynamic resource guards apply during the run."
-      },
-      "exit_code_scope": "Original outer command only; controller/Git actual exit status remains UNKNOWN.",
-      "controller_actual_exit_code": null,
-      "git_actual_exit_code": null,
-      "normal_pass_claimed": false,
-      "normal_final_result_present": false,
-      "original_execution_log_bytes": 0,
-      "controller_loss": {
-        "controller_pid": 307057,
-        "controller_absent": true,
-        "original_parent_and_Cargo_survived_initial_loss": true,
-        "cause": "UNKNOWN",
-        "journal_query_established_cause": false
-      },
-      "owned_retirement": {
-        "session": 12243,
-        "actual_exit_code": 0,
-        "source_sha256": "092c9249dbaeaba1a57bfd3325d927ca4296ebcd6ab0ac310a6efb4b68f92e80",
-        "one_held_pidfd_SIGTERM_inner_pid": 307121,
-        "second_signal_sent": false,
-        "both_held_pidfds_exit_observed": true,
-        "errors": [],
-        "retirement_report_sha256": "d14b7fd167e6abfc7d216d706a686d3d5d528d3de5bf53811b320f448eda0a6b",
-        "post_Source_process_scan": [],
-        "all_six_original_PIDs_absent": true,
-        "temporary_export_autocleaned": true,
-        "normal_success_claimed": false
-      },
-      "failed_partial_packet": {
-        "name": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1-2h99e_or",
-        "stage_result_sha256": "2871f6f85df917759f8f417d9b18f86d4fdd3ec1eddfebd38a0ec2f74c34aad6",
-        "stage_result_bytes": 477999,
-        "checks_state": "checks_failed",
-        "evidence_state": "partial",
-        "retained_members": 3281,
-        "missing_members": 74,
-        "success_adapter_run": false
-      },
-      "recovery_preparation": {
-        "state": "SOURCE_REVIEW_HELD_NO_RETRY_RELEASED",
-        "method": "Detached maintained controller with an actual-parent OS wait/reap receipt; launcher exit is not controller exit.",
-        "fresh_SSD_available_bytes": 69599825920,
-        "fresh_SSD_available_GiB_approx": 64.82,
-        "mandatory_initial_SSD_bytes": 68719476736,
-        "other_floors_hold": true,
-        "post_pip_Root_cleanup_or_deletion_performed": false,
-        "subsequent_capacity_increase_cause": "UNKNOWN",
-        "new_cleanup_authorized": false,
-        "retry_launched": false
-      }
-    },
-    "remaining": "Finish the existing core job and the grouped-renderer Source/regression/docs batch; review all available findings before one consolidated required check cycle. Official DATA and assembly remain held.",
-    "commit": "4df32441bd137eb8edb9953b41485148397b9400",
-    "controller_reaped": true,
-    "elapsed_seconds": 8900.963943796,
-    "faults": [],
-    "normal_result": {
-      "sha256": "d9d2c445fc7a8ee0f7ab6e3983e8bd6e359920af1a42e5a037d7222d6228acd6",
-      "bytes": 5947
-    },
-    "actual_parent_wait": {
-      "state": "ACTUAL_CONTROLLER_PARENT_WAIT_NOT_QUALIFICATION",
-      "sha256": "37993343edd2bb3d3cec03238bfc906ac073a3280e4319f227835e8b7701800c",
-      "controller_actual_exit": 0,
-      "controller_reaped": true,
-      "elapsed_seconds": 8901.073159669992,
-      "errors": [],
-      "faults": [],
-      "three_stop_markers_absent": true,
-      "launcher_exit_alone_is_qualification": false
-    },
-    "ordinary_profile_results": {
-      "headless": {
-        "passed": 4242,
-        "failed": 0,
-        "ignored": 44,
-        "summary_rows": 684
-      },
-      "renderer": {
-        "passed": 3544,
-        "failed": 0,
-        "ignored": 135,
-        "summary_rows": 666
-      },
-      "global_python": {
-        "tests": 407,
-        "passed": true
-      }
-    },
-    "R9_current_server_stages": {
-      "actual_exits": {
-        "prepare": 0,
-        "unit": 0,
-        "course": 0,
-        "live": 0,
-        "reader": 0
-      },
-      "unit_cases": 23,
-      "live_cases": 5,
-      "server_actual_exit_code": 0,
-      "server_reaped": true,
-      "server_pid_absent": true
-    },
-    "binding_summary": {
-      "actual_exit_code": 0,
-      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
-      "sha256": "5c2a4d93e0c199228ed74af034391d9efed64128b41914f0bfaa5d093620970a",
-      "is_independent_DATA": false
-    },
-    "local_DATA": {
-      "session": 7552,
-      "actual_exit_code": 0,
-      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
-      "elapsed_seconds": 34.44055839511566,
-      "sha256": "a3cc3d4a161d2be40c0e3af3a085d76871282edeca1bedd817db628e9b2fd8a9",
-      "bytes": 842545,
-      "errors": [],
-      "signal": null,
-      "stopped_sidecar_present": false,
-      "commands_returned_reaped_0": 30,
-      "final_source_input_target_closure": true,
-      "RAW_group_counts": [
-        1454,
-        1869,
-        57,
-        169
-      ],
-      "all_byte_exact_once": true
-    },
-    "review_publication": {
-      "ref": "refs/heads/review/next-major-r2-r9-wire-waits",
-      "push_actual_exit_code": 0,
-      "readback_commit": "4df32441bd137eb8edb9953b41485148397b9400",
-      "Main_unchanged": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
-      "force_or_dispatch_used": false
-    },
-    "hosted_CI": {
-      "run_id": 48836690061,
+      "remaining": "Finish Root final source/tree and held-procedure bindings for the reviewed grouping correction, then restore the unchanged64 GiB starting reserve before one required full check. No additional correction class is confirmed; official DATA and assembly remain held.",
       "commit": "4df32441bd137eb8edb9953b41485148397b9400",
-      "ref": "review/next-major-r2-r9-wire-waits",
-      "event": "push",
-      "created_at": "2026-12-11T17:28:46Z",
-      "status": "in_progress",
-      "conclusion": null,
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061",
-      "renderer_job": {
-        "id": 150165267945,
+      "controller_reaped": true,
+      "elapsed_seconds": 8900.963943796,
+      "faults": [],
+      "normal_result": {
+        "sha256": "d9d2c445fc7a8ee0f7ab6e3983e8bd6e359920af1a42e5a037d7222d6228acd6",
+        "bytes": 5947
+      },
+      "actual_parent_wait": {
+        "state": "ACTUAL_CONTROLLER_PARENT_WAIT_NOT_QUALIFICATION",
+        "sha256": "37993343edd2bb3d3cec03238bfc906ac073a3280e4319f227835e8b7701800c",
+        "controller_actual_exit": 0,
+        "controller_reaped": true,
+        "elapsed_seconds": 8901.073159669992,
+        "errors": [],
+        "faults": [],
+        "three_stop_markers_absent": true,
+        "launcher_exit_alone_is_qualification": false
+      },
+      "ordinary_profile_results": {
+        "headless": {
+          "passed": 4242,
+          "failed": 0,
+          "ignored": 44,
+          "summary_rows": 684
+        },
+        "renderer": {
+          "passed": 3544,
+          "failed": 0,
+          "ignored": 135,
+          "summary_rows": 666
+        },
+        "global_python": {
+          "tests": 407,
+          "passed": true
+        }
+      },
+      "R9_current_server_stages": {
+        "actual_exits": {
+          "prepare": 0,
+          "unit": 0,
+          "course": 0,
+          "live": 0,
+          "reader": 0
+        },
+        "unit_cases": 23,
+        "live_cases": 5,
+        "server_actual_exit_code": 0,
+        "server_reaped": true,
+        "server_pid_absent": true
+      },
+      "binding_summary": {
+        "actual_exit_code": 0,
+        "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+        "sha256": "5c2a4d93e0c199228ed74af034391d9efed64128b41914f0bfaa5d093620970a",
+        "is_independent_DATA": false
+      },
+      "local_DATA": {
+        "session": 7552,
+        "actual_exit_code": 0,
+        "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+        "elapsed_seconds": 34.44055839511566,
+        "sha256": "a3cc3d4a161d2be40c0e3af3a085d76871282edeca1bedd817db628e9b2fd8a9",
+        "bytes": 842545,
+        "errors": [],
+        "signal": null,
+        "stopped_sidecar_present": false,
+        "commands_returned_reaped_0": 30,
+        "final_source_input_target_closure": true,
+        "RAW_group_counts": [
+          1454,
+          1869,
+          57,
+          169
+        ],
+        "all_byte_exact_once": true
+      },
+      "review_publication": {
+        "ref": "refs/heads/review/next-major-r2-r9-wire-waits",
+        "push_actual_exit_code": 0,
+        "readback_commit": "4df32441bd137eb8edb9953b41485148397b9400",
+        "Main_unchanged": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
+        "force_or_dispatch_used": false
+      },
+      "hosted_CI": {
+        "run_id": 48836690061,
+        "commit": "4df32441bd137eb8edb9953b41485148397b9400",
+        "ref": "review/next-major-r2-r9-wire-waits",
+        "event": "push",
+        "created_at": "2026-12-11T17:28:46Z",
         "status": "completed",
         "conclusion": "failure",
-        "completed_at": "2026-12-11T18:53:04Z",
-        "observed_failure": "Cargo renderer all-targets command timed out at 3600 seconds inside profile_process.run",
-        "specific_test_assertion_failure_established": false,
-        "retained_log": {
-          "path": "hosted-4df-failure/renderer-job-log.stdout",
-          "sha256": "00e3b0b2968730852b642d0f428d0747ff00dbcd855ca27b10e26cb258e71e48",
-          "bytes": 73604
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061",
+        "renderer_job": {
+          "id": 150165267945,
+          "status": "completed",
+          "conclusion": "failure",
+          "completed_at": "2026-12-11T18:53:04Z",
+          "observed_failure": "Cargo renderer all-targets command timed out at 3600 seconds inside profile_process.run",
+          "specific_test_assertion_failure_established": false,
+          "retained_log": {
+            "path": "hosted-4df-failure/renderer-job-log.stdout",
+            "sha256": "00e3b0b2968730852b642d0f428d0747ff00dbcd855ca27b10e26cb258e71e48",
+            "bytes": 73604
+          },
+          "uploaded_artifact": {
+            "id": 16558098635,
+            "bytes": 323474535
+          }
         },
-        "uploaded_artifact": {
-          "id": 16558098635,
-          "bytes": 323474535
-        }
+        "core_job": {
+          "id": 150165267346,
+          "status": "completed",
+          "conclusion": "failure",
+          "completed_at": "2026-12-11T21:01:29Z",
+          "cause": "Renderer all-targets Cargo command timed out at 3600 seconds in profile_process.run, verify.py:684; host cause UNKNOWN.",
+          "product_verify_active": false,
+          "traceback_at": "2026-12-11T21:00:25Z",
+          "profile": "profile-n9v8weu0",
+          "capture": {
+            "tool": "48d71e",
+            "session": 33579,
+            "terminal": "48297a0",
+            "GETs_returned_0": 4,
+            "floors_passed": true,
+            "raw_log_bytes": 236704,
+            "raw_log_sha256_prefix": "555eb5a5",
+            "directory": "hosted-4df-failure/core-job-diagnostic"
+          },
+          "other_assertion_failure_confirmed": false,
+          "artifact_diagnostic": {
+            "capture_tool": "34bafa",
+            "session": 58930,
+            "terminal": "33eaf4",
+            "actual_exit_code": 0,
+            "reaped": true,
+            "elapsed_seconds": 174.092328,
+            "result": {
+              "sha256": "02bf3179154fd7498cab945bcdddff24464dde33777f9dc32aa5693d54d9ae11",
+              "bytes": 3184
+            },
+            "selected_members": {
+              "sha256": "b7671e10f1842c0c36d28719f42d1acf78c06b5ed1d30e497983f8cd42616fbb",
+              "bytes": 8384686
+            },
+            "archive_bytes": 875883877,
+            "archive_sha256_prefix": "b71e",
+            "RAM_and_durable_retained": true,
+            "selected_member_count": 17,
+            "selected_body_bytes": 7185885,
+            "metadata_member_count": 3606,
+            "RAW_read": false,
+            "extraction_performed": false,
+            "errors": [],
+            "signal": null,
+            "four_resource_floors_passed": true,
+            "renderer_partial": {
+              "OK_summaries": 549,
+              "passed": 2784,
+              "failed": 0,
+              "ignored": 131,
+              "last_harness": "slip_transition",
+              "last_harness_cases": 6,
+              "last_harness_observed_OK_cases": 5,
+              "last_harness_complete": false,
+              "all_tests_complete": false,
+              "sequential_harness_headers": 423,
+              "later_harnesses_not_started": 116
+            },
+            "independent_whole_batch_disposition": "CLEAR_NO_ADDITIONAL_CONFIRMED_CORRECTION_CLASS",
+            "independent_retained_consistency": "CLEAR",
+            "headless_completed": {
+              "passed": 4242,
+              "failed": 0,
+              "ignored": 44,
+              "summary_rows": 684
+            },
+            "FAILED_case_or_summary_in_selected_channels": false,
+            "mismatched_data_warnings": {
+              "warning_count": 1,
+              "mismatched_functions": 4056,
+              "cause": "UNKNOWN",
+              "retained": true
+            },
+            "selected_group_plan": {
+              "prepared_roots": 539,
+              "primary": 354,
+              "cli": 124,
+              "scene": 61,
+              "timeout_raised": false
+            }
+          }
+        },
+        "last_observed_at": "2026-12-11T18:55:00Z",
+        "renderer_diagnostic": {
+          "actual_exit_code": 0,
+          "session": 3480,
+          "elapsed_seconds": 64.93856956,
+          "result_sha256_prefix": "399479e4",
+          "artifact_id": 16558098635,
+          "artifact_bytes": 323474535,
+          "artifact_sha256_prefix": "989e5c3f",
+          "archive_retained_RAM_and_durable": true,
+          "selected_members_sha256_prefix": "92e4b676",
+          "selected_members_bytes": 5057397,
+          "whitelisted_members_read": 6,
+          "read_text_JSON_bytes": 4456624,
+          "archive_members": 1537,
+          "RAW_bodies_read": false,
+          "extraction_performed": false,
+          "qualification_claimed": false,
+          "partial_stdout_bytes": 1711099,
+          "partial_stderr_bytes": 121829,
+          "FAILED_case_rows_observed": false,
+          "failed_summary_rows_observed": false,
+          "tests_complete": false,
+          "progress": "CLI and Scene examples progressed into Server library at the deadline",
+          "hosted_foundation_workers": 4,
+          "host_cause": "UNKNOWN",
+          "independent_consistency": "CLEAR",
+          "consistency_scope": "Retained result/selected texts/cards/metadata only; no RAW/archive body/extraction/workload replay.",
+          "peer_analysis": {
+            "completed_OK_summaries": 634,
+            "passed": 2940,
+            "failed": 0,
+            "ignored": 133,
+            "observed_harness_headers": 508,
+            "prepared_harness_headers": 539,
+            "last_server_library_complete": false,
+            "later_harnesses_not_started": 31,
+            "completed_runtime_lower_bound_seconds": 3539.03,
+            "runtime_lower_bound_scope": "Completed runtime only, before overhead and current Server work; does not establish all tests completed or a host cause."
+          }
+        },
+        "completed_at": "2026-12-11T21:01:30Z"
       },
-      "core_job": {
-        "id": 150165267346,
-        "status": "in_progress",
-        "conclusion": null,
-        "product_verify_active": true
-      },
-      "last_observed_at": "2026-12-11T18:55:00Z",
-      "renderer_diagnostic": {
+      "baseline_and_R8_preparation": "Fresh immutable-1.0 baseline passed with independent retained consistency CLEAR. Authorized cleanup restored build admission; one provisional exact-source build completed. Independent retained build consistency is CLEAR without replay; official DATA is still required before assembly.",
+      "baseline_preparation": {
+        "session": 54950,
+        "state": "R9_IMMUTABLE_1_0_NEW_CLIENT_SUPPORT_PROOF_CLEAR",
+        "source_sha256_prefix": "7c2f0641",
+        "target": "immutable accepted13d with fresh current client",
         "actual_exit_code": 0,
-        "session": 3480,
-        "elapsed_seconds": 64.93856956,
-        "result_sha256_prefix": "399479e4",
-        "artifact_id": 16558098635,
-        "artifact_bytes": 323474535,
-        "artifact_sha256_prefix": "989e5c3f",
-        "archive_retained_RAM_and_durable": true,
-        "selected_members_sha256_prefix": "92e4b676",
-        "selected_members_bytes": 5057397,
-        "whitelisted_members_read": 6,
-        "read_text_JSON_bytes": 4456624,
-        "archive_members": 1537,
-        "RAW_bodies_read": false,
-        "extraction_performed": false,
-        "qualification_claimed": false,
-        "partial_stdout_bytes": 1711099,
-        "partial_stderr_bytes": 121829,
-        "FAILED_case_rows_observed": false,
-        "failed_summary_rows_observed": false,
-        "tests_complete": false,
-        "progress": "CLI and Scene examples progressed into Server library at the deadline",
-        "hosted_foundation_workers": 4,
-        "host_cause": "UNKNOWN",
-        "independent_consistency": "CLEAR",
-        "consistency_scope": "Retained result/selected texts/cards/metadata only; no RAW/archive body/extraction/workload replay.",
-        "peer_analysis": {
-          "completed_OK_summaries": 634,
-          "passed": 2940,
-          "failed": 0,
-          "ignored": 133,
-          "observed_harness_headers": 508,
-          "prepared_harness_headers": 539,
-          "last_server_library_complete": false,
-          "later_harnesses_not_started": 31,
-          "completed_runtime_lower_bound_seconds": 3539.03,
-          "runtime_lower_bound_scope": "Completed runtime only, before overhead and current Server work; does not establish all tests completed or a host cause."
-        }
-      }
-    },
-    "baseline_and_R8_preparation": "Fresh immutable-1.0 baseline passed with independent retained consistency CLEAR. Authorized cleanup restored build admission; one provisional exact-source build completed. Independent retained build consistency is CLEAR without replay; official DATA is still required before assembly.",
-    "baseline_preparation": {
-      "session": 54950,
-      "state": "R9_IMMUTABLE_1_0_NEW_CLIENT_SUPPORT_PROOF_CLEAR",
-      "source_sha256_prefix": "7c2f0641",
-      "target": "immutable accepted13d with fresh current client",
-      "actual_exit_code": 0,
-      "passed": true,
-      "old_manual_replay": false,
-      "reaped": true,
-      "elapsed_seconds": 58.83600915898569,
-      "errors": [],
-      "faults": [],
-      "stopped_sidecar_present": false,
-      "outer_sha256": "61941fa2cc8eda450fbebb5c68910019d1c5c75549161001af99494bb6abf47e",
-      "outer_bytes": 17591
-    },
-    "R8_build_preparation": {
-      "source_sha256_prefix": "0d4a4260",
-      "proof_bindings_ready": true,
-      "build_invoked": true,
-      "state": "PROVISIONAL_NORMAL_LOCAL_BUILD_PASSED",
-      "session": 5194,
-      "launch_tool": "e8f69d",
-      "actual_exit_code": 0,
-      "passed": true,
-      "package_qualified": false,
-      "official_deferred": true,
-      "actual_initial_SSD_bytes": 69546045440,
-      "required_initial_SSD_bytes": 68719476736,
-      "capacity_request_resolved_for_start": true,
-      "recommended_margin_GiB": 70,
-      "recommended_margin_is_mandatory": false,
-      "locator": "r8-prepared/build-inputs-active.json",
-      "output": "r8-prepared/build-inputs-4df32441-normal-local",
-      "fresh_cleanup": {
-        "actual_exit_code": 0,
-        "removed_payloads": 62739,
-        "skipped": 0,
+        "passed": true,
+        "old_manual_replay": false,
+        "reaped": true,
+        "elapsed_seconds": 58.83600915898569,
         "errors": [],
-        "elapsed_seconds": 3.91011,
-        "before_SSD_bytes": 65594814464,
-        "after_SSD_bytes": 69551284224,
-        "net_free_bytes": 3956469760,
-        "result_sha256": "f825e510d2b43d733a2a5407261a85830573f8395c636f567b034c6ea7082298",
-        "independent_Source_and_retained_consistency": "CLEAR",
-        "protected_paths_untouched": true
+        "faults": [],
+        "stopped_sidecar_present": false,
+        "outer_sha256": "61941fa2cc8eda450fbebb5c68910019d1c5c75549161001af99494bb6abf47e",
+        "outer_bytes": 17591
       },
-      "elapsed_seconds": 241.35658950684592,
-      "binaries": 20,
-      "invocations": 8,
-      "metadata_graphs": 2,
-      "all_invocations_returned_0": true,
-      "final_source_input_closure": true,
-      "faults": [],
-      "terminal_signal": null,
-      "stopped_sidecar_present": false,
-      "viewer_rebuilt": false,
-      "result": {
-        "path": "r8-prepared/build-inputs-4df32441-normal-local/build-inputs-result.json",
-        "sha256": "7c64da0cbb0f69136b000951e3c7f3401ae55e997134f6d58ee4276caea3353b",
-        "bytes": 165028
-      },
-      "independent_retained_consistency": "CLEAR",
-      "retained_consistency": {
-        "actual_input_cards": 64,
-        "input_bytes": 671321363,
-        "source_hashes": 87,
-        "ELF_custody_joins": 20,
-        "invocations_typed_0_returned": 8,
-        "successful_Cargo_terminals": 4,
-        "selected_ID_unions": {
-          "native": 445,
-          "numerics": 19
+      "R8_build_preparation": {
+        "source_sha256_prefix": "0d4a4260",
+        "proof_bindings_ready": true,
+        "build_invoked": true,
+        "state": "PROVISIONAL_NORMAL_LOCAL_BUILD_PASSED",
+        "session": 5194,
+        "launch_tool": "e8f69d",
+        "actual_exit_code": 0,
+        "passed": true,
+        "package_qualified": false,
+        "official_deferred": true,
+        "actual_initial_SSD_bytes": 69546045440,
+        "required_initial_SSD_bytes": 68719476736,
+        "capacity_request_resolved_for_start": true,
+        "recommended_margin_GiB": 70,
+        "recommended_margin_is_mandatory": false,
+        "locator": "r8-prepared/build-inputs-active.json",
+        "output": "r8-prepared/build-inputs-4df32441-normal-local",
+        "fresh_cleanup": {
+          "actual_exit_code": 0,
+          "removed_payloads": 62739,
+          "skipped": 0,
+          "errors": [],
+          "elapsed_seconds": 3.91011,
+          "before_SSD_bytes": 65594814464,
+          "after_SSD_bytes": 69551284224,
+          "net_free_bytes": 3956469760,
+          "result_sha256": "f825e510d2b43d733a2a5407261a85830573f8395c636f567b034c6ea7082298",
+          "independent_Source_and_retained_consistency": "CLEAR",
+          "protected_paths_untouched": true
         },
-        "workload_replayed": false
+        "elapsed_seconds": 241.35658950684592,
+        "binaries": 20,
+        "invocations": 8,
+        "metadata_graphs": 2,
+        "all_invocations_returned_0": true,
+        "final_source_input_closure": true,
+        "faults": [],
+        "terminal_signal": null,
+        "stopped_sidecar_present": false,
+        "viewer_rebuilt": false,
+        "result": {
+          "path": "r8-prepared/build-inputs-4df32441-normal-local/build-inputs-result.json",
+          "sha256": "7c64da0cbb0f69136b000951e3c7f3401ae55e997134f6d58ee4276caea3353b",
+          "bytes": 165028
+        },
+        "independent_retained_consistency": "CLEAR",
+        "retained_consistency": {
+          "actual_input_cards": 64,
+          "input_bytes": 671321363,
+          "source_hashes": 87,
+          "ELF_custody_joins": 20,
+          "invocations_typed_0_returned": 8,
+          "successful_Cargo_terminals": 4,
+          "selected_ID_unions": {
+            "native": 445,
+            "numerics": 19
+          },
+          "workload_replayed": false
+        }
+      },
+      "prior_R8_capacity_held_checkpoint": {
+        "source_sha256_prefix": "0d4a4260",
+        "proof_bindings_ready": true,
+        "build_invoked": false,
+        "state": "INITIAL_SSD_CAPACITY_HELD",
+        "actual_available_SSD_bytes": 65804558336,
+        "available_SSD_GiB_approx": 61.3,
+        "required_initial_SSD_bytes": 68719476736,
+        "owner_capacity_request_GiB": 70,
+        "owner_response": null,
+        "cleanup_performed": false
+      },
+      "official_DATA_or_assembly_permitted": false,
+      "renderer_correction_preparation": {
+        "worktree": "gz-sim-next-major-renderer-timeout-20261211",
+        "base": "4df32441bd137eb8edb9953b41485148397b9400",
+        "source_changed": true,
+        "tests_or_replay_started": false,
+        "state": "FOUR_PATH_GROUPED_RENDERER_SOURCE_REVIEW_CLEAR_UNVERIFIED",
+        "selected_scope": "Reuse prepared primary/cli/scene scheduling with unchanged workloads/flags/features/strict coverage and existing per-command and outer guards.",
+        "isolated_donors_only": true,
+        "independent_Source_review": "CLEAR",
+        "integrated_paths": 4,
+        "current_integration": "Root reparenting/staging exclusive successor onto fresh Main acf8; final tree/procedure pins pending, no test or commit."
+      },
+      "next_full_check_admission": {
+        "sample_tool": "442a38",
+        "SSD_bytes": 66762420224,
+        "SSD_GiB_approx": 62.177,
+        "required_initial_SSD_bytes": 68719476736,
+        "SHM_bytes": 26300207104,
+        "runtime_bytes": 6731239424,
+        "MemAvailable_bytes": 54431764480,
+        "other_floors_held": true,
+        "state": "INITIAL_SSD_RESERVE_HELD",
+        "owner_capacity_request_GiB": 70,
+        "owner_response": null,
+        "new_eviction_performed": false,
+        "diagnostic_initial_SSD_floor_bytes": 8589934592,
+        "diagnostic_floor_is_product_admission": false,
+        "prior_SSD_sample_bytes": 67655213056,
+        "sample_scope": "Diagnostic final sample, after bounded retained read; below unchanged full-check starting reserve."
       }
     },
-    "prior_R8_capacity_held_checkpoint": {
-      "source_sha256_prefix": "0d4a4260",
-      "proof_bindings_ready": true,
-      "build_invoked": false,
-      "state": "INITIAL_SSD_CAPACITY_HELD",
-      "actual_available_SSD_bytes": 65804558336,
-      "available_SSD_GiB_approx": 61.3,
-      "required_initial_SSD_bytes": 68719476736,
-      "owner_capacity_request_GiB": 70,
-      "owner_response": null,
-      "cleanup_performed": false
-    },
-    "official_DATA_or_assembly_permitted": false,
-    "renderer_correction_preparation": {
-      "worktree": "gz-sim-next-major-renderer-timeout-20261211",
-      "base": "4df32441bd137eb8edb9953b41485148397b9400",
-      "source_changed": true,
-      "tests_or_replay_started": false,
-      "state": "GROUPED_RENDERER_SOURCE_REGRESSION_DOCS_IN_PROGRESS",
-      "selected_scope": "Reuse prepared primary/cli/scene scheduling with unchanged workloads/flags/features/strict coverage and existing per-command and outer guards.",
-      "isolated_donors_only": true
+    "procedure_binding_Source": {
+      "state": "CLEAR",
+      "normal_sha256_prefix": "6500c1d1",
+      "supervisor_sha256_prefix": "a48e8238",
+      "local_audit_sha256_prefix": "96b67b11",
+      "official_audit_sha256_prefix": "7f00bb4a",
+      "collector_sha256_prefix": "d6fa4c6b",
+      "summary_sha256_prefix": "288a4860",
+      "known_literals_only": true,
+      "actual_results_counts_commit_CI": null,
+      "executed": false
     }
   }
 }
