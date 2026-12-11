@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-11T17:56:30.972926Z",
+  "updated_at": "2026-12-11T18:59:45.980961Z",
   "state": "active",
-  "summary": "Normal/local DATA, fresh immutable-1.0 baseline and provisional 20-tool inputs passed. Exact CI is in progress; official DATA must precede assembly. No package or phase acceptance.",
+  "summary": "Renderer hit its 3,600-second aggregate deadline; retained analysis supports grouped scheduling. Core CI and correction Source/regressions/docs are active; official DATA/assembly held. No acceptance.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
@@ -18,8 +18,8 @@
     },
     {
       "id": "next-major-install",
-      "title": "Provisional build inputs passed; CI active",
-      "detail": "Authorized cache cleanup restored admission. Build 5194 returned 0 in 241.356590 seconds: 20 ELFs, eight invocations and two metadata graphs, all successful with final Source closure. Official is deferred and package qualified is false. CI 48836690061 remains in progress; no local heavy job."
+      "title": "Renderer aggregate budget; grouped Source in progress",
+      "detail": "Partial analysis: 634 OK summaries, 2940 passed/0 failed/133 ignored; 508/539 harness headers, last Server library incomplete and 31 later harnesses not started. Completed runtime alone is >=3539.03 seconds before overhead. Core CI active; grouped Source/regression/docs work has no new test result or host-cause claim."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Complete exact CI 48836690061 and official DATA before assembly; preserve passed baseline and provisional build inputs.",
-    "Require actual official DATA before assembly; provisional build inputs do not qualify the package.",
+    "Finish core CI and grouped-renderer Source/regression/docs review; batch all available findings before one consolidated required check.",
+    "Hold official DATA and assembly until exact hosted success; package/install/control/browser proof and acceptance remain pending.",
     "Qualify the exact package, clean installation, installed controls and actual browser/lifecycle behavior before acceptance.",
     "Preserve original 143/partial evidence, earlier failures/proofs, Fuel and the persistent demo; do not force/retry old CI."
   ],
   "blockers": [
-    "Exact CI is in progress. Provisional 20-tool inputs passed; official DATA must pass before assembly. Package/install/control/browser proofs and phase acceptance remain pending."
+    "Renderer exceeded the aggregate 3,600-second command budget; suite incomplete, no host cause established. Core CI and reviewed-scope grouped-renderer Source work continue. Official DATA and assembly remain held."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -29029,7 +29029,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete exact CI and official DATA before assembly, then qualify the package and installation/application proofs; preserve all passed and failed evidence without acceptance transfer.",
+  "current_development_task": "Finish existing core CI and the grouped-renderer Source/regression/docs batch; batch all available findings before one consolidated required check cycle. Official DATA and assembly remain held.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42638,7 +42638,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "NORMAL_LOCAL_BASELINE_AND_PROVISIONAL_BUILD_PASSED_CI_PENDING",
+    "state": "HOSTED_RENDERER_TIMEOUT_CORE_ACTIVE_LOCAL_PROOFS_PRESERVED",
     "session": null,
     "tree": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1",
     "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
@@ -42660,7 +42660,7 @@
     "heavy_job_active": false,
     "supervisor_result_present_at_launch": false,
     "stop_marker_present_at_launch": false,
-    "current_outcome": "Normal/local DATA, fresh immutable-1.0 baseline and provisional 20-tool build inputs passed. Exact CI remains in progress. Official DATA, assembly and package/installation/application proofs remain pending; no acceptance.",
+    "current_outcome": "Hosted renderer failed at the unchanged 3600-second aggregate command deadline. Retained partial analysis supports a grouped-command scheduling correction; implementation/regression/docs Source work is in progress. Core CI remains active, the renderer suite is incomplete and no host cause is established. Local proofs remain stage-scoped; no acceptance.",
     "fresh_launch_resources": {
       "SSD_bytes": 69587976192,
       "SHM_bytes": 26623684608,
@@ -43312,7 +43312,7 @@
         "retry_launched": false
       }
     },
-    "remaining": "Complete exact CI and official DATA before assembly, then qualify package/installation/application proofs before acceptance.",
+    "remaining": "Finish the existing core job and the grouped-renderer Source/regression/docs batch; review all available findings before one consolidated required check cycle. Official DATA and assembly remain held.",
     "commit": "4df32441bd137eb8edb9953b41485148397b9400",
     "controller_reaped": true,
     "elapsed_seconds": 8900.963943796,
@@ -43405,7 +43405,71 @@
       "created_at": "2026-12-11T17:28:46Z",
       "status": "in_progress",
       "conclusion": null,
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061",
+      "renderer_job": {
+        "id": 150165267945,
+        "status": "completed",
+        "conclusion": "failure",
+        "completed_at": "2026-12-11T18:53:04Z",
+        "observed_failure": "Cargo renderer all-targets command timed out at 3600 seconds inside profile_process.run",
+        "specific_test_assertion_failure_established": false,
+        "retained_log": {
+          "path": "hosted-4df-failure/renderer-job-log.stdout",
+          "sha256": "00e3b0b2968730852b642d0f428d0747ff00dbcd855ca27b10e26cb258e71e48",
+          "bytes": 73604
+        },
+        "uploaded_artifact": {
+          "id": 16558098635,
+          "bytes": 323474535
+        }
+      },
+      "core_job": {
+        "id": 150165267346,
+        "status": "in_progress",
+        "conclusion": null,
+        "product_verify_active": true
+      },
+      "last_observed_at": "2026-12-11T18:55:00Z",
+      "renderer_diagnostic": {
+        "actual_exit_code": 0,
+        "session": 3480,
+        "elapsed_seconds": 64.93856956,
+        "result_sha256_prefix": "399479e4",
+        "artifact_id": 16558098635,
+        "artifact_bytes": 323474535,
+        "artifact_sha256_prefix": "989e5c3f",
+        "archive_retained_RAM_and_durable": true,
+        "selected_members_sha256_prefix": "92e4b676",
+        "selected_members_bytes": 5057397,
+        "whitelisted_members_read": 6,
+        "read_text_JSON_bytes": 4456624,
+        "archive_members": 1537,
+        "RAW_bodies_read": false,
+        "extraction_performed": false,
+        "qualification_claimed": false,
+        "partial_stdout_bytes": 1711099,
+        "partial_stderr_bytes": 121829,
+        "FAILED_case_rows_observed": false,
+        "failed_summary_rows_observed": false,
+        "tests_complete": false,
+        "progress": "CLI and Scene examples progressed into Server library at the deadline",
+        "hosted_foundation_workers": 4,
+        "host_cause": "UNKNOWN",
+        "independent_consistency": "CLEAR",
+        "consistency_scope": "Retained result/selected texts/cards/metadata only; no RAW/archive body/extraction/workload replay.",
+        "peer_analysis": {
+          "completed_OK_summaries": 634,
+          "passed": 2940,
+          "failed": 0,
+          "ignored": 133,
+          "observed_harness_headers": 508,
+          "prepared_harness_headers": 539,
+          "last_server_library_complete": false,
+          "later_harnesses_not_started": 31,
+          "completed_runtime_lower_bound_seconds": 3539.03,
+          "runtime_lower_bound_scope": "Completed runtime only, before overhead and current Server work; does not establish all tests completed or a host cause."
+        }
+      }
     },
     "baseline_and_R8_preparation": "Fresh immutable-1.0 baseline passed with independent retained consistency CLEAR. Authorized cleanup restored build admission; one provisional exact-source build completed. Independent retained build consistency is CLEAR without replay; official DATA is still required before assembly.",
     "baseline_preparation": {
@@ -43496,6 +43560,16 @@
       "owner_capacity_request_GiB": 70,
       "owner_response": null,
       "cleanup_performed": false
+    },
+    "official_DATA_or_assembly_permitted": false,
+    "renderer_correction_preparation": {
+      "worktree": "gz-sim-next-major-renderer-timeout-20261211",
+      "base": "4df32441bd137eb8edb9953b41485148397b9400",
+      "source_changed": true,
+      "tests_or_replay_started": false,
+      "state": "GROUPED_RENDERER_SOURCE_REGRESSION_DOCS_IN_PROGRESS",
+      "selected_scope": "Reuse prepared primary/cli/scene scheduling with unchanged workloads/flags/features/strict coverage and existing per-command and outer guards.",
+      "isolated_donors_only": true
     }
   },
   "current_physics_v110": {
