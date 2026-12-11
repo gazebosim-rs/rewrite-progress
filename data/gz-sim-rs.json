@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-11T04:14:41.681201Z",
+  "updated_at": "2026-12-11T04:27:40.634704Z",
   "state": "active",
-  "summary": "Local normal/strict coverage and independent local DATA passed. Exact review CI and one provisional R8 build are active; official DATA, immutable-1.0 support and package/application proofs remain pending.",
+  "summary": "Local normal/DATA and fresh-client immutable-1.0 support proof passed. Exact CI remains active; the provisional R8 builder\u2019s guard failure needs a reviewed correction before package/application proofs. No acceptance.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "next-major-core",
-      "title": "Local normal and strict coverage passed",
-      "detail": "Normal session 29541 passed exit 0 after 8,621.415628 seconds with no faults. Independent local DATA session 76076 passed exit 0 in 34.671852 seconds, all four RAW groups byte-exact with full closing custody. The source remains frozen at b2f0f149/tree c56228df."
+      "title": "Local passes retained; exact CI active",
+      "detail": "Frozen b2f0 normal/strict coverage and independent local DATA remain passed. Exact review CI 48711024096 attempt 1 is active with no conclusion. The R8 operational failure does not change product source or those local passes; no Main promotion or acceptance is claimed."
     },
     {
       "id": "next-major-wire-client",
-      "title": "Current-server proof complete; baseline pending",
-      "detail": "Actual current-server preparation/unit/course/live/reader and server retirement passed. Fresh immutable-1.0 support remains mandatory; its separate controller is Source-cleared but unexecuted and waits for the provisional builder to retire."
+      "title": "Fresh-client immutable-1.0 proof passed",
+      "detail": "Session 81605 retired exit 0 in 58.956641 seconds. New prepare/unit23/course/live5/reader and server retirement passed against unchanged accepted 13d. Independent retained consistency matched all 37 Source/prerequisite cards and channels; this is bounded client support, not phase acceptance."
     },
     {
       "id": "next-major-install",
-      "title": "Exact CI and provisional build active",
-      "detail": "Review CI 48711024096 attempt 1 is in progress on b2f0f149. The sole local heavy job is provisional R8 build session 31732, active with unknown outcome and official qualification deferred. No package result is claimed; immutable-1.0 support waits for builder retirement."
+      "title": "Provisional builder failed; method review pending",
+      "detail": "Builder 31732 retired exit 1 after 147.237494 seconds. Cargo CLI install returned 0 with 13 executables, then its hardlink guard failed before binary collection/metadata. Method/regression Source is under review; no retry is released and no local heavy job is active."
     }
   ],
   "accepted_slices": [
@@ -1040,13 +1040,13 @@
     }
   ],
   "remaining": [
-    "Complete exact review CI and original official DATA; retire the active provisional build before the immutable-1.0 support run.",
-    "Qualify the fresh Python client against immutable 1.0; current-server proof does not establish that support boundary.",
-    "Build/audit the twenty-tool package and prove clean Ubuntu plus actual packaged browser/control/shutdown.",
+    "Complete exact review hosted CI and original official DATA; the separate immutable-1.0 client support proof has passed.",
+    "Batch and independently review the provisional builder\u2019s input-custody correction before any continuation; preserve the original failure.",
+    "Complete package DATA, clean Ubuntu, installed controls and actual browser/lifecycle proof before acceptance.",
     "Continue bounded contact, perception and mobile/manipulation application phases after acceptance."
   ],
   "blockers": [
-    "Exact review CI and one provisional build are active after local normal/DATA passed. Official DATA, immutable-1.0 support and package/application proof still block acceptance; no owner action is needed."
+    "The provisional builder failed in its hardlink guard after Cargo CLI install succeeded. Correction Source review and exact CI remain active; original official DATA and package/application proof still block acceptance."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -29029,7 +29029,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete exact hosted CI and the one provisional R8 build; after builder retirement qualify immutable-1.0 client support, then finish official DATA and all package/application gates before acceptance.",
+  "current_development_task": "Complete exact hosted CI and original official DATA; finish independent Source review of the failed R8 builder\u2019s custody correction and regression Source before one affected continuation and package/application proofs.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42638,7 +42638,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "LOCAL_NORMAL_AND_DATA_PASSED_EXACT_HOSTED_CI_ACTIVE",
+    "state": "LOCAL_GATES_AND_IMMUTABLE_BASELINE_PASSED_HOSTED_ACTIVE_R8_METHOD_FAILED",
     "session": 29541,
     "tree": "c56228dfe85c6eafb900196d5b6c28a2786a8d60",
     "parent": "57e9bc15bf4ce3a4754b1d61e4ede2107672530c",
@@ -42653,8 +42653,8 @@
     "accepted": false,
     "qualification_transfer_claimed": false,
     "heavy_job_active": false,
-    "current_outcome": "Full local normal/strict coverage and independent local DATA passed. Exact review hosted CI is in progress with no conclusion; official DATA, immutable-1.0 support and R8 proofs remain pending.",
-    "remaining": "Complete exact review CI, the active provisional build and original official DATA; after builder retirement run immutable-1.0 client support and complete R8 package/install/application proofs.",
+    "current_outcome": "Full normal/strict coverage, local DATA and fresh-client bounded immutable-1.0 support proof passed. Exact hosted CI remains active; first provisional R8 builder failed in its method guard, with correction Source under review and no retry.",
+    "remaining": "Complete exact hosted CI/original official DATA. Batch and independently review R8 builder method/regression Source before one affected continuation, then complete package/install/application proofs.",
     "prior_failed_cycle": {
       "state": "FAILED_CLIENT_AND_PROTOCOL_STRICT_COVERAGE",
       "session": 34419,
@@ -42920,8 +42920,8 @@
       "local_DATA": "passed",
       "hosted_CI": "in_progress",
       "official_DATA": "not_started",
-      "immutable_1_0_client": "not_started",
-      "R8_package_install_application": "One provisional build is active with official qualification deferred; package/installation/application proofs remain pending."
+      "immutable_1_0_client": "passed: fresh bounded client course plus independent retained consistency CLEAR.",
+      "R8_package_install_application": "First provisional builder failed in wrapper guard; Source-only correction under review, no retry or package proof."
     },
     "local_DATA": {
       "session": 76076,
@@ -42977,18 +42977,71 @@
     },
     "R8_provisional_build": {
       "session": 31732,
-      "state": "ACTIVE_OUTCOME_UNKNOWN",
-      "actual_exit_code": null,
-      "passed": null,
+      "state": "RETIRED_FAILED",
+      "actual_exit_code": 1,
+      "passed": false,
       "source_sha256": "130c10779b1e796d39d9fb95ab5b37b524abcd119f2b22b37cbdb31978a51db5",
       "commit": "b2f0f149bb768721a30d1283b2ba5becad370689",
       "provisional_local_only": true,
       "official_deferred": true,
       "package_qualified": false,
-      "heavy_job_active": true,
+      "heavy_job_active": false,
       "recorded_at": "2026-12-10T20:13:19.588564-08:00",
       "locator": "r8-prepared/build-active.json",
-      "no_result_claimed": true
+      "no_result_claimed": false,
+      "elapsed_seconds": 147.2374938421417,
+      "faults": [],
+      "signal": null,
+      "result": {
+        "filename": "build-inputs-result.json",
+        "sha256": "ec51f402f78af05f1d9de96c246c8eb0df24331fb95c2d4c8a240957a7b4839a",
+        "bytes": 13471
+      },
+      "cli_install_actual_exit_code": 0,
+      "installed_executables": 13,
+      "collected_binary_records": 0,
+      "metadata_records": 0,
+      "failure": "Wrapper input guard required one hardlink; first Cargo target executable has two owned hardlinks, installed copy one, with matching bytes/mode.",
+      "method_correction": "Whole Source-only correction batch under review; no retry released.",
+      "locator_correction": "Initial locator used result.json; actual maintained result is build-inputs-result.json. Locator error did not cause the assertion."
+    },
+    "baseline_client": {
+      "session": 81605,
+      "state": "R9_IMMUTABLE_1_0_NEW_CLIENT_SUPPORT_PROOF_CLEAR",
+      "source_sha256": "fa0323d009e7fc6cd29433c664b1bd8d0f6c963237cdaa81f07693731d693849",
+      "recorded_at": "2026-12-10T20:23:04.118718-08:00",
+      "actual_exit_code": 0,
+      "passed": true,
+      "heavy_job_active": false,
+      "sole_local_heavy_job": false,
+      "accepted_server_commit": "13d674dde599afb8f93580b9e2168053c55e05bb",
+      "locator": "baseline-client-active.json",
+      "elapsed_seconds": 58.95664064702578,
+      "errors": [],
+      "final_errors": [],
+      "faults": [],
+      "signal": null,
+      "stopped_sidecar_present": false,
+      "invocation_returned": true,
+      "reaped": true,
+      "outer_report": {
+        "sha256": "f2e1efd9838e03f51f1b5e7e96436113d9eb5818acb90acd28e1e23a0329544c",
+        "bytes": 17300
+      },
+      "inner_report": {
+        "sha256": "47b499b048fe34560178baaacbe32454d5425b0e4bfabffbc86f28f8259714c5",
+        "bytes": 95526
+      },
+      "retained_consistency_review": "Independently CLEAR without replay: 37 Source cards, prerequisites, accepted 13d binary/fixture/acceptance/metadata and all stage channels match.",
+      "unit_cases": 23,
+      "live_cases": 5,
+      "prepare_unit_course_live_reader_actual_exit_code": 0,
+      "server_actual_exit_code": 0,
+      "server_reaped": true,
+      "server_pid_and_listeners_retired": true,
+      "protected_listeners_unchanged": true,
+      "pure_DATA_state": "R9_PURE_WIRE_DATA_CLEAR",
+      "scope": "Fresh direct-upstream client bounded course against unchanged accepted 13d; no old manual replay or current-wave acceptance."
     }
   },
   "current_physics_v110": {
