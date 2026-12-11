@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-10T15:36:00.749233+00:00",
+  "as_of": "2026-12-11T01:27:25.273380Z",
   "execution_state": "active",
   "current_phase": "R2",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23441,25 +23441,25 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R9",
   "board": {
-    "updated_at": "2026-12-10T15:36:00.749233+00:00",
+    "updated_at": "2026-12-11T01:27:25.273380Z",
     "current": {
-      "title": "Reviewed correction cycle running",
+      "title": "Reviewed successor full normal cycle active",
       "items": [
-        "The six-path coverage and retention correction is Source-reviewed and integrated. One full R2–R9 normal cycle is active; its outcome is unknown.",
-        "The expected scope is 407 global Python declarations and the unchanged 23-unit/five-live client course. These are declarations, not new passing results.",
-        "The prior 132-minute cycle remains failed on two strict coverage metrics and retained-reader budget exhaustion. Original evidence is intact; the persistent demo is untouched."
+        "One full R2–R9 normal cycle is active on the new Main successor after whole Source and controller review. Its outcome is unknown; no new passing result is claimed.",
+        "The prior 132-minute cycle remains failed on client and protocol coverage. Server regions and current-server R9 retained validation passed only for that source.",
+        "Immutable-1.0 client support, hosted qualification, independent audits and package/application proof remain required. Incoming Main’s 1.1 release does not accept this wave."
       ]
     },
     "done": [
-      "Gazebo Rust 1.0 remains accepted and public Latest with six verified release assets.",
+      "Gazebo Rust 1.0 remains accepted with six verified release assets.",
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main."
     ],
     "next": [
-      "Finish the active full normal checks and strict coverage; preserve any failures before correction.",
-      "After actual success: local audit, exact hosted CI and official audit, immutable-1.0 client proof, package/install/browser proof."
+      "Finish the active complete normal cycle and strict coverage; preserve and batch any actual failures before affected reruns.",
+      "After actual success, complete local audit, exact hosted CI and official audit, immutable-1.0 client proof, and package/install/browser proof."
     ],
     "blocker": {
-      "text": "The reviewed coverage and retention fixes are under one active full check. All required gates and application proofs remain pending; no new outcome or owner action is claimed.",
+      "text": "The reviewed successor is under one active complete normal check. Strict gates, independent audits, immutable-1.0 support and package/application proof remain pending; no owner action is needed.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/milestone/2"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23614,7 +23614,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the active reviewed R2–R9 normal cycle; retain all failed evidence, then complete exact hosted CI, independent audits, immutable 1.0 client support and R8 package/application proofs.",
+  "current_development_task": "Complete the active reviewed successor’s full normal cycle and strict coverage, then exact hosted CI, independent audits, immutable 1.0 client support and R8 package/application proofs.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57469,7 +57469,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-10T15:36:00.749233+00:00",
+  "updated_at": "2026-12-11T01:27:25.273380Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65603,146 +65603,203 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "RUNNING_FINAL_COVERAGE_AND_RETENTION_CORRECTION",
-    "session": 34419,
-    "tree": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0",
-    "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
-    "controller_sha256": "642636edfc20b59423436c92f0744e12c4d505f109d74ba50070154f1bc5e441",
-    "whole_source_and_seam_review": "CLEAR",
-    "source_correction_paths": 6,
-    "correction_scope": "Meaningful render-client/server coverage regressions and bounded same-call retained-reader hashing reuse; all thresholds, tolerances and assertions preserved.",
+    "state": "RUNNING_CLIENT_PROTOCOL_CORRECTION_ON_NEW_MAIN",
+    "session": 29541,
+    "tree": "c56228dfe85c6eafb900196d5b6c28a2786a8d60",
+    "parent": "57e9bc15bf4ce3a4754b1d61e4ede2107672530c",
+    "controller_sha256": "24ae73e0594b957935eb531563df4935722c056814021042ba4c3bdc44d6dbc5",
+    "changed_paths": 125,
+    "source_files": 4406,
+    "source_bytes": 175049421,
+    "whole_source_review": "CLEAR",
+    "final_controller_and_seam_review": "CLEAR",
     "actual_exit_code": null,
     "passed": null,
     "accepted": false,
     "qualification_transfer_claimed": false,
     "heavy_job_active": true,
-    "expected_global_python_declarations": 407,
-    "expected_separate_client_unit_declarations": 23,
-    "expected_separate_client_live_declarations": 5,
-    "current_outcome": "UNKNOWN: the newly released full normal cycle is active.",
-    "resource_admission": "Fresh resource admission passed before the sole active normal job.",
-    "remaining": "Complete the active exact-source normal cycle and strict coverage, then local/official audits, exact hosted CI, immutable 1.0 client proof and R8 package/install/browser proof.",
+    "current_outcome": "UNKNOWN: the sole full normal cycle is active; no new pass is claimed.",
+    "remaining": "Complete this active exact-source normal cycle and strict coverage, then independent local/official audits, exact hosted CI, immutable 1.0 client support and R8 package/application proofs.",
     "prior_failed_cycle": {
-      "state": "FAILED_STRICT_COVERAGE_AND_RETAINED_PACKET",
-      "session": 4596,
-      "tree": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2",
+      "state": "FAILED_CLIENT_AND_PROTOCOL_STRICT_COVERAGE",
+      "session": 34419,
+      "tree": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0",
       "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
-      "changed_paths": 123,
-      "source_files": 4384,
-      "source_bytes": 171886845,
-      "controller_sha256": "fbf84ac16eb7ee1077c2a7922910512df83aa1c9b6671d699d6381c9ba5faac8",
+      "controller_sha256": "642636edfc20b59423436c92f0744e12c4d505f109d74ba50070154f1bc5e441",
       "whole_source_and_seam_review": "CLEAR",
+      "source_correction_paths": 6,
+      "correction_scope": "Meaningful render-client/server coverage regressions and bounded same-call retained-reader hashing reuse; all thresholds, tolerances and assertions preserved.",
       "actual_exit_code": 1,
       "passed": false,
       "accepted": false,
       "qualification_transfer_claimed": false,
-      "expected_global_python_declarations": 404,
+      "heavy_job_active": false,
+      "expected_global_python_declarations": 407,
       "expected_separate_client_unit_declarations": 23,
+      "expected_separate_client_live_declarations": 5,
+      "current_outcome": "Failed strict render-client changed lines and render-protocol line/region/changed-line coverage. Ordinary tests, repaired server regions and current-server R9 retained validation passed; no release qualification.",
+      "resource_admission": "Fresh resource admission passed before the sole active normal job.",
+      "remaining": "Resolve and review the two successor documentation merges, bind final source and run one required normal cycle; local/official audits, exact hosted CI, immutable 1.0 support and R8 proofs remain pending.",
       "prior_failed_cycle": {
-        "state": "FAILED_FIRST_CLIENT_PHYSICAL_FORWARD_BOUND",
-        "session": 54332,
-        "tree": "b71d2255844448f0f294948a742f486baf06be6b",
+        "state": "FAILED_STRICT_COVERAGE_AND_RETAINED_PACKET",
+        "session": 4596,
+        "tree": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2",
         "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
-        "changed_paths": 122,
+        "changed_paths": 123,
         "source_files": 4384,
-        "source_bytes": 171866418,
-        "controller_sha256": "26795a53c1ba24c9c903ea24cafe612b424c9e22f8597c50dd2e53319080ef0c",
+        "source_bytes": 171886845,
+        "controller_sha256": "fbf84ac16eb7ee1077c2a7922910512df83aa1c9b6671d699d6381c9ba5faac8",
         "whole_source_and_seam_review": "CLEAR",
         "actual_exit_code": 1,
         "passed": false,
         "accepted": false,
         "qualification_transfer_claimed": false,
-        "prior_cycle": {
-          "session": 97346,
-          "tree": "ecf55a44710aa220bd300839d40dc39c1b7534c5",
+        "expected_global_python_declarations": 404,
+        "expected_separate_client_unit_declarations": 23,
+        "prior_failed_cycle": {
+          "state": "FAILED_FIRST_CLIENT_PHYSICAL_FORWARD_BOUND",
+          "session": 54332,
+          "tree": "b71d2255844448f0f294948a742f486baf06be6b",
+          "parent": "c46088667dd0e374440bffa9d7bb5dd2eb324f67",
+          "changed_paths": 122,
+          "source_files": 4384,
+          "source_bytes": 171866418,
+          "controller_sha256": "26795a53c1ba24c9c903ea24cafe612b424c9e22f8597c50dd2e53319080ef0c",
+          "whole_source_and_seam_review": "CLEAR",
           "actual_exit_code": 1,
-          "elapsed_seconds": 6582.381691336166,
+          "passed": false,
+          "accepted": false,
+          "qualification_transfer_claimed": false,
+          "prior_cycle": {
+            "session": 97346,
+            "tree": "ecf55a44710aa220bd300839d40dc39c1b7534c5",
+            "actual_exit_code": 1,
+            "elapsed_seconds": 6582.381691336166,
+            "faults": [],
+            "ordinary_headless": {
+              "passed": 4194,
+              "failed": 0,
+              "ignored": 44,
+              "summary_rows": 679
+            },
+            "python_passed": 355,
+            "headless_strict_coverage_passed": true,
+            "renderer": {
+              "passed": 3500,
+              "failed": 7,
+              "ignored": 135,
+              "summary_rows": 662
+            },
+            "failure_disposition": "Seven stale version/reply-limit test and fixture controls were corrected and independently Source-reviewed before the new cycle. The original failed result remains failed.",
+            "accepted": false,
+            "cli_changed_lines": [
+              250,
+              250
+            ]
+          },
+          "R9_source_complete": true,
+          "remaining": "Actual current-server runtime, separate immutable 1.0 client support, exact hosted CI, independent local/official audits and R8 package/installation/application proofs remain pending.",
+          "prior_combined_fixture_failure": {
+            "session": 28702,
+            "tree": "8c36eb95657c28b4c19f8003eaa556b7c4f01b49",
+            "actual_exit_code": 1,
+            "elapsed_seconds": 208.57526245014742,
+            "faults": [],
+            "lint_profiles_passed": 2,
+            "global_python": {
+              "tests": 397,
+              "elapsed_seconds": 55.839,
+              "failures": 4,
+              "errors": 1,
+              "passed": false
+            },
+            "failure_cause": "Incomplete selected_native_gate copied verifier fixture omitted mandatory R9 inputs before mocked profiles.",
+            "dependency_preparation_reached": false,
+            "client_runtime_reached": false,
+            "rust_coverage_reached": false,
+            "correction": "The complete three-path fixture and closing-input corrections were independently Source-reviewed and applied, including a new Source-drift control. No product guard was weakened.",
+            "accepted": false,
+            "original_failed_evidence_preserved": true
+          },
+          "elapsed_seconds": 520.3455480800476,
           "faults": [],
-          "ordinary_headless": {
+          "global_python": {
+            "tests": 398,
+            "passed": true,
+            "elapsed_seconds": 61.527
+          },
+          "client_unit_tests": 21,
+          "client_course_passed": false,
+          "server_actual_exit_code": 0,
+          "braking_confirmed": false
+        },
+        "offline_originals_independently_byte_verified": true,
+        "failed_recovery_method": {
+          "actual_exit_code": 1,
+          "elapsed_seconds": 67.16045911610126,
+          "state": "FAILED",
+          "cause": "Recovered destinations incorrectly mapped as old packet inputs",
+          "original_failed_evidence_preserved": true
+        },
+        "R8_timing": "Preparing authoritative fresh-cut proof; no wall-to-simulation rate assumption",
+        "remaining": "Full exact-source normal and local/official audits, hosted CI, immutable 1.0 client proof and R8 package/install/browser proof.",
+        "elapsed_seconds": 7906.731436376926,
+        "faults": [],
+        "heavy_job_active": false,
+        "ordinary_profile_results": {
+          "headless": {
             "passed": 4194,
             "failed": 0,
             "ignored": 44,
             "summary_rows": 679
           },
-          "python_passed": 355,
-          "headless_strict_coverage_passed": true,
           "renderer": {
-            "passed": 3500,
-            "failed": 7,
+            "passed": 3507,
+            "failed": 0,
             "ignored": 135,
             "summary_rows": 662
           },
-          "failure_disposition": "Seven stale version/reply-limit test and fixture controls were corrected and independently Source-reviewed before the new cycle. The original failed result remains failed.",
-          "accepted": false,
-          "cli_changed_lines": [
-            250,
-            250
-          ]
-        },
-        "R9_source_complete": true,
-        "remaining": "Actual current-server runtime, separate immutable 1.0 client support, exact hosted CI, independent local/official audits and R8 package/installation/application proofs remain pending.",
-        "prior_combined_fixture_failure": {
-          "session": 28702,
-          "tree": "8c36eb95657c28b4c19f8003eaa556b7c4f01b49",
-          "actual_exit_code": 1,
-          "elapsed_seconds": 208.57526245014742,
-          "faults": [],
-          "lint_profiles_passed": 2,
           "global_python": {
-            "tests": 397,
-            "elapsed_seconds": 55.839,
-            "failures": 4,
-            "errors": 1,
-            "passed": false
+            "tests": 404,
+            "passed": true
+          }
+        },
+        "coverage_failures": {
+          "gz-render-client": {
+            "changed_lines_covered": 16,
+            "changed_lines_total": 17
           },
-          "failure_cause": "Incomplete selected_native_gate copied verifier fixture omitted mandatory R9 inputs before mocked profiles.",
-          "dependency_preparation_reached": false,
-          "client_runtime_reached": false,
-          "rust_coverage_reached": false,
-          "correction": "The complete three-path fixture and closing-input corrections were independently Source-reviewed and applied, including a new Source-drift control. No product guard was weakened.",
-          "accepted": false,
-          "original_failed_evidence_preserved": true
+          "gz-sim-server": {
+            "production_regions_covered": 18186,
+            "production_regions_total": 19145
+          }
         },
-        "elapsed_seconds": 520.3455480800476,
-        "faults": [],
-        "global_python": {
-          "tests": 398,
-          "passed": true,
-          "elapsed_seconds": 61.527
-        },
-        "client_unit_tests": 21,
-        "client_course_passed": false,
-        "server_actual_exit_code": 0,
-        "braking_confirmed": false
+        "strict_thresholds_unchanged": true,
+        "R9_current_runtime_and_reader_passed": true,
+        "R9_retained_packet_complete": false,
+        "R9_retention_failure": "Retained read time/byte budget exceeded; redundant reads identified, elapsed contribution UNKNOWN",
+        "correction_state": "Three independent Source-only copies in preparation, frozen product tree unchanged",
+        "preservation_ref": "refs/qualification/r2-r9-region-coverage-failure-20261210",
+        "preservation_commit": "17309f6ee1ebd0ee4bb1a2d169a68d0599d7df25",
+        "packet": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2-dfizgg0m"
       },
-      "offline_originals_independently_byte_verified": true,
-      "failed_recovery_method": {
-        "actual_exit_code": 1,
-        "elapsed_seconds": 67.16045911610126,
-        "state": "FAILED",
-        "cause": "Recovered destinations incorrectly mapped as old packet inputs",
-        "original_failed_evidence_preserved": true
-      },
-      "R8_timing": "Preparing authoritative fresh-cut proof; no wall-to-simulation rate assumption",
-      "remaining": "Full exact-source normal and local/official audits, hosted CI, immutable 1.0 client proof and R8 package/install/browser proof.",
-      "elapsed_seconds": 7906.731436376926,
+      "elapsed_seconds": 7902.5412378341425,
       "faults": [],
-      "heavy_job_active": false,
       "ordinary_profile_results": {
         "headless": {
-          "passed": 4194,
+          "passed": 4196,
           "failed": 0,
           "ignored": 44,
           "summary_rows": 679
         },
         "renderer": {
-          "passed": 3507,
+          "passed": 3509,
           "failed": 0,
           "ignored": 135,
           "summary_rows": 662
         },
         "global_python": {
-          "tests": 404,
+          "tests": 407,
           "passed": true
         }
       },
@@ -65751,19 +65808,35 @@
           "changed_lines_covered": 16,
           "changed_lines_total": 17
         },
-        "gz-sim-server": {
-          "production_regions_covered": 18186,
-          "production_regions_total": 19145
+        "gz-render-protocol": {
+          "production_lines_covered": 223,
+          "production_lines_total": 240,
+          "production_regions_covered": 323,
+          "production_regions_total": 344,
+          "changed_lines_covered": 44,
+          "changed_lines_total": 58
         }
       },
-      "strict_thresholds_unchanged": true,
+      "previous_server_region_deficit_repaired": {
+        "production_regions_covered": 18192,
+        "production_regions_total": 19145,
+        "strict_threshold_passed": true
+      },
       "R9_current_runtime_and_reader_passed": true,
-      "R9_retained_packet_complete": false,
-      "R9_retention_failure": "Retained read time/byte budget exceeded; redundant reads identified, elapsed contribution UNKNOWN",
-      "correction_state": "Three independent Source-only copies in preparation, frozen product tree unchanged",
-      "preservation_ref": "refs/qualification/r2-r9-region-coverage-failure-20261210",
-      "preservation_commit": "17309f6ee1ebd0ee4bb1a2d169a68d0599d7df25",
-      "packet": "dd5aeda53eac594e8ffbb8f4df9dfd2a3d1ac9a2-dfizgg0m"
-    }
+      "R9_retention_validation_passed": true,
+      "current_server_stage_scope": "Current-server client preparation, 23 unit cases, finite course, five live cases, pure DATA and retained component validation passed. No immutable-1.0, hosted, package or release acceptance follows.",
+      "packet": "2378e7a5a270adf7bfd60993989a6eb95fa4bcc0-hlt2_68d",
+      "correction_preparation": {
+        "state": "CLIENT_AND_PROTOCOL_COPIES_APPLIED_DOCUMENTATION_MERGE_IN_REVIEW",
+        "product_integration_pass_claimed": false,
+        "new_Main_prefix": "57e9bc1",
+        "new_Main_delta_inspection": "New successor created; two documentation merge conflicts are being resolved and reviewed.",
+        "note": "Four cleared client/protocol correction paths are applied in the successor. Incoming Main version 1.1 is not this candidate’s acceptance; final source binding and the next complete normal cycle remain pending.",
+        "successor_worktree": "gz-sim-next-major-wave3-20261210",
+        "applied_correction_paths": 4,
+        "documentation_merge_conflicts": 2
+      }
+    },
+    "started_recorded_at": "2026-12-10T17:26:23.566055-08:00"
   }
 }
