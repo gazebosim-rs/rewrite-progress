@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-11T17:34:48.093188Z",
+  "as_of": "2026-12-11T17:56:30.972926Z",
   "execution_state": "active",
   "current_phase": "R2",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23441,13 +23441,13 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R9",
   "board": {
-    "updated_at": "2026-12-11T17:34:48.093188Z",
+    "updated_at": "2026-12-11T17:56:30.972926Z",
     "current": {
-      "title": "Normal/local/baseline passed; CI active, R8 held",
+      "title": "Normal/local/baseline and build inputs passed; CI active",
       "items": [
         "The real parent waited/reaped controller exit 0 and the full normal/strict gate passed after 148 minutes, with no faults. The original outer 143/no-result attempt remains failed.",
         "Independent local DATA passed: all 30 commands returned 0 and four RAW comparisons were byte-exact. Fresh headless 4,242, renderer 3,544 and global Python 407 passed; R9 unit 23/live 5 and server retirement passed.",
-        "The fresh immutable-1.0 client baseline passed and exact CI is in progress. R8’s bound provisional builder has NOT run: 61.3 GiB is below its 64 GiB initial floor; capacity request 70 GiB is pending."
+        "Authorized cache cleanup restored admission; one provisional 20-tool build passed, all eight invocations returned 0. Exact CI remains in progress; package qualification and official DATA are pending."
       ]
     },
     "done": [
@@ -23455,11 +23455,11 @@
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main."
     ],
     "next": [
-      "Finish exact CI and official DATA; preserve the passed baseline. Keep R8 build held until its unchanged 64 GiB initial floor is met, before assembly/install proof.",
+      "Complete exact CI and official DATA before assembly; retain the passed baseline and provisional build inputs.",
       "After qualified inputs exist, assemble/audit the package and prove clean installation, installed controls and real browser/lifecycle behavior."
     ],
     "blocker": {
-      "text": "Only R8 build launch is capacity-held: 61.3 GiB available versus 64 GiB initially required; request 70 GiB pending. Normal/local/baseline passed and CI is active. Official/distribution/application proofs remain pending.",
+      "text": "Exact CI is in progress. Provisional 20-tool inputs passed; official DATA must pass before assembly. Package/install/control/browser proofs and phase acceptance remain pending.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23614,7 +23614,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Complete exact active CI and official DATA; preserve the passed fresh baseline and keep R8 build uninvoked until initial SSD capacity is met, then finish distribution/application proof before acceptance.",
+  "current_development_task": "Complete exact CI and official DATA before assembly, then qualify the package and installation/application proofs; preserve all passed and failed evidence without acceptance transfer.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57469,7 +57469,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-11T17:34:48.093188Z",
+  "updated_at": "2026-12-11T17:56:30.972926Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65603,7 +65603,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "NORMAL_LOCAL_AND_FRESH_BASELINE_PASSED_CI_ACTIVE_R8_CAPACITY_HELD",
+    "state": "NORMAL_LOCAL_BASELINE_AND_PROVISIONAL_BUILD_PASSED_CI_PENDING",
     "session": null,
     "tree": "794cabaf8d7c347f06aa4c8813d3a22987a58fb1",
     "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
@@ -65625,7 +65625,7 @@
     "heavy_job_active": false,
     "supervisor_result_present_at_launch": false,
     "stop_marker_present_at_launch": false,
-    "current_outcome": "Actual normal/strict coverage, independent local DATA and fresh immutable-1.0 baseline passed. Exact new CI is in progress. Only R8 build launch is capacity-held; official/distribution/application proofs remain pending, no acceptance.",
+    "current_outcome": "Normal/local DATA, fresh immutable-1.0 baseline and provisional 20-tool build inputs passed. Exact CI remains in progress. Official DATA, assembly and package/installation/application proofs remain pending; no acceptance.",
     "fresh_launch_resources": {
       "SSD_bytes": 69587976192,
       "SHM_bytes": 26623684608,
@@ -66277,7 +66277,7 @@
         "retry_launched": false
       }
     },
-    "remaining": "Complete the exact new hosted CI and original official DATA; prepare source-bound baseline/R8 procedures and qualify the exact package/installation/application profiles before acceptance. Preserve all failed originals.",
+    "remaining": "Complete exact CI and official DATA before assembly, then qualify package/installation/application proofs before acceptance.",
     "commit": "4df32441bd137eb8edb9953b41485148397b9400",
     "controller_reaped": true,
     "elapsed_seconds": 8900.963943796,
@@ -66372,7 +66372,7 @@
       "conclusion": null,
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48836690061"
     },
-    "baseline_and_R8_preparation": "The fresh immutable-1.0 current-client baseline actually passed; independent retained consistency review is underway. Only R8 builder launch remains uninvoked/capacity-held at61.3GiB versus initial64GiB, owner request70GiB pending.",
+    "baseline_and_R8_preparation": "Fresh immutable-1.0 baseline passed with independent retained consistency CLEAR. Authorized cleanup restored build admission; one provisional exact-source build completed. Independent retained build consistency is CLEAR without replay; official DATA is still required before assembly.",
     "baseline_preparation": {
       "session": 54950,
       "state": "R9_IMMUTABLE_1_0_NEW_CLIENT_SUPPORT_PROOF_CLEAR",
@@ -66390,6 +66390,67 @@
       "outer_bytes": 17591
     },
     "R8_build_preparation": {
+      "source_sha256_prefix": "0d4a4260",
+      "proof_bindings_ready": true,
+      "build_invoked": true,
+      "state": "PROVISIONAL_NORMAL_LOCAL_BUILD_PASSED",
+      "session": 5194,
+      "launch_tool": "e8f69d",
+      "actual_exit_code": 0,
+      "passed": true,
+      "package_qualified": false,
+      "official_deferred": true,
+      "actual_initial_SSD_bytes": 69546045440,
+      "required_initial_SSD_bytes": 68719476736,
+      "capacity_request_resolved_for_start": true,
+      "recommended_margin_GiB": 70,
+      "recommended_margin_is_mandatory": false,
+      "locator": "r8-prepared/build-inputs-active.json",
+      "output": "r8-prepared/build-inputs-4df32441-normal-local",
+      "fresh_cleanup": {
+        "actual_exit_code": 0,
+        "removed_payloads": 62739,
+        "skipped": 0,
+        "errors": [],
+        "elapsed_seconds": 3.91011,
+        "before_SSD_bytes": 65594814464,
+        "after_SSD_bytes": 69551284224,
+        "net_free_bytes": 3956469760,
+        "result_sha256": "f825e510d2b43d733a2a5407261a85830573f8395c636f567b034c6ea7082298",
+        "independent_Source_and_retained_consistency": "CLEAR",
+        "protected_paths_untouched": true
+      },
+      "elapsed_seconds": 241.35658950684592,
+      "binaries": 20,
+      "invocations": 8,
+      "metadata_graphs": 2,
+      "all_invocations_returned_0": true,
+      "final_source_input_closure": true,
+      "faults": [],
+      "terminal_signal": null,
+      "stopped_sidecar_present": false,
+      "viewer_rebuilt": false,
+      "result": {
+        "path": "r8-prepared/build-inputs-4df32441-normal-local/build-inputs-result.json",
+        "sha256": "7c64da0cbb0f69136b000951e3c7f3401ae55e997134f6d58ee4276caea3353b",
+        "bytes": 165028
+      },
+      "independent_retained_consistency": "CLEAR",
+      "retained_consistency": {
+        "actual_input_cards": 64,
+        "input_bytes": 671321363,
+        "source_hashes": 87,
+        "ELF_custody_joins": 20,
+        "invocations_typed_0_returned": 8,
+        "successful_Cargo_terminals": 4,
+        "selected_ID_unions": {
+          "native": 445,
+          "numerics": 19
+        },
+        "workload_replayed": false
+      }
+    },
+    "prior_R8_capacity_held_checkpoint": {
       "source_sha256_prefix": "0d4a4260",
       "proof_bindings_ready": true,
       "build_invoked": false,
