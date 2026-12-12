@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-12T16:43:59.609625Z",
+  "updated_at": "2026-12-12T17:06:07.291035Z",
   "state": "active",
-  "summary": "One corrected R10 normal cycle is active on the reviewed test-only successor. The first failed normal remains preserved; the new final outcome and future commit are unknown.",
+  "summary": "R10 normal remains active after a rounded-contact depth assertion failed. Independent Source diagnosis is complete; the test-oracle proposal is being prepared and remains unapplied.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "R10",
-      "title": "Corrected R10 normal verification running",
-      "detail": "The only change from the failed candidate is the full-record reversed multiset test oracle. Final Source and procedure reviews are CLEAR. One normal cycle is active at tree 8aa4434b over Main a2f7c607; no final result, new commit or acceptance is claimed."
+      "title": "Corrected R10 normal active with a depth assertion failure",
+      "detail": "Both Source reviewers confirm that native rounded contacts do not promise uniform depth or exact Z normals. Shape construction and axis composition are correct; no production defect is established. Actual failing shape/depth remain unknown. A Source-only oracle proposal is in progress; frozen source is unchanged."
     }
   ],
   "accepted_slices": [
@@ -1030,11 +1030,13 @@
     }
   ],
   "remaining": [
-    "Finish the existing corrected normal and independently audit its actual successful retained evidence.",
-    "Publish the exact successful review head and complete hosted CI plus independent official DATA before R10 acceptance.",
-    "Preserve the first failed normal and accepted R2\u2013R9 history; the whole 2.0 milestone remains open."
+    "Finish the existing corrected normal and inspect its complete available failure batch.",
+    "Complete and independently review the Source-only oracle proposal; preserve accepted tests and tolerances before affected required verification.",
+    "Preserve both attempts, accepted R2\u2013R9 and its exception; R10 remains unaccepted."
   ],
-  "blockers": [],
+  "blockers": [
+    "The normal is still active with one assertion failure. The Source-only oracle proposal awaits completion and independent review; its execution and outcome are unclaimed."
+  ],
   "plan_status": {
     "REF-01": "in_progress",
     "REF-02": "in_progress",
@@ -29016,7 +29018,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish the sole active corrected R10 normal cycle, then bind actual successful evidence for local audit, exact hosted CI and official audit before acceptance.",
+  "current_development_task": "Finish the active corrected normal and complete independent review of the Source-only rounded-contact oracle proposal before any affected rerun.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42625,7 +42627,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_CORRECTED_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_CORRECTED_NORMAL_ACTIVE_WITH_DEPTH_ASSERTION_FAILURE",
     "phase": "R10",
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "implementation_complete": true,
@@ -42640,8 +42642,8 @@
     "heavy_job_active": true,
     "heavy_job_scope": "Sole current corrected normal; the first normal is retired failed.",
     "first_normal_still_active": false,
-    "current_outcome": "One corrected normal cycle is active on the Source-reviewed test-only successor. Actual final controller and parent results are absent; outcome and future commit remain unknown.",
-    "remaining": "Finish the existing corrected normal cycle; after actual success, bind independent local DATA, exact review publication and hosted CI, then independent official DATA before R10 acceptance.",
+    "current_outcome": "The corrected normal remains active with one observed rounded-child depth assertion failure. Independent Source diagnosis confirms that uniform per-row depth and exact Z normals are not native rounded-contact contracts. The actual failing shape/depth and final normal outcome remain unknown.",
+    "remaining": "Finish the existing normal and inspect the complete available failure batch. Complete and independently review the Source-only oracle proposal before any justified affected rerun.",
     "successor_preparation": {
       "state": "ACTUAL_NORMAL_LAUNCHED",
       "scope": "Exact full-record reversed multiset bijection in the one rounded-child native contact regression; preserve multiplicity, geometry, tolerances and read-only assertions.",
@@ -45135,7 +45137,59 @@
         "initial_resource_floors_passed": true,
         "target_identity_and_Cargo_locks_rechecked": true,
         "fresh_Main_and_all_22_Source_cards_rechecked": true
-      }
+      },
+      "progress_scope": "Root32cb76/dbd3ee observed a failure at contact_geometry_parts.rs:433, the strict native depth assertion. The actual depth and shape are unknown. Nine other new native cases and six new Scene cases were observed passed; new wire outcome is pending."
+    },
+    "observed_failure": {
+      "case": "rounded_child_primitives_keep_native_axis_transforms_and_opposite_normals",
+      "source_file": "crates/gz-physics-rapier/tests/contact_geometry_parts.rs",
+      "line": 433,
+      "assertion": "(point.depth - 0.05).abs() < 1e-12",
+      "expected_depth_m": 0.05,
+      "absolute_tolerance_m": 1e-12,
+      "actual_depth_m": null,
+      "failing_shape": null,
+      "cause": "UNKNOWN",
+      "product_or_test_defect_conclusion": null,
+      "Root_observations": [
+        "32cb76",
+        "dbd3ee"
+      ],
+      "new_case_observations": {
+        "native_passed": 9,
+        "native_failed": 1,
+        "scene_passed": 6,
+        "scene_failed": 0,
+        "wire_outcome": null
+      },
+      "observations_are_partial": true
+    },
+    "current_failure_diagnosis": {
+      "state": "INDEPENDENT_SOURCE_DIAGNOSIS_COMPLETE_PROPOSAL_IN_PROGRESS",
+      "independent_reviewers": [
+        "Physics",
+        "Release"
+      ],
+      "native_algorithm": "Generic PFM/GJK/EPA with approximate feature clipping, an additional UNKNOWN-feature GJK witness and border-radius adjustments.",
+      "uniform_every_row_or_max_depth_005_at_1e12_promised": false,
+      "every_raw_normal_exact_Z_promised": false,
+      "shape_construction_and_axis_composition": "Source-correct",
+      "actual_failing_shape": null,
+      "actual_failing_depth_m": null,
+      "production_defect_established": false,
+      "proposal": {
+        "state": "SOURCE_ONLY_COPY_IN_PROGRESS",
+        "scope": "Separate capsule/cylinder cases; direct-native per-row child/frame/depth/normal/multiplicity oracle; independent authored-axis/support checks; exact API reversal and read-only checks.",
+        "existing_accepted_tests_and_tolerances_preserved": true,
+        "applied_to_product": false,
+        "executed_or_passed": false,
+        "independent_source_review": "IN_PROGRESS"
+      },
+      "frozen_source_unchanged_since_launch": true,
+      "new_job_started": false,
+      "successor_tree": null,
+      "successor_launch": null,
+      "successor_outcome": null
     }
   },
   "current_physics_v110": {
