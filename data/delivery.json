@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T22:19:44.694728Z",
+  "as_of": "2026-12-12T23:20:38.051258Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-12T22:19:44.694728Z",
+    "updated_at": "2026-12-12T23:20:38.051258Z",
     "current": {
-      "title": "Combined R10 headless passed; renderer running",
+      "title": "Combined R10 normal failed; wire corrections under review",
       "items": [
-        "All three combined headless groups, 29 new R10 cases and the incoming restored-sensor case passed. Strict changed lines passed: workspace 348/352, native 200/202 and Scene 148/150.",
-        "Renderer has started. Full normal/parent results, future commit, local DATA, exact hosted CI and official DATA remain pending; R10 is not accepted."
+        "The combined normal retired failed on two renderer wire cases: discovery snapshot and odometry FIFO. No job is active; neither actual transport cause nor the odometry failure phase is established.",
+        "Four failed normals and the separate superseded cancellation remain preserved. Headless component passes do not qualify the whole Source; bounded correction proposals and whole review remain pending."
       ]
     },
     "done": [
@@ -23619,12 +23619,12 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the existing combined renderer/full normal and inspect all actual results.",
-      "After actual success, bind real local DATA and exact review-ref CI; collect only after both clear.",
-      "Complete independent official DATA before acceptance; preserve all failed and cancelled evidence."
+      "Finish the complete correction, regression and documentation batch under the original bounds.",
+      "Independently review the whole batch before one required affected verification cycle.",
+      "After actual normal success, run local DATA and exact review-ref CI, then collect and complete official DATA."
     ],
     "blocker": {
-      "text": "No current blocker. Combined headless strict gates passed; renderer/full normal and independent qualification remain pending.",
+      "text": "Two renderer wire checks failed. Complete the bounded synchronization Source batch and independent review before the required rerun; no production defect or larger deadline is established.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a2f7c60732b9979513cd710400431530368bb91f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23779,7 +23779,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the existing combined renderer/full normal; after actual success, bind real local DATA, exact review-ref hosted CI and official DATA before R10 acceptance.",
+  "current_development_task": "Complete and independently review the bounded wire synchronization correction batch, then run one required affected cycle; preserve every failed/cancelled attempt and all strict gates.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57634,7 +57634,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T22:19:44.694728Z",
+  "updated_at": "2026-12-12T23:20:38.051258Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65768,21 +65768,21 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_COMBINED_HEADLESS_GATES_PASSED_RENDERER_ACTIVE_FULL_OUTCOME_UNKNOWN",
+    "state": "R10_COMBINED_NORMAL_RETIRED_FAILED_TWO_WIRE_CASES_SOURCE_CORRECTIONS_PENDING",
     "phase": "R10",
     "basis_commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "parent": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "tree": "1d677c072d63080c323abcce1cee14015ab4506e",
     "commit": null,
-    "actual_exit_code": null,
-    "passed": null,
+    "actual_exit_code": 1,
+    "passed": false,
     "accepted": false,
     "checks_run": true,
-    "heavy_job_active": true,
+    "heavy_job_active": false,
     "implementation_complete": true,
     "independent_source_review_complete": true,
-    "current_outcome": "All three combined headless runtime groups, 29 R10 cases and the incoming restored-sensor regression passed. Combined headless strict coverage passed; renderer has started, while full normal/parent results and future commit remain unknown.",
-    "remaining": "Finish the sole active exact combined Main574/R10 normal; after actual success, bind real local DATA, exact review-ref CI and official DATA before acceptance.",
+    "current_outcome": "The combined normal retired failed on two renderer wire cases. No job is active. Actual empty-discovery cause and odometry failure phase/cause remain unknown; bounded Source corrections and whole review are pending.",
+    "remaining": "Finish the complete correction and regression/docs Source batch, review it independently, then run one required affected cycle. Local DATA, exact hosted CI and official DATA remain pending; no acceptance transfers.",
     "source_preparation": {
       "state": "EXACT_COMBINED_SOURCE_AND_PROCEDURES_CLEAR",
       "changed_paths": 22,
@@ -65811,7 +65811,7 @@
       "collection": null
     },
     "normal": {
-      "state": "IN_PROGRESS",
+      "state": "RETIRED_FAILED",
       "released_once": true,
       "released_at": "2026-12-12T20:58:52.274776Z",
       "launch_actual_exit_code": 0,
@@ -65824,9 +65824,9 @@
       "controller_start_ticks": 149438828,
       "controller_direct_parent_pid": 2103545,
       "controller_owns_process_group_and_session": true,
-      "controller_actual_exit_code": null,
+      "controller_actual_exit_code": 1,
       "parent_actual_exit_code": null,
-      "final_result_observed": false,
+      "final_result_observed": true,
       "source_review": "CLEAR",
       "admission": {
         "own_UID_processes_inspected": 122,
@@ -65847,7 +65847,39 @@
           "MemAvailable": 51622940672
         }
       },
-      "progress_scope": "Rootbe9c5b observed all three headless groups, both pressure cases and measured scene replay passed; production-check was empty and headless evidence/summary generated. Renderer has started; final normal/parent results remain absent."
+      "progress_scope": "The normal returned 1; the real parent waited for controller exit 1, returned and reaped. Faults and marker errors were empty; signal was null. Exactly two renderer wire cases failed. Original channels, partial stage and all earlier attempts are retained.",
+      "normal_result": {
+        "filename": "final-hook-result.json",
+        "sha256": "25feb0134b4c456d489cf0b90caf5fd83e67545184839b378af9fcde4dccb0dd",
+        "bytes": 4264,
+        "mode": 436
+      },
+      "parent_wait_result": {
+        "filename": "supervisor-result.json",
+        "sha256": "849fcac38b52f528681ae1c2cb6f381988cdef3316ddc54c64b166abf5577c27",
+        "bytes": 4438,
+        "mode": 436
+      },
+      "actual_Git_exit_code": 1,
+      "parent_wait_controller_reaped": true,
+      "parent_wait_invocation_returned": true,
+      "parent_wait_errors": [
+        "RuntimeError('controller returned nonzero')"
+      ],
+      "parent_wait_signal": null,
+      "parent_wait_faults": [],
+      "parent_wait_marker_errors": [],
+      "elapsed_seconds": 7746.15044854302,
+      "parent_elapsed_seconds": 7746.25241385703,
+      "stage_result": {
+        "filename": "stage-result.json",
+        "sha256": "bc34239b0f2a5927b74e502430a9715f29d9b23c0d1a3f14d1d828c78fdf364f",
+        "bytes": 524223,
+        "mode": 436
+      },
+      "stage_checks_state": "checks_failed",
+      "stage_evidence_state": "partial",
+      "stage_missing_artifacts": 73
     },
     "prior_superseded_candidate": {
       "state": "CANCELLED_SUPERSEDED_NOT_PRODUCT_TEST_FAILURE",
@@ -69082,6 +69114,60 @@
       "matches_current_parent": true,
       "Root_observation": "375465",
       "scope": "At the retained observation, not a continuing live-state guarantee."
+    },
+    "actual_failure_inventory": {
+      "actual_failed_cases": 2,
+      "actual_failed_harnesses": 2,
+      "all_12_original_runtime_channels_hash_joined": true,
+      "cases": [
+        {
+          "test": "two_real_wire_streams_attribute_compound_children_with_independent_cadence_and_reset",
+          "source": "contact_compound.rs:262",
+          "observed": "Contacts discovery snapshot returned 0 keys, expected 2, before simulation update/geometry checks.",
+          "actual_cause": null
+        },
+        {
+          "test": "actual_wire_commands_drive_one_body_and_all_three_feedback_streams_through_lifecycle",
+          "source": "wire_peer.rs:709",
+          "observed": "Odometry FIFO deadline; harness finished in 5.02 seconds.",
+          "actual_phase": null,
+          "actual_cause": null
+        }
+      ],
+      "renderer_coverage_finalization_reached": false,
+      "actual_failed_normals_preserved": 4,
+      "separate_superseded_cancellations_preserved": 1,
+      "prior_component_passes_are_whole_qualification": false
+    },
+    "current_correction_preparation": {
+      "state": "SOURCE_ONLY_WHOLE_BATCH_IN_PREPARATION",
+      "scope": "Explicit discovery receipt and same-owner queue-progress barriers under the original bounds; exact packet, identity, physical and lifecycle oracles retained.",
+      "production_bug_established": false,
+      "deadline_increase": false,
+      "whole_independent_source_review_complete": false,
+      "future_tree": null,
+      "future_commit": null,
+      "future_job": null,
+      "future_results": null
+    },
+    "retained_diagnostic_classification": {
+      "mismatched_function_warning_count": 5092,
+      "warning_cause": null,
+      "affected_function_identities": null,
+      "counter_bitmap_bias_errors": {
+        "headless": 114,
+        "renderer": 166
+      },
+      "counter_bitmap_bias_cause": null,
+      "controlled_panic_prints": 21,
+      "controlled_panics_are_additional_test_failures": false,
+      "warnings_waived_or_suppressed": false
+    },
+    "canonical_worklog": {
+      "filename": "WORK_LOG.md",
+      "sha256": "b5dbf5bb5c99667daa2d8cc8e2219f518bdb09efdcf3e50b8a7704deb2d75e20",
+      "bytes": 810256,
+      "scope": "Actual retired failure facts; canonical remains unchanged by this held draft."
     }
   },
   "current_R2_R9_closeout": {
