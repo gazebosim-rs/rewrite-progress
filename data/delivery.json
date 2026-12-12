@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T19:21:21.974150Z",
+  "as_of": "2026-12-12T20:39:03.878088Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,13 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-12T19:21:21.974150Z",
+    "updated_at": "2026-12-12T20:39:03.878088Z",
     "current": {
-      "title": "R10 coverage-correction normal is running",
+      "title": "R10 headless gates passed; renderer pending",
       "items": [
-        "One normal cycle is active on the independently reviewed eight-case boundary-test and guide correction. Its 29 current R10 cases are declarations; final results and future commit are unknown.",
-        "All three prior failures remain preserved. The third passed 21 new cases and 4,263 grouped cases, then failed strict changed-line coverage; its pass results do not qualify the new tree."
+        "All 29 new R10 cases and three headless runtime groups passed. Strict changed lines passed: workspace 348/352, native 200/202 and Scene 148/150, with unchanged gates.",
+        "The frozen normal is still active on exact base a2f7c607. Renderer, final results and future commit remain unknown; R10 is not accepted.",
+        "Main advanced to 574f78e, including an overlapping contact-test change. Integrate the actual delta with R10 and qualify the exact combined Source before acceptance."
       ]
     },
     "done": [
@@ -23619,11 +23620,12 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the existing normal and inspect all available results under unchanged strict gates.",
-      "After actual success, complete local DATA, exact review publication, hosted CI and official DATA before R10 acceptance."
+      "Let the existing old-base normal finish unchanged and inspect its results.",
+      "Preserve all incoming Main changes, merge the overlapping contact tests and qualify one exact combined Source candidate.",
+      "Complete the combined candidate’s required local DATA, exact hosted CI and official DATA before acceptance."
     ],
     "blocker": {
-      "text": "No current blocker. One normal is active; strict coverage, independent local DATA, exact hosted CI and official DATA remain required before R10 acceptance.",
+      "text": "Headless passed on frozen base a2f7c607. Current renderer/full normal remain pending; exact combined Main/R10 integration and qualification are required before acceptance.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a2f7c60732b9979513cd710400431530368bb91f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23778,7 +23780,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the sole active coverage-correction normal; after actual success, bind independent local DATA, exact hosted CI and official DATA before R10 acceptance.",
+  "current_development_task": "Let the frozen old-base normal finish unchanged; integrate R10 with actual incoming Main 574f78e, then qualify one exact combined Source candidate before acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57635,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T19:21:21.974150Z",
+  "updated_at": "2026-12-12T20:39:03.878088Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,7 +65769,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_COVERAGE_CORRECTION_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_HEADLESS_GATES_PASSED_NORMAL_ACTIVE_RENDERER_PENDING",
     "phase": "R10",
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "tree": "c297711e86ce8b10b9ffc9edfb0cd008a460ad14",
@@ -65780,8 +65782,8 @@
     "heavy_job_active": true,
     "implementation_complete": true,
     "independent_source_review_complete": true,
-    "current_outcome": "One normal cycle is active on the independently reviewed coverage-correction tree. The 29 current cases are declarations; actual final normal/parent results and future commit remain unknown. All three previous failed attempts remain preserved.",
-    "remaining": "Finish the sole active coverage-correction normal; after actual success, bind independent local DATA, exact hosted CI and official DATA before R10 acceptance.",
+    "current_outcome": "All 29 new R10 cases, the three headless runtime groups, both pressure cases and local scene replay passed. Current headless overall and strict changed-line gates passed; renderer, full normal and independent qualification remain pending.",
+    "remaining": "Let the frozen old-base normal finish unchanged; integrate R10 with actual incoming Main 574f78e, then qualify one exact combined Source candidate before acceptance.",
     "source_preparation": {
       "state": "ACTUAL_NORMAL_LAUNCHED",
       "selected_correction_root": true,
@@ -68789,7 +68791,96 @@
           "runtime": 6731235328,
           "MemAvailable": 51659247616
         }
-      }
+      },
+      "progress_scope": "Root220563/20d004/2d1c7c observed all three headless groups and scene replay passed, both pressure cases passed in displayed 807.99s, an empty production-check log and generated headless evidence/summary. Full normal/parent results remain absent; renderer is pending."
+    },
+    "observed_new_regression_cases": {
+      "native_passed": 15,
+      "Scene_passed": 10,
+      "wire_passed": 4,
+      "total_passed": 29,
+      "same_current_run": true,
+      "scope": "Individual case results only, not full normal or acceptance.",
+      "Root_observations": [
+        "74f9be",
+        "dffb5a",
+        "220563"
+      ]
+    },
+    "headless_stage_observation": {
+      "state": "CURRENT_HEADLESS_RUNTIME_AND_STRICT_COVERAGE_PASSED_NOT_WHOLE_QUALIFICATION",
+      "runtime_groups_passed": 3,
+      "registered_pressure": {
+        "passed": 2,
+        "failed": 0,
+        "displayed_seconds": 807.99
+      },
+      "local_scene_replay": {
+        "passed": 1,
+        "failed": 0
+      },
+      "production_check_log_empty": true,
+      "headless_evidence_generated": true,
+      "headless_summary_generated": true,
+      "strict_changed_lines": {
+        "workspace": [
+          348,
+          352
+        ],
+        "gz-physics-rapier": [
+          200,
+          202
+        ],
+        "gz-sim-scene": [
+          148,
+          150
+        ],
+        "required": "strictly greater than 95 percent",
+        "passed": true
+      },
+      "workspace_production": {
+        "lines": [
+          102677,
+          106257
+        ],
+        "regions": [
+          164311,
+          171574
+        ]
+      },
+      "overall_workspace_and_per_crate_lines_and_regions_passed": true,
+      "llvm_warning": {
+        "text": "4332 functions have mismatched data",
+        "affected_function_identities": null,
+        "cause": null,
+        "original_warning_retained": true,
+        "waived_or_dismissed": false,
+        "scope": "Headless export warning remains unresolved; no inference that every original profile record mapped correctly."
+      },
+      "Root_observations": [
+        "220563",
+        "20d004",
+        "2d1c7c"
+      ],
+      "renderer_pending": true,
+      "full_normal_pending": true,
+      "hosted_CI_pending": true,
+      "independent_local_and_official_DATA_pending": true,
+      "hosted_and_independent_DATA_scope": "Required for the future exact combined Source; not planned for the current old-base candidate."
+    },
+    "incoming_Main_integration": {
+      "state": "EXACT_COMBINED_SOURCE_QUALIFICATION_REQUIRED",
+      "main_commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
+      "incoming_commits": 2,
+      "incoming_changed_paths": 22,
+      "server_private_contact_test_overlap": true,
+      "current_run_base": "a2f7c60732b9979513cd710400431530368bb91f",
+      "current_run_finishes_unchanged": true,
+      "integration_completed": false,
+      "combined_tree": null,
+      "combined_normal": null,
+      "old_base_success_DATA_or_CI_planned": false,
+      "scope": "Preserve incoming Main and all R10 changes, including overlapping private contact tests; one exact combined normal and required evidence gates remain before acceptance."
     }
   },
   "current_R2_R9_closeout": {
