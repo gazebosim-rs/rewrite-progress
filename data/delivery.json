@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T21:02:01.810998Z",
+  "as_of": "2026-12-12T22:19:44.694728Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-12T21:02:01.810998Z",
+    "updated_at": "2026-12-12T22:19:44.694728Z",
     "current": {
-      "title": "R10 combined Main normal is running",
+      "title": "Combined R10 headless passed; renderer running",
       "items": [
-        "One normal is active on the independently reviewed exact Main574/R10 candidate. Launch returned 0 only; final normal/parent results and future commit are unknown.",
-        "The superseded c297 run was intentionally cancelled after headless passes; it is not a fourth product failure. All three prior failed attempts and original evidence remain preserved."
+        "All three combined headless groups, 29 new R10 cases and the incoming restored-sensor case passed. Strict changed lines passed: workspace 348/352, native 200/202 and Scene 148/150.",
+        "Renderer has started. Full normal/parent results, future commit, local DATA, exact hosted CI and official DATA remain pending; R10 is not accepted."
       ]
     },
     "done": [
@@ -23619,12 +23619,12 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the existing exact combined normal and inspect its actual results.",
-      "After actual success, bind real local DATA and exact review-ref hosted CI; collect only after both clear.",
-      "Complete independent official DATA before Main acceptance; preserve all original evidence."
+      "Finish the existing combined renderer/full normal and inspect all actual results.",
+      "After actual success, bind real local DATA and exact review-ref CI; collect only after both clear.",
+      "Complete independent official DATA before acceptance; preserve all failed and cancelled evidence."
     ],
     "blocker": {
-      "text": "No current blocker. The exact combined normal is active; strict gates, local DATA, exact hosted CI and official DATA remain required before R10 acceptance.",
+      "text": "No current blocker. Combined headless strict gates passed; renderer/full normal and independent qualification remain pending.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a2f7c60732b9979513cd710400431530368bb91f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23779,7 +23779,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the sole active exact combined Main574/R10 normal; after actual success, bind real local DATA, exact review-ref CI and official DATA before acceptance.",
+  "current_development_task": "Finish the existing combined renderer/full normal; after actual success, bind real local DATA, exact review-ref hosted CI and official DATA before R10 acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57634,7 +57634,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T21:02:01.810998Z",
+  "updated_at": "2026-12-12T22:19:44.694728Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65768,7 +65768,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_COMBINED_MAIN574_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_COMBINED_HEADLESS_GATES_PASSED_RENDERER_ACTIVE_FULL_OUTCOME_UNKNOWN",
     "phase": "R10",
     "basis_commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "parent": "574f78e2c50acf74fd1d20de774fb63a52383eff",
@@ -65781,7 +65781,7 @@
     "heavy_job_active": true,
     "implementation_complete": true,
     "independent_source_review_complete": true,
-    "current_outcome": "One normal is active on the independently reviewed exact combined Main574/R10 candidate. Final normal/parent results and future commit remain unknown. Three product-verification failures and the separate superseded c297 cancellation remain preserved.",
+    "current_outcome": "All three combined headless runtime groups, 29 R10 cases and the incoming restored-sensor regression passed. Combined headless strict coverage passed; renderer has started, while full normal/parent results and future commit remain unknown.",
     "remaining": "Finish the sole active exact combined Main574/R10 normal; after actual success, bind real local DATA, exact review-ref CI and official DATA before acceptance.",
     "source_preparation": {
       "state": "EXACT_COMBINED_SOURCE_AND_PROCEDURES_CLEAR",
@@ -65799,7 +65799,7 @@
         "Scene": 10,
         "wire": 4,
         "total": 29,
-        "scope": "No current combined-run pass claim."
+        "scope": "Authored declarations; current case observations are recorded separately and do not establish full qualification."
       },
       "controller_sha256": "5dfd0b585ed6cc849758cb5322681fa730d4a74f0388a20a04f70e26fa3278f1",
       "controller_bytes": 9182,
@@ -65846,7 +65846,8 @@
           "runtime": 6731235328,
           "MemAvailable": 51622940672
         }
-      }
+      },
+      "progress_scope": "Rootbe9c5b observed all three headless groups, both pressure cases and measured scene replay passed; production-check was empty and headless evidence/summary generated. Renderer has started; final normal/parent results remain absent."
     },
     "prior_superseded_candidate": {
       "state": "CANCELLED_SUPERSEDED_NOT_PRODUCT_TEST_FAILURE",
@@ -69008,6 +69009,79 @@
           "scope": "Preserve incoming Main and all R10 changes, including overlapping private contact tests; one exact combined normal and required evidence gates remain before acceptance."
         }
       }
+    },
+    "observed_new_regression_cases": {
+      "native_passed": 15,
+      "Scene_passed": 10,
+      "wire_passed": 4,
+      "total_passed": 29,
+      "same_current_combined_run": true,
+      "incoming_Main_restored_sensor_regression_passed": true,
+      "scope": "Current headless component results, not full normal/acceptance or future audit-count bindings.",
+      "Root_observation": "be9c5b"
+    },
+    "headless_stage_observation": {
+      "state": "EXACT_COMBINED_HEADLESS_RUNTIME_AND_STRICT_COVERAGE_PASSED_NOT_WHOLE_QUALIFICATION",
+      "runtime_groups_passed": 3,
+      "registered_pressure": {
+        "passed": 2,
+        "failed": 0,
+        "displayed_seconds": "820.20"
+      },
+      "measured_scene_replay": {
+        "passed": 1,
+        "failed": 0,
+        "displayed_seconds": "0.29"
+      },
+      "production_check_log_empty": true,
+      "headless_evidence_generated": true,
+      "headless_summary_generated": true,
+      "strict_changed_lines": {
+        "workspace": [
+          348,
+          352
+        ],
+        "gz-physics-rapier": [
+          200,
+          202
+        ],
+        "gz-sim-scene": [
+          148,
+          150
+        ],
+        "required": "strictly greater than 95 percent",
+        "passed": true
+      },
+      "workspace_production": {
+        "lines": [
+          102935,
+          106502
+        ],
+        "regions": [
+          164707,
+          171974
+        ]
+      },
+      "overall_workspace_and_per_crate_gates_passed": true,
+      "llvm_warning": {
+        "text": "5092 functions have mismatched data",
+        "affected_function_identities": null,
+        "cause": null,
+        "original_warning_retained": true,
+        "waived_or_dismissed": false
+      },
+      "renderer_started": true,
+      "full_normal_pending": true,
+      "local_DATA_pending": true,
+      "exact_hosted_CI_pending": true,
+      "official_DATA_pending": true,
+      "Root_observation": "be9c5b"
+    },
+    "remote_Main_observation": {
+      "commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
+      "matches_current_parent": true,
+      "Root_observation": "375465",
+      "scope": "At the retained observation, not a continuing live-state guarantee."
     }
   },
   "current_R2_R9_closeout": {
