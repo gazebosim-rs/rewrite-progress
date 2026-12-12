@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-12T05:30:15.368793Z",
+  "updated_at": "2026-12-12T06:15:14.953314Z",
   "state": "active",
-  "summary": "Exact hosted/official evidence, assembly and independent CPU/viewer package DATA passed. Clean Ubuntu installation and installed control/browser/application checks are next; no phase or release acceptance.",
+  "summary": "Clean Ubuntu component passed with retained checks. Installed controls are held below the unchanged 64 GiB starting reserve (about 53.5 GiB available); owner 70 GiB request pending. Whole installation/application acceptance pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "next-major-core",
-      "title": "Hosted and official evidence passed",
-      "detail": "Exact CI 48911722594 passed. Collection 8963c065 and corrected official audit 0236ce22 passed: 34 commands returned/reaped 0 and all five RAW comparisons byte-exact. Retained checks passed. First path and second context audit methods remain failed; no product, CI or collector rerun."
+      "title": "Hosted, official and package stages passed",
+      "detail": "Exact current-source hosted checks and official/package DATA remain passed. Both failed official methods stay preserved. Current clean component adds a bounded Ubuntu runtime/verify/smoke pass, not phase or release acceptance."
     },
     {
       "id": "next-major-wire-client",
-      "title": "Assembly and independent package DATA passed",
-      "detail": "Assembly returned 0 in 89.589282s, all four stages 0/reaped. Independent package DATA a9bfdbc0 returned 0 in 23.489746s, with full Source/payload/notice/input closure. Retained consistency CLEAR: 20 ELFs, six viewer files, 229 extras and 750 selected packages. No installation or application pass is inferred."
+      "title": "Clean Ubuntu component passed",
+      "detail": "Clean component exit 0: 61 process and eight guest stages passed, signed Python-only APT, UID/GID 65534 no-SDK, installed verify, 20 ELF closure/dpkg checks and CPU smoke. Retained metadata CLEAR: 122 channel cards/481071 bytes. Container stopped/PID 0; idle 137 is not app shutdown proof."
     },
     {
       "id": "next-major-install",
-      "title": "Clean installation and live checks next",
-      "detail": "The actual audited archive and manifest are retained. Next: clean Ubuntu installation, independent installed evidence, installed controls and real browser/application behavior with owned-process shutdown. No Docker, installation or application result is claimed yet; no acceptance."
+      "title": "Installed controls held on disk capacity",
+      "detail": "About 53.5 GiB free is below unchanged 64 GiB installed-controls starting reserve; owner free/add-to 70 GiB request pending, no new eviction. Next: installed controls, independent installation DATA and real browser/lifecycle proof. No whole-installation/application acceptance; failures preserved."
     }
   ],
   "accepted_slices": [
@@ -1040,12 +1040,12 @@
     }
   ],
   "remaining": [
-    "Prove clean Ubuntu installation on the actual audited package and independently review installation evidence.",
-    "Complete installed controls and actual browser/application behavior with clean lifecycle closure before acceptance.",
-    "Preserve failed audit methods and prior failures; package DATA supplies no automatic runtime, legal-compliance or release acceptance claim."
+    "Restore installed-controls initial capacity, then complete actual installed controls.",
+    "Complete independent installation DATA and real browser/application behavior with owned-process lifecycle closure.",
+    "Keep prior clean failures/diagnostic and failed official methods intact; clean component supplies no whole-installation, phase or release acceptance."
   ],
   "blockers": [
-    "Package assembly and independent DATA audit passed. Clean Ubuntu installation and installed control/browser/application proof remain pending. Both failed audit methods stay failed; no acceptance."
+    "Installed controls are capacity-held: about 53.5 GiB available versus unchanged 64 GiB initially required. Owner free/add-to 70 GiB request pending; no new eviction. Clean component passed; whole installation/application acceptance pending."
   ],
   "plan_status": {
     "REF-01": "in_progress",
@@ -29028,7 +29028,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete clean Ubuntu installation and installed control/browser/application proof after package DATA pass. Preserve failed methods and exact own-stage evidence; no acceptance yet.",
+  "current_development_task": "Restore the installed-controls 64 GiB starting reserve, then complete installed controls, independent installation DATA and real browser/lifecycle proof. Clean component passed; no acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42637,7 +42637,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "HOSTED_OFFICIAL_ASSEMBLY_PACKAGE_DATA_PASSED_INSTALL_APPLICATION_PENDING",
+    "state": "CLEAN_UBUNTU_COMPONENT_PASSED_INSTALLED_CONTROLS_CAPACITY_HELD",
     "tree": "a0162a34290178a8910d4be8a6190285a8ce6d7b",
     "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
     "source_files": 4415,
@@ -42667,8 +42667,8 @@
       "standalone_tests_started": false,
       "required_full_retry_started": true
     },
-    "current_outcome": "Exact hosted/collection/official DATA, assembly/relocation commands and independent CPU/viewer package DATA passed on a2f7c607/tree a016. Both failed official audit methods remain preserved. Clean Ubuntu installation, installed controls and real browser/application proof remain pending; no phase or release acceptance.",
-    "remaining": "Complete clean Ubuntu installation and installed control/browser/application proofs with real lifecycle closure before acceptance. Preserve both failed audit methods and all original failures; no transfer.",
+    "current_outcome": "Clean Ubuntu component passed: 61 process exits 0 and eight guest exits 0, with retained metadata consistency CLEAR. Both original clean failures and the diagnostic remain preserved; the old assertion remains untraced. Whole installation/application acceptance pending. Installed controls held near 53.5 GiB versus unchanged 64 GiB; owner 70 GiB request pending.",
+    "remaining": "Restore installed-controls initial capacity, then complete actual installed controls, independent installation DATA and real browser/application lifecycle proof before acceptance. Clean component and stopped idle container are not whole-install or simulator shutdown proof.",
     "prior_failed_normal": {
       "state": "GROUPED_RENDERER_NORMAL_FAILED_PYTHON_CONTROL",
       "tree": "5267608d8e0d72e10843109c59b18525acd48d4e",
@@ -44351,6 +44351,183 @@
         "workload_or_rehash_replayed": false,
         "runtime_legal_or_acceptance_claimed": false
       }
+    },
+    "clean_installation_passed": false,
+    "current_clean_stage_actual_exit_code": 0,
+    "clean_setup_attempts": [
+      {
+        "Root_tool": "4fca01",
+        "Root_session": 53024,
+        "Root_terminal": "33f963",
+        "actual_exit_code": 1,
+        "Root_outer_seconds": 3.450588,
+        "result": {
+          "sha256": "8c00c7953b128a6a8c1f3ff2576a02058db0ce3532f3952660299fe9d04270b5",
+          "bytes": 4857,
+          "effective_exit_code": 1,
+          "elapsed_seconds": 3.450346135
+        },
+        "stopped_marker": {
+          "sha256": "ede247a480fd01e05d3bc7dd1d10ab4de2ffb85358f0ef46d9dbd9d5da7ca605",
+          "bytes": 4862,
+          "effective_exit_code": 1,
+          "elapsed_seconds": 3.45072268
+        },
+        "locator": {
+          "sha256_prefix": "60c1dc7f",
+          "bytes": 297,
+          "basename": "clean-ubuntu-setup-attempt2-219379390c5fc2ba7ada31fb.json"
+        },
+        "stdout": {
+          "sha256_prefix": "c60e95cc",
+          "bytes": 4724
+        },
+        "stderr_bytes": 0,
+        "stages": [],
+        "Docker_or_APT_started": false,
+        "failure_class": "Preflight runtime argument violated existing output-directory admission",
+        "actual_violations": [
+          "Output did not exist as a pre-created owned empty0777 directory.",
+          "Basename clean-ubuntu did not match required clean-output prefix."
+        ],
+        "parent_directory_was_correct": true,
+        "original_RAM_stdout_locator_preserved": true,
+        "initial_wrong_parent_claim_retracted": true
+      },
+      {
+        "Root_tool": "2ee9da",
+        "Root_session": 98600,
+        "Root_terminal": "64de48",
+        "actual_exit_code": 1,
+        "result": {
+          "sha256": "3048023bd947b3c5cb23e7ce057d417c88ec4030b27cb6d476de8fb2f376a996",
+          "bytes": 43010,
+          "elapsed_seconds": 28.397374492
+        },
+        "stopped_marker": {
+          "sha256_prefix": "a27350f2",
+          "bytes": 43013
+        },
+        "completed_stages": {
+          "signed_Ubuntu_APT_and_Python": 0,
+          "uid65534_noSDK": 0,
+          "installed_verify": 0
+        },
+        "failed_stage": {
+          "name": "installed-cpu-runtime-controls",
+          "guest_exit_code": 1,
+          "CLI_exit_code": 1,
+          "elapsed_seconds_approx": 0.2508,
+          "stdout_marker_bytes": 42,
+          "stderr_bytes": 0,
+          "output_files": 0,
+          "exact_assertion": "UNKNOWN pending retained full preamble/environment/Source diagnosis"
+        },
+        "whole_clean_or_install_pass": false,
+        "owned_container_cleanup": {
+          "Running": false,
+          "PID": 0,
+          "idle_exit_code": 137,
+          "SizeRw_bytes": 38676045,
+          "cleanup_stage_exits_0": true
+        },
+        "originals_preserved": true,
+        "replay_after_failure_authorized": false
+      },
+      {
+        "Root_tool": "7165fd",
+        "Root_session": 86667,
+        "Root_terminal": "d9e8e5",
+        "actual_exit_code": 0,
+        "Root_outer_elapsed_seconds": 94.189175777,
+        "result": {
+          "sha256": "d2785c009972e4977b0208ed683a65dc01f414273c56b774ad6a29520b4417c6",
+          "bytes": 70665,
+          "state": "R8_PYTHON_VERIFY_DSO_AND_CPU_SMOKE_COMPLETED_NO_ACCEPTANCE",
+          "effective_exit_code": 0,
+          "elapsed_seconds": 94.09025989007205,
+          "terminal_signal": null
+        },
+        "finalization_stopped_marker_present": false,
+        "process_stages_actual_0": 61,
+        "guest_stages_actual_0": 8,
+        "earlier_guest_count_7_corrected_from_actual_rows": true,
+        "completed_component_scope": [
+          "Ordinary signed Ubuntu24.04 APT/Python-only",
+          "UID/GID65534 no-SDK evidence",
+          "Installed-prefix verify",
+          "Twenty ELF dependency/dpkg-owner/version checks",
+          "CPU smoke controls"
+        ],
+        "owned_container_final": {
+          "Running": false,
+          "PID": 0,
+          "OOMKilled": false,
+          "idle_exit_code": 137,
+          "SizeRw_bytes": 38676045,
+          "idle_exit_is_simulator_shutdown_proof": false
+        },
+        "output_entries": 138,
+        "output_allocated_bytes": 8785920,
+        "resource_floors_held": true,
+        "runtime_or_phase_acceptance_claimed": false
+      }
+    ],
+    "clean_retry_preparation": {
+      "state": "ACTUAL_CORRECTED_CLEAN_COMPONENT_PASSED",
+      "executor_sha256_prefix": "4fa5c479",
+      "guest_sha256_prefix": "b4cb3f92",
+      "independent_Source_review": "CLEAR",
+      "final_arguments_sha256_prefix": "0ec83885",
+      "prior_argument_draft_preserved": "451380f5",
+      "actual_interpreter_prefix_restored_before_run": true,
+      "frozen_product_Source_changed": false,
+      "actual_exit_code": 0
+    },
+    "installed_initial_admission": {
+      "SSD_bytes": 57541914624,
+      "SSD_GiB_approx": 53.59,
+      "required_initial_SSD_bytes": 68719476736,
+      "state": "INITIAL_SSD_CAPACITY_HELD",
+      "owner_free_or_add_to_GiB_request": 70,
+      "owner_response": null,
+      "new_eviction_performed": false,
+      "latest_available_GiB_approx": 53.5,
+      "latest_observation_scope": "Root latest approximate sample; exact prior sample retained separately."
+    },
+    "clean_environment_diagnostic": {
+      "Root_tool": "da88f0",
+      "Root_session": 78362,
+      "Root_terminal": "18aa8e",
+      "actual_exit_code": 0,
+      "elapsed_seconds": 12.021247508,
+      "result": {
+        "sha256_prefix": "925eb4f6",
+        "bytes": 22254
+      },
+      "stages_actual_0": 8,
+      "errors": [],
+      "signal": null,
+      "final_closure": true,
+      "stopped_sidecar_present": false,
+      "matched_exec_environment_observation": {
+        "name": "HOME",
+        "value": "/nonexistent",
+        "is_directory": false
+      },
+      "tmpfs_absence_scope": "Post-restart only, not a claim about the original failed-run state.",
+      "original_failed_assertion_traced": false
+    },
+    "clean_component_passed": true,
+    "whole_installation_or_application_acceptance": false,
+    "clean_component_retained_consistency": {
+      "state": "CLEAR",
+      "channel_metadata_cards": 122,
+      "channel_card_bytes": 481071,
+      "process_0": 61,
+      "guest_0": 8,
+      "actual_Source_package_output_owned_container_joins": "CLEAR",
+      "payload_or_workload_replayed": false
     }
   },
   "current_physics_v110": {
