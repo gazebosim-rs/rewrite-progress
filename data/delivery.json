@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T15:43:37.750523Z",
+  "as_of": "2026-12-12T16:08:33.033371Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-12T15:43:37.750523Z",
+    "updated_at": "2026-12-12T16:08:33.033371Z",
     "current": {
-      "title": "R10 normal verification is running",
+      "title": "R10 normal cycle has an observed test failure",
       "items": [
-        "R10 implementation, regression code and documentation are complete and independently reviewed. One required normal cycle is running on the frozen candidate.",
-        "The run has no final outcome. R10 still needs strict coverage, hosted CI and independent evidence audits before acceptance."
+        "One new native regression failed while the sole normal cycle continues. Its position-only contact matcher expected one record and found two; the failing shape is unknown.",
+        "The Source-reviewed correction preserves full-record witness multiplicity. It remains unapplied while the normal cycle collects the complete failure batch."
       ]
     },
     "done": [
@@ -23619,11 +23619,11 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the existing normal cycle and independently audit its actual retained evidence.",
-      "Publish the exact successful review head, complete hosted CI and independently audit its official evidence before R10 acceptance."
+      "Let the existing normal cycle finish and inspect every available failure.",
+      "Batch and independently review the affected correction, then complete the required checks and audits before R10 acceptance."
     ],
     "blocker": {
-      "text": "No current blocker. One normal cycle is active; R10 remains unqualified while required checks and evidence audits are pending.",
+      "text": "One regression assertion failed; the normal cycle is still active. Final outcome is unknown, and no correction or retry has been released.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a2f7c60732b9979513cd710400431530368bb91f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23778,7 +23778,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the sole active R10 normal verification cycle, then bind actual evidence for independent local audit, exact hosted CI and official audit before acceptance.",
+  "current_development_task": "Let the existing R10 normal cycle finish and inspect all available failures before batching the affected correction and required rerun.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57633,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T15:43:37.750523Z",
+  "updated_at": "2026-12-12T16:08:33.033371Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,7 +65767,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_FULL_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_NORMAL_ACTIVE_WITH_OBSERVED_TEST_FAILURE",
     "phase": "R10",
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "implementation_started": true,
@@ -65777,8 +65777,8 @@
     "actual_exit_code": null,
     "accepted": false,
     "heavy_job_active": true,
-    "current_outcome": "The complete R10 implementation, regression and documentation batch is independently Source-reviewed. One full normal cycle is active; no final outcome or R10 acceptance is known.",
-    "remaining": "Finish the existing normal cycle, then independent local evidence audit, exact review publication and hosted CI, followed by independent official evidence audit before R10 acceptance.",
+    "current_outcome": "The sole normal cycle remains active with one observed new native regression failure. Headless Cargo continues with --no-fail-fast; final normal and parent outcomes are unknown.",
+    "remaining": "Collect the complete available failure batch after actual retirement, then implement and independently review the affected correction before the required rerun. No successor tree or commit is selected.",
     "prior_accepted_R2_R9_verification": {
       "state": "R2_R9_ACCEPTED_OWNER_EXCEPTION_R10_SELECTED_ONLY",
       "tree": "a0162a34290178a8910d4be8a6190285a8ce6d7b",
@@ -68079,7 +68079,42 @@
         "sha256": "29634fb1970b5b36cc70b64dd7082afad54027a025edab772341cbdbe9154961",
         "bytes": 15602
       },
-      "progress_scope": "Both development Clippy configurations finished in 66 seconds and 53.80 seconds without errors; coverage binaries are compiling. This is progress, not a completed normal result."
+      "progress_scope": "Root’s latest retained observation: primary completed with exactly one failed target, contact_geometry_parts; the CLI group is running. All four new contact wire cases were observed passed. Final normal and parent outcomes remain unknown."
+    },
+    "observed_failure": {
+      "observed_at": "2026-12-12T16:07:00Z",
+      "case": "rounded_child_primitives_keep_native_axis_transforms_and_opposite_normals",
+      "source_file": "crates/gz-physics-rapier/tests/contact_geometry_parts.rs",
+      "line": 439,
+      "assertion": "Position-only opposite-contact matches.len()",
+      "expected": 1,
+      "actual": 2,
+      "failing_shape": null,
+      "failure_scope": "One new test assertion; not a demonstrated product geometry defect.",
+      "new_case_observations": {
+        "native_passed": 9,
+        "native_failed": 1,
+        "scene_passed": 6,
+        "scene_failed": 0,
+        "wire_outcome": "All four new cases observed passed; partial cycle observation only.",
+        "wire_passed": 4,
+        "wire_failed": 0
+      },
+      "observations_are_partial": true
+    },
+    "correction_preparation": {
+      "state": "SOURCE_CORRECTION_COPY_CLEAR_HELD",
+      "diagnosis": "Raw contact geometry does not guarantee unique coordinates. Matching by position alone loses witness multiplicity.",
+      "proposed_oracle": "Exact full-record reversed multiset bijection, consuming one match per witness and requiring no unmatched records.",
+      "production_deduplication_or_tolerance_change": false,
+      "awaiting_complete_failure_batch_and_retirement": true,
+      "successor_tree": null,
+      "successor_commit": null,
+      "independent_source_review": "CLEAR",
+      "source_sha256_prefix": "42a60587",
+      "frozen_product_edits_or_retry_applied": false,
+      "source_diff_sha256_prefix": "7dd09131",
+      "application_scope": "The active frozen Source is unchanged; no retry has started. Apply only after retirement and complete failure review."
     }
   },
   "current_R2_R9_closeout": {
