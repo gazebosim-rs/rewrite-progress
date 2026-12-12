@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-12T15:19:29.015639Z",
+  "updated_at": "2026-12-12T15:43:37.750523Z",
   "state": "active",
-  "summary": "R10 compound contact attribution is in development across native, scene and wire tracks. Source review and required qualification remain pending; accepted R2\u2013R9 evidence stays preserved.",
+  "summary": "R10 code, regressions and documentation are complete and independently reviewed. One normal verification cycle is running; its outcome and R10 acceptance remain pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "R10",
-      "title": "Compound contact attribution in development",
-      "detail": "Three independent tracks cover native child identity/geometry, scene admission and immutable collision mapping, and canonical two-sensor wire publication. Code, meaningful regressions and docs precede whole independent review and the final required checks."
+      "title": "R10 normal verification running",
+      "detail": "The complete native, scene and canonical wire batch is frozen at tree 800c4a3b over accepted Main a2f7c607. One normal cycle is active. Both Clippy configurations finished; no final result is known. Local and official evidence audits and exact hosted CI remain required."
     }
   ],
   "accepted_slices": [
@@ -1030,9 +1030,9 @@
     }
   ],
   "remaining": [
-    "Complete the bounded R10 implementation, meaningful regressions, documentation and independent Source review.",
-    "Run normal/strict coverage, exact hosted CI and independent local/official audits before R10 acceptance.",
-    "Preserve the closed R2\u2013R9 browser exception and failures; the whole 2.0 milestone remains open."
+    "Finish the existing normal cycle and independently audit its actual retained evidence.",
+    "Publish the exact successful review head and complete hosted CI plus independent official evidence audit before R10 acceptance.",
+    "Preserve accepted R2\u2013R9 and its phase-only browser exception; the whole 2.0 milestone remains open."
   ],
   "blockers": [],
   "plan_status": {
@@ -29016,7 +29016,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Implement R10 compound contact attribution: native child geometry, immutable scene identity and two canonical sensor streams; complete Source review before the final verification cycle.",
+  "current_development_task": "Finish the sole active R10 normal verification cycle, then bind actual evidence for independent local audit, exact hosted CI and official audit before acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42625,18 +42625,18 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_IMPLEMENTATION_ACTIVE_NOT_QUALIFIED",
+    "state": "R10_FULL_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
     "phase": "R10",
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "implementation_started": true,
-    "implementation_complete": false,
-    "independent_source_review_complete": false,
-    "checks_run": false,
+    "implementation_complete": true,
+    "independent_source_review_complete": true,
+    "checks_run": true,
     "actual_exit_code": null,
     "accepted": false,
-    "heavy_job_active": false,
-    "current_outcome": "Independent native, scene and canonical wire authors are implementing and writing regressions. No product checks, qualification or publication have run for R10.",
-    "remaining": "Complete implementation/regressions/docs and independent Source review, then one consolidated required verification cycle; correct actual failures in a batch.",
+    "heavy_job_active": true,
+    "current_outcome": "The complete R10 implementation, regression and documentation batch is independently Source-reviewed. One full normal cycle is active; no final outcome or R10 acceptance is known.",
+    "remaining": "Finish the existing normal cycle, then independent local evidence audit, exact review publication and hosted CI, followed by independent official evidence audit before R10 acceptance.",
     "prior_accepted_R2_R9_verification": {
       "state": "R2_R9_ACCEPTED_OWNER_EXCEPTION_R10_SELECTED_ONLY",
       "tree": "a0162a34290178a8910d4be8a6190285a8ce6d7b",
@@ -44908,6 +44908,36 @@
         "Main_automatic_CI_claimed": false,
         "semantic_version_tag_or_new_release_created": false
       }
+    },
+    "tree": "800c4a3b52f87cfcb39b919f861046826fc281d4",
+    "parent": "a2f7c60732b9979513cd710400431530368bb91f",
+    "commit": null,
+    "changed_paths": 22,
+    "passed": null,
+    "normal": {
+      "state": "IN_PROGRESS",
+      "released_once": true,
+      "released_at": "2026-12-12T15:38:53.068118Z",
+      "launch_actual_exit_code": 0,
+      "launch_exit_scope": "Launch only; not the controller or qualification result.",
+      "supervisor_pid": 1560381,
+      "supervisor_start_ticks": 147518903,
+      "controller_pid": 1560389,
+      "controller_start_ticks": 147518907,
+      "controller_direct_parent_pid": 1560381,
+      "controller_actual_exit_code": null,
+      "parent_actual_exit_code": null,
+      "final_result_observed": false,
+      "source_review": "CLEAR",
+      "controller_source": {
+        "sha256": "bf572d8bd67c2c4b09e9b142ca3985bb8250b5945b88bc0e50c4568cb1aa735f",
+        "bytes": 9169
+      },
+      "supervisor_source": {
+        "sha256": "29634fb1970b5b36cc70b64dd7082afad54027a025edab772341cbdbe9154961",
+        "bytes": 15602
+      },
+      "progress_scope": "Both development Clippy configurations finished in 66 seconds and 53.80 seconds without errors; coverage binaries are compiling. This is progress, not a completed normal result."
     }
   },
   "current_physics_v110": {
@@ -44974,8 +45004,9 @@
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "selection_only": false,
     "implementation_started": true,
-    "implementation_complete": false,
-    "checks_run": false,
-    "accepted": false
+    "implementation_complete": true,
+    "checks_run": true,
+    "accepted": false,
+    "independent_source_review_complete": true
   }
 }
