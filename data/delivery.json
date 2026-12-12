@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T02:00:56.417706Z",
+  "as_of": "2026-12-12T05:30:15.368793Z",
   "execution_state": "active",
   "current_phase": "R2",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23441,13 +23441,13 @@
   "current_delivery_group": "Next-major release: integrated robot application capabilities",
   "current_development_phase": "R9",
   "board": {
-    "updated_at": "2026-12-12T02:00:56.417706Z",
+    "updated_at": "2026-12-12T05:30:15.368793Z",
     "current": {
-      "title": "Hosted checks running; package inputs prepared",
+      "title": "Package assembly and audit passed; install checks next",
       "items": [
-        "Local tests, strict coverage and the independent evidence audit passed on commit a2f7c607. Earlier failed runs remain preserved.",
-        "The current wire client passed its proof against released 1.0. The provisional package build produced all 20 tools; independent checks confirmed its retained evidence.",
-        "Hosted CI is running on the exact commit. Its evidence audit must pass before package assembly, clean installation and live application checks. The package is not yet qualified."
+        "Exact hosted checks, original collection and the corrected official evidence audit passed on a2f7c607. Both earlier audit method failures remain preserved; no product or CI rerun.",
+        "Package assembly and relocation commands passed, followed by the independent CPU/viewer package audit. Archive, manifest, Source, payload and notice inputs closed unchanged; no workload was replayed.",
+        "Clean Ubuntu installation, installed controls and real browser/application checks are next. No installation or live application pass is claimed, and no phase or release is accepted."
       ]
     },
     "done": [
@@ -23455,11 +23455,11 @@
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main."
     ],
     "next": [
-      "Finish exact whole CI and independent original official DATA before any package assembly.",
-      "Audit actual assembled/relocated package, then prove clean install, installed controls, browser/lifecycle/application behavior before acceptance."
+      "Prove clean Ubuntu installation on the actual audited package, then retain independent installation evidence.",
+      "Complete installed controls and real browser/application behavior with clean lifecycle closure before acceptance."
     ],
     "blocker": {
-      "text": "Hosted checks are still running. Their evidence audit must pass before package assembly and installation/application checks. The provisional package inputs passed their retained checks; the package is not yet qualified.",
+      "text": "Package assembly and independent DATA audit passed. Clean Ubuntu installation and installed control/browser/application proof remain pending. Both failed audit methods stay failed; no acceptance.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48911722594"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23614,7 +23614,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Complete exact active CI48911722594 and original official DATA before assembly; provisional inputs and baseline passed, but package/install/application acceptance remains pending.",
+  "current_development_task": "Complete clean Ubuntu installation and installed control/browser/application proof after package DATA pass. Preserve failed methods and exact own-stage evidence; no acceptance yet.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57469,7 +57469,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T02:00:56.417706Z",
+  "updated_at": "2026-12-12T05:30:15.368793Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65603,7 +65603,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "NORMAL_LOCAL_BASELINE_AND_PROVISIONAL_INPUTS_PASSED_HOSTED_ACTIVE",
+    "state": "HOSTED_OFFICIAL_ASSEMBLY_PACKAGE_DATA_PASSED_INSTALL_APPLICATION_PENDING",
     "tree": "a0162a34290178a8910d4be8a6190285a8ce6d7b",
     "parent": "acf8a38e36c622e0e3a1dea744a89852220c80c7",
     "source_files": 4415,
@@ -65633,8 +65633,8 @@
       "standalone_tests_started": false,
       "required_full_retry_started": true
     },
-    "current_outcome": "Normal/local DATA, fresh immutable1.0 client baseline and current-source provisional20-ELF build inputs passed. Baseline and build retained consistency CLEAR. Exact CI48911722594 remains in_progress. Official DATA must pass before assembly; no package/install/application/phase acceptance.",
-    "remaining": "Complete exact whole hosted CI and original official DATA before assembly, then package DATA, clean installation and installed control/browser/application proof. Keep provisional inputs unqualified and preserve every failed original.",
+    "current_outcome": "Exact hosted/collection/official DATA, assembly/relocation commands and independent CPU/viewer package DATA passed on a2f7c607/tree a016. Both failed official audit methods remain preserved. Clean Ubuntu installation, installed controls and real browser/application proof remain pending; no phase or release acceptance.",
+    "remaining": "Complete clean Ubuntu installation and installed control/browser/application proofs with real lifecycle closure before acceptance. Preserve both failed audit methods and all original failures; no transfer.",
     "prior_failed_normal": {
       "state": "GROUPED_RENDERER_NORMAL_FAILED_PYTHON_CONTROL",
       "tree": "5267608d8e0d72e10843109c59b18525acd48d4e",
@@ -66949,11 +66949,24 @@
       "ref": "review/next-major-r2-r9-renderer-groups",
       "event": "push",
       "created_at": "2026-12-12T01:16:47Z",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/48911722594",
       "dispatch_invoked": false,
-      "latest_Root_observation": "fc207f"
+      "latest_Root_observation": "fc207f",
+      "updated_at": "2026-12-12T04:26:09Z",
+      "Root_observation_tool": "93b904",
+      "Root_observation_heartbeat_UTC": "04:52",
+      "core_job": {
+        "id": 150428522922,
+        "conclusion": "success",
+        "completed_at": "2026-12-12T04:26:08Z"
+      },
+      "renderer_job": {
+        "id": 150428523302,
+        "conclusion": "success",
+        "completed_at": "2026-12-12T02:22:07Z"
+      }
     },
     "ordinary_profile_results": {
       "headless": {
@@ -67100,6 +67113,209 @@
         "current_normal_local_and_final_closure": "CLEAR",
         "invocation_reaped_fields_present": false,
         "workload_replayed": false
+      }
+    },
+    "official_originals_collection": {
+      "Source_sha256_prefix": "9837d443",
+      "Root_tool": "f9e493",
+      "Root_session": 10002,
+      "Root_terminal": "96cc1a0",
+      "state": "NEXT_MAJOR_INTEGRATED_HOSTED_ORIGINALS_COLLECTED",
+      "actual_exit_code": 0,
+      "result": {
+        "sha256": "8963c06546ddaee6d9d9757f8ad854b6aa462b513831cca3a77ab4929e816e2b",
+        "bytes": 39324
+      },
+      "elapsed_seconds": 316.6003712019883,
+      "requests_typed_0_reaped": 26,
+      "stopped_marker_present": false,
+      "exact_run_head_Main": true,
+      "ZIP_original_bytes": {
+        "source": 114510604,
+        "jobs": 122804,
+        "core": 1007282150,
+        "companion": 444090877
+      },
+      "original_ZIPs_retained_RAM_and_SSD": true,
+      "collector_is_official_qualification": false
+    },
+    "official_DATA": {
+      "Root_tool": "84d44b",
+      "Root_session": 7755,
+      "Root_terminal": "7ea68e0",
+      "actual_exit_code": 0,
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "elapsed_seconds": 123.45343170990236,
+      "result": {
+        "sha256": "0236ce2290c7914472e3331ae7c28c182e9b08b7170d9770316c58e30e6afe44",
+        "bytes": 4396923
+      },
+      "errors": [],
+      "signal": null,
+      "stopped_sidecar_present": false,
+      "commands_actual_0_returned_reaped": 34,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_full_custody": true,
+      "core_RAW_counts": [
+        1454,
+        1869,
+        57,
+        169
+      ],
+      "companion_RAW_counts": [
+        1870
+      ],
+      "all_byte_exact_once": true,
+      "product_tests_CI_collector_rerun": false,
+      "independent_retained_consistency": {
+        "state": "CLEAR",
+        "cards": 75,
+        "card_bytes": 5006302,
+        "Source_CI_five_merge_bindings_exact": true,
+        "ZIP_or_RAW_replayed": false
+      }
+    },
+    "assembly": {
+      "Root_tool": "267e60",
+      "Root_session": 76225,
+      "Root_terminal": "0c5ef0",
+      "Source_sha256_prefix": "7241dbab",
+      "Source_16_argument_review": "CLEAR",
+      "actual_exit_code": 0,
+      "state": "MIGRATION_PACKAGE_ASSEMBLED_RELOCATED_PENDING_INDEPENDENT_DATA",
+      "elapsed_seconds": 89.58928166795522,
+      "result": {
+        "sha256": "29209eb6e30e38bf558bfd697265384aeff0a36bcb63efbd6230cf07f94ef219",
+        "bytes": 11616
+      },
+      "error": null,
+      "final_errors": [],
+      "signal": null,
+      "capacity_faults": [],
+      "stages_actual_0_reaped": 4,
+      "stage_names": [
+        "assemble",
+        "assembled verify",
+        "extract",
+        "relocated verify"
+      ],
+      "finalization_stopped": false,
+      "archive": {
+        "sha256": "ccf7173c043447b9309563a8490279725d80e763ec15d10525c00f8a0404ab7e",
+        "bytes": 192620658,
+        "mode": 436
+      },
+      "archive_name": "gz-preview-local-cpu-viewer-linux-x86_64.tar.gz",
+      "manifest": {
+        "sha256": "08855f27e471db3d073ed82800ae3ea6d4d20552d875899771e71df359bbc190",
+        "bytes": 658548,
+        "mode": 420
+      },
+      "independent_package_DATA": null,
+      "clean_install_or_application_pass_claimed": false
+    },
+    "official_audit_attempts": [
+      {
+        "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+        "Root_tool": "9912b9",
+        "Source_sha256_prefix": "fbf5",
+        "actual_exit_code": 1,
+        "elapsed_seconds": 0.0072085619904100895,
+        "result": {
+          "sha256": "7dad48e7f4cd155d7320fd5631909bd0bd41bbbe996cf1603e30de5f52d05632",
+          "bytes": 2563
+        },
+        "stopped_marker": {
+          "sha256_prefix": "4711e5e6",
+          "bytes": 97
+        },
+        "error": "ValueError: Collector Source path differs",
+        "failure_class": "Audit procedure Source-path binding, not product/CI defect",
+        "expected_relative_source": "collect-hosted.py in artifact root",
+        "actual_relative_source": "renderer-grouping-prepared-audits/collect-hosted.py",
+        "collector_source_sha256_prefix": "9837d443",
+        "commands": [],
+        "RAW_comparisons": [],
+        "companion_RAW_comparisons": [],
+        "extraction_performed": false,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0,
+        "originals_preserved": true
+      },
+      {
+        "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+        "Root_tool": "8aeb8d",
+        "Root_session": 79338,
+        "Root_terminal": "109ee9",
+        "Source_sha256_prefix": "5b404945",
+        "actual_exit_code": 1,
+        "elapsed_seconds": 84.66250159800984,
+        "result": {
+          "sha256": "05ec81fc2c2fea4cbccc0cf4be18fc01f8fba54b3088d62989ed5861600be751",
+          "bytes": 3150355
+        },
+        "stopped_marker_sha256_prefix": "c2872d27",
+        "error": "ValueError('current Source differs from executed Source')",
+        "failure_class": "Procedure used local numeric-mode context for CI execution; no Source byte change or product defect.",
+        "commands_recorded": 14,
+        "RAW_comparisons": [],
+        "companion_RAW_comparisons": [],
+        "originals_preserved": true
+      }
+    ],
+    "official_audit_correction": {
+      "state": "COMPLETE_STATIC_BATCH_SOURCE_CLEAR_ACTUAL_CORRECTED_PASS",
+      "Source_sha256": "a4dd788cd49494ac27f8c725360f559c5cab11f372587d6c0026c1da7ea3094a",
+      "Source_bytes": 101375,
+      "tracked_wire_Source_cards_exact": 37,
+      "retained_snapshot_cards_exact": 39,
+      "Source_context": "Authenticated decoded CI Source and exact reader AST from that Source; unchanged retained validator.",
+      "strict_numeric_modes_cards_retention_and_current_Root_closure_preserved": true,
+      "chmod_normalization_aliases_or_product_replay": false,
+      "collector_test_or_CI_retry": false
+    },
+    "package_DATA": {
+      "Root_tool": "949c48",
+      "Root_session": 71904,
+      "Root_terminal": "db2c2b",
+      "state": "INDEPENDENT_R8_CPU_VIEWER_PACKAGE_DATA_CLEAR",
+      "actual_exit_code": 0,
+      "elapsed_seconds": 23.489746236009523,
+      "result": {
+        "sha256": "a9bfdbc0cdd9c1e71003a45f1ad087de67794530292a0ed5bf8486b4e9aff954",
+        "bytes": 186569
+      },
+      "errors": [],
+      "signal": null,
+      "stopped_sidecar_present": false,
+      "full_pre_post_source_payload_notice_input_closure": true,
+      "auditor_source": {
+        "sha256": "ebe370af217926b74ad7bb33462f08862c2ca37317a1e742159a671e62e7874c",
+        "bytes": 77707,
+        "mode": 436
+      },
+      "manifest_sha256": "08855f27e471db3d073ed82800ae3ea6d4d20552d875899771e71df359bbc190",
+      "archive": {
+        "sha256": "ccf7173c043447b9309563a8490279725d80e763ec15d10525c00f8a0404ab7e",
+        "bytes": 192620658,
+        "mode": 436
+      },
+      "payload_inventory_sha256": "2f1a406cb411e354eb092c99cb3a8181af33f51c2bd6f70f36faa0466398cd94",
+      "ELFs": 20,
+      "viewer_commit": "c40418cd85e21db2bd0271919c90eda0c1184ece",
+      "extraction_recompression_or_workload_replayed": false,
+      "runtime_or_legal_compliance_claimed": false,
+      "independent_retained_consistency": {
+        "state": "CLEAR",
+        "ELFs": 20,
+        "viewer_files": 6,
+        "notice_extras": 229,
+        "selected_packages": 750,
+        "payload_files": 2625,
+        "payload_directories": 1189,
+        "current_Source_Root_actual_qualification_assembly_manifest_build_joins": "CLEAR",
+        "workload_or_rehash_replayed": false,
+        "runtime_legal_or_acceptance_claimed": false
       }
     }
   }
