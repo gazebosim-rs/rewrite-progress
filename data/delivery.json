@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T15:19:29.015639Z",
+  "as_of": "2026-12-12T15:43:37.750523Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -21918,9 +21918,10 @@
       "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
       "selection_only": false,
       "implementation_started": true,
-      "implementation_complete": false,
-      "checks_run": false,
-      "accepted": false
+      "implementation_complete": true,
+      "checks_run": true,
+      "accepted": false,
+      "independent_source_review_complete": true
     }
   ],
   "later_work": "Continue directly to the next useful named increment after accepting a phase while retained work remains. Each is bounded to at most five working days including independent review and mandatory checks. Independent increments may share a parallel source wave with one integrator. Full rewrite compatibility remains separate from accepted phase counts.",
@@ -23603,13 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-12T15:19:29.015639Z",
+    "updated_at": "2026-12-12T15:43:37.750523Z",
     "current": {
-      "title": "R10 compound contact attribution in development",
+      "title": "R10 normal verification is running",
       "items": [
-        "Native, scene and wire tracks are active in isolated worktrees from accepted Main a2f7c607. No product tests or qualification have run for R10.",
-        "Scope: Rapier f64, up to two primitive collisions per link and two contact sensors, correct child identities and geometry, existing demand/rate/reset/removal behavior.",
-        "Authors are completing code, meaningful regressions and documentation before whole independent Source review and one consolidated required check cycle."
+        "R10 implementation, regression code and documentation are complete and independently reviewed. One required normal cycle is running on the frozen candidate.",
+        "The run has no final outcome. R10 still needs strict coverage, hosted CI and independent evidence audits before acceptance."
       ]
     },
     "done": [
@@ -23619,11 +23619,11 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Integrate and independently review the complete native, scene and wire batch; correct findings together.",
-      "Run normal hooks, strict coverage, exact hosted CI and independent local/official audits before R10 acceptance."
+      "Finish the existing normal cycle and independently audit its actual retained evidence.",
+      "Publish the exact successful review head, complete hosted CI and independently audit its official evidence before R10 acceptance."
     ],
     "blocker": {
-      "text": "No current blocker. R10 implementation is in progress and remains unqualified. The prior R2–R9 browser exception stays limited to that closed phase.",
+      "text": "No current blocker. One normal cycle is active; R10 remains unqualified while required checks and evidence audits are pending.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a2f7c60732b9979513cd710400431530368bb91f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23778,7 +23778,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Implement R10 compound contact attribution: native child geometry, immutable scene identity and two canonical sensor streams; complete Source review before the final verification cycle.",
+  "current_development_task": "Finish the sole active R10 normal verification cycle, then bind actual evidence for independent local audit, exact hosted CI and official audit before acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57633,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T15:19:29.015639Z",
+  "updated_at": "2026-12-12T15:43:37.750523Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,18 +65767,18 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_IMPLEMENTATION_ACTIVE_NOT_QUALIFIED",
+    "state": "R10_FULL_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
     "phase": "R10",
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "implementation_started": true,
-    "implementation_complete": false,
-    "independent_source_review_complete": false,
-    "checks_run": false,
+    "implementation_complete": true,
+    "independent_source_review_complete": true,
+    "checks_run": true,
     "actual_exit_code": null,
     "accepted": false,
-    "heavy_job_active": false,
-    "current_outcome": "Independent native, scene and canonical wire authors are implementing and writing regressions. No product checks, qualification or publication have run for R10.",
-    "remaining": "Complete implementation/regressions/docs and independent Source review, then one consolidated required verification cycle; correct actual failures in a batch.",
+    "heavy_job_active": true,
+    "current_outcome": "The complete R10 implementation, regression and documentation batch is independently Source-reviewed. One full normal cycle is active; no final outcome or R10 acceptance is known.",
+    "remaining": "Finish the existing normal cycle, then independent local evidence audit, exact review publication and hosted CI, followed by independent official evidence audit before R10 acceptance.",
     "prior_accepted_R2_R9_verification": {
       "state": "R2_R9_ACCEPTED_OWNER_EXCEPTION_R10_SELECTED_ONLY",
       "tree": "a0162a34290178a8910d4be8a6190285a8ce6d7b",
@@ -68050,6 +68050,36 @@
         "Main_automatic_CI_claimed": false,
         "semantic_version_tag_or_new_release_created": false
       }
+    },
+    "tree": "800c4a3b52f87cfcb39b919f861046826fc281d4",
+    "parent": "a2f7c60732b9979513cd710400431530368bb91f",
+    "commit": null,
+    "changed_paths": 22,
+    "passed": null,
+    "normal": {
+      "state": "IN_PROGRESS",
+      "released_once": true,
+      "released_at": "2026-12-12T15:38:53.068118Z",
+      "launch_actual_exit_code": 0,
+      "launch_exit_scope": "Launch only; not the controller or qualification result.",
+      "supervisor_pid": 1560381,
+      "supervisor_start_ticks": 147518903,
+      "controller_pid": 1560389,
+      "controller_start_ticks": 147518907,
+      "controller_direct_parent_pid": 1560381,
+      "controller_actual_exit_code": null,
+      "parent_actual_exit_code": null,
+      "final_result_observed": false,
+      "source_review": "CLEAR",
+      "controller_source": {
+        "sha256": "bf572d8bd67c2c4b09e9b142ca3985bb8250b5945b88bc0e50c4568cb1aa735f",
+        "bytes": 9169
+      },
+      "supervisor_source": {
+        "sha256": "29634fb1970b5b36cc70b64dd7082afad54027a025edab772341cbdbe9154961",
+        "bytes": 15602
+      },
+      "progress_scope": "Both development Clippy configurations finished in 66 seconds and 53.80 seconds without errors; coverage binaries are compiling. This is progress, not a completed normal result."
     }
   },
   "current_R2_R9_closeout": {
@@ -68107,8 +68137,9 @@
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "selection_only": false,
     "implementation_started": true,
-    "implementation_complete": false,
-    "checks_run": false,
-    "accepted": false
+    "implementation_complete": true,
+    "checks_run": true,
+    "accepted": false,
+    "independent_source_review_complete": true
   }
 }
