@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-12T17:47:37.441131Z",
+  "as_of": "2026-12-12T18:15:52.384664Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-12T17:47:37.441131Z",
+    "updated_at": "2026-12-12T18:15:52.384664Z",
     "current": {
-      "title": "R10 normal verification is running",
+      "title": "All 21 new R10 cases passed; full normal is running",
       "items": [
-        "One R10 normal cycle is running on the independently reviewed rounded-contact test and guide correction. Its final result and future commit are unknown.",
-        "Both earlier failed attempts remain preserved. The new oracle checks complete native witnesses and independent authored geometry; production code and accepted tolerances are unchanged."
+        "All 21 new R10 cases passed in the current run: 11 native, six Scene and four wire. Both prior failed attempts remain preserved.",
+        "The full normal cycle is still running. Strict coverage, independent local and official audits and exact hosted CI remain required; R10 is not accepted."
       ]
     },
     "done": [
@@ -23619,11 +23619,11 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the existing normal cycle and independently audit its actual successful evidence.",
+      "Finish the existing full normal and strict coverage cycle and audit its actual successful evidence.",
       "Publish the exact successful review head, complete hosted CI and independently audit official evidence before R10 acceptance."
     ],
     "blocker": {
-      "text": "No current blocker. One normal cycle is active; required coverage, local DATA, exact hosted CI and official DATA remain pending before R10 acceptance.",
+      "text": "No current blocker. All 21 new cases were observed passed, but the full normal cycle and required evidence gates remain pending.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a2f7c60732b9979513cd710400431530368bb91f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23778,7 +23778,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the sole active R10 normal on the reviewed rounded-contact oracle successor, then bind actual successful evidence for mandatory local and official audits and exact hosted CI.",
+  "current_development_task": "Finish the active R10 full normal and strict coverage cycle; after actual success, complete independent local DATA, exact hosted CI and official DATA before acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57633,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-12T17:47:37.441131Z",
+  "updated_at": "2026-12-12T18:15:52.384664Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,7 +65767,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_ROUNDED_ORACLE_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_NORMAL_ACTIVE_ALL_21_NEW_CASES_OBSERVED_PASSED",
     "phase": "R10",
     "basis_commit": "a2f7c60732b9979513cd710400431530368bb91f",
     "tree": "37d28db1c4d3f536f0af0d90c51df11b50ecbba8",
@@ -65778,7 +65778,7 @@
     "accepted": false,
     "checks_run": true,
     "heavy_job_active": true,
-    "current_outcome": "One normal cycle is active on the independently reviewed rounded-contact oracle successor. Actual final normal and parent results and future commit remain unknown; both earlier failed cycles remain preserved.",
+    "current_outcome": "All 21 new R10 regression cases were observed passed in this same current normal: 11 native, six Scene and four wire. Final normal and parent results and future commit remain unknown; full qualification and acceptance are pending.",
     "remaining": "Finish the existing normal cycle. After actual success, bind independent local DATA, publish the exact review head, complete hosted CI and independently audit official DATA before R10 acceptance.",
     "successor_preparation": {
       "state": "ACTUAL_NORMAL_LAUNCHED",
@@ -65787,7 +65787,6 @@
       "private_test_source_sha256_prefix": "d0893745",
       "guide_sha256_prefix": "d7470c65",
       "authored_new_regression_cases": 21,
-      "authored_case_count_is_not_executed_passes": true,
       "independent_source_review": "CLEAR",
       "production_change": false,
       "accepted_tests_and_tolerances_preserved": true,
@@ -65833,7 +65832,8 @@
         "sha256": "15fa2cd39fa403dee1f7e15306fc4a4406b5d764b6fd1bebc965a03551afaf2f",
         "bytes": 15616
       },
-      "launch_exit_scope": "Launch only; not a normal or qualification result."
+      "launch_exit_scope": "Launch only; not a normal or qualification result.",
+      "case_results_do_not_establish_full_qualification": true
     },
     "prior_second_normal": {
       "state": "R10_SECOND_NORMAL_RETIRED_FAILED_DEPTH_ORACLE",
@@ -68512,7 +68512,22 @@
         "initial_resource_floors_passed": true,
         "target_identity_and_Cargo_locks_rechecked": true,
         "fresh_Main_and_all_22_Source_cards_rechecked": true
-      }
+      },
+      "progress_scope": "Instrumented build completed in 9m35s. All 11 new native, six Scene and four exact compound-contact wire cases were observed OK in this run. The primary group is still finishing; final normal and parent results remain absent."
+    },
+    "observed_new_regression_cases": {
+      "native_passed": 11,
+      "Scene_passed": 6,
+      "wire_passed": 4,
+      "total_passed": 21,
+      "FAILED_lines_observed": false,
+      "same_current_run": true,
+      "Root_observations": [
+        "2e376c",
+        "0cc49d"
+      ],
+      "instrumented_build_displayed_duration": "9m35s",
+      "scope": "Observed individual case results only; the primary group is still finishing, and remaining groups, strict coverage, renderer, full normal, hosted CI and audits are not accepted."
     }
   },
   "current_R2_R9_closeout": {
