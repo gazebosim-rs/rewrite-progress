@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-13T01:41:37Z",
+  "updated_at": "2026-12-13T02:07:08.843037Z",
   "state": "active",
-  "summary": "One R10 normal is active on the reviewed input-generation candidate. Final results and commit remain unknown; five failed runs and the separate cancellation are preserved.",
+  "summary": "R10 headless runtime and strict production coverage passed. Renderer verification is active; final normal and parent outcomes and the future commit remain unknown. R10 is not accepted.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "R10",
-      "title": "R10 corrected normal running",
-      "detail": "Implementation, regressions, documentation and all six procedures are independently Source CLEAR for tree cbba7435 over Main 574f78e2. The three-route reset-generation check is readiness, not command delivery or a proven cure. Final outcomes remain unknown."
+      "title": "R10 renderer verification running",
+      "detail": "Headless runtime groups, pressure 2/0, measured-scene 1/0 and strict production coverage passed on tree cbba7435 over Main 574f78e2. Python 415 passed. Renderer remains active in the same normal; no final normal or independent qualification is claimed."
     },
     {
       "id": "PHYSICS-TOUCHDOWN",
@@ -1040,9 +1040,9 @@
     }
   ],
   "remaining": [
-    "Finish the existing normal and bind its actual successful commit, packet and counts.",
+    "Finish the same renderer/full normal and bind its actual successful commit, packet and counts.",
     "After normal success, complete local DATA and exact hosted CI, then collection and independent official DATA before acceptance.",
-    "Preserve all five failed attempts, the separate cancelled run and accepted history."
+    "Preserve all five failed attempts, the separate cancellation and unresolved warning diagnostics."
   ],
   "blockers": [],
   "plan_status": {
@@ -29026,7 +29026,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Finish the sole active R10 input-generation normal, then bind successful evidence for local DATA, exact hosted CI and official DATA before acceptance.",
+  "current_development_task": "Finish the active R10 renderer/full normal, then bind actual successful evidence for local DATA, exact hosted CI and official DATA before acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42635,7 +42635,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_INPUT_GENERATION_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_HEADLESS_COMPONENT_PASSED_RENDERER_ACTIVE_NORMAL_UNKNOWN",
     "phase": "R10",
     "basis_commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "parent": "574f78e2c50acf74fd1d20de774fb63a52383eff",
@@ -42649,8 +42649,8 @@
     "implementation_complete": true,
     "independent_source_review_complete": true,
     "heavy_job_active": true,
-    "current_outcome": "One normal cycle is active on the reviewed reset input-generation candidate. Final normal and parent outcomes and the future commit are unknown. Five failed attempts and the separate cancellation remain preserved.",
-    "remaining": "Finish the existing normal. After actual success, bind local DATA and exact review-ref hosted CI, then collection and independent official DATA before Main acceptance.",
+    "current_outcome": "All headless runtime groups, pressure cases, measured-scene replay and strict production coverage passed. Renderer verification is active in the same normal. Final normal and parent outcomes and the future commit remain unknown.",
+    "remaining": "Finish the existing renderer/full normal. After actual normal success, bind independent local DATA and exact review-ref hosted CI, then collection and official DATA before Main acceptance.",
     "source_review": {
       "complete_implementation_regressions_docs": "CLEAR",
       "all_six_bound_maintained_procedures": "CLEAR",
@@ -42687,7 +42687,8 @@
       "controller_started_receipt": {
         "sha256": "50b7402e6aa1cfefb270889cff63569784cb0454a0c454a37dd4b88d340139ac",
         "bytes": 757
-      }
+      },
+      "progress_scope": "Headless component passed; renderer active. Final normal and parent outcomes and future commit remain unknown."
     },
     "prior_failed_normal": {
       "state": "R10_FIFTH_NORMAL_RETIRED_FAILED_CANONICAL_WRENCH_ADMISSION",
@@ -46249,6 +46250,67 @@
           }
         }
       }
+    },
+    "headless_component": {
+      "state": "PASSED_COMPONENT_ONLY",
+      "all_runtime_groups_passed": true,
+      "pressure": {
+        "passed": 2,
+        "failed": 0,
+        "elapsed_seconds": 804.27
+      },
+      "measured_scene": {
+        "passed": 1,
+        "failed": 0,
+        "elapsed_seconds": 0.29
+      },
+      "Python": {
+        "passed": 415,
+        "elapsed_seconds": 61.492
+      },
+      "production_coverage": {
+        "actual_production_not_registered_summary": true,
+        "strict_workspace_and_every_production_crate_lines_regions_and_changed_lines_passed": true,
+        "workspace": {
+          "lines_covered": 102929,
+          "lines_total": 106502,
+          "regions_covered": 164711,
+          "regions_total": 171974,
+          "changed_lines_covered": 348,
+          "changed_lines_total": 352
+        },
+        "native": {
+          "lines_covered": 33578,
+          "lines_total": 34850,
+          "regions_covered": 55588,
+          "regions_total": 58159,
+          "changed_lines_covered": 200,
+          "changed_lines_total": 202
+        },
+        "Scene": {
+          "lines_covered": 24974,
+          "lines_total": 25693,
+          "regions_covered": 38238,
+          "regions_total": 39932,
+          "changed_lines_covered": 148,
+          "changed_lines_total": 150
+        },
+        "production_report": {
+          "sha256": "d776552dd9407fcc2afe16017c79df1b1996febd2ae91206cdf2610dc636253f",
+          "bytes": 32489
+        }
+      },
+      "diagnostics": {
+        "mismatched_functions": 5450,
+        "cause_and_affected_identities": "UNKNOWN",
+        "original_warning_retained": true,
+        "suppressed_or_waived": false
+      },
+      "scope": "Headless component evidence only; not full normal, local DATA, hosted CI, official audit or acceptance."
+    },
+    "renderer": {
+      "state": "ACTIVE",
+      "final_outcome": null
     }
   },
   "current_physics_v110": {
