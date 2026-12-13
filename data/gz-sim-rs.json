@@ -1,17 +1,11 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-13T08:37:14.202079Z",
-  "state": "active",
-  "summary": "R10 combined normal, strict coverage and independent local DATA passed on c5ad39b3. Exact hosted CI is active; collection, official DATA and acceptance remain pending.",
+  "updated_at": "2026-12-13T12:12:59.267222Z",
+  "state": "idle",
+  "summary": "R10 compound contact attribution is accepted on Main c5ad39b3 after all required exact-source gates and independent audits passed. The broader 2.0 milestone remains open.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
-  "active": [
-    {
-      "id": "R10",
-      "title": "R10 exact hosted CI running",
-      "detail": "Combined normal passed: headless 4,312/0, renderer 3,594/0 and Python 415. Independent local DATA is CLEAR. Exact hosted CI 49087660059 is active on commit c5ad39b3. Collection and official DATA remain held; no R10 acceptance or release is claimed."
-    }
-  ],
+  "active": [],
   "accepted_slices": [
     {
       "title": "Native-compatible runtime IMU rate control, bounded one-way services and real C++ reset clients",
@@ -1037,12 +1031,16 @@
       "title": "Humanoid touchdown tracking and in-flight measurement of rising and falling treads",
       "commit": "9b0c0878b14b0c427efb580da921fc5935dd943d",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/pull/35"
+    },
+    {
+      "title": "R10 bounded compound contact attribution with independent sensor and collision identity",
+      "commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/c5ad39b34bf2dc64acf945a114071724c361f53f"
     }
   ],
   "remaining": [
-    "Require whole exact hosted CI success before the maintained collector.",
-    "After successful collection, complete official DATA and fresh compatible Main promotion before acceptance.",
-    "Preserve all prior failures, the separate cancellation, fully checked unmerged 115f and accepted history."
+    "Review and separately select the next useful bounded roadmap increment before implementation.",
+    "The broader 2.0 application milestone and release obligations remain open."
   ],
   "blockers": [],
   "plan_status": {
@@ -29026,7 +29024,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete exact hosted CI for c5ad39b3, then collection and official DATA before compatible Main promotion and R10 acceptance.",
+  "current_development_task": "R10 is accepted on Main c5ad39b3. Review the next bounded roadmap suggestion separately; no new phase or implementation is selected in this closeout.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42635,23 +42633,23 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_COMBINED_NORMAL_LOCAL_DATA_PASSED_EXACT_CI_ACTIVE",
+    "state": "R10_ACCEPTED_ON_EXACT_MAIN_ALL_REQUIRED_GATES_PASSED",
     "phase": "R10",
     "basis_commit": "9b0c0878b14b0c427efb580da921fc5935dd943d",
     "parent": "9b0c0878b14b0c427efb580da921fc5935dd943d",
     "tree": "ef015c67e0e20a2b3028476b970b4c3e1bdd08a5",
     "changed_paths": 25,
     "commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
-    "actual_exit_code": null,
-    "passed": null,
-    "accepted": false,
-    "qualified": false,
+    "actual_exit_code": 0,
+    "passed": true,
+    "accepted": true,
+    "qualified": true,
     "checks_run": true,
     "implementation_complete": true,
     "independent_source_review_complete": true,
     "heavy_job_active": false,
-    "current_outcome": "The combined normal, strict coverage and independent local DATA passed on commit c5ad39b3. Exact hosted CI is active. Collection, official DATA and Main acceptance remain pending; no qualification transfers.",
-    "remaining": "Require whole exact hosted CI success before collection. Official DATA and fresh compatible Main promotion remain required before acceptance.",
+    "current_outcome": "R10 is accepted on Main c5ad39b3 after the exact combined normal, strict coverage, hosted CI, local/official DATA and nonforced promotion with exact readbacks. All prior failures and the cancelled run remain preserved. No 2.0 release is claimed.",
+    "remaining": "This bounded milestone is complete. Report a next useful bounded scope separately before selecting or implementing it; the broader 2.0 application roadmap remains open.",
     "Source_review": {
       "whole_combined_implementation_regression_docs": "CLEAR",
       "all_six_bound_maintained_procedures": "CLEAR",
@@ -42777,21 +42775,21 @@
       "event": "push",
       "head_sha": "c5ad39b34bf2dc64acf945a114071724c361f53f",
       "branch": "review/r10-compound-contacts-main9b0-20261213",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49087660059",
       "jobs": [
         {
           "name": "verify-core",
           "id": 150996795842,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "name": "verify-renderer",
           "id": 150996796141,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "ordinary_review_ref_push_actual_exit_code": 0,
@@ -42799,12 +42797,31 @@
       "new_dispatch_or_retry": false
     },
     "new_collection": {
-      "state": "HELD_UNTIL_WHOLE_EXACT_CI_SUCCESS",
-      "actual_outcome": null
+      "state": "NEXT_MAJOR_INTEGRATED_HOSTED_ORIGINALS_COLLECTED",
+      "result": {
+        "sha256": "c476e5fd0362d20d2fb88a80473c5df5e91d6a880ef15e031f057bcf8d756af0",
+        "bytes": 39159,
+        "mode": 436
+      },
+      "outer_actual_exit_code": 0,
+      "observed_Main_before_promotion": "9b0c0878b14b0c427efb580da921fc5935dd943d",
+      "Main_compatibility_at_collection": null,
+      "original_ZIPs_retained_RAM_and_SSD": true
     },
     "new_official_DATA": {
-      "state": "HELD_UNTIL_SUCCESSFUL_COLLECTION",
-      "actual_outcome": null
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "result": {
+        "sha256": "c20809d3a4c6b91d74d1a99940c8fda70b32ab152a80666f9e0f7c8b11847870",
+        "bytes": 4426144,
+        "mode": 436
+      },
+      "outer_actual_exit_code": 0,
+      "errors": [],
+      "signal": null,
+      "post_RAW_full_custody": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "elapsed_seconds": 128.01595077314414,
+      "report_scope": "Exact review-head audit before Main promotion; its original report accepted=false remains unchanged."
     },
     "prior_fully_checked_unmerged_candidate": {
       "state": "FULLY_CHECKED_EXACT_REVIEW_HEAD_NOT_MAIN_ACCEPTED",
@@ -46638,7 +46655,35 @@
         "diagnostic_scope": "Original 5,450-function mismatched-data warning remains unresolved, with cause and affected identities unknown. No assumption is made that this is the only profile warning or the complete runtime diagnostic count."
       }
     },
-    "hosted_job_active": true
+    "hosted_job_active": false,
+    "accepted_at": "2026-12-13T12:11:23.516337+00:00",
+    "Main_promotion": {
+      "state": "EXACT_QUALIFIED_R10_MAIN_PROMOTION_COMPLETE",
+      "result": {
+        "sha256": "86bb130eb69c8613e1047830f8102b04155e65b77882101812756a734958cce7",
+        "bytes": 3204,
+        "mode": 436
+      },
+      "at": "2026-12-13T12:09:17.641108+00:00",
+      "commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
+      "nonforced": true,
+      "all_four_commands_actual_zero_returned_reaped": true,
+      "Source_unchanged": true,
+      "Git_and_official_API_readbacks_exact": true
+    },
+    "whole_2_0_release_completed": false,
+    "new_tag_assets_or_browser_claim": false,
+    "acceptance_record": {
+      "state": "R10_ACCEPTED_EXACT_MAIN_NATIVE_WIRE",
+      "card": {
+        "sha256": "84f4566882bc9eda55c7013323bacab5ace1365286d0a58635d575d0312138d8",
+        "bytes": 18459,
+        "mode": 436
+      },
+      "independent_Source_review": "CLEAR",
+      "all_required_R10_gates_passed": true,
+      "source_and_qualified_tree_unchanged": true
+    }
   },
   "current_physics_v110": {
     "title": "Gazebo Rust 1.1.0 \u2022 articulated foot contact and level walking",
@@ -46706,7 +46751,13 @@
     "implementation_started": true,
     "implementation_complete": true,
     "checks_run": true,
-    "accepted": false,
-    "independent_source_review_complete": true
+    "accepted": true,
+    "independent_source_review_complete": true,
+    "normal_state": "passed",
+    "accepted_at": "2026-12-13T12:11:23.516337+00:00",
+    "accepted_commits": {
+      "gz-sim-rs": "c5ad39b34bf2dc64acf945a114071724c361f53f"
+    },
+    "evidence": "https://github.com/gazebosim-rs/gz-sim-rs/commit/c5ad39b34bf2dc64acf945a114071724c361f53f"
   }
 }
