@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-13T13:46:17.179508Z",
+  "as_of": "2026-12-13T15:26:18.322776Z",
   "execution_state": "active",
   "current_phase": "R11",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23640,12 +23640,12 @@
   "current_delivery_group": "R11: synchronized RGBD implementation and regression Source in progress",
   "current_development_phase": "R11",
   "board": {
-    "updated_at": "2026-12-13T13:46:17.179508Z",
+    "updated_at": "2026-12-13T15:26:18.322776Z",
     "current": {
-      "title": "Corrected R11 normal is running",
+      "title": "R11 normal continues with one renderer failure observed",
       "items": [
-        "The reviewed correction loads the unchanged test helper once. All 32 regression declarations and assertions remain; the first Clippy failure is preserved.",
-        "One corrected normal is running after fresh admission. Launch succeeded; final results and qualification remain unknown."
+        "One renderer test failed while the corrected normal continues. The observed harness has 29 passed and 1 failed; the complete batch and final result are still pending.",
+        "Source review identified an invalid admission test oracle. A test-only correction is independently reviewed but remains unapplied; the complete failure batch is pending."
       ]
     },
     "done": [
@@ -23655,11 +23655,11 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Wait for the existing normal and strict coverage outcome; do not start another job.",
-      "After normal success, require exact hosted CI and independent local/official DATA before acceptance."
+      "Finish the existing normal and inspect every available failure before batching corrections.",
+      "Independently review justified corrections before the required affected verification; preserve strict gates and all original evidence."
     ],
     "blocker": {
-      "text": "No external blocker. One corrected normal is active; its outcome is unknown. R11 remains unqualified and unaccepted.",
+      "text": "One real renderer admission test failed. Its test-only correction is reviewed but unapplied while the normal completes; final outcomes remain unknown.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/c5ad39b34bf2dc64acf945a114071724c361f53f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23814,7 +23814,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Follow the single active corrected R11 normal to its actual outcome, then require strict coverage, exact hosted CI and independent evidence audits before acceptance.",
+  "current_development_task": "Finish the existing R11 normal, inspect the complete failure batch and independently review justified corrections; do not infer a final outcome or run success readers.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57669,7 +57669,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-13T13:46:17.179508Z",
+  "updated_at": "2026-12-13T15:26:18.322776Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65803,7 +65803,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R11_CORRECTED_NORMAL_IN_PROGRESS",
+    "state": "R11_NORMAL_ACTIVE_RENDERER_TEST_FAILURE_OBSERVED",
     "phase": "R11",
     "basis_commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
     "implementation_started": true,
@@ -65812,8 +65812,8 @@
     "accepted": false,
     "heavy_job_active": true,
     "contract_adoption_pending": false,
-    "current_outcome": "The corrected normal was released once after whole Source/index/binding review and fresh admission. Launch returned 0 only; Clippy was observed active. Final normal and parent results, commit and qualification remain unknown. The first Clippy failure is preserved.",
-    "remaining": "Wait for the existing corrected normal. Require successful full normal and strict coverage, then exact hosted CI and independent local/official DATA before acceptance.",
+    "current_outcome": "The same corrected normal is still running with one real renderer harness failure. Source review identifies an invalid admission test oracle: Calibration::new rejects the tx/ty inputs before the renderer. A test-only correction is independently Source CLEAR but unapplied. The harness has 29 passed and 1 failed; final outcomes remain unknown.",
+    "remaining": "Finish the existing normal and inspect the complete available failure batch. Complete independent Source diagnosis and batch any justified corrections before the required affected cycle. No success readers or acceptance from this course.",
     "prior_accepted_R10_verification": {
       "state": "R10_ACCEPTED_ON_EXACT_MAIN_ALL_REQUIRED_GATES_PASSED",
       "phase": "R10",
@@ -69995,7 +69995,37 @@
         "MemAvailable": 48143421440
       }
     },
-    "active_jobs": 1
+    "active_jobs": 1,
+    "renderer_failure_observation": {
+      "test": "gpu::tests::rgbd_admission_is_effect_free_and_the_real_dual_copy_retains_one_shared_slot",
+      "source": "crates/gz-renderer/tests/private/gpu.rs",
+      "line": 2659,
+      "observed_failure": "Calibration::new(bad).unwrap() returned UnsupportedProjection.",
+      "observed_harness_passed": 29,
+      "observed_harness_failed": 1,
+      "complete_failure_batch": false,
+      "Source_context": "Public Calibration::new rejects any nonzero tx/ty before the renderer; the test incorrectly unwrapped those invalid configurations. A test-only correction is independently Source CLEAR but not applied. The complete normal failure batch remains pending.",
+      "fix_released": false,
+      "production_defect_established": false,
+      "held_oracle_correction": {
+        "sha256": "3e7d9635c6d9db0fd931f032afc1c40020ec358d86909ee1edf30cfba95b55dd",
+        "bytes": 94998,
+        "diff_sha256": "b52e57553ff7d093082f892ec9853af757e3cee73bb380107e64ddc14de44bf3",
+        "diff_bytes": 2061,
+        "independent_source_review": "CLEAR",
+        "applied": false,
+        "executed": false,
+        "production_changed": false,
+        "declared_cases_unchanged": 32
+      }
+    },
+    "coverage_warning_observation": {
+      "mismatched_functions": 4848,
+      "cause": "UNKNOWN",
+      "affected_identities": "UNKNOWN",
+      "waived": false
+    },
+    "success_readers_run_on_current_course": false
   },
   "current_R2_R9_closeout": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
