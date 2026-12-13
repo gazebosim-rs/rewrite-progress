@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-13T12:36:27.870365Z",
+  "as_of": "2026-12-13T13:46:17.179508Z",
   "execution_state": "active",
   "current_phase": "R11",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -21945,11 +21945,16 @@
       "basis_commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
       "selection_only": false,
       "implementation_started": true,
-      "implementation_complete": false,
-      "checks_run": false,
+      "implementation_complete": true,
+      "checks_run": true,
       "accepted": false,
       "contract_adoption_pending": false,
-      "contract_source_review": "CLEAR"
+      "contract_source_review": "CLEAR",
+      "code_source_review": "CLEAR",
+      "documentation_source_review": "CLEAR",
+      "independent_source_review_complete": true,
+      "normal_passed": false,
+      "successor_normal_result": null
     }
   ],
   "later_work": "Continue directly to the next useful named increment after accepting a phase while retained work remains. Each is bounded to at most five working days including independent review and mandatory checks. Independent increments may share a parallel source wave with one integrator. Full rewrite compatibility remains separate from accepted phase counts.",
@@ -23635,12 +23640,12 @@
   "current_delivery_group": "R11: synchronized RGBD implementation and regression Source in progress",
   "current_development_phase": "R11",
   "board": {
-    "updated_at": "2026-12-13T12:36:27.870365Z",
+    "updated_at": "2026-12-13T13:46:17.179508Z",
     "current": {
-      "title": "R11 synchronized RGBD implementation Source is in progress",
+      "title": "Corrected R11 normal is running",
       "items": [
-        "Root adopted the independently reviewed R11 contract. Production and meaningful GPU, wire and lifecycle regression Source are in progress.",
-        "The new opt-in pairs 64x64 RGB and metric depth from one completed render. Tests, lint and builds have not run; no R11 qualification or acceptance is claimed."
+        "The reviewed correction loads the unchanged test helper once. All 32 regression declarations and assertions remain; the first Clippy failure is preserved.",
+        "One corrected normal is running after fresh admission. Launch succeeded; final results and qualification remain unknown."
       ]
     },
     "done": [
@@ -23650,11 +23655,11 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the complete production, meaningful regression and documentation Source batch.",
-      "Independently review the whole batch before one consolidated normal/strict, exact hosted and retained DATA verification cycle."
+      "Wait for the existing normal and strict coverage outcome; do not start another job.",
+      "After normal success, require exact hosted CI and independent local/official DATA before acceptance."
     ],
     "blocker": {
-      "text": "No external blocker. R11 Source implementation is in progress; whole-batch independent review must finish before tests, lint, builds or qualification.",
+      "text": "No external blocker. One corrected normal is active; its outcome is unknown. R11 remains unqualified and unaccepted.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/c5ad39b34bf2dc64acf945a114071724c361f53f"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23809,7 +23814,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Complete the bounded R11 production/regression/docs Source batch and independent whole review before one consolidated required verification cycle.",
+  "current_development_task": "Follow the single active corrected R11 normal to its actual outcome, then require strict coverage, exact hosted CI and independent evidence audits before acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57664,7 +57669,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-13T12:36:27.870365Z",
+  "updated_at": "2026-12-13T13:46:17.179508Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65798,17 +65803,17 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R11_IMPLEMENTATION_AND_REGRESSION_SOURCE_IN_PROGRESS",
+    "state": "R11_CORRECTED_NORMAL_IN_PROGRESS",
     "phase": "R11",
     "basis_commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
     "implementation_started": true,
-    "implementation_complete": false,
-    "checks_run": false,
+    "implementation_complete": true,
+    "checks_run": true,
     "accepted": false,
-    "heavy_job_active": false,
+    "heavy_job_active": true,
     "contract_adoption_pending": false,
-    "current_outcome": "Root adopted the independently cleared R11 contract and released production/regression Source implementation. The complete batch is in progress; no tests, lint, builds or qualification have run.",
-    "remaining": "Complete production, meaningful GPU/wire/lifecycle regression Source and documentation, then whole independent Source review before one consolidated required normal/strict, exact hosted and local/official DATA cycle.",
+    "current_outcome": "The corrected normal was released once after whole Source/index/binding review and fresh admission. Launch returned 0 only; Clippy was observed active. Final normal and parent results, commit and qualification remain unknown. The first Clippy failure is preserved.",
+    "remaining": "Wait for the existing corrected normal. Require successful full normal and strict coverage, then exact hosted CI and independent local/official DATA before acceptance.",
     "prior_accepted_R10_verification": {
       "state": "R10_ACCEPTED_ON_EXACT_MAIN_ALL_REQUIRED_GATES_PASSED",
       "phase": "R10",
@@ -69863,8 +69868,8 @@
       }
     },
     "contract_source_review": "CLEAR",
-    "independent_source_review_complete": false,
-    "tree": null,
+    "independent_source_review_complete": true,
+    "tree": "227b8699f950f2f8ae7a2df8864c08717f6f238b",
     "commit": null,
     "actual_exit_code": null,
     "passed": null,
@@ -69885,7 +69890,112 @@
     ],
     "selected_scope": "Programmatic synchronized co-located 64x64 RGB and metric depth from one completed GPU render, with one worker/schedule/cohort, truthful zero-skew coincident K/P/frame, strict both-image demand and bounded lifetime.",
     "excluded_scope": "CLI, package/distribution/browser expansion, large pairs, clouds, stereo, ROS 2, dependencies or transport framework.",
-    "applicable_verification": "Maintained full headless and real software-Vulkan renderer profiles, strict coverage, exact hosted CI and independent local/official DATA after whole batch Source review; no checks have run."
+    "applicable_verification": "Maintained full headless and real software-Vulkan renderer profiles, strict coverage, exact hosted CI and independent local/official DATA remain mandatory. No successor pass or qualification is claimed.",
+    "code_source_review": "CLEAR",
+    "documentation_source_review": "CLEAR",
+    "current_source_root": "gz-sim-r11-shared-test-helper-20261213",
+    "normal_launch": {
+      "actual_exit_code": 0,
+      "launch_only": true,
+      "qualification_pass_claimed": false,
+      "admitted_at": "2026-12-13T13:44:37.182369Z",
+      "locator": "artifacts/r11-synchronized-rgbd/prepared/host-supervisor",
+      "launch_receipt": {
+        "sha256": "a7542ebe878e0d66d7d4c9ce0fd086466e4ceeed23c2fe259fdef9039d4b1b6e",
+        "bytes": 1294,
+        "mode": 436
+      },
+      "controller_started_receipt": {
+        "sha256": "75fd045daeb004143701b1efc058a9e31c27432a9ad47ff58c50fab1ab262e56",
+        "bytes": 765,
+        "mode": 436
+      }
+    },
+    "supervisor": {
+      "pid": 3144866,
+      "start_ticks": 155473321,
+      "ppid": 3144861,
+      "pgid": 3144866,
+      "sid": 3144866
+    },
+    "controller": {
+      "pid": 3144869,
+      "start_ticks": 155473325,
+      "ppid": 3144866,
+      "pgid": 3144869,
+      "sid": 3144869
+    },
+    "normal_result": null,
+    "parent_result": null,
+    "first_failed_normal": {
+      "source_root": "gz-sim-r11-synchronized-rgbd-20261213",
+      "tree": "6cce07b046cc403629f581d2e52ae6101804b6cd",
+      "normal": {
+        "sha256": "dbd57a7bb94fa32b608ff6a1e81a552e998d1a6daee1858491385a3b096390fe",
+        "bytes": 4258,
+        "actual_exit_code": 1,
+        "elapsed_seconds": 72.472427941,
+        "faults": []
+      },
+      "parent": {
+        "sha256": "c85e8139fce1f8a5a23504bc4fa28889a9823ced4d39d2ad8a2a231504490ef5",
+        "bytes": 4411,
+        "controller_exit_code": 1,
+        "returned": true,
+        "reaped": true,
+        "signal": null,
+        "faults": [],
+        "marker_errors": []
+      },
+      "stage": {
+        "sha256": "eb863174cb039267a77894007e1a5d703fdb9d6b1838a2831d509008d994cc8c",
+        "bytes": 547,
+        "state": "checks_failed",
+        "evidence": "partial",
+        "packet": "artifacts/staged/6cce07b046cc403629f581d2e52ae6101804b6cd-xa0ckxg6"
+      },
+      "failure": "One Clippy duplicate_mod diagnostic; unchanged isolated_camera.rs loaded three times in the library test crate.",
+      "runtime_tests_reached": false,
+      "R9_reached": false,
+      "coverage_reached": false,
+      "success_readers_run": false
+    },
+    "regression_declarations": 32,
+    "controller_source": {
+      "sha256": "791be8aabab97bc53a746c47b629b8078bfc275312c7126a34ab4d6275c396f6",
+      "bytes": 9172,
+      "mode": 436
+    },
+    "supervisor_source": {
+      "sha256": "8deed8959ef0fd35579e2947166a274d6400f5b0e76e58e10664e8f12869394f",
+      "bytes": 15614,
+      "mode": 436
+    },
+    "source_census": {
+      "ordinary_files": 4457,
+      "bytes": 177218740,
+      "changed_paths": 34,
+      "basis_commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
+      "independent_source_index_binding_review": "CLEAR",
+      "qualification": false
+    },
+    "admission": {
+      "Main_exact_basis": true,
+      "own_UID_processes": 128,
+      "FD_links": 2810,
+      "target_users": 0,
+      "races": 0,
+      "zombies": 0,
+      "known_nondumpable_limitations": 3,
+      "both_Cargo_locks_available_then_released": true,
+      "initial_resources_bytes": {
+        "SSD": 235258855424,
+        "SHM": 20690755584,
+        "runtime": 6731235328,
+        "MemAvailable": 48143421440
+      }
+    },
+    "active_jobs": 1
   },
   "current_R2_R9_closeout": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -69968,10 +70078,15 @@
     "basis_commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
     "selection_only": false,
     "implementation_started": true,
-    "implementation_complete": false,
-    "checks_run": false,
+    "implementation_complete": true,
+    "checks_run": true,
     "accepted": false,
     "contract_adoption_pending": false,
-    "contract_source_review": "CLEAR"
+    "contract_source_review": "CLEAR",
+    "code_source_review": "CLEAR",
+    "documentation_source_review": "CLEAR",
+    "independent_source_review_complete": true,
+    "normal_passed": false,
+    "successor_normal_result": null
   }
 }
