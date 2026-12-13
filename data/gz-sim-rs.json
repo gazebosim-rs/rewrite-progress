@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-13T19:48:26.133371Z",
+  "updated_at": "2026-12-13T22:39:10.619931Z",
   "state": "active",
-  "summary": "The R11 boundary normal is running on current Main after independent Source review. Launch succeeded, but final results and coverage closure are unknown; three earlier failures remain preserved.",
+  "summary": "R11 full local tests, strict coverage and the independent local evidence audit passed on commit 1ddf459e. Exact hosted CI is running; official audit and Main acceptance remain pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "R11",
-      "title": "R11 boundary normal in progress on current Main",
-      "detail": "One normal is active after full formatted Source/index/binding review and fresh admission. The batch has 36 reviewed declarations, including four new boundary controls, with original assertions and strict gates unchanged. Launch returned 0 only; Clippy was observed active. Final results, commit, coverage closure and qualification remain unknown."
+      "title": "R11 normal and local DATA passed; exact hosted CI running",
+      "detail": "Commit 1ddf459e passed the complete normal, all strict coverage gates and all 36 R11 cases. The independent local audit passed with four byte-exact original RAW comparisons and full closure. Both required jobs in hosted run 49172894434 are running on that exact commit. Official DATA and compatible Main promotion remain required; R11 is unaccepted."
     }
   ],
   "accepted_slices": [
@@ -1050,9 +1050,9 @@
     }
   ],
   "remaining": [
-    "Wait for the existing normal and unchanged strict coverage result; do not start another job.",
-    "After normal success, require exact hosted CI and independent local/official DATA before acceptance.",
-    "Preserve all 207 accepted slices, three failed courses, unresolved warnings and the persistent demo."
+    "Wait for both required jobs in the existing exact hosted run.",
+    "After hosted success, collect original evidence, pass independent official DATA and recheck Main before promotion and acceptance.",
+    "Preserve all 207 accepted slices, the three failed courses, unresolved warnings and the persistent demo."
   ],
   "blockers": [],
   "plan_status": {
@@ -29036,7 +29036,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Follow the single active R11 boundary normal on current Main to its actual outcome; require strict coverage, exact hosted and independent evidence audits before acceptance.",
+  "current_development_task": "Follow the exact R11 hosted CI run; after success require original evidence collection and independent official DATA before compatible Main promotion and acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -42645,17 +42645,17 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R11_BOUNDARY_NORMAL_ACTIVE",
+    "state": "R11_NORMAL_AND_LOCAL_DATA_PASSED_EXACT_HOSTED_IN_PROGRESS",
     "phase": "R11",
     "basis_commit": "4f9ecae4bb6eb5f1cf939ffaacb75055cb251eea",
     "implementation_started": true,
     "implementation_complete": true,
     "checks_run": true,
     "accepted": false,
-    "heavy_job_active": true,
+    "heavy_job_active": false,
     "contract_adoption_pending": false,
-    "current_outcome": "One boundary normal is active after full formatted Source/index/binding review and fresh admission. Launch returned 0 only; Clippy was observed active. Final normal and parent results, commit, case outcomes, coverage closure and qualification remain unknown. All three prior failed courses remain frozen.",
-    "remaining": "Wait for the existing normal and strict coverage outcome. After success, require exact hosted CI and independent local/official DATA before acceptance; no prior proof transfers to the combined current Main candidate.",
+    "current_outcome": "The full normal and strict coverage passed on exact commit 1ddf459e; all 36 R11 case rows passed. Independent local DATA passed with all four original RAW comparisons byte-exact and full closure. Exact hosted CI is in progress; official DATA and Main acceptance remain pending.",
+    "remaining": "Wait for the existing exact hosted run. Only after both required jobs succeed, collect its original evidence and pass independent official DATA; recheck Main compatibility before nonforced promotion and acceptance.",
     "prior_accepted_R10_verification": {
       "state": "R10_ACCEPTED_ON_EXACT_MAIN_ALL_REQUIRED_GATES_PASSED",
       "phase": "R10",
@@ -46712,9 +46712,9 @@
     "contract_source_review": "CLEAR",
     "independent_source_review_complete": true,
     "tree": "4d9be2e6c12e770025d704b627592062dcec08b7",
-    "commit": null,
-    "actual_exit_code": null,
-    "passed": null,
+    "commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+    "actual_exit_code": 0,
+    "passed": true,
     "qualified": false,
     "contract_adopted": true,
     "selected_contract": {
@@ -46736,8 +46736,29 @@
     "code_source_review": "CLEAR",
     "documentation_source_review": "CLEAR",
     "current_source_root": "gz-sim-r11-boundary-regressions-20261213",
-    "normal_result": null,
-    "parent_result": null,
+    "normal_result": {
+      "sha256": "c2e01100a9929153b1da1b10a88e67bdaff2eeafdcd2bf31ce8ca04f26d5a429",
+      "bytes": 5940,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 9686.215215431992,
+      "faults": []
+    },
+    "parent_result": {
+      "sha256": "514d164563c1c86314f9d5c9684b768e1d9ecb3846d36d84ed397dc42032a108",
+      "bytes": 4687,
+      "mode": 436,
+      "controller_actual_exit": 0,
+      "returned": true,
+      "reaped": true,
+      "errors": [],
+      "signal": null,
+      "faults": [],
+      "marker_errors": [],
+      "supervisor_actual_exit": null,
+      "elapsed_seconds": 9686.322754326044
+    },
     "first_failed_normal": {
       "source_root": "gz-sim-r11-synchronized-rgbd-20261213",
       "tree": "6cce07b046cc403629f581d2e52ae6101804b6cd",
@@ -46772,8 +46793,8 @@
       "success_readers_run": false
     },
     "regression_declarations": 36,
-    "active_jobs": 1,
-    "success_readers_run_on_current_course": false,
+    "active_jobs": 0,
+    "success_readers_run_on_current_course": true,
     "second_failed_normal": {
       "source_root": "gz-sim-r11-shared-test-helper-20261213",
       "tree": "227b8699f950f2f8ae7a2df8864c08717f6f238b",
@@ -47115,7 +47136,7 @@
       "worker_new_declarations": 1,
       "camera_independent_review": "CLEAR",
       "worker_independent_review": "CLEAR",
-      "new_controls_executed": null,
+      "new_controls_executed": true,
       "future_coverage_prediction": false
     },
     "source_census": {
@@ -47142,7 +47163,181 @@
         "MemAvailable": 48024682496
       }
     },
-    "current_normal_case_outcomes": null
+    "current_normal_case_outcomes": {
+      "R11_declared_case_rows_passed": 36,
+      "failed": 0,
+      "scope": "current normal only"
+    },
+    "local_heavy_jobs": 0,
+    "normal_state": "RETIRED_PASSED",
+    "normal_binding_summary": {
+      "sha256": "2c136f9c20c3968774f39c32b42972d8db60997f269b45e325ec57f7740dba05",
+      "bytes": 17573,
+      "mode": 436,
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "discovery_only_not_audit": true,
+      "headless": {
+        "passed": 4330,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 689
+      },
+      "renderer": {
+        "passed": 3648,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 671
+      },
+      "Python_unittests": 415,
+      "R9_stage_actual_exits": {
+        "prepare": 0,
+        "unit": 0,
+        "course": 0,
+        "live": 0,
+        "reader": 0
+      },
+      "R9_unit_cases": 23,
+      "R9_live_cases": 5,
+      "R9_server_actual_exit": 0,
+      "R9_server_reaped": true,
+      "R9_server_pid_absent": true
+    },
+    "stage": {
+      "sha256": "cba38c69190a95e6ce65165d95d252c2f868070d80c1e7fef2809802c94a62ea",
+      "bytes": 594152,
+      "mode": 436
+    },
+    "strict_coverage": {
+      "all_required_gates_passed": true,
+      "workspace_changed_lines": [
+        1162,
+        1196
+      ],
+      "camera_output_regions": [
+        3591,
+        3769
+      ],
+      "camera_output_changed_lines": [
+        814,
+        839
+      ],
+      "worker_changed_lines": [
+        75,
+        76
+      ],
+      "threshold": ">95% unchanged"
+    },
+    "current_mismatched_function_warnings": {
+      "headless": 4870,
+      "renderer": 7128,
+      "cause": "UNKNOWN",
+      "affected_identities": "UNKNOWN",
+      "waived": false
+    },
+    "local_DATA": {
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "actual_Root_exit_code": 0,
+      "report": {
+        "sha256": "7de67bbde24862c641fe04b875cbc91fa2a26ff8d613ee38f28791d9a3527b8c",
+        "bytes": 861531,
+        "mode": 436
+      },
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 34.32006689696573,
+      "read_bytes": 13800628690,
+      "commands": 30,
+      "all_commands_actual_zero_returned_reaped": true,
+      "RAW_comparisons": [
+        {
+          "group": "headless",
+          "raw_count": 1459,
+          "raw_bytes": 936941264,
+          "byte_exact": true
+        },
+        {
+          "group": "renderer",
+          "raw_count": 1897,
+          "raw_bytes": 1401206376,
+          "byte_exact": true
+        },
+        {
+          "group": "rapier-runtime",
+          "raw_count": 57,
+          "raw_bytes": 46348904,
+          "byte_exact": true
+        },
+        {
+          "group": "rgb-camera",
+          "raw_count": 169,
+          "raw_bytes": 127671888,
+          "byte_exact": true
+        }
+      ],
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_Source_index_evidence_target_resource_closure": true,
+      "workloads_or_builds_replayed": false,
+      "host_queries_replayed": false,
+      "independent_retained_consistency": "CLEAR",
+      "auditor_source": {
+        "sha256": "f2c689a1207e377b8ffb47736f9575df710c1acf1eae2feddc020a5eec13abcd",
+        "bytes": 74090,
+        "mode": 436
+      }
+    },
+    "hosted": {
+      "id": 49172894434,
+      "attempt": 1,
+      "event": "push",
+      "head_sha": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+      "branch": "review/r11-synchronized-rgbd-main4f9-20261213",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49172894434",
+      "observed_at": "2026-12-13T22:35:38Z",
+      "required_jobs": [
+        {
+          "id": 151267587883,
+          "name": "verify-core",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 151267588311,
+          "name": "verify-renderer",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "run_observation": {
+        "sha256": "03c46ac229c04caa426344e63d79f3ffef33b174157f4824fc8b8eefd4c54746",
+        "bytes": 12504,
+        "mode": 436
+      },
+      "jobs_observation": {
+        "sha256": "57a791ff50ef614227eeadcb5947060eadb74150f4bc711ec70dfcec24461983",
+        "bytes": 5362,
+        "mode": 436
+      }
+    },
+    "review_publication": {
+      "ordinary_nonforced_push_actual_exit_code": 0,
+      "readback_exact": true,
+      "branch": "review/r11-synchronized-rgbd-main4f9-20261213",
+      "head_sha": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+      "Main_promoted": false
+    },
+    "success_reader_scope": "Successful normal binding discovery summary and independent local DATA only; official DATA remains pending.",
+    "successor_normal_result": {
+      "sha256": "c2e01100a9929153b1da1b10a88e67bdaff2eeafdcd2bf31ce8ca04f26d5a429",
+      "bytes": 5940,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 9686.215215431992,
+      "faults": []
+    },
+    "successor_commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b"
   },
   "current_physics_v110": {
     "title": "Gazebo Rust 1.1.0 \u2022 articulated foot contact and level walking",
