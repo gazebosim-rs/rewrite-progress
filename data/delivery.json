@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-13T00:39:46.419689Z",
+  "as_of": "2026-12-13T02:01:07.040423Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-13T00:39:46.419689Z",
+    "updated_at": "2026-12-13T02:01:07.040423Z",
     "current": {
-      "title": "R10 corrected normal verification is running",
+      "title": "R10 headless checks passed; renderer verification is running",
       "items": [
-        "One R10 normal cycle is running on the reviewed input-generation candidate. Final results and the future commit are unknown.",
-        "All three reset input routes now require fresh discovery identities within the original deadline. Production code and semantic assertions are unchanged; five failed runs remain preserved."
+        "Headless runtime checks, both pressure cases, measured-scene replay and strict production coverage passed on the current candidate.",
+        "Renderer verification is running in the same normal cycle. Final outcomes and the future commit remain unknown; five failed runs and the cancelled run are preserved."
       ]
     },
     "done": [
@@ -23619,11 +23619,11 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the existing normal, then independently audit its actual successful retained evidence.",
-      "Complete exact review-ref hosted CI, collection and official DATA before Main acceptance."
+      "Finish renderer verification and the full normal, then independently audit the actual successful retained evidence.",
+      "Complete exact hosted CI, collection and official DATA before Main acceptance."
     ],
     "blocker": {
-      "text": "No current blocker. One normal is active; strict coverage and local, hosted and official qualification remain required. No prior pass transfers.",
+      "text": "No current blocker. The headless component passed; renderer and the full normal, local DATA, hosted CI and official DATA remain required before acceptance.",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/574f78e2c50acf74fd1d20de774fb63a52383eff"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
@@ -23778,7 +23778,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the sole active R10 input-generation normal, then bind successful evidence for local DATA, exact hosted CI and official DATA before acceptance.",
+  "current_development_task": "Finish the active R10 renderer/full normal, then bind actual successful evidence for local DATA, exact hosted CI and official DATA before acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57633,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-13T00:39:46.419689Z",
+  "updated_at": "2026-12-13T02:01:07.040423Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,7 +65767,7 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_INPUT_GENERATION_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_HEADLESS_COMPONENT_PASSED_RENDERER_ACTIVE_NORMAL_UNKNOWN",
     "phase": "R10",
     "basis_commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "parent": "574f78e2c50acf74fd1d20de774fb63a52383eff",
@@ -65781,8 +65781,8 @@
     "implementation_complete": true,
     "independent_source_review_complete": true,
     "heavy_job_active": true,
-    "current_outcome": "One normal cycle is active on the reviewed reset input-generation candidate. Final normal and parent outcomes and the future commit are unknown. Five failed attempts and the separate cancellation remain preserved.",
-    "remaining": "Finish the existing normal. After actual success, bind local DATA and exact review-ref hosted CI, then collection and independent official DATA before Main acceptance.",
+    "current_outcome": "All headless runtime groups, pressure cases, measured-scene replay and strict production coverage passed. Renderer verification is active in the same normal. Final normal and parent outcomes and the future commit remain unknown.",
+    "remaining": "Finish the existing renderer/full normal. After actual normal success, bind independent local DATA and exact review-ref hosted CI, then collection and official DATA before Main acceptance.",
     "source_review": {
       "complete_implementation_regressions_docs": "CLEAR",
       "all_six_bound_maintained_procedures": "CLEAR",
@@ -65819,7 +65819,8 @@
       "controller_started_receipt": {
         "sha256": "50b7402e6aa1cfefb270889cff63569784cb0454a0c454a37dd4b88d340139ac",
         "bytes": 757
-      }
+      },
+      "progress_scope": "Headless component passed; renderer active. Final normal and parent outcomes and future commit remain unknown."
     },
     "prior_failed_normal": {
       "state": "R10_FIFTH_NORMAL_RETIRED_FAILED_CANONICAL_WRENCH_ADMISSION",
@@ -69381,6 +69382,67 @@
           }
         }
       }
+    },
+    "headless_component": {
+      "state": "PASSED_COMPONENT_ONLY",
+      "all_runtime_groups_passed": true,
+      "pressure": {
+        "passed": 2,
+        "failed": 0,
+        "elapsed_seconds": 804.27
+      },
+      "measured_scene": {
+        "passed": 1,
+        "failed": 0,
+        "elapsed_seconds": 0.29
+      },
+      "Python": {
+        "passed": 415,
+        "elapsed_seconds": 61.492
+      },
+      "production_coverage": {
+        "actual_production_not_registered_summary": true,
+        "strict_workspace_and_every_production_crate_lines_regions_and_changed_lines_passed": true,
+        "workspace": {
+          "lines_covered": 102929,
+          "lines_total": 106502,
+          "regions_covered": 164711,
+          "regions_total": 171974,
+          "changed_lines_covered": 348,
+          "changed_lines_total": 352
+        },
+        "native": {
+          "lines_covered": 33578,
+          "lines_total": 34850,
+          "regions_covered": 55588,
+          "regions_total": 58159,
+          "changed_lines_covered": 200,
+          "changed_lines_total": 202
+        },
+        "Scene": {
+          "lines_covered": 24974,
+          "lines_total": 25693,
+          "regions_covered": 38238,
+          "regions_total": 39932,
+          "changed_lines_covered": 148,
+          "changed_lines_total": 150
+        },
+        "production_report": {
+          "sha256": "d776552dd9407fcc2afe16017c79df1b1996febd2ae91206cdf2610dc636253f",
+          "bytes": 32489
+        }
+      },
+      "diagnostics": {
+        "mismatched_functions": 5450,
+        "cause_and_affected_identities": "UNKNOWN",
+        "original_warning_retained": true,
+        "suppressed_or_waived": false
+      },
+      "scope": "Headless component evidence only; not full normal, local DATA, hosted CI, official audit or acceptance."
+    },
+    "renderer": {
+      "state": "ACTIVE",
+      "final_outcome": null
     }
   },
   "current_R2_R9_closeout": {
