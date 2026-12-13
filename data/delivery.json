@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-13T05:52:30.098190Z",
+  "as_of": "2026-12-13T08:37:14.202079Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-13T05:52:30.098190Z",
+    "updated_at": "2026-12-13T08:37:14.202079Z",
     "current": {
-      "title": "R10 combined-Main normal verification is running",
+      "title": "R10 combined normal and local audit passed; hosted CI is running",
       "items": [
-        "One normal is running on the reviewed R10 candidate combined with Main 9b0c0878. Final results, commit and counts are unknown.",
-        "Prior commit 115f5558 passed its normal, local audit, exact hosted CI, collection and official audit. It remains unmerged; those results do not qualify the new combined Source."
+        "The combined normal, strict coverage and independent local evidence audit passed on commit c5ad39b3. Exact hosted CI is running on that commit.",
+        "Collection and official DATA remain held. R10 is not accepted; earlier failed runs and the fully checked but unmerged 115f candidate remain preserved."
       ]
     },
     "done": [
@@ -23619,12 +23619,12 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish the current normal, then bind its successful evidence for new local DATA and exact hosted CI.",
-      "After collection and official DATA, require fresh Main compatibility before promotion and acceptance."
+      "Require whole exact hosted CI success, then collect and independently audit its evidence.",
+      "Require fresh Main compatibility and nonforced promotion before R10 acceptance."
     ],
     "blocker": {
-      "text": "Main advanced after the prior checks. Exact combined-Source qualification is now running; no result or acceptance transfers from 115f5558.",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/9b0c0878b14b0c427efb580da921fc5935dd943d"
+      "text": "No local verification job is active. Exact hosted CI, collection and official DATA remain required; Main is unpromoted and R10 is not accepted.",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49087660059"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
@@ -23778,7 +23778,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the sole combined-Main R10 normal, then its own exact-source local, hosted and official gates before compatible Main promotion and acceptance.",
+  "current_development_task": "Complete exact hosted CI for c5ad39b3, then collection and official DATA before compatible Main promotion and R10 acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57633,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-13T05:52:30.098190Z",
+  "updated_at": "2026-12-13T08:37:14.202079Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,13 +65767,13 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_COMBINED_MAIN9B0_NORMAL_ACTIVE_OUTCOME_UNKNOWN",
+    "state": "R10_COMBINED_NORMAL_LOCAL_DATA_PASSED_EXACT_CI_ACTIVE",
     "phase": "R10",
     "basis_commit": "9b0c0878b14b0c427efb580da921fc5935dd943d",
     "parent": "9b0c0878b14b0c427efb580da921fc5935dd943d",
     "tree": "ef015c67e0e20a2b3028476b970b4c3e1bdd08a5",
     "changed_paths": 25,
-    "commit": null,
+    "commit": "c5ad39b34bf2dc64acf945a114071724c361f53f",
     "actual_exit_code": null,
     "passed": null,
     "accepted": false,
@@ -65781,9 +65781,9 @@
     "checks_run": true,
     "implementation_complete": true,
     "independent_source_review_complete": true,
-    "heavy_job_active": true,
-    "current_outcome": "One combined-Main normal is active on the reviewed EF candidate over Main 9b0c0878. Final normal/parent outcomes, commit and counts are unknown. Fully checked prior 115f remains unmerged and does not qualify this Source.",
-    "remaining": "Finish the current normal. Only actual success releases a new summary and local DATA/exact hosted CI, followed by collection, official DATA and fresh compatible Main promotion before acceptance.",
+    "heavy_job_active": false,
+    "current_outcome": "The combined normal, strict coverage and independent local DATA passed on commit c5ad39b3. Exact hosted CI is active. Collection, official DATA and Main acceptance remain pending; no qualification transfers.",
+    "remaining": "Require whole exact hosted CI success before collection. Official DATA and fresh compatible Main promotion remain required before acceptance.",
     "Source_review": {
       "whole_combined_implementation_regression_docs": "CLEAR",
       "all_six_bound_maintained_procedures": "CLEAR",
@@ -65796,7 +65796,7 @@
       }
     },
     "normal": {
-      "state": "IN_PROGRESS",
+      "state": "PASSED",
       "released_once": true,
       "launcher_internal_exit_code": 0,
       "launch_exit_scope": "Launch only; no controller, parent or qualification result is inferred.",
@@ -65820,7 +65820,7 @@
         "sha256": "bb256c2b55c2b8dd166a6963d1bba4c3166dd82fc1bbc90297214ed244c8a6f8",
         "bytes": 769
       },
-      "controller_actual_exit_code": null,
+      "controller_actual_exit_code": 0,
       "parent_actual_exit_code": null,
       "qualification_pass_claimed": false,
       "fresh_admission": {
@@ -65831,13 +65831,113 @@
         "exact_reviewed_nondumpable_limitations": 3,
         "universal_absence_claimed": false,
         "target_identity_Cargo_locks_and_resource_floors_rechecked": true
-      }
+      },
+      "passed": true,
+      "controller_reaped": true,
+      "parent_invocation_returned": true,
+      "parent_errors": [],
+      "parent_signal": null,
+      "parent_faults": [],
+      "parent_marker_errors": [],
+      "known_owned_PIDs_absent": true,
+      "normal_result": {
+        "sha256": "a43635dd6644f72d05152e851d35de73c18376e843583f7ca240a03b9ad7a41c",
+        "bytes": 5947,
+        "mode": 436
+      },
+      "parent_wait_result": {
+        "sha256": "946e2ad2d2644010e06e254e082cb726e937021503a0112e7000175818eb1f30",
+        "bytes": 4679,
+        "mode": 436
+      },
+      "elapsed_seconds": 9707.161559171043,
+      "parent_elapsed_seconds": 9707.281456644181,
+      "supervisor_OS_exit_inferred": false,
+      "stage_result": {
+        "sha256": "247deb82b1f272d697d83e4d519e713327c5134d094db7ae9bc3328860ea58b8",
+        "bytes": 590094,
+        "mode": 436
+      },
+      "stage_checks_state": "passed",
+      "stage_evidence_state": "complete"
     },
-    "new_summary": null,
-    "new_local_DATA": null,
-    "new_exact_hosted_CI": null,
-    "new_collection": null,
-    "new_official_DATA": null,
+    "new_summary": {
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "result": {
+        "sha256": "3417eea9c660f17eccda67fb13db0fe73cb98cfb65fa97d8b57da5066371737f",
+        "bytes": 17561,
+        "mode": 436
+      },
+      "outer_actual_exit_code": 0,
+      "independent_DATA_audit": false,
+      "headless": {
+        "passed": 4312,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 688
+      },
+      "renderer": {
+        "passed": 3594,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 669
+      },
+      "Python_passed": 415
+    },
+    "new_local_DATA": {
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "result": {
+        "sha256": "45d9bb9592b6ee7cc8b0aaee1f80c8dd68759c42f9311bd9fa38d4f515480e98",
+        "bytes": 854272,
+        "mode": 436
+      },
+      "outer_actual_exit_code": 0,
+      "errors": [],
+      "signal": null,
+      "RAW_comparisons": 4,
+      "all_RAW_comparisons_byte_exact": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_Source_index_evidence_target_resource_closure": true,
+      "elapsed_seconds": 34.10316779720597,
+      "read_bytes": 13695460239,
+      "qualified": false,
+      "accepted": false
+    },
+    "new_exact_hosted_CI": {
+      "run_id": 49087660059,
+      "attempt": 1,
+      "event": "push",
+      "head_sha": "c5ad39b34bf2dc64acf945a114071724c361f53f",
+      "branch": "review/r10-compound-contacts-main9b0-20261213",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49087660059",
+      "jobs": [
+        {
+          "name": "verify-core",
+          "id": 150996795842,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "name": "verify-renderer",
+          "id": 150996796141,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "ordinary_review_ref_push_actual_exit_code": 0,
+      "remote_ref_exact_commit_readback": true,
+      "new_dispatch_or_retry": false
+    },
+    "new_collection": {
+      "state": "HELD_UNTIL_WHOLE_EXACT_CI_SUCCESS",
+      "actual_outcome": null
+    },
+    "new_official_DATA": {
+      "state": "HELD_UNTIL_SUCCESSFUL_COLLECTION",
+      "actual_outcome": null
+    },
     "prior_fully_checked_unmerged_candidate": {
       "state": "FULLY_CHECKED_EXACT_REVIEW_HEAD_NOT_MAIN_ACCEPTED",
       "commit": "115f555848d6e958c46fd11b202a6d9da21bec26",
@@ -69669,7 +69769,8 @@
         },
         "diagnostic_scope": "Original 5,450-function mismatched-data warning remains unresolved, with cause and affected identities unknown. No assumption is made that this is the only profile warning or the complete runtime diagnostic count."
       }
-    }
+    },
+    "hosted_job_active": true
   },
   "current_R2_R9_closeout": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
