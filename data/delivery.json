@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-13T02:01:07.040423Z",
+  "as_of": "2026-12-13T03:15:14.349436Z",
   "execution_state": "active",
   "current_phase": "R10",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
@@ -23604,12 +23604,12 @@
   "current_delivery_group": "R10: bounded compound contact attribution in development",
   "current_development_phase": "R10",
   "board": {
-    "updated_at": "2026-12-13T02:01:07.040423Z",
+    "updated_at": "2026-12-13T03:15:14.349436Z",
     "current": {
-      "title": "R10 headless checks passed; renderer verification is running",
+      "title": "R10 normal and local audit passed; hosted CI is running",
       "items": [
-        "Headless runtime checks, both pressure cases, measured-scene replay and strict production coverage passed on the current candidate.",
-        "Renderer verification is running in the same normal cycle. Final outcomes and the future commit remain unknown; five failed runs and the cancelled run are preserved."
+        "The full normal, strict coverage and independent local evidence audit passed on commit 115f5558. Five failed runs and the cancelled run remain preserved.",
+        "Hosted CI is running on that exact commit. Collection and independent official evidence checks must pass before Main acceptance; R10 is not yet accepted."
       ]
     },
     "done": [
@@ -23619,12 +23619,12 @@
       "R2–R9 accepted on Main a2f7c607 under the owner exception; browser/control/shutdown remain waived and unverified. No 2.0 release."
     ],
     "next": [
-      "Finish renderer verification and the full normal, then independently audit the actual successful retained evidence.",
-      "Complete exact hosted CI, collection and official DATA before Main acceptance."
+      "Wait for the exact hosted run to finish, then collect and independently audit its successful evidence.",
+      "Complete compatible Main integration and all required gates before R10 acceptance."
     ],
     "blocker": {
-      "text": "No current blocker. The headless component passed; renderer and the full normal, local DATA, hosted CI and official DATA remain required before acceptance.",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/574f78e2c50acf74fd1d20de774fb63a52383eff"
+      "text": "No local verification job is active. Exact hosted CI, collection and independent official DATA remain pending; Main is unpromoted and R10 is not accepted.",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49059969348"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
@@ -23778,7 +23778,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Finish the active R10 renderer/full normal, then bind actual successful evidence for local DATA, exact hosted CI and official DATA before acceptance.",
+  "current_development_task": "Finish exact hosted CI and independent official evidence qualification for commit 115f5558 before compatible Main promotion and R10 acceptance.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -57633,7 +57633,7 @@
     "current_run_auxiliary6_reached": false,
     "current_run_default_graph_reached": false
   },
-  "updated_at": "2026-12-13T02:01:07.040423Z",
+  "updated_at": "2026-12-13T03:15:14.349436Z",
   "historical_coordinate_format_reported_test_failures": {
     "as_of": "2026-11-30T16:40:02.167158Z",
     "state": "CLOSED_AVAILABLE_HARNESS_FAILURES_NINE_UNIQUE_CASES_NORMAL_FAILED",
@@ -65767,22 +65767,22 @@
   "current_R1_acceptance_sha256": "8cd33afce8eb66f5450fe9ec7bc058a4543ee89440291e2af4db7b2591287b33",
   "quality_checkpoint_scope": "The complete quality object preserves earlier historical measurements and their original checkpoint prose. Current R1 acceptance is recorded separately without relabeling those metrics or previous CI results.",
   "next_major_verification": {
-    "state": "R10_HEADLESS_COMPONENT_PASSED_RENDERER_ACTIVE_NORMAL_UNKNOWN",
+    "state": "R10_NORMAL_LOCAL_DATA_PASSED_EXACT_HOSTED_CI_ACTIVE",
     "phase": "R10",
     "basis_commit": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "parent": "574f78e2c50acf74fd1d20de774fb63a52383eff",
     "tree": "cbba7435fd1419be7b69e64feef84f7b6bc708dd",
     "changed_paths": 25,
-    "commit": null,
+    "commit": "115f555848d6e958c46fd11b202a6d9da21bec26",
     "actual_exit_code": null,
     "passed": null,
     "accepted": false,
     "checks_run": true,
     "implementation_complete": true,
     "independent_source_review_complete": true,
-    "heavy_job_active": true,
-    "current_outcome": "All headless runtime groups, pressure cases, measured-scene replay and strict production coverage passed. Renderer verification is active in the same normal. Final normal and parent outcomes and the future commit remain unknown.",
-    "remaining": "Finish the existing renderer/full normal. After actual normal success, bind independent local DATA and exact review-ref hosted CI, then collection and official DATA before Main acceptance.",
+    "heavy_job_active": false,
+    "current_outcome": "The exact normal and independent local DATA passed on commit 115f5558. Exact hosted CI is active. Collection, official DATA and Main acceptance remain pending; no prior qualification transfers.",
+    "remaining": "Wait for whole exact hosted CI success, then collect and independently audit its evidence. Complete compatible Main integration and required gates before acceptance.",
     "source_review": {
       "complete_implementation_regressions_docs": "CLEAR",
       "all_six_bound_maintained_procedures": "CLEAR",
@@ -65793,7 +65793,7 @@
       "actual_loss_cause_or_cure_established": false
     },
     "normal": {
-      "state": "IN_PROGRESS",
+      "state": "PASSED",
       "released_once": true,
       "launcher_internal_exit_code": 0,
       "launch_exit_scope": "Launch only; not controller, parent or qualification outcome.",
@@ -65809,7 +65809,7 @@
         "mode": 436
       },
       "supervisor_source_sha256": "13558281e4e55e0f318991edd4c18accdc313f9b937c657b7d87c0f48db448c8",
-      "controller_actual_exit_code": null,
+      "controller_actual_exit_code": 0,
       "parent_actual_exit_code": null,
       "qualification_pass_claimed": false,
       "launch_receipt": {
@@ -65820,7 +65820,34 @@
         "sha256": "50b7402e6aa1cfefb270889cff63569784cb0454a0c454a37dd4b88d340139ac",
         "bytes": 757
       },
-      "progress_scope": "Headless component passed; renderer active. Final normal and parent outcomes and future commit remain unknown."
+      "progress_scope": "Complete normal passed. Actual detached supervisor OS exit is not inferred from its retained parent-wait report. This is not phase acceptance.",
+      "passed": true,
+      "controller_reaped": true,
+      "parent_invocation_returned": true,
+      "parent_errors": [],
+      "parent_signal": null,
+      "parent_faults": [],
+      "parent_marker_errors": [],
+      "known_owned_PIDs_absent": true,
+      "normal_result": {
+        "sha256": "8115b32817915a152697cf95894f5e0a69c912ba40a03dcbd581a2a0499c1b60",
+        "bytes": 5947,
+        "mode": 436
+      },
+      "parent_wait_result": {
+        "sha256": "aff4a05ed43583fffd00162a1cb9986bb8e3bd5e8397508dd7093e4caf672409",
+        "bytes": 4626,
+        "mode": 436
+      },
+      "elapsed_seconds": 8900.636279915925,
+      "parent_elapsed_seconds": 8900.74313078192,
+      "stage_result": {
+        "sha256": "edf27da9a030729399fd822d2c04c58e64d7117ef967ea608421e7f3e6427e47",
+        "bytes": 588866,
+        "mode": 436
+      },
+      "stage_checks_state": "passed",
+      "stage_evidence_state": "complete"
     },
     "prior_failed_normal": {
       "state": "R10_FIFTH_NORMAL_RETIRED_FAILED_CANONICAL_WRENCH_ADMISSION",
@@ -69441,9 +69468,90 @@
       "scope": "Headless component evidence only; not full normal, local DATA, hosted CI, official audit or acceptance."
     },
     "renderer": {
-      "state": "ACTIVE",
-      "final_outcome": null
-    }
+      "state": "PASSED_COMPONENT",
+      "final_outcome": 0,
+      "scope": "Part of the successful normal; independent hosted and official gates remain required."
+    },
+    "hosted_job_active": true,
+    "qualified": false,
+    "normal_binding_summary": {
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "result": {
+        "sha256": "6580cc818afdce2e24a2b13f2594b023470f211bfe71c988bbfa6863af9e20f2",
+        "bytes": 17337,
+        "mode": 436
+      },
+      "outer_actual_exit_code": 0,
+      "independent_DATA_audit": false,
+      "headless": {
+        "passed": 4285,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 685
+      },
+      "renderer": {
+        "passed": 3567,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 666
+      },
+      "Python_passed": 415
+    },
+    "local_DATA": {
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "result": {
+        "sha256": "6c841af2fdb97a0c00daeb0fb8b4b74c63e286f81b66db1709cc97af2e2d3107",
+        "bytes": 848823,
+        "mode": 436
+      },
+      "outer_actual_exit_code": 0,
+      "errors": [],
+      "signal": null,
+      "RAW_comparisons": 4,
+      "all_RAW_comparisons_byte_exact": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_Source_index_evidence_target_resource_closure": true,
+      "elapsed_seconds": 35.20482397801243,
+      "qualified": false,
+      "accepted": false
+    },
+    "hosted_CI": {
+      "run_id": 49059969348,
+      "attempt": 1,
+      "event": "push",
+      "head_sha": "115f555848d6e958c46fd11b202a6d9da21bec26",
+      "branch": "review/r10-compound-contacts-20261212",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49059969348",
+      "jobs": [
+        {
+          "name": "verify-renderer",
+          "id": 150908975494,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "name": "verify-core",
+          "id": 150908975680,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "ordinary_review_ref_push_actual_exit_code": 0,
+      "remote_ref_exact_commit_readback": true,
+      "Main_promoted": false,
+      "new_dispatch_or_retry": false
+    },
+    "collection": {
+      "state": "HELD_UNTIL_WHOLE_EXACT_CI_SUCCESS",
+      "actual_outcome": null
+    },
+    "official_DATA": {
+      "state": "HELD_UNTIL_SUCCESSFUL_COLLECTION",
+      "actual_outcome": null
+    },
+    "diagnostic_scope": "Original 5,450-function mismatched-data warning remains unresolved, with cause and affected identities unknown. No assumption is made that this is the only profile warning or the complete runtime diagnostic count."
   },
   "current_R2_R9_closeout": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
