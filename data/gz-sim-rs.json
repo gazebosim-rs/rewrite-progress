@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-14T06:48:40Z",
+  "updated_at": "2026-12-14T12:42:30.899771Z",
   "state": "active",
-  "summary": "R11 synchronized 64x64 RGBD is accepted on exact Main 1ddf459e after all required gates, audits and promotion. R12 XYZ point-cloud contract preparation is selected; implementation has not started.",
+  "summary": "R12 organized XYZ cloud passed its complete normal and strict coverage gates, then the independent local evidence audit. Exact hosted CI is running; official qualification and Main promotion remain pending.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
       "id": "R12",
-      "title": "R12 organized XYZ point cloud selected; contract next",
-      "detail": "R11 is complete and accepted on Main 1ddf459e. The next selected scope is one organized 64x64 XYZ-only canonical PointCloudPacked from accepted R11 depth/calibration, depending on R11/R7 and bounded to five working days including all mandatory gates. Contract Source preparation comes first; no implementation, checks or new acceptance is claimed."
+      "title": "R12 normal and local audit passed; hosted CI running",
+      "detail": "The organized 64x64 XYZ cloud passed the full normal, strict coverage and independent local DATA audit on commit 114d4e16. Exact hosted CI is running on that commit. The original failed runs remain failed; official audit and Main promotion are pending, so R12 is not accepted."
     }
   ],
   "accepted_slices": [
@@ -1060,8 +1060,9 @@
     }
   ],
   "remaining": [
-    "Specify the bounded R12 interfaces, coordinate/no-hit/layout/demand/lifecycle contract and independently review it.",
-    "After contract adoption, complete implementation, meaningful regressions and docs before mandatory consolidated checks."
+    "Require success from both jobs of the exact R12 hosted CI run before collecting original evidence.",
+    "Complete the independent official DATA audit against that exact hosted head and current Main.",
+    "After all required gates pass, promote compatible reviewed Source to Main with exact readbacks before accepting R12."
   ],
   "blockers": [],
   "plan_status": {
@@ -29045,7 +29046,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Prepare and independently review the bounded R12 organized 64x64 XYZ-only PointCloudPacked contract from accepted R11 depth/calibration; no implementation or checks yet.",
+  "current_development_task": "Complete exact hosted and official qualification of the locally verified R12 organized XYZ cloud, then verify compatible Main promotion before acceptance.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -47566,5 +47567,123 @@
     "accepted": false,
     "contract_adoption_pending": false,
     "contract_source_review": "CLEAR"
+  },
+  "current_R12_verification": {
+    "state": "R12_NORMAL_AND_LOCAL_DATA_CLEAR_EXACT_HOSTED_IN_PROGRESS",
+    "commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+    "tree": "91c6d9598d693b5ebe99a05b60f25c693fdf837f",
+    "parent": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
+    "accepted": false,
+    "qualified": false,
+    "normal": {
+      "sha256": "1971dc1d0820f066c8e3d525bcc93147dbd06ea6ed5d8fdc605227da65f7a875",
+      "bytes": 5936,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 9662.879584460985,
+      "faults": [],
+      "strict_coverage_gates_passed": true
+    },
+    "parent_wait": {
+      "sha256": "b19ab79166e994debc766ecbfd3f04870e9a89067d2b1074832bcf16748c4835",
+      "bytes": 4738,
+      "mode": 436,
+      "controller_actual_exit": 0,
+      "invocation_returned": true,
+      "reaped": true,
+      "errors": [],
+      "signal": null,
+      "faults": [],
+      "marker_errors": [],
+      "supervisor_actual_OS_exit": null
+    },
+    "normal_summary": {
+      "sha256": "6df54c2ef43a9539e45904b7f1d03268f95198b6a213ace81645b876d12bda4b",
+      "bytes": 17765,
+      "mode": 436,
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "scope": "Binding discovery, not an independent audit",
+      "headless": {
+        "passed": 4346,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 689
+      },
+      "renderer": {
+        "passed": 3687,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 672
+      },
+      "Python_unittests": 415
+    },
+    "local_DATA": {
+      "sha256": "0c1323111691a9f4deb380683a5a1ebbbeb17bd3b4d6699cda4babaab80dbeb4",
+      "bytes": 867504,
+      "mode": 436,
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "actual_exit_code": 0,
+      "commands": 30,
+      "all_commands_returned_reaped_zero": true,
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 34.62940528499894,
+      "read_bytes": 13894350934,
+      "all_four_RAW_comparisons_byte_exact": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_Source_index_evidence_target_resource_closure": true,
+      "workloads_or_builds_replayed": false,
+      "host_queries_replayed": false,
+      "qualified": false,
+      "accepted": false
+    },
+    "review_publication": {
+      "sha256": "754621bb45eb504ab242527e70946a3aabfd9a1ec5eeb8656cd4a51bad61a5cb",
+      "bytes": 4407,
+      "mode": 436,
+      "branch": "review/r12-organized-xyz-cloud-main55a-20261214",
+      "published_review_ref": true,
+      "nonforced": true,
+      "normal_hooks_preserved": true,
+      "Main_mutation": false
+    },
+    "hosted_CI": {
+      "run_id": 49288025424,
+      "attempt": 1,
+      "head": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "branch": "review/r12-organized-xyz-cloud-main55a-20261214",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49288025424",
+      "required_jobs": [
+        151647787614,
+        151647787981
+      ],
+      "observation_source": "Root supplied exact workflow observation; no additional query by report author"
+    },
+    "collection": null,
+    "official_DATA": null,
+    "Main_promotion": null,
+    "new_release_tag_or_assets": false,
+    "browser_qualification_claimed": false,
+    "warnings": {
+      "headless_mismatched_functions": 5582,
+      "renderer_mismatched_functions": 7337,
+      "cause": "UNKNOWN",
+      "affected_identities": "UNKNOWN",
+      "waived": false
+    },
+    "failed_course_preservation": {
+      "all_original_failed_runs_remain_failed": true,
+      "normal_sha256": [
+        "46d947b6a5ef69dafdbc174e4da9d92ccc03d61393a58c31f9f3a61a6a69d3a0",
+        "2d8d4975f2dcbddfae5c6b12ca177630856594a79c2187c4ca856096c3cb4b86",
+        "9399c852e7b6ce3dc19a023eb729ae373eed4b5502fbe5e359ebe4e5f33ce61a"
+      ],
+      "separate_failed_diagnostic_sha256": "f7e1d4cf32f291fe55142564a319a2efa2dd6a14ac455f5818038dd7962aedc5",
+      "original_transport_cause": "UNKNOWN",
+      "new_pass_establishes_original_cause_or_cure": false
+    }
   }
 }
