@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-14T03:20:33Z",
+  "updated_at": "2026-12-14T06:48:40Z",
   "state": "active",
   "summary": "R11 synchronized 64x64 RGBD is accepted on exact Main 1ddf459e after all required gates, audits and promotion. R12 XYZ point-cloud contract preparation is selected; implementation has not started.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
@@ -10,11 +10,6 @@
       "id": "R12",
       "title": "R12 organized XYZ point cloud selected; contract next",
       "detail": "R11 is complete and accepted on Main 1ddf459e. The next selected scope is one organized 64x64 XYZ-only canonical PointCloudPacked from accepted R11 depth/calibration, depending on R11/R7 and bounded to five working days including all mandatory gates. Contract Source preparation comes first; no implementation, checks or new acceptance is claimed."
-    },
-    {
-      "id": "PHYSICS-TRANSFER",
-      "title": "Stable humanoid weight transfer",
-      "detail": "PR #37 on R11 commit 1ddf459e. Local verification and independent audit passed for 55a092b7, including both physics cohorts, all 20 crates above 95% lines and regions, all 36 R11 tests and all four local profile comparisons. Exact GitHub CI is running."
     }
   ],
   "accepted_slices": [
@@ -1057,6 +1052,11 @@
       "title": "R11 synchronized co-located64x64 RGBD from one completed render with canonical wire and lifecycle qualification",
       "commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/1ddf459e10453b081086a8c6e3225aa4fae8641b"
+    },
+    {
+      "title": "Local humanoid weight transfer after touchdown. All 24 unfamiliar landings reached sustained support, unloaded time fell 65% through one second, and the largest combined 20 ms push rose 16%. Both local and official CI passed all 20 crate coverage gates.",
+      "commit": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/55a092b71a3018dfd1d2feb5492259a8c8e743a6"
     }
   ],
   "remaining": [
