@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "gz-sim-rs",
-  "updated_at": "2026-12-14T13:38:08Z",
+  "updated_at": "2026-12-14T17:24:31.911052Z",
   "state": "active",
-  "summary": "R12 organized XYZ cloud passed its complete normal and strict coverage gates, then the independent local evidence audit. Exact hosted CI is running; official qualification and Main promotion remain pending.",
+  "summary": "R12 organized XYZ cloud is accepted on exact Main114d4e16 after all required gates, audits and verified promotion. R13 organized XYZ+RGB cloud contract preparation is selected; no implementation or checks yet.",
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "active": [
     {
-      "id": "R12",
-      "title": "R12 normal and local audit passed; hosted CI running",
-      "detail": "The organized 64x64 XYZ cloud passed the full normal, strict coverage and independent local DATA audit on commit 114d4e16. Exact hosted CI is running on that commit. The original failed runs remain failed; official audit and Main promotion are pending, so R12 is not accepted."
+      "id": "R13",
+      "title": "R13 organized XYZ+RGB cloud selected; contract next",
+      "detail": "R12 is accepted on exact Main114d4e16. The next bounded scope adds explicit organized64x64 XYZ+RGB PointCloudPacked from the same accepted capture, preserving XYZ-only/RGBD defaults. Exact schema/packing, API and lifecycle contract review precedes Root adoption; no implementation or checks have started."
     },
     {
       "id": "PHYSICS-RETURN",
@@ -1062,12 +1062,16 @@
       "title": "Local humanoid weight transfer after touchdown. All 24 unfamiliar landings reached sustained support, unloaded time fell 65% through one second, and the largest combined 20 ms push rose 16%. Both local and official CI passed all 20 crate coverage gates.",
       "commit": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/55a092b71a3018dfd1d2feb5492259a8c8e743a6"
+    },
+    {
+      "title": "R12 organized64x64 XYZ-only cloud with canonical wire, bounded backpressure and lifecycle qualification",
+      "commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/114d4e1603e7dfe4d49600be4089c5f43246ee36"
     }
   ],
   "remaining": [
-    "Require success from both jobs of the exact R12 hosted CI run before collecting original evidence.",
-    "Complete the independent official DATA audit against that exact hosted head and current Main.",
-    "After all required gates pass, promote compatible reviewed Source to Main with exact readbacks before accepting R12."
+    "Specify and independently review the exact bounded R13 schema, packing, API, demand and lifecycle contract.",
+    "After Root contract adoption, complete implementation, regressions and docs before the consolidated required qualification cycle."
   ],
   "blockers": [],
   "plan_status": {
@@ -29051,7 +29055,7 @@
       "Root_actual_attestation": null
     }
   },
-  "current_development_task": "Complete exact hosted and official qualification of the locally verified R12 organized XYZ cloud, then verify compatible Main promotion before acceptance.",
+  "current_development_task": "Prepare and independently review the bounded R13 organized XYZ+RGB cloud contract before Root adoption and implementation.",
   "historical_before_owned_world222_formatted_checkpoint": {
     "current_completion_wave": {
       "state": "COMBINED219_MANDATORY_NORMAL_FAILED_PRODUCT_TESTS_CORRECTION_PLANNING",
@@ -47574,12 +47578,12 @@
     "contract_source_review": "CLEAR"
   },
   "current_R12_verification": {
-    "state": "R12_NORMAL_AND_LOCAL_DATA_CLEAR_EXACT_HOSTED_IN_PROGRESS",
+    "state": "R12_ACCEPTED_ON_EXACT_MAIN",
     "commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
     "tree": "91c6d9598d693b5ebe99a05b60f25c693fdf837f",
     "parent": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
-    "accepted": false,
-    "qualified": false,
+    "accepted": true,
+    "qualified": true,
     "normal": {
       "sha256": "1971dc1d0820f066c8e3d525bcc93147dbd06ea6ed5d8fdc605227da65f7a875",
       "bytes": 5936,
@@ -47654,22 +47658,109 @@
       "Main_mutation": false
     },
     "hosted_CI": {
-      "run_id": 49288025424,
-      "attempt": 1,
-      "head": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
-      "branch": "review/r12-organized-xyz-cloud-main55a-20261214",
-      "status": "in_progress",
-      "conclusion": null,
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49288025424",
-      "required_jobs": [
-        151647787614,
-        151647787981
-      ],
-      "observation_source": "Root supplied exact workflow observation; no additional query by report author"
+      "id": 49288025424,
+      "head_sha": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "head_branch": "review/r12-organized-xyz-cloud-main55a-20261214",
+      "run_attempt": 1,
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49288025424",
+      "jobs": [
+        {
+          "id": 151647787614,
+          "name": "verify-core",
+          "head_sha": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-14T16:49:20Z"
+        },
+        {
+          "id": 151647787981,
+          "name": "verify-renderer",
+          "head_sha": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-14T14:20:52Z"
+        }
+      ]
     },
-    "collection": null,
-    "official_DATA": null,
-    "Main_promotion": null,
+    "collection": {
+      "sha256": "fdeb1eca31138ecfd5d4374111248e0a51917cd15ad281500c9296ced0bda3c5",
+      "bytes": 39229,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "state": "COLLECTED"
+    },
+    "official_DATA": {
+      "sha256": "524a66b566518b26abee0791a0183d71484cb124366e4588f77d155bad963809",
+      "bytes": 4492761,
+      "mode": 436,
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "actual_outer_exit": 0,
+      "actual_command_count": 34,
+      "all_commands_actual0_returned_reaped": true,
+      "errors": [],
+      "signal": null,
+      "post_RAW_full_custody": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "read_bytes": 45414849704,
+      "elapsed_seconds": 125.66073843091726,
+      "RAW_comparisons": [
+        {
+          "group": "headless",
+          "cohort": "core",
+          "raw_count": 1459,
+          "attempt_reserved": true,
+          "byte_exact": true
+        },
+        {
+          "group": "renderer",
+          "cohort": "core",
+          "raw_count": 1921,
+          "attempt_reserved": true,
+          "byte_exact": true
+        },
+        {
+          "group": "rapier-runtime",
+          "cohort": "core",
+          "raw_count": 57,
+          "attempt_reserved": true,
+          "byte_exact": true
+        },
+        {
+          "group": "rgb-camera",
+          "cohort": "core",
+          "raw_count": 169,
+          "attempt_reserved": true,
+          "byte_exact": true
+        }
+      ],
+      "companion_RAW_comparisons": [
+        {
+          "group": "renderer",
+          "cohort": "companion",
+          "raw_count": 1922,
+          "attempt_reserved": true,
+          "byte_exact": true
+        }
+      ]
+    },
+    "Main_promotion": {
+      "sha256": "af9642169cf764622ef1a33637f3e5f2c02d8e02785d2d12c1ec3de6c84aac5c",
+      "bytes": 587293,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "invocation_returned": true,
+      "reaped": true,
+      "commands": 8,
+      "all_commands_zero_returned_reaped": true,
+      "immediate_before_Main": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
+      "git_ls_remote": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "official_GitHub_Main_ref": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "nonforced": true,
+      "normal_hooks_preserved": true
+    },
     "new_release_tag_or_assets": false,
     "browser_qualification_claimed": false,
     "warnings": {
@@ -47689,6 +47780,38 @@
       "separate_failed_diagnostic_sha256": "f7e1d4cf32f291fe55142564a319a2efa2dd6a14ac455f5818038dd7962aedc5",
       "original_transport_cause": "UNKNOWN",
       "new_pass_establishes_original_cause_or_cure": false
+    },
+    "accepted_at": "2026-12-14T17:18:04.292967+00:00",
+    "acceptance_record": {
+      "sha256": "596be8415dfe2dbc48d73aaff24ed1321ecce1bf6d567811dff67f875599714a",
+      "bytes": 32007,
+      "mode": 436,
+      "independent_Source_review": "CLEAR",
+      "adopted_by_Root": true
     }
+  },
+  "next_R13_selection": {
+    "id": "R13",
+    "title": "Bounded organized 64 by 64 XYZ plus RGB point cloud",
+    "max_working_days": 5,
+    "depends_on": [
+      "R11",
+      "R12"
+    ],
+    "basis_commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+    "scope": "One explicit programmatic opt-in organized64x64 XYZ+RGB canonical PointCloudPacked from the same accepted RGBD capture, preserving XYZ-only/RGBD APIs and defaults.",
+    "acceptance": "Independently reviewed exact schema/byte-stride/RGB pairing/API/admission contract, independent all4096-point color/geometry and canonical wire/demand/lifecycle regressions; full normal/strict, exact hosted CI, local/official DATA and compatible Main promotion before acceptance.",
+    "excluded": "New GPU render/protocol/dependency, simultaneous multiple cloud formats, larger clouds, ROS/PCL/native-byte parity, alpha/color conversion, CLI/package/browser expansion.",
+    "selection_only": true,
+    "contract_preparation_started": true,
+    "contract_document": "docs/R13_ORGANIZED_XYZRGB_CLOUD.md",
+    "contract_source_review": "PENDING",
+    "contract_adoption_pending": true,
+    "implementation_started": false,
+    "implementation_complete": false,
+    "checks_run": false,
+    "normal_passed": null,
+    "accepted": false,
+    "qualified": false
   }
 }
