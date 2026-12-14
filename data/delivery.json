@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "decision": "D30",
-  "as_of": "2026-12-14T03:13:46.913199Z",
+  "as_of": "2026-12-14T17:24:31.911052Z",
   "execution_state": "active",
-  "current_phase": "R12",
+  "current_phase": "R13",
   "clock": "Working days after explicit implementation resume; includes review and mandatory verification. Targets, not guarantees.",
   "phases": [
     {
@@ -21980,19 +21980,54 @@
         "R11",
         "R7"
       ],
-      "basis_commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+      "basis_commit": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
       "scope": "One explicit programmatic opt-in producing an organized 64x64 XYZ-only canonical PointCloudPacked from accepted R11 metric-depth/calibration at the same acquisition cut.",
       "acceptance": "Independent all 4,096 point geometry/ray oracle, exact canonical wire layout/stamp/frame, finite/no-hit and invalid input controls, demand/cadence/Busy/cancel/reset/removal/shared-session lifecycle, unchanged R11/M71/scalar behavior; whole Source review then mandatory normal/strict, exact hosted and local/official DATA and compatible Main promotion.",
       "excluded": "RGB color packing, larger resolutions, multiple clouds, stereo, ROS 2, CLI/distribution/browser expansion, new render pass, dependencies or capture/transport framework.",
-      "contract_preparation": "Select precise interface, camera-frame axes/pixel center, no-hit representation, field/row layout, demand and partial publication semantics before implementation.",
+      "contract_preparation": "Adopted, implemented and independently reviewed; all required qualification gates passed and exact Main promotion was verified.",
+      "selection_only": false,
+      "contract_adoption_pending": false,
+      "contract_source_review": "CLEAR",
+      "implementation_started": true,
+      "implementation_complete": true,
+      "checks_run": true,
+      "accepted": true,
+      "normal_passed": true,
+      "qualified": true,
+      "original_selection_basis_commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+      "accepted_at": "2026-12-14T17:18:04.292967+00:00",
+      "accepted_commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "source_checks_run": true,
+      "acceptance_record": {
+        "sha256": "596be8415dfe2dbc48d73aaff24ed1321ecce1bf6d567811dff67f875599714a",
+        "bytes": 32007,
+        "mode": 436,
+        "independent_Source_review": "CLEAR",
+        "adopted_by_Root": true
+      }
+    },
+    {
+      "id": "R13",
+      "title": "Bounded organized 64 by 64 XYZ plus RGB point cloud",
+      "max_working_days": 5,
+      "depends_on": [
+        "R11",
+        "R12"
+      ],
+      "basis_commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "scope": "One explicit programmatic opt-in organized64x64 XYZ+RGB canonical PointCloudPacked from the same accepted RGBD capture, preserving XYZ-only/RGBD APIs and defaults.",
+      "acceptance": "Independently reviewed exact schema/byte-stride/RGB pairing/API/admission contract, independent all4096-point color/geometry and canonical wire/demand/lifecycle regressions; full normal/strict, exact hosted CI, local/official DATA and compatible Main promotion before acceptance.",
+      "excluded": "New GPU render/protocol/dependency, simultaneous multiple cloud formats, larger clouds, ROS/PCL/native-byte parity, alpha/color conversion, CLI/package/browser expansion.",
       "selection_only": true,
-      "contract_adoption_pending": true,
+      "contract_preparation_started": true,
+      "contract_document": "docs/R13_ORGANIZED_XYZRGB_CLOUD.md",
       "contract_source_review": "PENDING",
+      "contract_adoption_pending": true,
       "implementation_started": false,
       "implementation_complete": false,
       "checks_run": false,
-      "accepted": false,
       "normal_passed": null,
+      "accepted": false,
       "qualified": false
     }
   ],
@@ -22131,12 +22166,13 @@
     "R9": "complete",
     "R10": "complete",
     "R11": "complete",
-    "R12": "not_started"
+    "R12": "complete",
+    "R13": "in_progress"
   },
   "resumed_at": "2026-11-02T22:33:50.311634Z",
   "phase_started_at": "2026-11-24T13:57:14.048804+00:00",
   "active_phases": [
-    "R12"
+    "R13"
   ],
   "execution_policy": "D30–D32: disjoint bounded Scene and Server source work may run in parallel with independent review. Root owns shared integration and serial heavy execution. Complete implementation, regressions and guides precede consolidated checks. All accepted-predecessor, hosted, official and publication gates remain mandatory.",
   "parallel_groups": [
@@ -23677,30 +23713,30 @@
     }
   ],
   "acceptance_boundary": "R1 is accepted at its explicit supported Linux CPU/source-profile boundary after all mandatory qualification, exact Main/tag and anonymous public six-asset readbacks. Original failures, actor unknown exit, cancelled obligations and historical metrics remain distinct; broader retained scope is not completed.",
-  "current_delivery_group": "R11 accepted; R12 organized XYZ point cloud selected for contract Source preparation only.",
-  "current_development_phase": "R12",
+  "current_delivery_group": "R12 accepted on exact Main; R13 organized XYZ+RGB cloud contract preparation only.",
+  "current_development_phase": "R13",
   "board": {
-    "updated_at": "2026-12-14T03:13:46.913199Z",
+    "updated_at": "2026-12-14T17:24:31.911052Z",
     "current": {
-      "title": "R11 accepted on Main; R12 contract preparation selected",
+      "title": "R12 accepted on Main; R13 XYZ+RGB contract preparation",
       "items": [
-        "R11 synchronized 64x64 RGBD is accepted on Main 1ddf459e after full normal/strict, exact hosted CI, independent audits and verified nonforced promotion.",
-        "R12 is selected: one organized 64x64 XYZ-only canonical point cloud from accepted R11 depth/calibration. Contract preparation comes next; no implementation or checks have started."
+        "R12 organized64x64 XYZ cloud passed normal/strict, exact hosted CI and independent local/official audits, then verified nonforced promotion to Main114d4e16.",
+        "R13 selects one organized64x64 XYZ+RGB cloud from that same capture. Exact wire/API contract review comes before adoption or implementation."
       ]
     },
     "done": [
       "Gazebo Rust 1.0 remains accepted with six verified release assets.",
       "The bounded URDF-tree producer passed its exact gates and audits and was published to Main.",
       "R2–R9 and R10 remain accepted; the recorded R2–R9 browser exception remains waived and unverified.",
-      "R11 synchronized 64x64 RGBD passed all required gates and audits and was promoted to exact Main 1ddf459e; no 2.0 release or package/browser expansion."
+      "R11 synchronized RGBD and R12 organized XYZ cloud passed their required gates and audits and were accepted on exact Main. No new 2.0 release, package or browser claim."
     ],
     "next": [
-      "Specify the bounded R12 interfaces, coordinate/no-hit/layout/demand/lifecycle contract and independently review it.",
-      "After contract adoption, complete implementation, meaningful regressions and docs before mandatory consolidated checks."
+      "Specify and independently review the exact bounded R13 schema, packing, API, demand and lifecycle contract.",
+      "After Root contract adoption, complete implementation, regressions and docs before the consolidated required qualification cycle."
     ],
     "blocker": {
-      "text": "No external blocker. R11 is complete; R12 contract preparation is selected with implementation and checks not started.",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/1ddf459e10453b081086a8c6e3225aa4fae8641b"
+      "text": "No external blocker. R12 is complete; R13 contract Source preparation is selected, with implementation and checks not started.",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/114d4e1603e7dfe4d49600be4089c5f43246ee36"
     },
     "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/ec33082416ca23913ad30e8e80664bcaa0efe2f9/data/delivery.json"
   },
@@ -23852,7 +23888,7 @@
     "hosted_attempt": 1,
     "hosted_success": true
   },
-  "current_development_task": "Prepare and independently review the bounded R12 organized 64x64 XYZ-only PointCloudPacked contract from accepted R11 depth/calibration; no implementation or checks yet.",
+  "current_development_task": "Prepare and independently review the bounded R13 organized XYZ+RGB cloud contract before Root adoption and implementation.",
   "backend_retirement_source_preparation": {
     "decision": "D33",
     "owner_directed_at": "2026-11-17",
@@ -70699,7 +70735,7 @@
     "Main_automatic_CI_claimed": false,
     "semantic_version_tag_or_new_release_created": false
   },
-  "active_phases_scope": "R11 is accepted on exact Main 1ddf459e. R12 is selected for contract Source preparation only; implementation/checks have not started and no inherited qualification applies.",
+  "active_phases_scope": "R12 is accepted on exact Main114d4e16. R13 is selected for contract Source preparation only; no R13 implementation, checks or inherited qualification.",
   "next_R10_selection": {
     "id": "R10",
     "title": "Bounded compound contact attribution",
@@ -70774,19 +70810,267 @@
       "R11",
       "R7"
     ],
-    "basis_commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+    "basis_commit": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
     "scope": "One explicit programmatic opt-in producing an organized 64x64 XYZ-only canonical PointCloudPacked from accepted R11 metric-depth/calibration at the same acquisition cut.",
     "acceptance": "Independent all 4,096 point geometry/ray oracle, exact canonical wire layout/stamp/frame, finite/no-hit and invalid input controls, demand/cadence/Busy/cancel/reset/removal/shared-session lifecycle, unchanged R11/M71/scalar behavior; whole Source review then mandatory normal/strict, exact hosted and local/official DATA and compatible Main promotion.",
     "excluded": "RGB color packing, larger resolutions, multiple clouds, stereo, ROS 2, CLI/distribution/browser expansion, new render pass, dependencies or capture/transport framework.",
-    "contract_preparation": "Select precise interface, camera-frame axes/pixel center, no-hit representation, field/row layout, demand and partial publication semantics before implementation.",
+    "contract_preparation": "Adopted, implemented and independently reviewed; all required qualification gates passed and exact Main promotion was verified.",
+    "selection_only": false,
+    "contract_adoption_pending": false,
+    "contract_source_review": "CLEAR",
+    "implementation_started": true,
+    "implementation_complete": true,
+    "checks_run": true,
+    "accepted": true,
+    "normal_passed": true,
+    "qualified": true,
+    "original_selection_basis_commit": "1ddf459e10453b081086a8c6e3225aa4fae8641b",
+    "accepted_at": "2026-12-14T17:18:04.292967+00:00",
+    "accepted_commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+    "source_checks_run": true,
+    "acceptance_record": {
+      "sha256": "596be8415dfe2dbc48d73aaff24ed1321ecce1bf6d567811dff67f875599714a",
+      "bytes": 32007,
+      "mode": 436,
+      "independent_Source_review": "CLEAR",
+      "adopted_by_Root": true
+    }
+  },
+  "next_R13_selection": {
+    "id": "R13",
+    "title": "Bounded organized 64 by 64 XYZ plus RGB point cloud",
+    "max_working_days": 5,
+    "depends_on": [
+      "R11",
+      "R12"
+    ],
+    "basis_commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+    "scope": "One explicit programmatic opt-in organized64x64 XYZ+RGB canonical PointCloudPacked from the same accepted RGBD capture, preserving XYZ-only/RGBD APIs and defaults.",
+    "acceptance": "Independently reviewed exact schema/byte-stride/RGB pairing/API/admission contract, independent all4096-point color/geometry and canonical wire/demand/lifecycle regressions; full normal/strict, exact hosted CI, local/official DATA and compatible Main promotion before acceptance.",
+    "excluded": "New GPU render/protocol/dependency, simultaneous multiple cloud formats, larger clouds, ROS/PCL/native-byte parity, alpha/color conversion, CLI/package/browser expansion.",
     "selection_only": true,
-    "contract_adoption_pending": true,
+    "contract_preparation_started": true,
+    "contract_document": "docs/R13_ORGANIZED_XYZRGB_CLOUD.md",
     "contract_source_review": "PENDING",
+    "contract_adoption_pending": true,
     "implementation_started": false,
     "implementation_complete": false,
     "checks_run": false,
-    "accepted": false,
     "normal_passed": null,
+    "accepted": false,
     "qualified": false
+  },
+  "current_R12_verification": {
+    "state": "R12_ACCEPTED_ON_EXACT_MAIN",
+    "commit": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+    "tree": "91c6d9598d693b5ebe99a05b60f25c693fdf837f",
+    "parent": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
+    "accepted": true,
+    "qualified": true,
+    "normal": {
+      "sha256": "1971dc1d0820f066c8e3d525bcc93147dbd06ea6ed5d8fdc605227da65f7a875",
+      "bytes": 5936,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 9662.879584460985,
+      "faults": [],
+      "strict_coverage_gates_passed": true
+    },
+    "parent_wait": {
+      "sha256": "b19ab79166e994debc766ecbfd3f04870e9a89067d2b1074832bcf16748c4835",
+      "bytes": 4738,
+      "mode": 436,
+      "controller_actual_exit": 0,
+      "invocation_returned": true,
+      "reaped": true,
+      "errors": [],
+      "signal": null,
+      "faults": [],
+      "marker_errors": [],
+      "supervisor_actual_OS_exit": null
+    },
+    "normal_summary": {
+      "sha256": "6df54c2ef43a9539e45904b7f1d03268f95198b6a213ace81645b876d12bda4b",
+      "bytes": 17765,
+      "mode": 436,
+      "state": "SUCCESSFUL_NORMAL_BINDING_SUMMARY_NOT_AUDIT",
+      "scope": "Binding discovery, not an independent audit",
+      "headless": {
+        "passed": 4346,
+        "failed": 0,
+        "ignored": 44,
+        "summary_rows": 689
+      },
+      "renderer": {
+        "passed": 3687,
+        "failed": 0,
+        "ignored": 135,
+        "summary_rows": 672
+      },
+      "Python_unittests": 415
+    },
+    "local_DATA": {
+      "sha256": "0c1323111691a9f4deb380683a5a1ebbbeb17bd3b4d6699cda4babaab80dbeb4",
+      "bytes": 867504,
+      "mode": 436,
+      "state": "NEXT_MAJOR_INTEGRATED_PRODUCTION_RETAINED_AUDIT_CLEAR",
+      "actual_exit_code": 0,
+      "commands": 30,
+      "all_commands_returned_reaped_zero": true,
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 34.62940528499894,
+      "read_bytes": 13894350934,
+      "all_four_RAW_comparisons_byte_exact": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "post_RAW_Source_index_evidence_target_resource_closure": true,
+      "workloads_or_builds_replayed": false,
+      "host_queries_replayed": false,
+      "qualified": false,
+      "accepted": false
+    },
+    "review_publication": {
+      "sha256": "754621bb45eb504ab242527e70946a3aabfd9a1ec5eeb8656cd4a51bad61a5cb",
+      "bytes": 4407,
+      "mode": 436,
+      "branch": "review/r12-organized-xyz-cloud-main55a-20261214",
+      "published_review_ref": true,
+      "nonforced": true,
+      "normal_hooks_preserved": true,
+      "Main_mutation": false
+    },
+    "hosted_CI": {
+      "id": 49288025424,
+      "head_sha": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "head_branch": "review/r12-organized-xyz-cloud-main55a-20261214",
+      "run_attempt": 1,
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49288025424",
+      "jobs": [
+        {
+          "id": 151647787614,
+          "name": "verify-core",
+          "head_sha": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-14T16:49:20Z"
+        },
+        {
+          "id": 151647787981,
+          "name": "verify-renderer",
+          "head_sha": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-14T14:20:52Z"
+        }
+      ]
+    },
+    "collection": {
+      "sha256": "fdeb1eca31138ecfd5d4374111248e0a51917cd15ad281500c9296ced0bda3c5",
+      "bytes": 39229,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "state": "COLLECTED"
+    },
+    "official_DATA": {
+      "sha256": "524a66b566518b26abee0791a0183d71484cb124366e4588f77d155bad963809",
+      "bytes": 4492761,
+      "mode": 436,
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "actual_outer_exit": 0,
+      "actual_command_count": 34,
+      "all_commands_actual0_returned_reaped": true,
+      "errors": [],
+      "signal": null,
+      "post_RAW_full_custody": true,
+      "all_non_RAW_checks_preceded_merge1": true,
+      "read_bytes": 45414849704,
+      "elapsed_seconds": 125.66073843091726,
+      "RAW_comparisons": [
+        {
+          "group": "headless",
+          "cohort": "core",
+          "raw_count": 1459,
+          "attempt_reserved": true,
+          "byte_exact": true
+        },
+        {
+          "group": "renderer",
+          "cohort": "core",
+          "raw_count": 1921,
+          "attempt_reserved": true,
+          "byte_exact": true
+        },
+        {
+          "group": "rapier-runtime",
+          "cohort": "core",
+          "raw_count": 57,
+          "attempt_reserved": true,
+          "byte_exact": true
+        },
+        {
+          "group": "rgb-camera",
+          "cohort": "core",
+          "raw_count": 169,
+          "attempt_reserved": true,
+          "byte_exact": true
+        }
+      ],
+      "companion_RAW_comparisons": [
+        {
+          "group": "renderer",
+          "cohort": "companion",
+          "raw_count": 1922,
+          "attempt_reserved": true,
+          "byte_exact": true
+        }
+      ]
+    },
+    "Main_promotion": {
+      "sha256": "af9642169cf764622ef1a33637f3e5f2c02d8e02785d2d12c1ec3de6c84aac5c",
+      "bytes": 587293,
+      "mode": 436,
+      "actual_exit_code": 0,
+      "invocation_returned": true,
+      "reaped": true,
+      "commands": 8,
+      "all_commands_zero_returned_reaped": true,
+      "immediate_before_Main": "55a092b71a3018dfd1d2feb5492259a8c8e743a6",
+      "git_ls_remote": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "official_GitHub_Main_ref": "114d4e1603e7dfe4d49600be4089c5f43246ee36",
+      "nonforced": true,
+      "normal_hooks_preserved": true
+    },
+    "new_release_tag_or_assets": false,
+    "browser_qualification_claimed": false,
+    "warnings": {
+      "headless_mismatched_functions": 5582,
+      "renderer_mismatched_functions": 7337,
+      "cause": "UNKNOWN",
+      "affected_identities": "UNKNOWN",
+      "waived": false
+    },
+    "failed_course_preservation": {
+      "all_original_failed_runs_remain_failed": true,
+      "normal_sha256": [
+        "46d947b6a5ef69dafdbc174e4da9d92ccc03d61393a58c31f9f3a61a6a69d3a0",
+        "2d8d4975f2dcbddfae5c6b12ca177630856594a79c2187c4ca856096c3cb4b86",
+        "9399c852e7b6ce3dc19a023eb729ae373eed4b5502fbe5e359ebe4e5f33ce61a"
+      ],
+      "separate_failed_diagnostic_sha256": "f7e1d4cf32f291fe55142564a319a2efa2dd6a14ac455f5818038dd7962aedc5",
+      "original_transport_cause": "UNKNOWN",
+      "new_pass_establishes_original_cause_or_cure": false
+    },
+    "accepted_at": "2026-12-14T17:18:04.292967+00:00",
+    "acceptance_record": {
+      "sha256": "596be8415dfe2dbc48d73aaff24ed1321ecce1bf6d567811dff67f875599714a",
+      "bytes": 32007,
+      "mode": 436,
+      "independent_Source_review": "CLEAR",
+      "adopted_by_Root": true
+    }
   }
 }
