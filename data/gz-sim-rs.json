@@ -1105,27 +1105,27 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T18:18:26.682099+00:00",
+  "updated_at": "2026-12-16T19:03:09.834346+00:00",
   "state": "active",
-  "summary": "R14 hosted CI failed provisioning before tests on signed APT index metadata. Local normal is still running; archive and unchanged component authentication passed. A bounded provisioning correction is being prepared. R14 is unaccepted.",
+  "summary": "R14 final verification is active on reviewed fdb2. CI 49879168435 is active; no results are claimed. Charged setup 309.589s includes byte-preserving RAW cleanup 252.994s. The original 45-minute deadline is unchanged; R14 remains unaccepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Hosted provisioning failed; local normal continues",
-      "detail": "CI 49868948370 is terminal: one pre-test provisioning failure, two dependent aggregate failures and twelve cancellations. The signed APT Release/index-size mismatch recurred despite By-Hash; cause unknown. Local normal remains active without a pass. The 815-object archive and unchanged 7569 component inputs authenticated; no new browser run."
+      "title": "Reviewed metadata refresh in final verification",
+      "detail": "Exact fdb2da84/2dbde649 launched 19:01:41Z; CI 49879168435/1 has 7 active and 6 queued producers, with no failures. The original 2699-second clock includes 309.589s setup, including 252.994s RAW sparsification. Cleanup recovered 8,435,154,944B with 0 files deleted and all 103,680 checked hashes equal. Original 7569 package/app inputs reauthenticated. Admission 24GiB passed; no normal, hosted or official pass is claimed."
     }
   ],
   "remaining": [
-    "Finish the already-running local normal and retain its actual outcome under the unchanged deadline.",
-    "Complete and review the separate bounded provisioning correction before any successor checks.",
-    "Require exact hosted qualification and independent DATA before R14 acceptance or Main publication."
+    "Complete normal, strict coverage, hosted qualification and independent DATA within the original charged deadline.",
+    "Preserve all failed cycles and authenticate eligible unchanged component evidence; no old pass is relabeled as a new run.",
+    "Require every remaining gate before R14 acceptance or Main publication."
   ],
   "blockers": [
-    "Hosted signed APT Release/index-size validation failed before tests; the precise cause is unknown. The current local normal still has no completed result."
+    "Current verification results are pending; provisioning mitigation and recovered capacity are not passing qualification."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
+    "revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1137,11 +1137,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49868948370"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49879168435"
     },
-    "note": "Exact 0208b24f hosted CI is terminal with one pre-test APT provisioning failure, two dependent aggregate failures and twelve cancellations. Signed Release/index-size validation recurred despite By-Hash; cause unknown. Local normal remains active with no pass yet. Archive815 streaming authentication and unchanged 7569 package/application input authentication passed as components. Prior failed cycles and original component identities remain preserved; no acceptance.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/0208b24ffee2e5d1509b1e3061fc4ed306ba284f"
+    "note": "Reviewed fdb2 is active in CI 49879168435/1: 7 active/6 queued producers, no failures. Original 2699-second clock includes 309.589s setup and 252.994s byte-preserving RAW cleanup: 8,435,154,944B recovered, 0 files deleted, 103,680 checked/80,131 changed with all hashes equal. Original 7569 package/app inputs reauthenticated; current normal and official results are unknown. Completed 0208 normal 17m47s/local DATA 46.803s passed but its 26m31s hosted-failed cycle remains failed; earlier 7569 package/application passes retain their original identity. No acceptance.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1827,15 +1827,15 @@
     }
   ],
   "current_work": {
-    "state": "hosted_provisioning_failed_local_normal_active",
-    "scope": "Correct the private APT fallback contract and false workflow/documentation claims; production By-Hash policy, signing, package selection, deadlines and cache behavior unchanged.",
-    "source_parent": "a442df491ef5632e8200e8112ce17d45efea2662",
-    "source_tree": "9527d443a2347e6b8f8e30cfb75c62164619f5da",
+    "state": "reviewed_refresh_final_verification_active",
+    "scope": "At most two complete signed-metadata updates after actual integrity failure; successful private-state installation and guarded owned cleanup. Production signing, hashes and original deadline remain mandatory.",
+    "source_parent": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
+    "source_tree": "2dbde6499ce96726182a6db24e847117a9e0df57",
     "source_review": "clear",
-    "checks_state": "hosted_terminal_failure_local_normal_pending",
+    "checks_state": "normal_and_hosted_pending",
     "accepted": false,
-    "fresh_package_application_required": null,
-    "expected_review_revision": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
+    "fresh_package_application_required": false,
+    "expected_review_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
     "storage": {
       "state": "historical_7569_cleanup_and_admission_record",
       "obsolete_compiler_files_removed": 17011,
@@ -1846,12 +1846,44 @@
       "applies_to_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
       "current_candidate_admission": "see_current_admission"
     },
-    "review_revision": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
+    "review_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
     "review_push_actual_exit": 0,
-    "fresh_package_application_state": "unchanged_exact7569_input_authentication_passed_component_only",
+    "fresh_package_application_state": "unchanged_original7569_inputs_freshly_authenticated_identities_preserved",
     "compiler_restore_fallback": "existing_companion_to_core_renderer_same_abi_prefix_unchanged",
-    "operation_preparation": "existing_815_object_archive_stream_authentication_passed_without_copy",
+    "operation_preparation": "reviewed_final_operation_released",
     "current_admission": {
+      "state": "passed_released",
+      "required_initial_free_bytes": 25769803776,
+      "actual_initial_resources": {
+        "SSD": 27972030464,
+        "SHM": 17470738432,
+        "runtime": 6731227136,
+        "MemAvailable": 43245510656
+      },
+      "native_initial_ssd_bytes": 27972079616,
+      "released": true,
+      "completed_storage_action": {
+        "method": "standard_fallocate_dig_holes",
+        "actual_exit": 0,
+        "elapsed_seconds": 252.994,
+        "recovered_allocated_bytes": 8435154944,
+        "files_deleted": 0,
+        "files_checked": 103680,
+        "files_allocation_changed": 80131,
+        "all_checked_hashes_equal": true,
+        "post_cleanup_free_bytes": 27972247552,
+        "charged_to_original_deadline": true
+      }
+    },
+    "previous_preparation": {
+      "stale_export_preservation": {
+        "state": "completed_atomic_rename",
+        "elapsed_seconds": 0.169,
+        "compiler_files_deleted": false,
+        "retained": true
+      }
+    },
+    "previous_0208_admission": {
       "state": "passed",
       "required_initial_free_bytes": 23622320128,
       "actual_initial_resources": {
@@ -1862,21 +1894,6 @@
       },
       "released": true,
       "cleanup_this_cycle": false
-    },
-    "previous_preparation": {
-      "stale_export_preservation": {
-        "state": "completed_atomic_rename",
-        "elapsed_seconds": 0.169,
-        "compiler_files_deleted": false,
-        "retained": true
-      }
-    },
-    "successor_preparation": {
-      "state": "implementation_in_separate_isolated_candidate",
-      "scope": "At most two complete signed APT metadata refresh attempts inside the existing four-minute provisioning window and original deadline.",
-      "security_policy": "Signature, hash and size validation preserved; no insecure bypass.",
-      "checks_started": false,
-      "performance": "unverified"
     }
   },
   "next_R14_verification": {
@@ -2049,42 +2066,23 @@
       "terminal": true
     },
     "fallback_correction": {
-      "state": "hosted_failed_local_normal_in_progress",
+      "state": "failed_terminal_hosted_provisioning",
       "parent": "a442df491ef5632e8200e8112ce17d45efea2662",
       "source_tree": "9527d443a2347e6b8f8e30cfb75c62164619f5da",
       "expected_revision": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
       "revision": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
       "source_review": "clear",
       "scope": "three-path regression contract/comments/TESTING correction only; production policy unchanged",
-      "tests_state": "hosted_provisioning_failed_before_tests_normal_pending",
+      "tests_state": "normal_and_local_DATA_passed_hosted_failed",
       "started_at": "2026-12-16T18:13:01.658019+00:00",
       "deadline": 1832735.311096626,
       "hosted_run": 49868948370,
       "results": {
-        "hosted": {
-          "terminal": true,
-          "required_jobs": 15,
-          "provisioning_failed_jobs": 1,
-          "aggregate_failed_jobs": 2,
-          "cancelled_jobs": 12,
-          "tests_in_provisioning_failure": "not_started",
-          "failure": "Signed APT Release/index-size mismatch; precise cause unknown."
-        },
-        "archive": {
-          "state": "stream_authentication_passed",
-          "objects": 815,
-          "copy_or_extraction": false
-        },
-        "package_application_input_authentication": {
-          "state": "passed_component_only",
-          "original_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
-          "new_workload_or_browser_replay": false
-        },
-        "normal": null,
-        "strict_coverage": null,
-        "local_DATA": null,
-        "official_DATA": null,
-        "all_required_gates_passed": false
+        "hosted_terminal": true,
+        "hosted_cancelled_jobs": 12,
+        "hosted_failed_jobs": 3,
+        "required_jobs": 15,
+        "whole_cycle_pass": false
       },
       "accepted": false,
       "window_started_monotonic": 1830037.625831947,
@@ -2098,10 +2096,61 @@
       "nonforced_push_actual_exit": 0,
       "root_pid": 3056181,
       "root_process_starttime": 183003758,
+      "normal_result": {
+        "state": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 1067.215225809021
+      },
+      "official_DATA": "not_run_on_failed_hosted",
+      "package_application_authentication": "in_progress",
+      "cleanup_executed": false,
+      "terminal": true,
+      "elapsed_including_retention_seconds": 1591.0196393500082,
+      "independent_local_DATA": {
+        "state": "clear",
+        "elapsed_seconds": 46.80297466600314
+      },
+      "strict_coverage": "passed_normal_hook"
+    },
+    "refresh_successor": {
+      "state": "verification_active",
+      "parent": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
+      "source_tree": "2dbde6499ce96726182a6db24e847117a9e0df57",
+      "expected_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
+      "revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
+      "source_review": "clear",
+      "tests_state": "normal_and_hosted_pending",
+      "started_at": "2026-12-16T19:01:41.739935+00:00",
+      "deadline": 1835347.079954891,
+      "hosted_run": 49879168435,
+      "results": null,
+      "accepted": false,
+      "window_started_monotonic": 1832957.710506222,
+      "original_anchor_monotonic": 1832648.079954891,
+      "budget_seconds": 2699,
+      "deadline_renewed": false,
+      "setup_seconds": 309.589,
+      "setup_charged_to_original_deadline": true,
+      "hosted_attempt": 1,
+      "hosted_created_at": "2026-12-16T19:01:48Z",
+      "hosted_state": "active",
+      "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49879168435",
+      "nonforced_push_actual_exit": 0,
+      "root_pid": 3280350,
+      "root_process_starttime": 183295766,
       "normal_result": null,
       "official_DATA": null,
-      "package_application_authentication": "passed_unchanged_input_equivalence_component_only",
-      "cleanup_executed": false
+      "hosted_observation": {
+        "present_producer_jobs": 13,
+        "active": 7,
+        "queued": 6,
+        "failures_observed": 0
+      },
+      "retained_package_application_authentication": "complete_original7569_component_identity_preserved",
+      "normal_artifact_preservation": {
+        "delta_archive_bytes": 4176450154,
+        "stage_pass_claimed": false
+      }
     }
   },
   "verification_duration_policy": {
