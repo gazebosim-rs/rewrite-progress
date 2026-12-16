@@ -1105,27 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T21:48:32.544500+00:00",
+  "updated_at": "2026-12-16T22:03:40.605906+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted. Provisioning and producer tests passed; artifact upload/download timers failed. Both transfer fixes are reviewed. Integration with new Main1.3 requires fresh combined qualification.",
+  "summary": "R14 integrated qualification is active on Main1.3. Fresh normal, package and hosted verification overlap under one 45-minute deadline. Prior failed runs remain failed; no acceptance or Main publication is claimed.",
   "active": [
     {
       "id": "R14",
-      "title": "Finish artifact retention and Main1.3 integration",
-      "detail": "Run49905859193 ended12success/3failure in33m39s: producer tests passed, but two artifact transfers hit120s limits. Guarded5min transfer steps retain the original45min total. NewMain66a changes physics/Cargo; integrated Source preserves it and R14. Cache compatibility review precedes fresh integrated qualification."
+      "title": "Qualify integrated RGBD and bounded artifact transfers",
+      "detail": "Exact ba086802/tree48b0 on Main66a was released at 22:01:22 UTC and review push returned 0. Fresh normal/strict and package work overlap hosted qualification. Initial 43GiB/normal-package26GiB/aggregate32.5GiB allocations retain the 8GiB floor. All product checks must qualify this changed Main combination; prior 07108c passes remain historical."
     }
   ],
   "remaining": [
-    "Complete the cache compatibility review and final Source bindings.",
-    "Run one bounded integrated verification cycle with concurrent package work; reuse only evidence admitted by existing exact-input gates.",
-    "Require actual hosted and independent DATA success before Main publication and R14 acceptance."
+    "Finish actual integrated normal/strict and package work, then complete local DATA and fresh installed application/browser/shutdown qualification.",
+    "Require all 15 hosted roles and independent official DATA within the original deadline before acceptance or Main publication."
   ],
   "blockers": [
-    "Fresh integrated qualification remains pending after Main changed physics and workspace versions. No failed hosted result is accepted."
+    "Fresh integrated qualification is running; normal, package, app, hosted and independent DATA outcomes remain pending."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "9451ea5e27426abdd0c90706a3e80362620ccb6d",
+    "revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1137,11 +1136,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49905859193"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49915770942"
     },
-    "note": "Last run9451: local affected hook30.7385s/local DATA3.0252s; all13 provisioning and producer verification steps passed. Artifact upload/download120s limits caused terminal12success/3failure. No official audit or Main publication. Integrated candidate on Main66a requires fresh normal/strict/package/app/hosted proof; prior071 passes retain their original identities.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/9451ea5e27426abdd0c90706a3e80362620ccb6d"
+    "note": "Integrated ba086802 on Main66a is unqualified and active under one 2699-second window. Exact push run 49915770942/1 is in progress; review push returned 0. Fresh normal/strict, package, application and independent DATA remain pending. Original 07108c product proofs and failed 9451 transfer run retain their identities; no previous pass qualifies changed Main product inputs. No acceptance or Main publication.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -2051,17 +2050,16 @@
     }
   ],
   "current_work": {
-    "state": "integrated_Source_review",
+    "state": "active_integrated_qualification",
     "scope": "Installed RGBD, bounded provisioning and artifact transfers; preserve new Main terrain-walking changes.",
-    "worktree": "/home/nkoenig/work/gazebo/rust/gz-sim-r14-main-integration-20261216",
     "source_parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
-    "source_tree": null,
-    "source_review": "product_and_transfer_batch_clear_cache_compatibility_pending",
-    "checks_state": "not_started",
+    "source_tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
+    "source_review": "whole_integrated_batch_and_methods_clear",
+    "checks_state": "fresh_integrated_normal_package_hosted_in_progress",
     "accepted": false,
     "fresh_package_application_required": true,
     "prior071_product_proof": "historical_components_not_qualification_for_changed_combination",
-    "free_bytes_last_observed": 56268648448,
+    "free_bytes_last_observed": 56259072000,
     "persistent_demo": "running_preserved",
     "last_terminal_run": {
       "state": "failed_terminal",
@@ -2084,7 +2082,30 @@
       "official_DATA": "not_run_on_failed_hosted",
       "Main_published": false,
       "deadline_renewed": false
-    }
+    },
+    "candidate": "gz-sim-r14-main-integration-20261216",
+    "review_revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+    "expected_review_revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+    "review_push_actual_exit": 0,
+    "operation_preparation": "released",
+    "current_admission": {
+      "state": "passed_released",
+      "required_initial_free_bytes": 46170898432,
+      "normal_package_write_bytes": 27917287424,
+      "aggregate_write_bytes": 34896609280,
+      "absolute_ssd_floor_bytes": 8589934592,
+      "actual_native_initial_ssd_bytes": 56259072000,
+      "cleanup_this_cycle": false
+    },
+    "normal_result": null,
+    "package_result": null,
+    "application_result": null,
+    "local_DATA_result": null,
+    "official_DATA_result": null,
+    "hosted_run": 49915770942,
+    "hosted_attempt": 1,
+    "hosted_state": "in_progress",
+    "free_bytes_observed_at": "native_release_2026-12-16T22:01:22.635391+00:00"
   },
   "next_R14_verification": {
     "state": "original_cycle_failed_terminal",
@@ -2602,6 +2623,37 @@
           "failed_Source_preserved": true
         }
       ]
+    },
+    "integrated_main_successor": {
+      "state": "active_integrated_qualification",
+      "revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+      "tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
+      "parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "source_review": "clear",
+      "accepted": false,
+      "review_ref": "review/r14-main-integration-20261216",
+      "review_push_actual_exit": 0,
+      "started_at": "2026-12-16T22:01:22.635391+00:00",
+      "original_anchor_monotonic": 1843738.62211261,
+      "original_deadline_monotonic": 1846437.62211261,
+      "original_deadline_utc": "2026-12-16T22:46:21.635391+00:00",
+      "budget_seconds": 2699,
+      "deadline_renewed": false,
+      "hosted_run": 49915770942,
+      "hosted_attempt": 1,
+      "hosted_state": "in_progress",
+      "normal_result": null,
+      "package_result": null,
+      "application_result": null,
+      "local_DATA_result": null,
+      "official_DATA_result": null,
+      "terminal": false,
+      "whole_cycle_pass": null,
+      "prior071_product_proof": "historical_only_not_qualification_of_changed_Main_combination",
+      "fresh_integrated_product_qualification_required": true,
+      "hosted_event": "push",
+      "hosted_created_at": "2026-12-16T22:01:29Z",
+      "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49915770942"
     }
   },
   "verification_duration_policy": {
