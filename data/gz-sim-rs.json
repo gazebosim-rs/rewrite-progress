@@ -1105,28 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T19:50:51Z",
+  "updated_at": "2026-12-16T20:00:43.559045+00:00",
   "state": "active",
-  "summary": "R14 verification is active on 07108c; manual CI 49886821184 is pending. Fresh package commands passed; independent package DATA, app and normal results remain pending. All setup, cleanup and waiting stay inside the original deadline.",
+  "summary": "R14 is unaccepted. Hosted CI failed APT provisioning before tests. Normal, local DATA and package passed; app controls/shutdown returned 0 with DATA pending. No successor or new run is selected.",
   "active": [
     {
       "id": "R14",
-      "title": "Sensor readiness correction in fresh final verification",
-      "detail": "Exact 07108c/d1e7cb uses the original 2699-second clock. Charged setup 56.644s includes 1.102s cleanup; 31GiB admission passed. One manual dispatch 0 after verified push invisibility created CI 49886821184. At 19:39:43Z, 7 producers were active/6 queued. Package commands returned 0 in 318.133s; package DATA, fresh app, normal and official results remain pending."
-    },
-    {
-      "id": "PHYSICS-TERRAIN-RELEASE",
-      "title": "Local humanoid terrain walking release",
-      "detail": "The exact staged hook passed both local coverage profiles for 66a10041 in 92 minutes. Individual production coverage exceeded 95% across the 20-crate union, and four raw-profile merges reproduced the originals. Clean Ubuntu and the installed gz-web-rs playback passed. Hosted CI and the public release remain pending."
+      "title": "Hosted dependency timeout blocks R14 closeout",
+      "detail": "Exact 07108c normal 982.256s, local DATA 47.828s and fresh package 318.133s plus package DATA passed. App returned 0 in 371.907s; initial browser failure is retained, with same-session reload Resume/Pause/Reset and launcher shutdown observed. App DATA review is ongoing. Hosted 49886821184 is terminal: APT update 75s timeout before tests and 2 aggregate rejections; no other test failure known."
     }
   ],
   "remaining": [
-    "Complete actual manual CI 49886821184 and all remaining work within the unchanged original deadline; no delay is excluded.",
-    "Complete fresh package/install/wire/browser/control/shutdown proof, normal, strict coverage, hosted qualification and independent DATA.",
-    "Retain all failures; require every gate before acceptance or Main publication."
+    "Complete independent application DATA review; preserve the initial browser failure and recovered same-session controls/shutdown proof.",
+    "Retain all outcomes and diagnose hosted dependency provisioning; no successor or new verification run is selected.",
+    "Require complete hosted qualification and official DATA before acceptance or Main publication; no gate waiver."
   ],
   "blockers": [
-    "Current verification results are pending; no current normal, hosted or official pass is claimed."
+    "Primary blocker: hosted APT index update timed out after 75s before tests; aggregate gates rejected incomplete producers.",
+    "Independent app DATA is pending; observed controls/shutdown are components, not whole-cycle acceptance."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1142,10 +1138,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49886821184"
     },
-    "note": "Reviewed 07108c is active in manual CI 49886821184/1. At 19:39:43Z, 7 producers were active/6 queued. Fresh package, assembly, extraction and relocated verification commands returned 0; package build 318.133s, independent DATA pending. Normal is active; fresh application and official results remain pending. The original 2699-second deadline includes all setup, cleanup and dispatch waiting. Prior fdb2 normal/local DATA passes and its terminal hosted failure retain full original records. No acceptance.",
+    "note": "Exact 07108c hosted ended cancelled: 5 success/7 cancelled/3 failure. Primary failure was the first 75s APT index update before tests; 2 aggregate rejections and no other test failure known. Normal 982.256s, local DATA 47.828s and fresh package 318.133s plus DATA passed. App 371.907s returned 0; initial browser failure retained, reload controls and shutdown observed, app DATA pending. Original deadline unchanged; no successor, acceptance or Main publication.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/07108c056accfde9ec581961d2e60be1153a24b2"
   },
   "R2_R9_acceptance": {
@@ -1832,12 +1828,12 @@
     }
   ],
   "current_work": {
-    "state": "sensor_readiness_final_verification_active",
+    "state": "hosted_provisioning_failed_no_successor_selected",
     "scope": "Live-owned publisher demand queries and paused fences for lidar, air-speed and paired logical-camera outputs; unchanged acquisition windows and numerical/wire oracles.",
     "source_parent": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
     "source_tree": "d1e7cb2f912139d793f194ea6b515f16e948ea95",
     "source_review": "clear",
-    "checks_state": "current_normal_package_application_and_hosted_pending",
+    "checks_state": "normal_local_DATA_package_passed_app_component_zero_app_DATA_pending_hosted_failed",
     "accepted": false,
     "fresh_package_application_required": true,
     "expected_review_revision": "07108c056accfde9ec581961d2e60be1153a24b2",
@@ -1853,9 +1849,9 @@
     },
     "review_revision": "07108c056accfde9ec581961d2e60be1153a24b2",
     "review_push_actual_exit": 0,
-    "fresh_package_application_state": "fresh_package_commands_zero_independent_DATA_and_application_pending",
+    "fresh_package_application_state": "fresh_package_DATA_clear_app_component_zero_independent_app_DATA_pending",
     "compiler_restore_fallback": "existing_companion_to_core_renderer_same_abi_prefix_unchanged",
-    "operation_preparation": "reviewed_fresh_operation_released",
+    "operation_preparation": "awaiting_application_DATA_no_successor_selected",
     "current_admission": {
       "state": "passed_released",
       "required_initial_free_bytes": 33285996544,
@@ -2275,7 +2271,7 @@
       "elapsed_including_retention_seconds": 1564.771
     },
     "sensor_readiness_successor": {
-      "state": "verification_active",
+      "state": "failed_hosted_provisioning_local_components_passed",
       "parent": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
       "source_tree": "d1e7cb2f912139d793f194ea6b515f16e948ea95",
       "revision": "07108c056accfde9ec581961d2e60be1153a24b2",
@@ -2293,11 +2289,23 @@
       "nonforced_push_actual_exit": 0,
       "hosted_run": 49886821184,
       "hosted_attempt": 1,
-      "hosted_state": "in_progress",
+      "hosted_state": "completed_cancelled",
       "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49886821184",
-      "results": null,
-      "normal_result": null,
-      "official_DATA": null,
+      "results": {
+        "whole_cycle_pass": false,
+        "hosted_terminal": true,
+        "normal": "passed",
+        "local_DATA": "clear",
+        "package": "passed_component_and_independent_DATA",
+        "application": "actual_zero_independent_DATA_pending",
+        "official_DATA": "not_run_on_failed_hosted"
+      },
+      "normal_result": {
+        "state": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 982.256
+      },
+      "official_DATA": "not_run_on_failed_hosted",
       "fresh_package_application_required": true,
       "accepted": false,
       "hosted_event": "workflow_dispatch",
@@ -2310,16 +2318,20 @@
       "all_waiting_charged_to_original_deadline": true,
       "delay_excluded": false,
       "hosted_observation": {
-        "observed_at": "2026-12-16T19:39:43Z",
-        "present_producer_jobs": 13,
-        "in_progress": 7,
-        "queued": 6
+        "required_jobs": 15,
+        "success": 5,
+        "cancelled": 7,
+        "failure": 3,
+        "all_terminal": true,
+        "failed_producer_job": 153737476088,
+        "cause": "first APT update timed out after75s before tests",
+        "other_test_failure_observed": false
       },
       "package_components_observed": {
         "package": {
           "actual_exit": 0,
           "elapsed_seconds": 318.133337471,
-          "independent_DATA": "pending"
+          "independent_DATA": "clear"
         },
         "assembly": {
           "actual_exit": 0
@@ -2332,6 +2344,32 @@
         },
         "application": null,
         "qualification_pass_claimed": false
+      },
+      "terminal": true,
+      "independent_local_DATA": {
+        "state": "clear",
+        "elapsed_seconds": 47.828
+      },
+      "strict_coverage": "passed_normal_hook",
+      "application_component": {
+        "actual_exit": 0,
+        "elapsed_seconds": 371.907,
+        "independent_DATA": "pending",
+        "initial_browser_failure_preserved": true,
+        "recovered_same_session_reload": true,
+        "resume_pause_reset_observed": true,
+        "owned_launcher_exit_zero_observed": true,
+        "qualification_pass_claimed": false
+      },
+      "next_operation": {
+        "selected": false,
+        "source_tree": null,
+        "revision": null,
+        "started_at": null,
+        "deadline": null,
+        "hosted_run": null,
+        "results": null,
+        "gate_waiver": false
       }
     }
   },
