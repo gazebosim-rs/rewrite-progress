@@ -1105,26 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T12:18:06.148417+00:00",
+  "updated_at": "2026-12-16T12:28:33.006563+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted. Local verification failed after18m34s; hosted verification failed after26m57s. The next batch fixes fixture failures, local compiler-cache reuse, CLI shard balance and serial artifact downloads.",
+  "summary": "R14 verification is running on the reviewed cache, workload-balance and parallel-download corrections. Setup and cleanup follow-up consumed3m07s of the same original deadline; current outcomes are pending.",
   "active": [
     {
       "id": "R14",
-      "title": "Fix measured verification bottlenecks",
-      "detail": "Stable local source paths and authenticated timestamp reuse are reviewed. CLI workloads are being balanced and independent artifact downloads parallelized before one consolidated final check."
+      "title": "Verify the efficiency correction batch",
+      "detail": "Local normal checks and exact hosted CI are active. The original deadline is unchanged; no passing full-cycle outcome or acceptance is claimed."
     }
   ],
   "remaining": [
-    "Complete implementation, regression and independent review of the measured correction batch.",
-    "Run the consolidated exact-source gates and independent audits within the original sub30-minute cycle."
+    "Complete the active exact-source normal, strict coverage and hosted gates.",
+    "Complete independent current-source audits before acceptance or Main publication."
   ],
   "blockers": [
-    "R14 has no complete passing verification cycle. The two renderer shard1 jobs exhausted their budgets; local and hosted fixture failures remain recorded."
+    "R14 awaits complete passing results. All prior failures remain preserved, including the cleanup guard failure and separate post-cleanup resource admission."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+    "revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1136,11 +1136,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49788852408"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49796360515"
     },
-    "note": "Attempt27 failed: local18m34s, hosted26m57s. No passing full-cycle or coverage claim. Original failures and component-only package/application proof are retained.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/acbf533413087cf662345a3d9be2e8a7bd8fffac"
+    "note": "Attempt28 is active; outcomes and coverage remain unknown. The same original29m59s clock includes3m07s setup and the preserved failed-cleanup guard plus separate confirmed resource admission. No speedup pass claimed.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a86c9da05decb3d212fe38700ec6d4ae42fd1449"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1193,44 +1193,38 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 27,
-    "revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
-    "source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
-    "state": "failed_terminal",
+    "attempt": 28,
+    "revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
+    "source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
+    "state": "active_original_window",
     "accepted": false,
     "source_review": "clear",
-    "hosted_run": 49788852408,
+    "hosted_run": 49796360515,
     "hosted_attempt": 1,
-    "hosted_state": "completed_failure",
-    "hosted_created_at": "2026-12-16T11:44:47Z",
-    "normal_state": "failed",
-    "setup_seconds": 1.05789,
+    "hosted_state": "in_progress",
+    "hosted_created_at": "2026-12-16T12:26:58Z",
+    "normal_state": "active_outcome_unknown",
+    "setup_seconds": 186.79690452991053,
     "setup_charged_to_original_deadline": true,
-    "cleanup_run": false,
     "budget_seconds": 1799,
     "deadline_renewed": false,
-    "terminal": true,
-    "normal_actual_exit": 1,
-    "normal_elapsed_seconds": 1111.191964634927,
-    "strict_coverage_state": "incomplete",
-    "local_DATA_state": "not_run_on_failed_normal",
-    "official_DATA_state": "not_run_on_failed_hosted",
-    "package_application_DATA": "component_only_clear_no_acceptance",
-    "whole_cycle_pass": false,
-    "root_elapsed_seconds": 1114.4781276939902,
-    "hosted_elapsed_seconds": 1617,
-    "hosted_terminal_jobs": 9,
-    "failures": [
-      "Six Python fixture failures locally and in hosted ordinary verification.",
-      "M52 magnetometer prefix cutoff in core renderer0.",
-      "CLI execution budget exhausted on both renderer shard1 producers.",
-      "Final hosted gates refused failed prerequisites."
-    ],
-    "passed_producers": [
-      "verify-core-inputs (0)",
-      "verify-core-inputs (1)",
-      "verify-renderer-inputs (0)"
-    ]
+    "terminal": false,
+    "normal_actual_exit": null,
+    "normal_elapsed_seconds": null,
+    "strict_coverage_state": "pending",
+    "local_DATA_state": "pending",
+    "official_DATA_state": "pending",
+    "package_application_DATA": "fresh_authentication_complete_independent_review_pending",
+    "whole_cycle_pass": null,
+    "cleanup": {
+      "state": "failed_guard_preserved",
+      "elapsed_seconds": 10.248621309176087,
+      "selected_records_removed": 149,
+      "unselected_records_removed": 0,
+      "fuel_records_preserved": 78,
+      "post_failure_resource_admission": "independently_clear",
+      "replayed": false
+    }
   },
   "R14_verification_history": [
     {
@@ -1606,26 +1600,65 @@
       },
       "reported_end_to_end_seconds": 1771.0,
       "reported_end_to_end_includes_setup": true
+    },
+    {
+      "attempt": 27,
+      "revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+      "source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
+      "state": "failed_terminal",
+      "accepted": false,
+      "source_review": "clear",
+      "hosted_run": 49788852408,
+      "hosted_attempt": 1,
+      "hosted_state": "completed_failure",
+      "hosted_created_at": "2026-12-16T11:44:47Z",
+      "normal_state": "failed",
+      "setup_seconds": 1.05789,
+      "setup_charged_to_original_deadline": true,
+      "cleanup_run": false,
+      "budget_seconds": 1799,
+      "deadline_renewed": false,
+      "terminal": true,
+      "normal_actual_exit": 1,
+      "normal_elapsed_seconds": 1111.191964634927,
+      "strict_coverage_state": "incomplete",
+      "local_DATA_state": "not_run_on_failed_normal",
+      "official_DATA_state": "not_run_on_failed_hosted",
+      "package_application_DATA": "component_only_clear_no_acceptance",
+      "whole_cycle_pass": false,
+      "root_elapsed_seconds": 1114.4781276939902,
+      "hosted_elapsed_seconds": 1617,
+      "hosted_terminal_jobs": 9,
+      "failures": [
+        "Six Python fixture failures locally and in hosted ordinary verification.",
+        "M52 magnetometer prefix cutoff in core renderer0.",
+        "CLI execution budget exhausted on both renderer shard1 producers.",
+        "Final hosted gates refused failed prerequisites."
+      ],
+      "passed_producers": [
+        "verify-core-inputs (0)",
+        "verify-core-inputs (1)",
+        "verify-renderer-inputs (0)"
+      ]
     }
   ],
   "current_work": {
-    "state": "implementation_review",
-    "scope": "Correct observed fixture failures, stabilize local compiler inputs, balance CLI shards and parallelize native artifact downloads.",
-    "based_on_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
-    "source_revision": null,
-    "source_tree": null,
-    "source_review": "in_progress_complete_batch",
-    "checks_state": "not_run",
+    "state": "active_verification",
+    "scope": "Verify stable local compiler inputs, balanced CLI shards, native parallel artifact downloads and observed fixture corrections.",
+    "source_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
+    "source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
+    "source_review": "clear",
+    "checks_state": "active_outcomes_pending",
     "results": null,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "held_until_complete_review_and_resource_admission",
+    "state": "current_original_window_active",
     "based_on_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
-    "successor_revision": null,
-    "successor_source_tree": null,
+    "successor_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
+    "successor_source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
     "successor_revision_qualified": false,
-    "hosted_run": null,
+    "hosted_run": 49796360515,
     "results": null,
     "accepted": false
   }
