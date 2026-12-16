@@ -1105,27 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T09:51:20.256909Z",
+  "updated_at": "2026-12-16T10:18:56.004951Z",
   "state": "active",
-  "summary": "R14 remains unaccepted. Attempt24 failed after 27m35s in CI. We are splitting each coverage cohort across two standard runners and retaining compiler caches; the complete speedup is not yet measured.",
+  "summary": "R14 final verification is running with shared compiler caches and six parallel coverage workers. Implementation and independent review are complete; the end-to-end speedup is being measured.",
   "active": [
     {
       "id": "R14",
-      "title": "Parallel coverage with retained compiler caches",
-      "detail": "Implementing two shards for each coverage cohort, complete test-roster accounting and final native LLVM aggregation. Strict gates remain. The misplaced cache regression and JPEG-reader error are corrected. Independent Source review precedes one consolidated verification cycle."
+      "title": "Measuring parallel coverage and cache reuse",
+      "detail": "The normal hook and exact hosted workflow are running under one deadline below 30 minutes. Cleanup freed 4.77 GB in 7.64 seconds. Unchanged package and application inputs have been authenticated; independent review and all final gates remain required."
     }
   ],
   "remaining": [
-    "Finish the matrix implementation, regression code, documentation and independent Source review.",
-    "Run one complete verification cycle under the original shared deadline, preserving unchanged package/application evidence.",
-    "Report measured build, execution and aggregation times; publish only after all required gates pass."
+    "Finish the current verification and independent evidence reviews.",
+    "Report actual build, execution and merge times; publish only after every required gate passes."
   ],
   "blockers": [
-    "Attempt24 exhausted all three Rust execution budgets. Builds took 5m45s, 7m48s and 10m16s; long physics cases and coarse harnesses saturated the runner capacity. No passing end-to-end speedup exists yet."
+    "Successful complete verification under 30 minutes is still unproven. The previous attempt failed after 27m35s and remains failed."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
+    "revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1137,11 +1136,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49759394551"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49773173565"
     },
-    "note": "Attempt24 CI failed in 27m35s. Ordinary ran 573 tests in 70.345s with three errors from one misplaced cache-test helper. All Rust cohorts exhausted their budgets; available stdout had no failed Rust test results. Local authentication failed before tests in 125.100s on a JPEG/PNG assumption. Both narrow errors are corrected in the unchecked successor. Matrix sharding and cache effectiveness remain unmeasured; Main is unchanged.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/ae9a6c24987fd204d0be8fb039d6de8c1dfb3983"
+    "note": "Current checks are running; no passing outcome or R14 acceptance is claimed. Earlier failures are preserved. Main is unchanged.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/97ce797e07c2fe01597832735cd9f1c01049aa91"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1194,44 +1193,18 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 24,
-    "revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
-    "source_tree": "3892f73b95e9a5f90fddbafac897ef8d9031b163",
-    "state": "failed_with_hosted_jobs_running",
+    "attempt": 25,
+    "revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
+    "source_tree": "f481acbb11af85be10b45803e38a4afba6ab456e",
+    "state": "running",
     "accepted": false,
-    "hosted_run": 49759394551,
+    "hosted_run": 49773173565,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress_final_cache_writes",
-    "hosted_ordinary_state": "failure",
-    "hosted_ordinary_Python_tests": 573,
-    "hosted_ordinary_Python_seconds": 70.345,
-    "hosted_ordinary_errors": 3,
-    "hosted_ordinary_failure_classes": 1,
-    "hosted_coverage_outcomes": {
-      "headless": "budget_failure",
-      "core_renderer": "budget_failure",
-      "companion": "budget_failure"
-    },
-    "local_state": "failed_before_tests",
-    "local_elapsed_seconds": 125.1,
-    "normal_state": "interrupted_during_archive_preparation",
-    "normal_elapsed_seconds": 31.09,
-    "current_local_tests_started": false,
-    "local_authentication_cause": "incorrect_PNG_assumption_for_six_byte_pinned_JPEG_screenshots_named_png",
-    "local_DATA_state": null,
-    "application_DATA_state": null,
-    "official_DATA_state": null,
-    "whole_cycle_pass": false,
-    "original_failures_and_partial_archive_preserved": true,
-    "authentication_diagnostic_elapsed_seconds": 0.747,
-    "original_image_bytes_and_proofs_unchanged": true,
-    "hosted_coverage_budget_failures": 3,
-    "hosted_Rust_steps_completed_at": "2026-12-16T09:28:41Z",
-    "hosted_run_terminal": false,
-    "restored_executable_selection_cap_GiB": 3,
-    "companion_restored_compressed_bytes": 1680347807,
-    "diagnostic_inspection_state": "pending",
-    "additional_Rust_case_failure_known": false
+    "hosted_state": "in_progress",
+    "normal_state": "running",
+    "cleanup_seconds": 7.639985264046118,
+    "cleanup_freed_bytes": 4769132544,
+    "package_application_input_authentication_seconds": 0.8766411789692938
   },
   "R14_verification_history": [
     {
@@ -1487,21 +1460,62 @@
         "Stale commit-message binding.",
         "Missing tomllib binding in extracted pure validator namespace."
       ]
+    },
+    {
+      "attempt": 24,
+      "revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
+      "source_tree": "3892f73b95e9a5f90fddbafac897ef8d9031b163",
+      "state": "failed",
+      "accepted": false,
+      "hosted_run": 49759394551,
+      "hosted_attempt": 1,
+      "hosted_state": "failure",
+      "hosted_ordinary_state": "failure",
+      "hosted_ordinary_Python_tests": 573,
+      "hosted_ordinary_Python_seconds": 70.345,
+      "hosted_ordinary_errors": 3,
+      "hosted_ordinary_failure_classes": 1,
+      "hosted_coverage_outcomes": {
+        "headless": "budget_failure",
+        "core_renderer": "budget_failure",
+        "companion": "budget_failure"
+      },
+      "local_state": "failed_before_tests",
+      "local_elapsed_seconds": 125.1,
+      "normal_state": "interrupted_during_archive_preparation",
+      "normal_elapsed_seconds": 31.09,
+      "current_local_tests_started": false,
+      "local_authentication_cause": "incorrect_PNG_assumption_for_six_byte_pinned_JPEG_screenshots_named_png",
+      "local_DATA_state": null,
+      "application_DATA_state": null,
+      "official_DATA_state": null,
+      "whole_cycle_pass": false,
+      "original_failures_and_partial_archive_preserved": true,
+      "authentication_diagnostic_elapsed_seconds": 0.747,
+      "original_image_bytes_and_proofs_unchanged": true,
+      "hosted_coverage_budget_failures": 3,
+      "hosted_Rust_steps_completed_at": "2026-12-16T09:28:41Z",
+      "hosted_run_terminal": true,
+      "restored_executable_selection_cap_GiB": 3,
+      "companion_restored_compressed_bytes": 1680347807,
+      "diagnostic_inspection_state": "pending",
+      "additional_Rust_case_failure_known": false,
+      "hosted_completed_at": "2026-12-16T09:29:51Z",
+      "hosted_elapsed_seconds": 1655
     }
   ],
   "current_work": {
-    "state": "source_correction",
-    "scope": "Split each coverage cohort across two standard runners, authenticate complete test and LLVM counter unions, retain compiler caches, and correct the cache-test placement and JPEG reader. No measured speedup or acceptance yet.",
-    "checks_run": false,
+    "state": "verification",
+    "scope": "Measure cached builds, six disjoint coverage workers, strict native LLVM merges and independent evidence review under one original deadline.",
+    "checks_run": true,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "corrections_being_batched",
+    "state": "current_cycle_running",
     "based_on_revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
-    "successor_revision": null,
-    "hosted_run": null,
-    "started_at": null,
-    "deadline_utc": null,
+    "successor_revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
+    "hosted_run": 49773173565,
+    "started_at": "2026-12-16T10:17:12.799464Z",
     "results": null,
     "accepted": false
   }
