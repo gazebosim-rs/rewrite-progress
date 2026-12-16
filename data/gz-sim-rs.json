@@ -1105,22 +1105,22 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T10:18:56.004951Z",
+  "updated_at": "2026-12-16T10:51:47.170223+00:00",
   "state": "active",
-  "summary": "R14 final verification is running with shared compiler caches and six parallel coverage workers. Implementation and independent review are complete; the end-to-end speedup is being measured.",
+  "summary": "R14 remains unaccepted. Cached headless compilation took0.54s, but uneven execution load and three tooling/test failures prevented completion. The full hosted attempt ended failed after27m27s.",
   "active": [
     {
       "id": "R14",
-      "title": "Measuring parallel coverage and cache reuse",
-      "detail": "The normal hook and exact hosted workflow are running under one deadline below 30 minutes. Cleanup freed 4.77 GB in 7.64 seconds. Unchanged package and application inputs have been authenticated; independent review and all final gates remain required."
+      "title": "Correcting failures and balancing execution",
+      "detail": "Batching metadata, continuous-counter and thread-retirement fixes. Redistributing work on existing runners and reusing the preserved archive before one affected verification cycle."
     }
   ],
   "remaining": [
-    "Finish the current verification and independent evidence reviews.",
-    "Report actual build, execution and merge times; publish only after every required gate passes."
+    "Complete the reviewed correction batch and fresh storage admission.",
+    "Run the affected final cycle, report measured duration and bottlenecks, and publish only after required gates pass."
   ],
   "blockers": [
-    "Successful complete verification under 30 minutes is still unproven. The previous attempt failed after 27m35s and remains failed."
+    "Auxiliary-owner shards exhausted their budgets; local verification exceeded its disk-growth allocation. Full successful verification below30minutes remains unproven."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1136,10 +1136,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49773173565"
     },
-    "note": "Current checks are running; no passing outcome or R14 acceptance is claimed. Earlier failures are preserved. Main is unchanged.",
+    "note": "Attempt25 failed. Partial headless shard1 completed in12m44s including setup; no full normal/CI pass or R14 acceptance. Main unchanged.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/97ce797e07c2fe01597832735cd9f1c01049aa91"
   },
   "R2_R9_acceptance": {
@@ -1196,15 +1196,30 @@
     "attempt": 25,
     "revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
     "source_tree": "f481acbb11af85be10b45803e38a4afba6ab456e",
-    "state": "running",
+    "state": "failed",
     "accepted": false,
     "hosted_run": 49773173565,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
-    "normal_state": "running",
+    "hosted_state": "failure",
+    "normal_state": "failed_resource_guard",
     "cleanup_seconds": 7.639985264046118,
     "cleanup_freed_bytes": 4769132544,
-    "package_application_input_authentication_seconds": 0.8766411789692938
+    "package_application_input_authentication_seconds": 0.8766411789692938,
+    "terminal": true,
+    "hosted_completed_at": "2026-12-16T10:44:46Z",
+    "hosted_elapsed_seconds": 1647,
+    "normal_elapsed_seconds": 1228.0826743189245,
+    "normal_actual_exit": null,
+    "failures": [
+      "Two ordinary native-counter fixture errors.",
+      "Offline metadata requested unrelated Android dependency.",
+      "Thread-exhaustion probe observed one task after joined shutdown.",
+      "Headless0 and companion0 exceeded execution budgets.",
+      "Local disk growth exceeded12GiB."
+    ],
+    "headless_shard1_elapsed_seconds": 764,
+    "headless_shard0_build_seconds": 0.54,
+    "package_application_DATA": "Current unchanged-input review clear; original component identities preserved."
   },
   "R14_verification_history": [
     {
@@ -1505,17 +1520,16 @@
     }
   ],
   "current_work": {
-    "state": "verification",
-    "scope": "Measure cached builds, six disjoint coverage workers, strict native LLVM merges and independent evidence review under one original deadline.",
-    "checks_run": true,
+    "state": "implementation",
+    "scope": "Correct measured failures, rebalance execution and eliminate repeated archive copies.",
+    "checks_run": false,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "current_cycle_running",
-    "based_on_revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
-    "successor_revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
-    "hosted_run": 49773173565,
-    "started_at": "2026-12-16T10:17:12.799464Z",
+    "state": "held_for_complete_reviewed_batch_and_fresh_admission",
+    "based_on_revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
+    "successor_revision": null,
+    "hosted_run": null,
     "results": null,
     "accepted": false
   }
