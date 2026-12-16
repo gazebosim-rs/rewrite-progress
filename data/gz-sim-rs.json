@@ -1105,27 +1105,27 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T02:47:07.108479+00:00",
+  "updated_at": "2026-12-16T03:47:18.402951+00:00",
   "state": "active",
-  "summary": "R14 local normal and installed application passed. Hosted coverage still exhausted its budget; runner capacity and a reader-only fixture-mode correction remain before acceptance.",
+  "summary": "R14 remains unaccepted. Verification work now separates renderer startup and runs prepared primary test roots in parallel after another bounded local and hosted failure. Engineering continues on current capacity.",
   "active": [
     {
       "id": "R14",
-      "title": "Installed synchronized RGBD and colored clouds",
-      "detail": "Implementation, full local normal and fresh installed application passed. The reader-only permission-context correction is reviewed. Choose hosted capacity or further free-runner optimization before the next affected check cycle."
+      "title": "Finish installed RGBD qualification within the shared budget",
+      "detail": "Cache and shared-build changes reduced local headless/renderer builds to 307s/321s. The local run still exhausted its budget during final processing. Source work now separates renderer startup and runs prepared primary test roots in parallel; no checks have run on this correction. No paid-capacity decision is pending."
     }
   ],
   "remaining": [
-    "Complete exact-revision normal, strict coverage, hosted CI and independent local/official audits; confirm applicable package and browser evidence before acceptance.",
-    "Measure total qualification time, compiler-cache size and the largest setup/build/test bottlenecks from completed results."
+    "Finish and independently review the parallel execution correction, then run the affected final checks under the existing shared deadline.",
+    "Complete exact-source normal, strict coverage, hosted CI and independent local/official audits before acceptance; retain applicable package and application evidence.",
+    "Report the measured full-cycle duration and remaining build, simulation and evidence-processing bottlenecks."
   ],
   "blockers": [
-    "Hosted builds took 11\u201321 minutes, followed by heavy simulation. All three coverage jobs exhausted their budget; the headless R9 course also timed out after 60 seconds. Runner-capacity choice is pending.",
-    "The reviewed independent reader correction still needs execution in a valid bounded check cycle; original failed outputs remain preserved."
+    "End-to-end verification still exceeds its shared budget: the latest local normal failed after 1,532.75s, and all three hosted coverage jobs exhausted their budgets. The half-millisecond pressure case remains about 610s."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "9f25cc091774d89fcd25b121ce40bc2ead3935e6",
+    "revision": "f6108bad9de484fdb47e58d6b65c6e4fcb02814d",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1138,10 +1138,10 @@
     },
     "ci": {
       "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49698034379"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49708310208"
     },
-    "note": "Normal passed in 22m38s: 4,374 headless and 3,785 renderer passes with overlap, 545 Python tests and strict gates. Fresh installed application passed in 3m03s. Hosted CI and the first independent reader failed; corrected readers are reviewed and held. No complete sub-30-minute pass or acceptance exists.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/9f25cc091774d89fcd25b121ce40bc2ead3935e6"
+    "note": "Exact f610 normal failed after 1,532.75s during final processing; 555 Python tests passed in 104.38s and no Rust assertion failure was found in completed local diagnostics. Hosted CI ended in failure after 27m12s: ordinary passed and all three coverage jobs exhausted their budgets. Local builds took 307s/321s; the folded negative case fell from 96.28s to 0.05s in renderer. No end-to-end sub-30-minute pass or acceptance exists.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/f6108bad9de484fdb47e58d6b65c6e4fcb02814d"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1195,16 +1195,45 @@
   },
   "current_R14_verification": {
     "state": "failed",
-    "head": "9f25cc091774d89fcd25b121ce40bc2ead3935e6",
-    "run_id": 49698034379,
+    "head": "f6108bad9de484fdb47e58d6b65c6e4fcb02814d",
+    "tree": "80e84188bfdd79044b1b743ce894d5c7f0bfff76",
+    "run_id": 49708310208,
     "attempt": 1,
     "accepted": false,
-    "normal_actual_exit": 0,
-    "normal_elapsed_seconds": 1357.7752137680072,
-    "application_actual_exit": 0,
-    "application_elapsed_seconds": 182.68059463216923,
+    "normal_actual_exit": 1,
+    "normal_elapsed_seconds": 1532.752649,
+    "Python_unittests": 555,
+    "Python_elapsed_seconds": 104.379,
+    "Rust_assertion_failures_found_in_completed_local_diagnostics": 0,
     "hosted_state": "failure",
-    "local_data_state": "failure",
-    "whole_sub30_pass": false
-  }
+    "all_five_hosted_roles_terminal": true,
+    "hosted_updated_at": "2026-12-16T03:41:40Z",
+    "hosted_elapsed_seconds": 1632,
+    "hosted_ordinary_state": "success",
+    "hosted_coverage_budget_failures": 3,
+    "whole_sub30_pass": false,
+    "next_source_correction": {
+      "state": "implementation",
+      "scope": "Independent renderer startup and parallel prepared primary test roots.",
+      "checks_run": false,
+      "accepted": false,
+      "paid_capacity_decision_pending": false
+    }
+  },
+  "R14_verification_history": [
+    {
+      "state": "failed",
+      "head": "9f25cc091774d89fcd25b121ce40bc2ead3935e6",
+      "run_id": 49698034379,
+      "attempt": 1,
+      "accepted": false,
+      "normal_actual_exit": 0,
+      "normal_elapsed_seconds": 1357.7752137680072,
+      "application_actual_exit": 0,
+      "application_elapsed_seconds": 182.68059463216923,
+      "hosted_state": "failure",
+      "local_data_state": "failure",
+      "whole_sub30_pass": false
+    }
+  ]
 }
