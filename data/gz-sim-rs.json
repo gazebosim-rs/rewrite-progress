@@ -1105,23 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T19:03:09.834346+00:00",
+  "updated_at": "2026-12-16T19:20:29.108097+00:00",
   "state": "active",
-  "summary": "R14 final verification is active on reviewed fdb2. CI 49879168435 is active; no results are claimed. Charged setup 309.589s includes byte-preserving RAW cleanup 252.994s. The original 45-minute deadline is unchanged; R14 remains unaccepted.",
+  "summary": "R14 remains unaccepted: local verification passed in 14m13s and local audit in 47s, but hosted CI found a lidar readiness failure. A correction for lidar, air speed and logical camera is in progress; no successor checks have run.",
   "active": [
     {
       "id": "R14",
-      "title": "Reviewed metadata refresh in final verification",
-      "detail": "Exact fdb2da84/2dbde649 launched 19:01:41Z; CI 49879168435/1 has 7 active and 6 queued producers, with no failures. The original 2699-second clock includes 309.589s setup, including 252.994s RAW sparsification. Cleanup recovered 8,435,154,944B with 0 files deleted and all 103,680 checked hashes equal. Original 7569 package/app inputs reauthenticated. Admission 24GiB passed; no normal, hosted or official pass is claimed."
+      "title": "Fix real publisher readiness in three sensor regressions",
+      "detail": "Hosted fdb2 run 49879168435 is terminal: 1 success, 11 cancelled, 3 failures including aggregate gates. Local normal passed in 852.626s; independent local audit passed in 46.836s. Source review found the same demand callback gap in lidar, air speed and logical camera. Correct the batch before checks; preserve all acquisition and lifecycle assertions. Fresh package/browser proof is required."
     }
   ],
   "remaining": [
-    "Complete normal, strict coverage, hosted qualification and independent DATA within the original charged deadline.",
-    "Preserve all failed cycles and authenticate eligible unchanged component evidence; no old pass is relabeled as a new run.",
-    "Require every remaining gate before R14 acceptance or Main publication."
+    "Complete and independently review the three-family readiness correction before one consolidated check cycle.",
+    "Recover sufficient space without deleting protected evidence or compiler caches; preserve Fuel and the live demo.",
+    "Require fresh package/application proof, normal hooks, strict coverage and exact hosted audits before R14 acceptance."
   ],
   "blockers": [
-    "Current verification results are pending; provisioning mitigation and recovered capacity are not passing qualification."
+    "Hosted multi-lidar regression failed at its fixed acquisition cutoff; the next Source batch is still being implemented.",
+    "Changed server-library inputs require fresh package/application proof and resource admission."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1137,10 +1138,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49879168435"
     },
-    "note": "Reviewed fdb2 is active in CI 49879168435/1: 7 active/6 queued producers, no failures. Original 2699-second clock includes 309.589s setup and 252.994s byte-preserving RAW cleanup: 8,435,154,944B recovered, 0 files deleted, 103,680 checked/80,131 changed with all hashes equal. Original 7569 package/app inputs reauthenticated; current normal and official results are unknown. Completed 0208 normal 17m47s/local DATA 46.803s passed but its 26m31s hosted-failed cycle remains failed; earlier 7569 package/application passes retain their original identity. No acceptance.",
+    "note": "Exact fdb2 local normal passed in 852.626s: headless4390, renderer3801 and Python598; strict coverage passed. Local DATA passed in46.836s. Hosted49879168435 failed the multi-lidar regression; ordinary passed and remaining jobs were cancelled. Original failures stay failed. Existing7569 package/application identities are preserved; the next server-library change needs fresh proof. No R14 acceptance.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b"
   },
   "R2_R9_acceptance": {
@@ -1827,74 +1828,16 @@
     }
   ],
   "current_work": {
-    "state": "reviewed_refresh_final_verification_active",
-    "scope": "At most two complete signed-metadata updates after actual integrity failure; successful private-state installation and guarded owned cleanup. Production signing, hashes and original deadline remain mandatory.",
-    "source_parent": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
-    "source_tree": "2dbde6499ce96726182a6db24e847117a9e0df57",
-    "source_review": "clear",
-    "checks_state": "normal_and_hosted_pending",
+    "state": "readiness_correction_implementation",
+    "scope": "Actual owned publisher readiness for lidar, air speed and logical camera; paused bounded fences preserve acquisition/lifecycle assertions.",
+    "source_parent": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
+    "source_tree": null,
+    "source_review": "in_progress",
+    "checks_state": "not_run",
     "accepted": false,
-    "fresh_package_application_required": false,
-    "expected_review_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
-    "storage": {
-      "state": "historical_7569_cleanup_and_admission_record",
-      "obsolete_compiler_files_removed": 17011,
-      "reclaimed_allocated_bytes": 31491121152,
-      "last_recorded_free_bytes": 47230087168,
-      "required_initial_free_bytes": 40802189312,
-      "source_fuel_demo_and_verification_evidence_preserved": true,
-      "applies_to_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
-      "current_candidate_admission": "see_current_admission"
-    },
-    "review_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
-    "review_push_actual_exit": 0,
-    "fresh_package_application_state": "unchanged_original7569_inputs_freshly_authenticated_identities_preserved",
-    "compiler_restore_fallback": "existing_companion_to_core_renderer_same_abi_prefix_unchanged",
-    "operation_preparation": "reviewed_final_operation_released",
-    "current_admission": {
-      "state": "passed_released",
-      "required_initial_free_bytes": 25769803776,
-      "actual_initial_resources": {
-        "SSD": 27972030464,
-        "SHM": 17470738432,
-        "runtime": 6731227136,
-        "MemAvailable": 43245510656
-      },
-      "native_initial_ssd_bytes": 27972079616,
-      "released": true,
-      "completed_storage_action": {
-        "method": "standard_fallocate_dig_holes",
-        "actual_exit": 0,
-        "elapsed_seconds": 252.994,
-        "recovered_allocated_bytes": 8435154944,
-        "files_deleted": 0,
-        "files_checked": 103680,
-        "files_allocation_changed": 80131,
-        "all_checked_hashes_equal": true,
-        "post_cleanup_free_bytes": 27972247552,
-        "charged_to_original_deadline": true
-      }
-    },
-    "previous_preparation": {
-      "stale_export_preservation": {
-        "state": "completed_atomic_rename",
-        "elapsed_seconds": 0.169,
-        "compiler_files_deleted": false,
-        "retained": true
-      }
-    },
-    "previous_0208_admission": {
-      "state": "passed",
-      "required_initial_free_bytes": 23622320128,
-      "actual_initial_resources": {
-        "SSD": 24665767936,
-        "SHM": 17470750720,
-        "runtime": 6731227136,
-        "MemAvailable": 43334266880
-      },
-      "released": true,
-      "cleanup_this_cycle": false
-    }
+    "fresh_package_application_required": true,
+    "worktree": "gz-sim-r14-lidar-readiness-20261216",
+    "excluded_siblings": "Pose, odometry and joint-state publishers are unconditional and remain untouched."
   },
   "next_R14_verification": {
     "state": "original_cycle_failed_terminal",
@@ -2113,17 +2056,23 @@
       "strict_coverage": "passed_normal_hook"
     },
     "refresh_successor": {
-      "state": "verification_active",
+      "state": "hosted_failed_local_and_local_audit_passed",
       "parent": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
       "source_tree": "2dbde6499ce96726182a6db24e847117a9e0df57",
       "expected_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
       "revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
       "source_review": "clear",
-      "tests_state": "normal_and_hosted_pending",
+      "tests_state": "normal_and_local_DATA_passed_hosted_failed",
       "started_at": "2026-12-16T19:01:41.739935+00:00",
       "deadline": 1835347.079954891,
       "hosted_run": 49879168435,
-      "results": null,
+      "results": {
+        "whole_cycle_pass": false,
+        "hosted_terminal": true,
+        "normal": "passed",
+        "local_DATA": "clear",
+        "official_DATA": "not_run_on_failed_hosted"
+      },
       "accepted": false,
       "window_started_monotonic": 1832957.710506222,
       "original_anchor_monotonic": 1832648.079954891,
@@ -2133,23 +2082,111 @@
       "setup_charged_to_original_deadline": true,
       "hosted_attempt": 1,
       "hosted_created_at": "2026-12-16T19:01:48Z",
-      "hosted_state": "active",
+      "hosted_state": "completed_cancelled",
       "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49879168435",
       "nonforced_push_actual_exit": 0,
       "root_pid": 3280350,
       "root_process_starttime": 183295766,
-      "normal_result": null,
-      "official_DATA": null,
+      "normal_result": {
+        "state": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 852.625570817152,
+        "result_sha256": "c537a8b8b322bff6dfb7cfe3b3f6287e6300e0e447734c5aa57ef6146fa1b4a4",
+        "headless": 4390,
+        "renderer": 3801,
+        "python": 598,
+        "strict_coverage": "passed"
+      },
+      "official_DATA": "not_run_on_failed_hosted",
       "hosted_observation": {
-        "present_producer_jobs": 13,
-        "active": 7,
-        "queued": 6,
-        "failures_observed": 0
+        "required_jobs": 15,
+        "success": 1,
+        "cancelled": 11,
+        "failure": 3,
+        "all_terminal": true,
+        "failed_producer_job": 153709796878,
+        "cause": "multiple_lidars.rs:432 missing acquisition reading at fixed cutoff"
       },
       "retained_package_application_authentication": "complete_original7569_component_identity_preserved",
       "normal_artifact_preservation": {
         "delta_archive_bytes": 4176450154,
         "stage_pass_claimed": false
+      },
+      "terminal": true,
+      "independent_local_DATA": {
+        "state": "clear",
+        "elapsed_seconds": 46.835803407011554,
+        "result_sha256": "47718025c120d5dff6ea6e0e8ad1c14f363e7d5cfc86163a4bae9224cd1c34e9"
+      },
+      "operation_state_at_release": {
+        "state": "reviewed_refresh_final_verification_active",
+        "scope": "At most two complete signed-metadata updates after actual integrity failure; successful private-state installation and guarded owned cleanup. Production signing, hashes and original deadline remain mandatory.",
+        "source_parent": "0208b24ffee2e5d1509b1e3061fc4ed306ba284f",
+        "source_tree": "2dbde6499ce96726182a6db24e847117a9e0df57",
+        "source_review": "clear",
+        "checks_state": "normal_and_hosted_pending",
+        "accepted": false,
+        "fresh_package_application_required": false,
+        "expected_review_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
+        "storage": {
+          "state": "historical_7569_cleanup_and_admission_record",
+          "obsolete_compiler_files_removed": 17011,
+          "reclaimed_allocated_bytes": 31491121152,
+          "last_recorded_free_bytes": 47230087168,
+          "required_initial_free_bytes": 40802189312,
+          "source_fuel_demo_and_verification_evidence_preserved": true,
+          "applies_to_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
+          "current_candidate_admission": "see_current_admission"
+        },
+        "review_revision": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
+        "review_push_actual_exit": 0,
+        "fresh_package_application_state": "unchanged_original7569_inputs_freshly_authenticated_identities_preserved",
+        "compiler_restore_fallback": "existing_companion_to_core_renderer_same_abi_prefix_unchanged",
+        "operation_preparation": "reviewed_final_operation_released",
+        "current_admission": {
+          "state": "passed_released",
+          "required_initial_free_bytes": 25769803776,
+          "actual_initial_resources": {
+            "SSD": 27972030464,
+            "SHM": 17470738432,
+            "runtime": 6731227136,
+            "MemAvailable": 43245510656
+          },
+          "native_initial_ssd_bytes": 27972079616,
+          "released": true,
+          "completed_storage_action": {
+            "method": "standard_fallocate_dig_holes",
+            "actual_exit": 0,
+            "elapsed_seconds": 252.994,
+            "recovered_allocated_bytes": 8435154944,
+            "files_deleted": 0,
+            "files_checked": 103680,
+            "files_allocation_changed": 80131,
+            "all_checked_hashes_equal": true,
+            "post_cleanup_free_bytes": 27972247552,
+            "charged_to_original_deadline": true
+          }
+        },
+        "previous_preparation": {
+          "stale_export_preservation": {
+            "state": "completed_atomic_rename",
+            "elapsed_seconds": 0.169,
+            "compiler_files_deleted": false,
+            "retained": true
+          }
+        },
+        "previous_0208_admission": {
+          "state": "passed",
+          "required_initial_free_bytes": 23622320128,
+          "actual_initial_resources": {
+            "SSD": 24665767936,
+            "SHM": 17470750720,
+            "runtime": 6731227136,
+            "MemAvailable": 43334266880
+          },
+          "released": true,
+          "cleanup_this_cycle": false
+        }
       }
     }
   },
