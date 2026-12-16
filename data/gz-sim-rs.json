@@ -1105,14 +1105,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T00:37:43.628323+00:00",
+  "updated_at": "2026-12-16T01:19:28.207286+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted. The reviewed cache-member correction is in one bounded qualification run; tests, hosted CI and fresh application proof are pending.",
+  "summary": "R14 remains unaccepted. Three reviewed fixture corrections are in one bounded qualification run; current tests, hosted CI and fresh application proof are pending.",
   "active": [
     {
       "id": "R14",
       "title": "Installed synchronized RGBD and colored clouds",
-      "detail": "Qualify the reviewed revision with corrected cache exclusions, guarded executable preservation and fresh package/application proof. The coordinator released one native run; no current test, coverage, CI or application result has been claimed."
+      "detail": "Qualify the reviewed fixture corrections with exact-revision tests, strict coverage and fresh package/application proof. One native run was released; current results and the end-to-end duration remain unknown."
     }
   ],
   "remaining": [
@@ -1122,7 +1122,7 @@
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "ae08f60f5ad2aee2b0593025e267457f347da9ca",
+    "revision": "f806ef2949e8ffa3a5f3bcca9d0ca885d44e815d",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1135,10 +1135,10 @@
     },
     "ci": {
       "state": "pending",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49684860651"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49691264996"
     },
-    "note": "The corrected cache-member Source is reviewed and one native qualification is active. Current Rust counts, strict coverage, hosted CI, package and application outcomes remain unknown. Thirteen earlier attempts failed or remained incomplete; no acceptance or whole-window speedup has been demonstrated.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/ae08f60f5ad2aee2b0593025e267457f347da9ca"
+    "note": "One qualification run is active for the reviewed cache-member expectation, Clock readiness and retained-diagnostic fixture corrections. Current test counts, strict coverage, CI, package and application outcomes remain unknown. Fourteen earlier attempts failed or remained incomplete; a complete sub-30-minute pass and acceptance remain unproven.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/f806ef2949e8ffa3a5f3bcca9d0ca885d44e815d"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1191,15 +1191,15 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 14,
-    "earlier_failed_or_incomplete_attempts": 13,
+    "attempt": 15,
+    "earlier_failed_or_incomplete_attempts": 14,
     "state": "active_exact_source_qualification",
     "source_review_clear": true,
-    "revision": "ae08f60f5ad2aee2b0593025e267457f347da9ca",
-    "tree": "cb706755628170557b713643ee02537d483ef903",
+    "revision": "f806ef2949e8ffa3a5f3bcca9d0ca885d44e815d",
+    "tree": "8fdf2bf4bc768ae57dcebf1669b5c5aef00ad41a",
     "accepted": false,
     "root_reported_native_released": true,
-    "started_utc": "2026-12-16T00:35:35.858693Z",
+    "started_utc": "2026-12-16T01:16:36.343784Z",
     "normal_passed": null,
     "rust_test_count": null,
     "strict_coverage": null,
@@ -1215,81 +1215,172 @@
     "fresh_package_required": true,
     "fresh_application_required": true,
     "end_to_end_under_30_minutes_demonstrated": false,
-    "previous_held_checkpoint": {
-      "attempt": 13,
-      "earlier_failed_or_incomplete_attempts": 12,
-      "source_review_clear": true,
-      "state": "cache_member_filter_correction_in_review",
-      "accepted": false,
-      "native_root_actual_exit": 1,
-      "native_root_elapsed_seconds": 316.390984,
-      "normal_setup_elapsed_seconds": 86.034,
-      "native_failure": "Preservation archive exceeded its 8 GiB guard at 8,746,676,224 bytes. Original executables and the partial archive were retained.",
-      "git_hook_started": false,
-      "native_tests_started": false,
-      "package_components": {
-        "build_actual_exit": 0,
-        "assembly_actual_exit": 0,
-        "safe_extract_actual_exit": 0,
-        "relocated_manifest_actual_exit": 0,
-        "qualification_pass_established": false
+    "retained_failed_checkpoints": {
+      "thirteenth_attempt": {
+        "source_root": "/home/nkoenig/work/gazebo/rust/gz-sim-r14-cache-capacity-20261215",
+        "tree": "407573e6a3f51cab7194e478a5565a98e06e2969",
+        "unqualified_commit": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
+        "root_actual_exit": 1,
+        "root_seconds": 316.3909843978472,
+        "normal_controller_actual_exit": 1,
+        "normal_controller_seconds": 86.03427064488642,
+        "normal_hook_started": false,
+        "normal_tests_started": false,
+        "archive_cap_bytes": 8589934592,
+        "incomplete_archive_bytes": 8746676224,
+        "archive_integrity_diagnostic_exit": 1,
+        "archive_integrity_diagnostic_seconds": 23.638823037967086,
+        "original_executables_preserved": 1145,
+        "package_components_actual_exit": 0,
+        "application_ran": false,
+        "hosted_run": 49678335507,
+        "hosted_attempt": 1,
+        "hosted_conclusion": "FAILURE",
+        "all_hosted_jobs_terminal": true,
+        "hosted_last_completed_at": "2026-12-16T00:22:15Z",
+        "ordinary_passed": true,
+        "three_coverage_jobs_shared_budget_failed": true,
+        "aggregate_failed": true,
+        "headless_primary_build_seconds": 1034,
+        "renderer_primary_build_seconds": 702,
+        "renderer_pressure_seconds": [
+          558.74,
+          225.07
+        ],
+        "headless_historical_pressure_seconds": 176.53,
+        "headless_half_ms_outcome": "INTERRUPTED",
+        "saved_headless_cache_bytes": 4517801909,
+        "saved_renderer_cache_bytes": 6778800395,
+        "cache_source_finding": "Pinned actions/cache writes workspace-relative members; absolute exclusion patterns did not match. Earlier native regression incorrectly modeled absolute manifest names.",
+        "success_collectors_executed": false,
+        "accepted": false,
+        "qualified": false
       },
-      "fresh_application_started": false,
-      "normal_passed": false,
-      "hosted": {
-        "run_id": 49678335507,
-        "attempt": 1,
-        "state": "failure",
-        "ordinary": {
-          "state": "success",
-          "completed_at": "2026-12-16T00:04:11Z"
+      "fourteenth_attempt": {
+        "state": "FAILED_RETIRED",
+        "tree": "cb706755628170557b713643ee02537d483ef903",
+        "unqualified_commit": "ae08f60f5ad2aee2b0593025e267457f347da9ca",
+        "started_at": "2026-12-16T00:35:35.858693Z",
+        "original_deadline_utc": "2026-12-16T01:05:34.792440Z",
+        "normal_actual_exit": 1,
+        "normal_passed": false,
+        "hosted_run": 49684860651,
+        "hosted_attempt": 1,
+        "hosted_full_conclusion": "FAILURE",
+        "hosted_ordinary_conclusion": "FAILURE",
+        "ordinary_python_count": 545,
+        "ordinary_python_seconds": 58.802,
+        "ordinary_failed_role_event_subcases": 8,
+        "ordinary_failure_classes": 1,
+        "ordinary_failure": "Stale absolute self-member assertion; production exclusions correctly use workspace-relative tar members.",
+        "coverage_jobs": "ALL3_FAILED_SHARED_BUDGET",
+        "package_components_actual_exit": 0,
+        "package_build_seconds": 354.5995,
+        "package_build_breakdown_seconds": {
+          "copy": 46.9548,
+          "control": 128.766,
+          "helpers": 140.982,
+          "simulator": 19.018,
+          "worker": 16.348
         },
-        "other_jobs": "all_three_coverage_producers_failed; aggregate_failed",
-        "completed_at": "2026-12-16T00:22:15Z",
-        "coverage_producers": {
-          "headless": "failure",
-          "core_renderer": "failure",
-          "renderer_companion": "failure"
+        "manifest_files": 1673,
+        "source_closure_files": 4526,
+        "source_closure_bytes": 180450137,
+        "source_closure_sha256_prefix": "dadf9611",
+        "renderer_harness_sha256_prefix": "0f171556",
+        "native_primary_build_seconds": {
+          "headless": 355,
+          "renderer": 372
         },
-        "aggregate": "failure"
-      },
-      "local_audit_passed": null,
-      "official_audit_passed": null,
-      "current_package_and_browser_evidence_accepted": null,
-      "end_to_end_under_30_minutes_demonstrated": false,
-      "cache_observation": "GitHub cache archives use workspace-relative member names; the prior absolute exclusion patterns missed final executables. A minimal relative-member correction and native archive regression are being reviewed. No successful reduction or throughput claim.",
-      "next_native_attempt": {
-        "attempt": 14,
-        "released": false,
-        "same_source_revision": null,
-        "archive_cap_GiB": 33,
-        "input_cap_GiB": 32,
-        "initial_SSD_floor_GiB": 80,
-        "per_archive_command_cap_seconds": 240,
-        "whole_window_cap_seconds": 1799,
-        "package_reuse_only": false,
-        "fresh_application_required": true,
-        "release_state": "Prepared with final tree, commit and Source bindings held; fresh package and application proof required for the corrected Source.",
-        "fresh_hosted_workflow_required": true,
-        "previous_source_revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
-        "fresh_package_required": true
-      },
-      "capacity_recovery": {
-        "obsolete_APT_records_removed": 5,
-        "actual_exit": 0,
-        "elapsed_seconds": 3.6163,
-        "free_GB_before": 60.116,
-        "free_GB_after": 87.718,
-        "Fuel_demo_source_targets_and_archives_preserved": true
-      },
-      "source_correction": {
-        "state": "implementation_and_Source_review_in_progress",
-        "source_root_public_revision": null,
-        "parent_revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
-        "archive_member_path_fix": "Trusted workspace-relative paths, including ../ segments for cache roots outside the workspace.",
-        "new_commit": null,
-        "new_tree": null,
-        "released": false
+        "application_caller_actual_exit": 0,
+        "application_returned_reaped": true,
+        "application_seconds": 417.4831967,
+        "application_faults": [],
+        "application_final_guards_passed": true,
+        "installed_wire_seconds": 5.53,
+        "retained_examples": 41,
+        "browser_world_observed": true,
+        "browser_controls": [
+          {
+            "action": "Resume",
+            "epoch": 0,
+            "simulation_ns": 1000000,
+            "paused": false
+          },
+          {
+            "action": "Pause",
+            "epoch": 0,
+            "simulation_ns": 68464000000,
+            "paused": true
+          },
+          {
+            "action": "Reset",
+            "epoch": 1,
+            "simulation_ns": 0,
+            "paused": true
+          }
+        ],
+        "owned_launcher_actual_exit": 0,
+        "qualification_container_stopped": true,
+        "container_exit": 137,
+        "container_PID1": "idle_sleep_not_application",
+        "first_stop_guard": "REFUSED_before_write_due_to_incorrect_writable_control_mount_expectation",
+        "corrected_stop_guard": "Required_readonly_identity_guard_passed_before_owned_stop",
+        "temporary_tab_closed": true,
+        "owner_demo_running": true,
+        "success_audits_executed": false,
+        "accepted": false,
+        "qualified": false,
+        "whole_window_speed_pass": false,
+        "pressure_components_seconds": {
+          "headless_half_ms": 632.79,
+          "headless_historical": 283.44,
+          "renderer_half_ms": 632.67,
+          "renderer_historical": 289.34,
+          "all_four_passed": true
+        },
+        "root_actual_exit": 1,
+        "root_elapsed_seconds": 1327.2306357,
+        "root_faults": [],
+        "normal_returned_reaped": true,
+        "normal_seconds": 1324.0787264,
+        "local_python_count": 545,
+        "local_python_seconds": 157.595,
+        "local_python_failed_role_event_subcases": 8,
+        "headless_wire_failed_case": "actual_wire_commands_drive_one_body_and_all_three_feedback_streams_through_lifecycle",
+        "headless_wire_failure": "First Clock expected1ms after revision0; observedNone revision0; five-second phase timeout.",
+        "original_wire_timeout_cause": "UNKNOWN; compatible with Source-proven missing Clock route matching guard",
+        "retained_stage": "cb706755628170557b713643ee02537d483ef903-79pgqhd4",
+        "retained_stage_members": 4320,
+        "retained_stage_missing": 21,
+        "all_hosted_jobs_terminal": true,
+        "hosted_last_completed_at": "2026-12-16T01:02:52Z",
+        "coverage_shared_budget_seconds": 1740,
+        "aggregate_conclusion": "FAILURE",
+        "success_readers_executed": false,
+        "whole_profile_strict_outcome": "UNKNOWN",
+        "saved_cache_bytes": {
+          "headless": 733112981,
+          "renderer": 860852692,
+          "both_retained": true,
+          "total": 1593965673,
+          "previous_total": 11296602304
+        },
+        "companion_worker_failure": {
+          "case": "worker::timeout_leaves_handle_available_for_a_later_reap",
+          "old_assertion_line": 255,
+          "observed": "Io(BrokenPipe, OS32) after shutdown where fixture expected immediate Closed",
+          "other_worker_cases_passed": 33,
+          "source_contract": "try_reply drains retained failed diagnostics before Closed",
+          "precise_scheduling_interleaving": "UNKNOWN",
+          "fix": "At most one specific queued BrokenPipe then immediate Closed; actual PIDfd reap and diagnostic shutdown completion required."
+        },
+        "hosted_headless_and_core_renderer_failed_test_rows_in_captured_channels": 0,
+        "hosted_primary_build_seconds": {
+          "headless": 1269,
+          "companion_renderer": 1068,
+          "core_renderer": null
+        }
       }
     }
   }
