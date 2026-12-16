@@ -1105,14 +1105,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T23:38:39Z",
+  "updated_at": "2026-12-16T23:47:03.807584+00:00",
   "state": "active",
-  "summary": "R14 corrected verification is running. Cleanup finished and the unchanged package was reused without rebuilding. Normal and hosted checks share one 45-minute budget; application proof and independent audits remain pending.",
+  "summary": "R14 product checks and all 13 CI producer jobs passed. Two finalizers failed downloading coverage artifacts. A reviewed correction is running focused tooling checks before reusing those producers; R14 is not yet accepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Qualify the reviewed warm-cache correction",
-      "detail": "Candidate 1c3a5564 started at 22:46 UTC. Cleanup removed 2,712 obsolete libraries and preserved the failed export. These operations count against the 22:44:48\u201323:29:47 UTC window. The package was reused; normal checks, strict coverage, application proof and hosted verification remain pending."
+      "title": "Finish coverage artifact recovery",
+      "detail": "The provisioning timeout is fixed. Local normal checks passed in 19m35s and installed application/browser checks in 4m25s. Recovery preserves those results, reruns affected tooling, and requires both coverage finalizers plus independent audits before publication."
     },
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
@@ -1121,12 +1121,12 @@
     }
   ],
   "remaining": [
-    "Finish actual normal/strict checks, then independently audit fresh current evidence and qualify the installed application/browser/shutdown.",
-    "Require all 15 hosted jobs and independent official audit, including production coverage against accepted Main 66a10041, within the original deadline.",
-    "Publish only after the exact corrected candidate satisfies every required gate; retain all prior failures and original component identities."
+    "Complete the focused tooling hook and both authenticated CI recovery finalizers; preserve all 13 original producer passes.",
+    "Complete independent local and official audits, including coverage against accepted Main 66a10041.",
+    "Publish only after exact Main qualification; preserve the original failed runs and reused component identities."
   ],
   "blockers": [
-    "Current normal, application, hosted and independent DATA outcomes remain pending; no prior failed run is accepted."
+    "Both CI finalizers must complete coverage artifact transfer and aggregation; independent audits and exact Main qualification remain required."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1142,10 +1142,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49924361186"
     },
-    "note": "Candidate 1c3a5564 is running within one 2,699-second window, including 4.946 seconds of cleanup and 1.634 seconds of export preservation. The unchanged package was reused. Normal checks, strict coverage, application proof and independent audits remain pending. The prior run ended with 10 successful and five failed jobs. Its failures remain recorded; R14 is not accepted or published to Main.",
+    "note": "Normal verification passed in 19m35s; independent local audit in 52s; installed application and browser course in 4m25s. All thirteen producer jobs passed. Both finalizers failed downloading the 3.54 GB renderer artifact. R14 is not yet accepted.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/1c3a5564df3aa042ec684b8326e0446e12a13d03"
   },
   "R2_R9_acceptance": {
