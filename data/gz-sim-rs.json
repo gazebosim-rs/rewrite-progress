@@ -1105,7 +1105,7 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T17:20:00.074860+00:00",
+  "updated_at": "2026-12-16T17:30:14Z",
   "state": "active",
   "summary": "R14 local tests, strict coverage, fresh package and browser shutdown checks passed as components. Hosted CI is still running with an APT setup failure before tests. R14 remains unaccepted.",
   "active": [
@@ -1113,6 +1113,11 @@
       "id": "R14",
       "title": "Local and application components passed; hosted CI incomplete",
       "detail": "Exact 7569edbd passed the normal hook in 18m31s: headless 4,390, renderer 3,801 and Python 593 with no failures. Independent local DATA passed in 45.3s. Fresh package and actual browser/control/owned-shutdown components are independently reviewed. Hosted qualification has a confirmed APT mirror failure before tests and remains in progress."
+    },
+    {
+      "id": "PHYSICS-TERRAIN-RELEASE",
+      "title": "Local humanoid terrain walking release",
+      "detail": "Closing the local terrain walking cycle. Starting from matched states on course 1061, reduce the 20 ms return impulse without adding sliding; expose per-foot ground reactions, qualify existing and new courses, and verify the replay."
     }
   ],
   "remaining": [
