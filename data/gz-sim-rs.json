@@ -1105,21 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T13:59:03.523739+00:00",
+  "updated_at": "2026-12-16T14:26:50.703447+00:00",
   "state": "active",
-  "summary": "R14 is verifying the reviewed workload balancing correction. Prior local checks passed12m39s, but two hosted shards timed out; current results are pending.",
+  "summary": "R14 local verification passed12m58s and corrected independent audit48s. Hosted CI failed one sensor readiness check and two renderer execution budgets. The28m10s cycle is terminal and R14 remains unaccepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Verify measured hosted workload balance",
-      "detail": "Primary tests are balanced equally and four measured expensive CLI cases move to the lighter shard. Local and hosted checks run in parallel under one original29m59s limit."
+      "title": "Correct real publisher readiness and hosted parallelism",
+      "detail": "Complete the bounded correction batch and independent review before testing again. No verification job or retry is active."
     }
   ],
   "remaining": [
-    "Complete current normal and strict coverage, exact hosted CI, and independent local/official audits."
+    "Observe the real sensor publisher readiness without weakening the fixed course.",
+    "Increase hosted parallelism while retaining exact shard union and coverage.",
+    "Restore sufficient free storage and complete one final verification cycle."
   ],
   "blockers": [
-    "Current whole-cycle throughput remains unproven."
+    "Sensor readiness assertion failed and two renderer producers exhausted execution budget.",
+    "Another verification cycle needs additional free storage; protected evidence and Fuel remain intact."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1135,10 +1138,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49813633212"
     },
-    "note": "Current results pending. Measured6.5GiB normal and4GiB proof allocations retain8GiB absolute free-space floor. Setup charged; no cleanup, warming or renewed deadline.",
+    "note": "Normal777.843s passed. First local reader failed before RAW; corrected reader47.854s independently clear. Hosted failed; no official audit or acceptance.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/36a60d2a63a2d2d2202933f42a1e8aea93946ad2"
   },
   "R2_R9_acceptance": {
@@ -1195,31 +1198,73 @@
     "attempt": 30,
     "revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
     "source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
-    "state": "active_original_window",
+    "state": "failed_incomplete_terminal",
     "accepted": false,
     "source_review": "clear",
     "hosted_run": 49813633212,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
+    "hosted_state": "completed_failure",
     "hosted_created_at": "2026-12-16T13:58:00Z",
-    "normal_state": "active_outcome_unknown",
+    "normal_state": "passed",
     "setup_seconds": 2.268376619089395,
     "setup_charged_to_original_deadline": true,
     "budget_seconds": 1799,
     "deadline_renewed": false,
-    "terminal": false,
-    "normal_actual_exit": null,
-    "normal_elapsed_seconds": null,
-    "strict_coverage_state": "pending",
-    "local_DATA_state": "pending",
-    "official_DATA_state": "pending",
-    "package_application_DATA": "fresh_authentication_complete_independent_review_pending",
-    "whole_cycle_pass": null,
+    "terminal": true,
+    "normal_actual_exit": 0,
+    "normal_elapsed_seconds": 777.842622393975,
+    "strict_coverage_state": "passed_normal_hook",
+    "local_DATA_state": "corrected_reader_independently_clear_original_failure_preserved",
+    "official_DATA_state": "not_run_on_failed_hosted",
+    "package_application_DATA": "independently_clear_component_only",
+    "whole_cycle_pass": false,
     "cleanup_executed": false,
-    "local_DATA_seconds": null,
-    "elapsed_including_retention_seconds": null,
-    "hosted_jobs": [],
-    "failures": []
+    "local_DATA_seconds": 47.85449245804921,
+    "elapsed_including_retention_seconds": 1690.1140478882007,
+    "hosted_jobs": [
+      {
+        "name": "verify-renderer-inputs (0)",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-core-inputs (0)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-ordinary",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-renderer (1)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-renderer (0)",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-renderer-inputs (1)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-inputs (1)",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-renderer",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-core",
+        "conclusion": "failure"
+      }
+    ],
+    "failures": [
+      "M52 no real acquisition before fixed cutoff in headless1",
+      "core-renderer0 and renderer-companion0 execution budgets exhausted",
+      "Original local reader AST rejected MESSAGE constant; corrected reader passed",
+      "Final hosted gates refused failed prerequisites"
+    ]
   },
   "R14_verification_history": [
     {
@@ -1783,23 +1828,28 @@
     }
   ],
   "current_work": {
-    "state": "active_verification",
+    "state": "preparing_complete_correction_batch",
     "scope": "Balance measured hosted primary and CLI workload without changing test semantics or coverage.",
     "source_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
     "source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
     "source_review": "clear",
-    "checks_state": "active_outcomes_pending",
-    "results": null,
+    "checks_state": "terminal_failed",
+    "results": {
+      "normal": "passed",
+      "local_DATA": "corrected_clear_original_failed",
+      "hosted": "failed",
+      "official_DATA": "not_run"
+    },
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "current_original_window_active",
+    "state": "not_released_corrections_and_storage_required",
     "based_on_revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
     "successor_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
     "successor_source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
     "successor_revision_qualified": false,
     "hosted_run": 49813633212,
-    "results": null,
+    "results": "attempt30_failed_no_successor_run",
     "accepted": false
   }
 }
