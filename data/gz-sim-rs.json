@@ -1105,22 +1105,22 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T13:12:35.162421+00:00",
+  "updated_at": "2026-12-16T13:40:08.462603+00:00",
   "state": "active",
-  "summary": "R14 verification is running on reviewed demand-timing and measured long-first scheduling corrections. The previous full local hook passed18m34s, but its whole cycle failed; current results are pending.",
+  "summary": "R14 local verification passed in12m39s and independent local audit in47s. Hosted CI failed: headless1 and renderer-companion1 exhausted execution budget. Five jobs passed; R14 remains unaccepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Verify the consolidated corrections",
-      "detail": "Local normal checks and exact hosted CI run concurrently using the retained compiler cache. One original29m59s deadline includes setup, audits and shutdown; no new cleanup."
+      "title": "Correct remaining hosted workload bottlenecks",
+      "detail": "Inspect retained failed shard timings before one consolidated correction batch. No verification job or retry is active."
     }
   ],
   "remaining": [
-    "Complete current normal/strict coverage and exact hosted checks.",
-    "Complete independent current local/official audits before acceptance."
+    "Correct measured hosted bottlenecks and independently review the complete batch.",
+    "Complete exact hosted CI and independent official audit within the original sub-30-minute budget."
   ],
   "blockers": [
-    "Current end-to-end performance remains unproven; failed previous runs are preserved."
+    "Two hosted producer shards exhausted their execution budget; whole-cycle performance is not yet proven."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1136,10 +1136,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49804606322"
     },
-    "note": "Current outcomes are pending. Setup1.084s is charged to the original29m59s budget. No cleanup, manual warming or deadline renewal.",
+    "note": "Local normal758.819s and independent audit47.302s passed. Hosted failed; no acceptance or official audit. Cached main builds took3.13s renderer and3.69s headless.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/5b6fdcd36aa151564b8a42000f5d01ac71fc4261"
   },
   "R2_R9_acceptance": {
@@ -1196,27 +1196,72 @@
     "attempt": 29,
     "revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
     "source_tree": "fac43e356f18fea87724a9ab48795f1847550004",
-    "state": "active_original_window",
+    "state": "failed_incomplete_terminal",
     "accepted": false,
     "source_review": "clear",
     "hosted_run": 49804606322,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
+    "hosted_state": "completed_failure",
     "hosted_created_at": "2026-12-16T13:11:31Z",
-    "normal_state": "active_outcome_unknown",
+    "normal_state": "passed",
     "setup_seconds": 1.0843915499281138,
     "setup_charged_to_original_deadline": true,
     "budget_seconds": 1799,
     "deadline_renewed": false,
-    "terminal": false,
-    "normal_actual_exit": null,
-    "normal_elapsed_seconds": null,
-    "strict_coverage_state": "pending",
-    "local_DATA_state": "pending",
-    "official_DATA_state": "pending",
-    "package_application_DATA": "fresh_authentication_complete_independent_review_pending",
-    "whole_cycle_pass": null,
-    "cleanup_executed": false
+    "terminal": true,
+    "normal_actual_exit": 0,
+    "normal_elapsed_seconds": 758.8193826528732,
+    "strict_coverage_state": "passed_normal_hook",
+    "local_DATA_state": "independently_clear",
+    "official_DATA_state": "not_run_on_failed_hosted",
+    "package_application_DATA": "independently_clear_component_only",
+    "whole_cycle_pass": false,
+    "cleanup_executed": false,
+    "local_DATA_seconds": 47.30229960591532,
+    "elapsed_including_retention_seconds": 1682.636242423905,
+    "hosted_jobs": [
+      {
+        "name": "verify-ordinary",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-renderer (0)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-inputs (0)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-renderer (1)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-renderer-inputs (1)",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-renderer-inputs (0)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-inputs (1)",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-renderer",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-core",
+        "conclusion": "failure"
+      }
+    ],
+    "failures": [
+      "headless1 execution budget exhausted",
+      "renderer-companion1 execution budget exhausted",
+      "Final hosted gates refused failed prerequisites"
+    ]
   },
   "R14_verification_history": [
     {
@@ -1709,23 +1754,28 @@
     }
   ],
   "current_work": {
-    "state": "active_verification",
+    "state": "diagnosing_completed_hosted_failures",
     "scope": "Repair actual sensor demand activation timing and independent reader namespace; analyze hosted execution bottlenecks.",
     "source_revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
     "source_tree": "fac43e356f18fea87724a9ab48795f1847550004",
     "source_review": "clear",
-    "checks_state": "active_outcomes_pending",
-    "results": null,
+    "checks_state": "terminal_failed",
+    "results": {
+      "normal": "passed",
+      "local_DATA": "clear",
+      "hosted": "failed",
+      "official_DATA": "not_run"
+    },
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "current_original_window_active",
+    "state": "not_released_pending_complete_correction_batch",
     "based_on_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
     "successor_revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
     "successor_source_tree": "fac43e356f18fea87724a9ab48795f1847550004",
     "successor_revision_qualified": false,
     "hosted_run": 49804606322,
-    "results": null,
+    "results": "attempt29_failed_no_successor_run",
     "accepted": false
   }
 }
