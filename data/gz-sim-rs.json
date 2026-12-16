@@ -1105,27 +1105,27 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T08:10:23Z",
+  "updated_at": "2026-12-16T09:51:20.256909Z",
   "state": "active",
-  "summary": "R14 verification attempt23 is active on the reviewed shared-suite correction. Eight binaries retain 180 original test modules in separate processes. Results are pending; R14 remains unaccepted.",
+  "summary": "R14 remains unaccepted. Attempt24 failed after 27m35s in CI. We are splitting each coverage cohort across two standard runners and retaining compiler caches; the complete speedup is not yet measured.",
   "active": [
     {
       "id": "R14",
-      "title": "Verify shared scene suites",
-      "detail": "Independent Source review cleared the suite, cache-compatibility and IMU-fixture batch. The consolidated local/package and exact-revision hosted checks are running under one fixed deadline, including owned cleanup."
+      "title": "Parallel coverage with retained compiler caches",
+      "detail": "Implementing two shards for each coverage cohort, complete test-roster accounting and final native LLVM aggregation. Strict gates remain. The misplaced cache regression and JPEG-reader error are corrected. Independent Source review precedes one consolidated verification cycle."
     }
   ],
   "remaining": [
-    "Complete current verification and inspect all actual failures as one batch.",
-    "Complete applicable independent DATA and application gates before acceptance.",
-    "Report end-to-end elapsed time and measured bottlenecks; keep failed attempts unchanged."
+    "Finish the matrix implementation, regression code, documentation and independent Source review.",
+    "Run one complete verification cycle under the original shared deadline, preserving unchanged package/application evidence.",
+    "Report measured build, execution and aggregation times; publish only after all required gates pass."
   ],
   "blockers": [
-    "Current attempt23 has no completed qualification result. Attempt22 remains failed; its earlier component passes belong to revision4d."
+    "Attempt24 exhausted all three Rust execution budgets. Builds took 5m45s, 7m48s and 10m16s; long physics cases and coarse harnesses saturated the runner capacity. No passing end-to-end speedup exists yet."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "3482b9613f9e23a36e7eb39b7cbd2fb36b7cae35",
+    "revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1137,11 +1137,11 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49750112684"
+      "state": "failure",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49759394551"
     },
-    "note": "Current3482 results are pending. Historical4d local normal passed in21m18.828s with overlapping headless/renderer rosters; its local audit/package and attempt22 application DATA cleared. Hosted22 failed. Those earlier component passes do not qualify the changed suite Source; no whole-cycle speedup or R14 acceptance is claimed.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/3482b9613f9e23a36e7eb39b7cbd2fb36b7cae35"
+    "note": "Attempt24 CI failed in 27m35s. Ordinary ran 573 tests in 70.345s with three errors from one misplaced cache-test helper. All Rust cohorts exhausted their budgets; available stdout had no failed Rust test results. Local authentication failed before tests in 125.100s on a JPEG/PNG assumption. Both narrow errors are corrected in the unchecked successor. Matrix sharding and cache effectiveness remain unmeasured; Main is unchanged.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/ae9a6c24987fd204d0be8fb039d6de8c1dfb3983"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1194,30 +1194,44 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "revision": "3482b9613f9e23a36e7eb39b7cbd2fb36b7cae35",
-    "attempt": 23,
-    "state": "active",
+    "attempt": 24,
+    "revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
+    "source_tree": "3892f73b95e9a5f90fddbafac897ef8d9031b163",
+    "state": "failed_with_hosted_jobs_running",
     "accepted": false,
-    "hosted_run": 49750112684,
+    "hosted_run": 49759394551,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
-    "review_push_at": "2026-12-16T08:07:28Z",
-    "source_review": "clear",
-    "normal_state": "in_progress",
-    "package_state": "in_progress",
-    "normal_actual_exit": null,
-    "normal_elapsed_seconds": null,
+    "hosted_state": "in_progress_final_cache_writes",
+    "hosted_ordinary_state": "failure",
+    "hosted_ordinary_Python_tests": 573,
+    "hosted_ordinary_Python_seconds": 70.345,
+    "hosted_ordinary_errors": 3,
+    "hosted_ordinary_failure_classes": 1,
+    "hosted_coverage_outcomes": {
+      "headless": "budget_failure",
+      "core_renderer": "budget_failure",
+      "companion": "budget_failure"
+    },
+    "local_state": "failed_before_tests",
+    "local_elapsed_seconds": 125.1,
+    "normal_state": "interrupted_during_archive_preparation",
+    "normal_elapsed_seconds": 31.09,
+    "current_local_tests_started": false,
+    "local_authentication_cause": "incorrect_PNG_assumption_for_six_byte_pinned_JPEG_screenshots_named_png",
     "local_DATA_state": null,
     "application_DATA_state": null,
     "official_DATA_state": null,
-    "whole_cycle_pass": null,
-    "elapsed_seconds": null,
-    "owned_cleanup_elapsed_seconds_charged_to_common_deadline": 30.877,
-    "deadline_renewed": false,
-    "historical_component_revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
-    "historical_component_outcomes_qualify_current_revision": false,
-    "next": "Complete the one consolidated cycle; independently review actual passing evidence before any acceptance.",
-    "deadline_utc": "2026-12-16T08:36:11.419Z"
+    "whole_cycle_pass": false,
+    "original_failures_and_partial_archive_preserved": true,
+    "authentication_diagnostic_elapsed_seconds": 0.747,
+    "original_image_bytes_and_proofs_unchanged": true,
+    "hosted_coverage_budget_failures": 3,
+    "hosted_Rust_steps_completed_at": "2026-12-16T09:28:41Z",
+    "hosted_run_terminal": false,
+    "restored_executable_selection_cap_GiB": 3,
+    "companion_restored_compressed_bytes": 1680347807,
+    "diagnostic_inspection_state": "pending",
+    "additional_Rust_case_failure_known": false
   },
   "R14_verification_history": [
     {
@@ -1441,13 +1455,54 @@
       },
       "hosted_coverage_budget_failures": 3,
       "core_renderer_imu_assertion_failures": 1
+    },
+    {
+      "revision": "3482b9613f9e23a36e7eb39b7cbd2fb36b7cae35",
+      "attempt": 23,
+      "state": "failed",
+      "accepted": false,
+      "hosted_run": 49750112684,
+      "hosted_attempt": 1,
+      "hosted_state": "failure",
+      "review_push_at": "2026-12-16T08:07:28Z",
+      "source_review": "clear",
+      "normal_state": "passed",
+      "package_state": "DATA_clear",
+      "normal_actual_exit": 0,
+      "normal_elapsed_seconds": 1196.742,
+      "local_DATA_state": "incomplete_after_reader_failures",
+      "application_DATA_state": "not_independently_reviewed",
+      "official_DATA_state": "not_completed",
+      "whole_cycle_pass": false,
+      "elapsed_seconds": null,
+      "owned_cleanup_elapsed_seconds_charged_to_common_deadline": 30.877,
+      "deadline_renewed": false,
+      "historical_component_revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
+      "historical_component_outcomes_qualify_current_revision": false,
+      "next": "Verify the independently reviewed shared case-admission and executable cache-cap correction; no unchanged retry.",
+      "hosted_completed_at": "2026-12-16T08:34:55Z",
+      "hosted_elapsed_seconds": 1647,
+      "application_actor_elapsed_seconds": 333.191,
+      "local_reader_failures_preserved": [
+        "Stale commit-message binding.",
+        "Missing tomllib binding in extracted pure validator namespace."
+      ]
     }
   ],
   "current_work": {
-    "state": "verification_active",
-    "scope": "Shared scene suites with isolated original-module processes, compatible compiler-cache storage and bounded IMU retirement fixture.",
-    "checks_run": true,
-    "checks_complete": false,
+    "state": "source_correction",
+    "scope": "Split each coverage cohort across two standard runners, authenticate complete test and LLVM counter unions, retain compiler caches, and correct the cache-test placement and JPEG reader. No measured speedup or acceptance yet.",
+    "checks_run": false,
+    "accepted": false
+  },
+  "next_R14_verification": {
+    "state": "corrections_being_batched",
+    "based_on_revision": "ae9a6c24987fd204d0be8fb039d6de8c1dfb3983",
+    "successor_revision": null,
+    "hosted_run": null,
+    "started_at": null,
+    "deadline_utc": null,
+    "results": null,
     "accepted": false
   }
 }
