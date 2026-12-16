@@ -1105,32 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T12:57:29Z",
+  "updated_at": "2026-12-16T13:12:35.162421+00:00",
   "state": "active",
-  "summary": "R14 local tests and strict coverage passed in18m34s. The end-to-end cycle failed within29m56s: hosted sensor timing failure, unfinished jobs cancelled, and a retained-audit import error. Corrections are being batched; R14 is unaccepted.",
+  "summary": "R14 verification is running on reviewed demand-timing and measured long-first scheduling corrections. The previous full local hook passed18m34s, but its whole cycle failed; current results are pending.",
   "active": [
     {
       "id": "R14",
-      "title": "Correct remaining verification failures",
-      "detail": "Repair sensor demand timing and reader imports; investigate remaining hosted execution cost before affected verification."
-    },
-    {
-      "id": "PHYSICS-RETURN-PEAK",
-      "title": "Humanoid return-impact peak",
-      "detail": "Matched step eight improved from 5.53 to 3.48 N\u00b7s in one millisecond. Four sets of 24 landings completed and reset. The two original sets passed both impulse targets; an unseen course had a harder 20 ms push and the last set tied the shipping cushion. Native replay, direct force checks and release timing are complete. The option remains off by default."
+      "title": "Verify the consolidated corrections",
+      "detail": "Local normal checks and exact hosted CI run concurrently using the retained compiler cache. One original29m59s deadline includes setup, audits and shutdown; no new cleanup."
     }
   ],
   "remaining": [
-    "Complete and independently review the consolidated correction batch.",
-    "Complete passing local/hosted verification and independent audits within the original per-cycle budget."
+    "Complete current normal/strict coverage and exact hosted checks.",
+    "Complete independent current local/official audits before acceptance."
   ],
   "blockers": [
-    "Hosted altimeter acquisition-count assumption failed; other renderer jobs did not complete in the window.",
-    "Independent reader namespace omitted threading; failed audit evidence is preserved."
+    "Current end-to-end performance remains unproven; failed previous runs are preserved."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
+    "revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1142,11 +1136,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49796360515"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49804606322"
     },
-    "note": "Normal hook passed18m34s; independent audit failed before RAW. Hosted run cancelled after an altimeter failure and incomplete producers. Whole cycle29m56s including retention is FAILED, not a successful speedup.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a86c9da05decb3d212fe38700ec6d4ae42fd1449"
+    "note": "Current outcomes are pending. Setup1.084s is charged to the original29m59s budget. No cleanup, manual warming or deadline renewal.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/5b6fdcd36aa151564b8a42000f5d01ac71fc4261"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1199,78 +1193,30 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 28,
-    "revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
-    "source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
-    "state": "failed_incomplete_terminal",
+    "attempt": 29,
+    "revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
+    "source_tree": "fac43e356f18fea87724a9ab48795f1847550004",
+    "state": "active_original_window",
     "accepted": false,
     "source_review": "clear",
-    "hosted_run": 49796360515,
+    "hosted_run": 49804606322,
     "hosted_attempt": 1,
-    "hosted_state": "cancelled",
-    "hosted_created_at": "2026-12-16T12:26:58Z",
-    "normal_state": "passed",
-    "setup_seconds": 186.79690452991053,
+    "hosted_state": "in_progress",
+    "hosted_created_at": "2026-12-16T13:11:31Z",
+    "normal_state": "active_outcome_unknown",
+    "setup_seconds": 1.0843915499281138,
     "setup_charged_to_original_deadline": true,
     "budget_seconds": 1799,
     "deadline_renewed": false,
-    "terminal": true,
-    "normal_actual_exit": 0,
-    "normal_elapsed_seconds": 1113.8515721391886,
-    "strict_coverage_state": "passed_normal_hook",
-    "local_DATA_state": "failed_missing_threading_namespace",
-    "official_DATA_state": "not_run",
-    "package_application_DATA": "independently_clear_component_only",
-    "whole_cycle_pass": false,
-    "cleanup": {
-      "state": "failed_guard_preserved",
-      "elapsed_seconds": 10.248621309176087,
-      "selected_records_removed": 149,
-      "unselected_records_removed": 0,
-      "fuel_records_preserved": 78,
-      "post_failure_resource_admission": "independently_clear",
-      "replayed": false
-    },
-    "elapsed_including_retention_seconds": 1796.281326325843,
-    "hosted_jobs": [
-      {
-        "name": "verify-renderer-inputs (1)",
-        "conclusion": "cancelled"
-      },
-      {
-        "name": "verify-ordinary",
-        "conclusion": "success"
-      },
-      {
-        "name": "verify-core-inputs (1)",
-        "conclusion": "success"
-      },
-      {
-        "name": "verify-core-renderer (0)",
-        "conclusion": "cancelled"
-      },
-      {
-        "name": "verify-core-inputs (0)",
-        "conclusion": "cancelled"
-      },
-      {
-        "name": "verify-renderer-inputs (0)",
-        "conclusion": "failure"
-      },
-      {
-        "name": "verify-core-renderer (1)",
-        "conclusion": "cancelled"
-      },
-      {
-        "name": "verify-core",
-        "conclusion": "cancelled"
-      }
-    ],
-    "failures": [
-      "M49 acquisition count3 versus5 at multiple_altimeters.rs421",
-      "Local audit NameError threading before RAW",
-      "Unfinished jobs cancelled at original deadline shutdown reserve"
-    ]
+    "terminal": false,
+    "normal_actual_exit": null,
+    "normal_elapsed_seconds": null,
+    "strict_coverage_state": "pending",
+    "local_DATA_state": "pending",
+    "official_DATA_state": "pending",
+    "package_application_DATA": "fresh_authentication_complete_independent_review_pending",
+    "whole_cycle_pass": null,
+    "cleanup_executed": false
   },
   "R14_verification_history": [
     {
@@ -1686,25 +1632,99 @@
         "verify-core-inputs (1)",
         "verify-renderer-inputs (0)"
       ]
+    },
+    {
+      "attempt": 28,
+      "revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
+      "source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
+      "state": "failed_incomplete_terminal",
+      "accepted": false,
+      "source_review": "clear",
+      "hosted_run": 49796360515,
+      "hosted_attempt": 1,
+      "hosted_state": "cancelled",
+      "hosted_created_at": "2026-12-16T12:26:58Z",
+      "normal_state": "passed",
+      "setup_seconds": 186.79690452991053,
+      "setup_charged_to_original_deadline": true,
+      "budget_seconds": 1799,
+      "deadline_renewed": false,
+      "terminal": true,
+      "normal_actual_exit": 0,
+      "normal_elapsed_seconds": 1113.8515721391886,
+      "strict_coverage_state": "passed_normal_hook",
+      "local_DATA_state": "failed_missing_threading_namespace",
+      "official_DATA_state": "not_run",
+      "package_application_DATA": "independently_clear_component_only",
+      "whole_cycle_pass": false,
+      "cleanup": {
+        "state": "failed_guard_preserved",
+        "elapsed_seconds": 10.248621309176087,
+        "selected_records_removed": 149,
+        "unselected_records_removed": 0,
+        "fuel_records_preserved": 78,
+        "post_failure_resource_admission": "independently_clear",
+        "replayed": false
+      },
+      "elapsed_including_retention_seconds": 1796.281326325843,
+      "hosted_jobs": [
+        {
+          "name": "verify-renderer-inputs (1)",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "verify-ordinary",
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-core-inputs (1)",
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-core-renderer (0)",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "verify-core-inputs (0)",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "verify-renderer-inputs (0)",
+          "conclusion": "failure"
+        },
+        {
+          "name": "verify-core-renderer (1)",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "verify-core",
+          "conclusion": "cancelled"
+        }
+      ],
+      "failures": [
+        "M49 acquisition count3 versus5 at multiple_altimeters.rs421",
+        "Local audit NameError threading before RAW",
+        "Unfinished jobs cancelled at original deadline shutdown reserve"
+      ]
     }
   ],
   "current_work": {
-    "state": "implementation_and_review",
+    "state": "active_verification",
     "scope": "Repair actual sensor demand activation timing and independent reader namespace; analyze hosted execution bottlenecks.",
-    "source_revision": null,
-    "source_tree": null,
-    "source_review": "pending",
-    "checks_state": "not_run_after_corrections",
+    "source_revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
+    "source_tree": "fac43e356f18fea87724a9ab48795f1847550004",
+    "source_review": "clear",
+    "checks_state": "active_outcomes_pending",
     "results": null,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "held_until_complete_reviewed_correction_batch",
+    "state": "current_original_window_active",
     "based_on_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
-    "successor_revision": null,
-    "successor_source_tree": null,
+    "successor_revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
+    "successor_source_tree": "fac43e356f18fea87724a9ab48795f1847550004",
     "successor_revision_qualified": false,
-    "hosted_run": null,
+    "hosted_run": 49804606322,
     "results": null,
     "accepted": false
   }
