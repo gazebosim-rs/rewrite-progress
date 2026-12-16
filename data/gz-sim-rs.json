@@ -1105,22 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T22:03:40.605906+00:00",
+  "updated_at": "2026-12-16T22:21:03.722033+00:00",
   "state": "active",
-  "summary": "R14 integrated qualification is active on Main1.3. Fresh normal, package and hosted verification overlap under one 45-minute deadline. Prior failed runs remain failed; no acceptance or Main publication is claimed.",
+  "summary": "R14 remains unaccepted. The integrated local run hit its disk guard; hosted ordinary found one stale Python fixture version. Packaging passed. Other hosted roles continue; corrections are held until failures are batched.",
   "active": [
     {
       "id": "R14",
-      "title": "Qualify integrated RGBD and bounded artifact transfers",
-      "detail": "Exact ba086802/tree48b0 on Main66a was released at 22:01:22 UTC and review push returned 0. Fresh normal/strict and package work overlap hosted qualification. Initial 43GiB/normal-package26GiB/aggregate32.5GiB allocations retain the 8GiB floor. All product checks must qualify this changed Main combination; prior 07108c passes remain historical."
+      "title": "Batch integrated qualification failures",
+      "detail": "Exact ba086802/tree48b0: local guard failed after738.549s before a normal pass; hosted ordinary ran609 tests with one stale1.2 fixture error. Package DATA passed. Other hosted roles remain active under the original22:46:21 UTC deadline. The isolated three-line fixture correction is reviewed and untested."
     }
   ],
   "remaining": [
-    "Finish actual integrated normal/strict and package work, then complete local DATA and fresh installed application/browser/shutdown qualification.",
-    "Require all 15 hosted roles and independent official DATA within the original deadline before acceptance or Main publication."
+    "Retain the remaining hosted results and batch actual failures; preserve the partial local stage and warm compiler cache.",
+    "Review the isolated fixture correction and successor allocation, reusing only components admitted by existing exact-input gates.",
+    "Require actual normal, strict coverage, installed application and independent DATA success before acceptance or Main publication."
   ],
   "blockers": [
-    "Fresh integrated qualification is running; normal, package, app, hosted and independent DATA outcomes remain pending."
+    "Integrated local qualification failed its26GiB growth guard; no complete normal or local DATA pass exists.",
+    "Hosted ordinary failed one stale profile fixture. Remaining hosted outcomes are pending; no retry is released."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1136,10 +1138,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49915770942"
     },
-    "note": "Integrated ba086802 on Main66a is unqualified and active under one 2699-second window. Exact push run 49915770942/1 is in progress; review push returned 0. Fresh normal/strict, package, application and independent DATA remain pending. Original 07108c product proofs and failed 9451 transfer run retain their identities; no previous pass qualifies changed Main product inputs. No acceptance or Main publication.",
+    "note": "Integrated ba086802 remains unaccepted: local guard failed after738.549s with a partial stage and no normal pass. Hosted ordinary ran609 tests in101.265s with one stale1.2 profile fixture error; all13 provisioning steps passed. Other hosted roles continue under the original deadline. Package DATA passed component-only. No local success reader, browser qualification, official audit or Main publication ran; the three-line fixture correction is reviewed but untested.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7"
   },
   "R2_R9_acceptance": {
@@ -1193,76 +1195,46 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 30,
-    "revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
-    "state": "failed_incomplete_terminal",
+    "revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+    "source_tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
+    "source_parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+    "state": "local_guard_and_hosted_ordinary_failed_remaining_hosted_active",
     "accepted": false,
     "source_review": "clear",
-    "hosted_run": 49813633212,
+    "hosted_run": 49915770942,
     "hosted_attempt": 1,
-    "hosted_state": "completed_failure",
-    "hosted_created_at": "2026-12-16T13:58:00Z",
-    "normal_state": "passed",
-    "setup_seconds": 2.268376619089395,
-    "setup_charged_to_original_deadline": true,
-    "budget_seconds": 1799,
-    "deadline_renewed": false,
-    "terminal": true,
-    "normal_actual_exit": 0,
-    "normal_elapsed_seconds": 777.842622393975,
-    "strict_coverage_state": "passed_normal_hook",
-    "local_DATA_state": "corrected_reader_independently_clear_original_failure_preserved",
-    "official_DATA_state": "not_run_on_failed_hosted",
-    "package_application_DATA": "independently_clear_component_only",
+    "hosted_state": "in_progress_with_ordinary_failure",
+    "hosted_created_at": "2026-12-16T22:01:29Z",
+    "normal_state": "failed_disk_guard_partial_evidence_no_pass",
+    "normal_actual_exit": null,
+    "local_operation_elapsed_seconds": 738.548637,
+    "strict_coverage_state": "incomplete_no_pass",
+    "local_DATA_state": "not_run_without_normal_pass",
+    "official_DATA_state": "not_run_without_all_hosted_success",
+    "application_DATA_state": "not_run_without_normal_pass",
+    "package_DATA_state": "independently_clear_component_only",
+    "package_DATA_sha256": "b721fb7fafd328c3821ca0d2f7ec2be3e2c857f014b28e1dc2aa60f0d3bd1e3b",
+    "package_build_seconds": 247.957,
+    "ordinary_Python_tests": 609,
+    "ordinary_Python_errors": 1,
+    "ordinary_Python_seconds": 101.265,
+    "all_13_provisioning_steps_passed": true,
     "whole_cycle_pass": false,
-    "cleanup_executed": false,
-    "local_DATA_seconds": 47.85449245804921,
-    "elapsed_including_retention_seconds": 1690.1140478882007,
-    "hosted_jobs": [
-      {
-        "name": "verify-renderer-inputs (0)",
-        "conclusion": "failure"
-      },
-      {
-        "name": "verify-core-inputs (0)",
-        "conclusion": "success"
-      },
-      {
-        "name": "verify-ordinary",
-        "conclusion": "success"
-      },
-      {
-        "name": "verify-core-renderer (1)",
-        "conclusion": "success"
-      },
-      {
-        "name": "verify-core-renderer (0)",
-        "conclusion": "failure"
-      },
-      {
-        "name": "verify-renderer-inputs (1)",
-        "conclusion": "success"
-      },
-      {
-        "name": "verify-core-inputs (1)",
-        "conclusion": "failure"
-      },
-      {
-        "name": "verify-renderer",
-        "conclusion": "failure"
-      },
-      {
-        "name": "verify-core",
-        "conclusion": "failure"
-      }
-    ],
+    "budget_seconds": 2699,
+    "deadline_renewed": false,
+    "original_anchor_monotonic": 1843738.62211261,
+    "original_deadline_monotonic": 1846437.62211261,
+    "terminal": false,
     "failures": [
-      "M52 no real acquisition before fixed cutoff in headless1",
-      "core-renderer0 and renderer-companion0 execution budgets exhausted",
-      "Original local reader AST rejected MESSAGE constant; corrected reader passed",
-      "Final hosted gates refused failed prerequisites"
-    ]
+      "Local Root26GiB growth guard stopped qualification before complete normal/strict pass",
+      "Hosted ordinary profile fixture still declared1.2 against the correct1.3 policy"
+    ],
+    "correction": {
+      "state": "source_reviewed_untested_no_rerun",
+      "scope": "Three fixture-version lines only",
+      "candidate": "gz-sim-r14-profile-fixture-20261216",
+      "parent": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7"
+    }
   },
   "R14_verification_history": [
     {
@@ -2047,15 +2019,87 @@
       "official_DATA": "not_run_on_failed_hosted",
       "Main_published": false,
       "deadline_renewed": false
+    },
+    {
+      "attempt": 30,
+      "revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
+      "source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
+      "state": "failed_incomplete_terminal",
+      "accepted": false,
+      "source_review": "clear",
+      "hosted_run": 49813633212,
+      "hosted_attempt": 1,
+      "hosted_state": "completed_failure",
+      "hosted_created_at": "2026-12-16T13:58:00Z",
+      "normal_state": "passed",
+      "setup_seconds": 2.268376619089395,
+      "setup_charged_to_original_deadline": true,
+      "budget_seconds": 1799,
+      "deadline_renewed": false,
+      "terminal": true,
+      "normal_actual_exit": 0,
+      "normal_elapsed_seconds": 777.842622393975,
+      "strict_coverage_state": "passed_normal_hook",
+      "local_DATA_state": "corrected_reader_independently_clear_original_failure_preserved",
+      "official_DATA_state": "not_run_on_failed_hosted",
+      "package_application_DATA": "independently_clear_component_only",
+      "whole_cycle_pass": false,
+      "cleanup_executed": false,
+      "local_DATA_seconds": 47.85449245804921,
+      "elapsed_including_retention_seconds": 1690.1140478882007,
+      "hosted_jobs": [
+        {
+          "name": "verify-renderer-inputs (0)",
+          "conclusion": "failure"
+        },
+        {
+          "name": "verify-core-inputs (0)",
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-ordinary",
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-core-renderer (1)",
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-core-renderer (0)",
+          "conclusion": "failure"
+        },
+        {
+          "name": "verify-renderer-inputs (1)",
+          "conclusion": "success"
+        },
+        {
+          "name": "verify-core-inputs (1)",
+          "conclusion": "failure"
+        },
+        {
+          "name": "verify-renderer",
+          "conclusion": "failure"
+        },
+        {
+          "name": "verify-core",
+          "conclusion": "failure"
+        }
+      ],
+      "failures": [
+        "M52 no real acquisition before fixed cutoff in headless1",
+        "core-renderer0 and renderer-companion0 execution budgets exhausted",
+        "Original local reader AST rejected MESSAGE constant; corrected reader passed",
+        "Final hosted gates refused failed prerequisites"
+      ]
     }
   ],
   "current_work": {
-    "state": "active_integrated_qualification",
+    "state": "failure_batch_remaining_hosted_active",
     "scope": "Installed RGBD, bounded provisioning and artifact transfers; preserve new Main terrain-walking changes.",
     "source_parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
     "source_tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
     "source_review": "whole_integrated_batch_and_methods_clear",
-    "checks_state": "fresh_integrated_normal_package_hosted_in_progress",
+    "checks_state": "local_guard_failed_ordinary_fixture_failed_package_DATA_clear_remaining_hosted_pending",
     "accepted": false,
     "fresh_package_application_required": true,
     "prior071_product_proof": "historical_components_not_qualification_for_changed_combination",
@@ -2097,15 +2141,90 @@
       "actual_native_initial_ssd_bytes": 56259072000,
       "cleanup_this_cycle": false
     },
-    "normal_result": null,
-    "package_result": null,
+    "normal_result": {
+      "state": "failed_disk_guard_partial_evidence_no_pass",
+      "local_operation_elapsed_seconds": 738.548637,
+      "normal_actual_exit": null,
+      "partial_stage": "48b0-im4o3fl0",
+      "checks_state": "checks_failed",
+      "evidence_state": "partial"
+    },
+    "package_result": {
+      "state": "independent_DATA_clear_component_only",
+      "sha256": "b721fb7fafd328c3821ca0d2f7ec2be3e2c857f014b28e1dc2aa60f0d3bd1e3b",
+      "build_seconds": 247.957
+    },
     "application_result": null,
     "local_DATA_result": null,
     "official_DATA_result": null,
     "hosted_run": 49915770942,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
-    "free_bytes_observed_at": "native_release_2026-12-16T22:01:22.635391+00:00"
+    "hosted_state": "in_progress_with_ordinary_failure",
+    "free_bytes_observed_at": "native_release_2026-12-16T22:01:22.635391+00:00",
+    "operation_state_at_release": {
+      "state": "active_integrated_qualification",
+      "scope": "Installed RGBD, bounded provisioning and artifact transfers; preserve new Main terrain-walking changes.",
+      "source_parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "source_tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
+      "source_review": "whole_integrated_batch_and_methods_clear",
+      "checks_state": "fresh_integrated_normal_package_hosted_in_progress",
+      "accepted": false,
+      "fresh_package_application_required": true,
+      "prior071_product_proof": "historical_components_not_qualification_for_changed_combination",
+      "free_bytes_last_observed": 56259072000,
+      "persistent_demo": "running_preserved",
+      "last_terminal_run": {
+        "state": "failed_terminal",
+        "head": "9451ea5e27426abdd0c90706a3e80362620ccb6d",
+        "run_id": 49905859193,
+        "attempt": 1,
+        "accepted": false,
+        "jobs_success": 12,
+        "jobs_failed": 3,
+        "producer_verification_steps_passed": 13,
+        "provisioning_steps_passed": 13,
+        "normal_seconds": 30.738504901062697,
+        "local_DATA_seconds": 3.0252007101662457,
+        "elapsed_including_retention_seconds": 2019.2156934840605,
+        "failures": [
+          "Companion0 coverage artifact upload exceeded120s while making progress",
+          "Core aggregate batch download exceeded120s",
+          "Companion aggregate rejected failed producer"
+        ],
+        "official_DATA": "not_run_on_failed_hosted",
+        "Main_published": false,
+        "deadline_renewed": false
+      },
+      "candidate": "gz-sim-r14-main-integration-20261216",
+      "review_revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+      "expected_review_revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+      "review_push_actual_exit": 0,
+      "operation_preparation": "released",
+      "current_admission": {
+        "state": "passed_released",
+        "required_initial_free_bytes": 46170898432,
+        "normal_package_write_bytes": 27917287424,
+        "aggregate_write_bytes": 34896609280,
+        "absolute_ssd_floor_bytes": 8589934592,
+        "actual_native_initial_ssd_bytes": 56259072000,
+        "cleanup_this_cycle": false
+      },
+      "normal_result": null,
+      "package_result": null,
+      "application_result": null,
+      "local_DATA_result": null,
+      "official_DATA_result": null,
+      "hosted_run": 49915770942,
+      "hosted_attempt": 1,
+      "hosted_state": "in_progress",
+      "free_bytes_observed_at": "native_release_2026-12-16T22:01:22.635391+00:00"
+    },
+    "fixture_successor": {
+      "state": "source_reviewed_untested_no_rerun",
+      "scope": "Three fixture-version lines only",
+      "candidate": "gz-sim-r14-profile-fixture-20261216",
+      "parent": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7"
+    }
   },
   "next_R14_verification": {
     "state": "original_cycle_failed_terminal",
@@ -2625,7 +2744,7 @@
       ]
     },
     "integrated_main_successor": {
-      "state": "active_integrated_qualification",
+      "state": "local_guard_and_hosted_ordinary_failed_remaining_hosted_active",
       "revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
       "tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
       "parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
@@ -2641,19 +2760,67 @@
       "deadline_renewed": false,
       "hosted_run": 49915770942,
       "hosted_attempt": 1,
-      "hosted_state": "in_progress",
-      "normal_result": null,
-      "package_result": null,
+      "hosted_state": "in_progress_with_ordinary_failure",
+      "normal_result": {
+        "state": "failed_disk_guard_partial_evidence_no_pass",
+        "local_operation_elapsed_seconds": 738.548637,
+        "normal_actual_exit": null,
+        "partial_stage": "48b0-im4o3fl0",
+        "checks_state": "checks_failed",
+        "evidence_state": "partial"
+      },
+      "package_result": {
+        "state": "independent_DATA_clear_component_only",
+        "sha256": "b721fb7fafd328c3821ca0d2f7ec2be3e2c857f014b28e1dc2aa60f0d3bd1e3b",
+        "build_seconds": 247.957
+      },
       "application_result": null,
       "local_DATA_result": null,
       "official_DATA_result": null,
       "terminal": false,
-      "whole_cycle_pass": null,
+      "whole_cycle_pass": false,
       "prior071_product_proof": "historical_only_not_qualification_of_changed_Main_combination",
       "fresh_integrated_product_qualification_required": true,
       "hosted_event": "push",
       "hosted_created_at": "2026-12-16T22:01:29Z",
-      "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49915770942"
+      "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49915770942",
+      "operation_state_at_release": {
+        "state": "active_integrated_qualification",
+        "revision": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+        "tree": "48b0c2765f68d7f75f3ce1af9dc114255970cd23",
+        "parent": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+        "source_review": "clear",
+        "accepted": false,
+        "review_ref": "review/r14-main-integration-20261216",
+        "review_push_actual_exit": 0,
+        "started_at": "2026-12-16T22:01:22.635391+00:00",
+        "original_anchor_monotonic": 1843738.62211261,
+        "original_deadline_monotonic": 1846437.62211261,
+        "original_deadline_utc": "2026-12-16T22:46:21.635391+00:00",
+        "budget_seconds": 2699,
+        "deadline_renewed": false,
+        "hosted_run": 49915770942,
+        "hosted_attempt": 1,
+        "hosted_state": "in_progress",
+        "normal_result": null,
+        "package_result": null,
+        "application_result": null,
+        "local_DATA_result": null,
+        "official_DATA_result": null,
+        "terminal": false,
+        "whole_cycle_pass": null,
+        "prior071_product_proof": "historical_only_not_qualification_of_changed_Main_combination",
+        "fresh_integrated_product_qualification_required": true,
+        "hosted_event": "push",
+        "hosted_created_at": "2026-12-16T22:01:29Z",
+        "hosted_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49915770942"
+      },
+      "fixture_successor": {
+        "state": "source_reviewed_untested_no_rerun",
+        "scope": "Three fixture-version lines only",
+        "candidate": "gz-sim-r14-profile-fixture-20261216",
+        "parent": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7"
+      }
     }
   },
   "verification_duration_policy": {
