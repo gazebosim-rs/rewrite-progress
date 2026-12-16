@@ -1105,21 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T02:03:41.375133+00:00",
+  "updated_at": "2026-12-16T02:38:07.685723+00:00",
   "state": "active",
-  "summary": "R14 final corrections are reviewed. One consolidated qualification is running with fresh tests, hosted CI and package builds under the shared deadline. The phase remains unaccepted.",
+  "summary": "R14 local normal and installed application passed. Hosted coverage still exhausted its budget; runner capacity and a reader-only fixture-mode correction remain before acceptance.",
   "active": [
     {
       "id": "R14",
       "title": "Installed synchronized RGBD and colored clouds",
-      "detail": "Qualify the reviewed camera holding peer and early cloth/fold output admission. Application proof starts only after normal checks finish, preventing the previous listener conflict."
+      "detail": "Resolve hosted throughput and complete the independently reviewed reader correction. The frozen revision passed its full local hook and fresh wire/browser/owned shutdown components; Main is unchanged."
     }
   ],
   "remaining": [
     "Complete exact-revision normal, strict coverage, hosted CI and independent local/official audits; confirm applicable package and browser evidence before acceptance.",
     "Measure total qualification time, compiler-cache size and the largest setup/build/test bottlenecks from completed results."
   ],
-  "blockers": [],
+  "blockers": [
+    "All three hosted coverage jobs exhausted their shared work budget. An isolated larger-runner trial or continued free-runner optimization needs a capacity choice.",
+    "Independent local DATA stopped at a Source/export fixture-mode mismatch. A preserved, reader-only correction is under review."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "9f25cc091774d89fcd25b121ce40bc2ead3935e6",
@@ -1134,10 +1137,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49698034379"
     },
-    "note": "One final cycle is active after independent implementation and procedure review. Current counts, strict coverage, complete timing and acceptance remain unknown. Fifteen failed or incomplete prior attempts stay preserved. Cleanup freed a further 23.826 GB; the demo and protected evidence remain intact.",
+    "note": "Actual normal passed in 22m38s: 4,374 headless and 3,785 renderer passes with overlap, 545 Python tests, strict gates. Fresh installed application passed in 3m03s. Hosted run failed; local independent DATA remains unresolved. No whole-window timing pass or acceptance is claimed.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/9f25cc091774d89fcd25b121ce40bc2ead3935e6"
   },
   "R2_R9_acceptance": {
@@ -1191,13 +1194,17 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "state": "active",
+    "state": "failed",
     "head": "9f25cc091774d89fcd25b121ce40bc2ead3935e6",
     "run_id": 49698034379,
     "attempt": 1,
     "accepted": false,
-    "started_utc": "2026-12-16T02:02:52.720713+00:00",
-    "normal_actual_exit": null,
-    "complete_timing_seconds": null
+    "normal_actual_exit": 0,
+    "normal_elapsed_seconds": 1357.7752137680072,
+    "application_actual_exit": 0,
+    "application_elapsed_seconds": 182.68059463216923,
+    "hosted_state": "failure",
+    "local_data_state": "failure",
+    "whole_sub30_pass": false
   }
 }
