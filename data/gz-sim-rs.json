@@ -1105,26 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T00:30:52.203643+00:00",
+  "updated_at": "2026-12-16T00:37:43.628323+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted. Qualification failed, and cache archives retained executables because exclusion paths did not match archive members. A correction is being reviewed before the next attempt.",
+  "summary": "R14 remains unaccepted. The reviewed cache-member correction is in one bounded qualification run; tests, hosted CI and fresh application proof are pending.",
   "active": [
     {
       "id": "R14",
       "title": "Installed synchronized RGBD and colored clouds",
-      "detail": "Correct compiler-cache exclusions to match workspace-relative archive members, then complete fresh exact-revision qualification. The next preservation setup keeps the 80 GiB admission floor and 33 GiB archive allowance; it has not been released."
+      "detail": "Qualify the reviewed revision with corrected cache exclusions, guarded executable preservation and fresh package/application proof. The coordinator released one native run; no current test, coverage, CI or application result has been claimed."
     }
   ],
   "remaining": [
     "Complete exact-revision normal, strict coverage, hosted CI and independent local/official audits; confirm applicable package and browser evidence before acceptance.",
     "Measure total qualification time, compiler-cache size and the largest setup/build/test bottlenecks from completed results."
   ],
-  "blockers": [
-    "Absolute cache exclusions missed workspace-relative members, retaining large executables. The corrected filter and next qualification remain unreleased."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
+    "revision": "ae08f60f5ad2aee2b0593025e267457f347da9ca",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1136,11 +1134,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49678335507"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49684860651"
     },
-    "note": "Latest hosted ordinary checks passed, but all three coverage producers and the aggregate failed. Native attempt 13 failed preservation before hooks or tests; its package components passed, and application checks did not run. Exclusion paths did not match archive members. The correction needs Source review and a new exact-revision pass; no throughput or acceptance improvement is claimed.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/89bf7d6858a702d38bfd543faee1ee7c9829643d"
+    "note": "The corrected cache-member Source is reviewed and one native qualification is active. Current Rust counts, strict coverage, hosted CI, package and application outcomes remain unknown. Thirteen earlier attempts failed or remained incomplete; no acceptance or whole-window speedup has been demonstrated.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/ae08f60f5ad2aee2b0593025e267457f347da9ca"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1193,80 +1191,106 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 13,
-    "earlier_failed_or_incomplete_attempts": 12,
+    "attempt": 14,
+    "earlier_failed_or_incomplete_attempts": 13,
+    "state": "active_exact_source_qualification",
     "source_review_clear": true,
-    "state": "cache_member_filter_correction_in_review",
+    "revision": "ae08f60f5ad2aee2b0593025e267457f347da9ca",
+    "tree": "cb706755628170557b713643ee02537d483ef903",
     "accepted": false,
-    "native_root_actual_exit": 1,
-    "native_root_elapsed_seconds": 316.390984,
-    "normal_setup_elapsed_seconds": 86.034,
-    "native_failure": "Preservation archive exceeded its 8 GiB guard at 8,746,676,224 bytes. Original executables and the partial archive were retained.",
-    "git_hook_started": false,
-    "native_tests_started": false,
-    "package_components": {
-      "build_actual_exit": 0,
-      "assembly_actual_exit": 0,
-      "safe_extract_actual_exit": 0,
-      "relocated_manifest_actual_exit": 0,
-      "qualification_pass_established": false
-    },
-    "fresh_application_started": false,
-    "normal_passed": false,
+    "root_reported_native_released": true,
+    "started_utc": "2026-12-16T00:35:35.858693Z",
+    "normal_passed": null,
+    "rust_test_count": null,
+    "strict_coverage": null,
     "hosted": {
-      "run_id": 49678335507,
-      "attempt": 1,
-      "state": "failure",
-      "ordinary": {
-        "state": "success",
-        "completed_at": "2026-12-16T00:04:11Z"
-      },
-      "other_jobs": "all_three_coverage_producers_failed; aggregate_failed",
-      "completed_at": "2026-12-16T00:22:15Z",
-      "coverage_producers": {
-        "headless": "failure",
-        "core_renderer": "failure",
-        "renderer_companion": "failure"
-      },
-      "aggregate": "failure"
+      "run_id": null,
+      "state": "pending",
+      "url": null
     },
     "local_audit_passed": null,
     "official_audit_passed": null,
-    "current_package_and_browser_evidence_accepted": null,
+    "package_components": null,
+    "application_components": null,
+    "fresh_package_required": true,
+    "fresh_application_required": true,
     "end_to_end_under_30_minutes_demonstrated": false,
-    "cache_observation": "GitHub cache archives use workspace-relative member names; the prior absolute exclusion patterns missed final executables. A minimal relative-member correction and native archive regression are being reviewed. No successful reduction or throughput claim.",
-    "next_native_attempt": {
-      "attempt": 14,
-      "released": false,
-      "same_source_revision": null,
-      "archive_cap_GiB": 33,
-      "input_cap_GiB": 32,
-      "initial_SSD_floor_GiB": 80,
-      "per_archive_command_cap_seconds": 240,
-      "whole_window_cap_seconds": 1799,
-      "package_reuse_only": false,
-      "fresh_application_required": true,
-      "release_state": "Prepared with final tree, commit and Source bindings held; fresh package and application proof required for the corrected Source.",
-      "fresh_hosted_workflow_required": true,
-      "previous_source_revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
-      "fresh_package_required": true
-    },
-    "capacity_recovery": {
-      "obsolete_APT_records_removed": 5,
-      "actual_exit": 0,
-      "elapsed_seconds": 3.6163,
-      "free_GB_before": 60.116,
-      "free_GB_after": 87.718,
-      "Fuel_demo_source_targets_and_archives_preserved": true
-    },
-    "source_correction": {
-      "state": "implementation_and_Source_review_in_progress",
-      "source_root_public_revision": null,
-      "parent_revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
-      "archive_member_path_fix": "Trusted workspace-relative paths, including ../ segments for cache roots outside the workspace.",
-      "new_commit": null,
-      "new_tree": null,
-      "released": false
+    "previous_held_checkpoint": {
+      "attempt": 13,
+      "earlier_failed_or_incomplete_attempts": 12,
+      "source_review_clear": true,
+      "state": "cache_member_filter_correction_in_review",
+      "accepted": false,
+      "native_root_actual_exit": 1,
+      "native_root_elapsed_seconds": 316.390984,
+      "normal_setup_elapsed_seconds": 86.034,
+      "native_failure": "Preservation archive exceeded its 8 GiB guard at 8,746,676,224 bytes. Original executables and the partial archive were retained.",
+      "git_hook_started": false,
+      "native_tests_started": false,
+      "package_components": {
+        "build_actual_exit": 0,
+        "assembly_actual_exit": 0,
+        "safe_extract_actual_exit": 0,
+        "relocated_manifest_actual_exit": 0,
+        "qualification_pass_established": false
+      },
+      "fresh_application_started": false,
+      "normal_passed": false,
+      "hosted": {
+        "run_id": 49678335507,
+        "attempt": 1,
+        "state": "failure",
+        "ordinary": {
+          "state": "success",
+          "completed_at": "2026-12-16T00:04:11Z"
+        },
+        "other_jobs": "all_three_coverage_producers_failed; aggregate_failed",
+        "completed_at": "2026-12-16T00:22:15Z",
+        "coverage_producers": {
+          "headless": "failure",
+          "core_renderer": "failure",
+          "renderer_companion": "failure"
+        },
+        "aggregate": "failure"
+      },
+      "local_audit_passed": null,
+      "official_audit_passed": null,
+      "current_package_and_browser_evidence_accepted": null,
+      "end_to_end_under_30_minutes_demonstrated": false,
+      "cache_observation": "GitHub cache archives use workspace-relative member names; the prior absolute exclusion patterns missed final executables. A minimal relative-member correction and native archive regression are being reviewed. No successful reduction or throughput claim.",
+      "next_native_attempt": {
+        "attempt": 14,
+        "released": false,
+        "same_source_revision": null,
+        "archive_cap_GiB": 33,
+        "input_cap_GiB": 32,
+        "initial_SSD_floor_GiB": 80,
+        "per_archive_command_cap_seconds": 240,
+        "whole_window_cap_seconds": 1799,
+        "package_reuse_only": false,
+        "fresh_application_required": true,
+        "release_state": "Prepared with final tree, commit and Source bindings held; fresh package and application proof required for the corrected Source.",
+        "fresh_hosted_workflow_required": true,
+        "previous_source_revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
+        "fresh_package_required": true
+      },
+      "capacity_recovery": {
+        "obsolete_APT_records_removed": 5,
+        "actual_exit": 0,
+        "elapsed_seconds": 3.6163,
+        "free_GB_before": 60.116,
+        "free_GB_after": 87.718,
+        "Fuel_demo_source_targets_and_archives_preserved": true
+      },
+      "source_correction": {
+        "state": "implementation_and_Source_review_in_progress",
+        "source_root_public_revision": null,
+        "parent_revision": "89bf7d6858a702d38bfd543faee1ee7c9829643d",
+        "archive_member_path_fix": "Trusted workspace-relative paths, including ../ segments for cache roots outside the workspace.",
+        "new_commit": null,
+        "new_tree": null,
+        "released": false
+      }
     }
   }
 }
