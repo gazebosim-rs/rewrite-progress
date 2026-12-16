@@ -1105,7 +1105,7 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T17:48:03Z",
+  "updated_at": "2026-12-16T17:55:04Z",
   "state": "active",
   "summary": "R14 local tests, strict coverage, fresh package and browser shutdown checks passed as components. Hosted CI is still running with an APT setup failure before tests. R14 remains unaccepted.",
   "active": [
@@ -1117,7 +1117,7 @@
     {
       "id": "PHYSICS-TERRAIN-RELEASE",
       "title": "Local humanoid terrain walking release",
-      "detail": "Measured 152 local humanoid landings per controller. The matched 20 ms impact fell from 22.239 to 19.330 N\u00b7s and loaded sliding from 21.047 to 20.980 mm. Sustained support began 53 ms later. Local and hosted qualification plus clean package checks are in progress for b20945c6."
+      "detail": "The package build uncovered a changed sdformat NOTICE at the locked source revision. The corrected Rust packager verified the bytes from its Git object. The local terrain release now runs full qualification, fresh package build and hosted CI on 97951337 in PR 40."
     }
   ],
   "remaining": [
