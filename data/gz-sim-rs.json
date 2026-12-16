@@ -1105,27 +1105,23 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T12:41:04Z",
+  "updated_at": "2026-12-16T12:54:43.407943+00:00",
   "state": "active",
-  "summary": "R14 verification is running on the reviewed cache, workload-balance and parallel-download corrections. Setup and cleanup follow-up consumed3m07s of the same original deadline; current outcomes are pending.",
+  "summary": "R14 local tests and strict coverage passed in18m34s. The end-to-end cycle failed within29m56s: hosted sensor timing failure, unfinished jobs cancelled, and a retained-audit import error. Corrections are being batched; R14 is unaccepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Verify the efficiency correction batch",
-      "detail": "Local normal checks and exact hosted CI are active. The original deadline is unchanged; no passing full-cycle outcome or acceptance is claimed."
-    },
-    {
-      "id": "PHYSICS-RETURN-PEAK",
-      "title": "Humanoid return-impact peak",
-      "detail": "Measuring the sharp 1 millisecond foot impact from matched states on step eight. Compare against the shipped cushioning, test independent terrain, and replay both physical trajectories in gz-web-rs."
+      "title": "Correct remaining verification failures",
+      "detail": "Repair sensor demand timing and reader imports; investigate remaining hosted execution cost before affected verification."
     }
   ],
   "remaining": [
-    "Complete the active exact-source normal, strict coverage and hosted gates.",
-    "Complete independent current-source audits before acceptance or Main publication."
+    "Complete and independently review the consolidated correction batch.",
+    "Complete passing local/hosted verification and independent audits within the original per-cycle budget."
   ],
   "blockers": [
-    "R14 awaits complete passing results. All prior failures remain preserved, including the cleanup guard failure and separate post-cleanup resource admission."
+    "Hosted altimeter acquisition-count assumption failed; other renderer jobs did not complete in the window.",
+    "Independent reader namespace omitted threading; failed audit evidence is preserved."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1141,10 +1137,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49796360515"
     },
-    "note": "Attempt28 is active; outcomes and coverage remain unknown. The same original29m59s clock includes3m07s setup and the preserved failed-cleanup guard plus separate confirmed resource admission. No speedup pass claimed.",
+    "note": "Normal hook passed18m34s; independent audit failed before RAW. Hosted run cancelled after an altimeter failure and incomplete producers. Whole cycle29m56s including retention is FAILED, not a successful speedup.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a86c9da05decb3d212fe38700ec6d4ae42fd1449"
   },
   "R2_R9_acceptance": {
@@ -1201,26 +1197,26 @@
     "attempt": 28,
     "revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
     "source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
-    "state": "active_original_window",
+    "state": "failed_incomplete_terminal",
     "accepted": false,
     "source_review": "clear",
     "hosted_run": 49796360515,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
+    "hosted_state": "cancelled",
     "hosted_created_at": "2026-12-16T12:26:58Z",
-    "normal_state": "active_outcome_unknown",
+    "normal_state": "passed",
     "setup_seconds": 186.79690452991053,
     "setup_charged_to_original_deadline": true,
     "budget_seconds": 1799,
     "deadline_renewed": false,
-    "terminal": false,
-    "normal_actual_exit": null,
-    "normal_elapsed_seconds": null,
-    "strict_coverage_state": "pending",
-    "local_DATA_state": "pending",
-    "official_DATA_state": "pending",
-    "package_application_DATA": "fresh_authentication_complete_independent_review_pending",
-    "whole_cycle_pass": null,
+    "terminal": true,
+    "normal_actual_exit": 0,
+    "normal_elapsed_seconds": 1113.8515721391886,
+    "strict_coverage_state": "passed_normal_hook",
+    "local_DATA_state": "failed_missing_threading_namespace",
+    "official_DATA_state": "not_run",
+    "package_application_DATA": "independently_clear_component_only",
+    "whole_cycle_pass": false,
     "cleanup": {
       "state": "failed_guard_preserved",
       "elapsed_seconds": 10.248621309176087,
@@ -1229,7 +1225,47 @@
       "fuel_records_preserved": 78,
       "post_failure_resource_admission": "independently_clear",
       "replayed": false
-    }
+    },
+    "elapsed_including_retention_seconds": 1796.281326325843,
+    "hosted_jobs": [
+      {
+        "name": "verify-renderer-inputs (1)",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "verify-ordinary",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-inputs (1)",
+        "conclusion": "success"
+      },
+      {
+        "name": "verify-core-renderer (0)",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "verify-core-inputs (0)",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "verify-renderer-inputs (0)",
+        "conclusion": "failure"
+      },
+      {
+        "name": "verify-core-renderer (1)",
+        "conclusion": "cancelled"
+      },
+      {
+        "name": "verify-core",
+        "conclusion": "cancelled"
+      }
+    ],
+    "failures": [
+      "M49 acquisition count3 versus5 at multiple_altimeters.rs421",
+      "Local audit NameError threading before RAW",
+      "Unfinished jobs cancelled at original deadline shutdown reserve"
+    ]
   },
   "R14_verification_history": [
     {
@@ -1648,22 +1684,22 @@
     }
   ],
   "current_work": {
-    "state": "active_verification",
-    "scope": "Verify stable local compiler inputs, balanced CLI shards, native parallel artifact downloads and observed fixture corrections.",
-    "source_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
-    "source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
-    "source_review": "clear",
-    "checks_state": "active_outcomes_pending",
+    "state": "implementation_and_review",
+    "scope": "Repair actual sensor demand activation timing and independent reader namespace; analyze hosted execution bottlenecks.",
+    "source_revision": null,
+    "source_tree": null,
+    "source_review": "pending",
+    "checks_state": "not_run_after_corrections",
     "results": null,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "current_original_window_active",
-    "based_on_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
-    "successor_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
-    "successor_source_tree": "963132f098fde1fa00c10484dd354dfcbde745ac",
+    "state": "held_until_complete_reviewed_correction_batch",
+    "based_on_revision": "a86c9da05decb3d212fe38700ec6d4ae42fd1449",
+    "successor_revision": null,
+    "successor_source_tree": null,
     "successor_revision_qualified": false,
-    "hosted_run": 49796360515,
+    "hosted_run": null,
     "results": null,
     "accepted": false
   }
