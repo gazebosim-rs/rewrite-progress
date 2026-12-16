@@ -1105,27 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T04:39:16Z",
+  "updated_at": "2026-12-16T05:26:36.417561+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted after local test failures and hosted coverage timeouts. Three fixtures are corrected in Source; schema-directory cache invalidation and unused executable cache space are being fixed on current capacity.",
+  "summary": "R14: local verification finished in 21m43s with one fixture failure; hosted coverage exceeded its budget. Fixing build reuse and long-test scheduling.",
   "active": [
     {
-      "id": "R14-verification",
-      "title": "Finish the cache and fixture correction batch",
-      "detail": "Correct the stale coverage callback mock, destructor marker publication and IMU demand-state fixture. Authenticate watched schema directory contents before restoring timestamps, then fill unused executable cache space within the existing bound. No correction checks have run."
+      "id": "R14",
+      "title": "Reduce rebuilds and overlap long verification work",
+      "detail": "Keep Cargo caches across compatible profile changes, optimize XPBD with safety checks intact, and run pressure tests while remaining targets compile. The previous cache boundary assertion is corrected. Independent review precedes one final timed cycle."
     }
   ],
   "remaining": [
-    "Complete implementation and independent Source review, then run one consolidated final verification cycle.",
-    "Measure current-source cache reuse and the remaining half-millisecond physics workload.",
-    "Require exact hosted CI, strict coverage, independent audits and installed application proof before R14 acceptance."
+    "Complete independent Source review and one final verification cycle under the shared 30-minute deadline.",
+    "Pass installed RGBD browser/control/shutdown proof and required audits before accepting R14."
   ],
   "blockers": [
-    "The latest local normal failed after 21m50s; hosted coverage jobs still exhausted their budgets. No complete end-to-end qualification has passed."
+    "Hosted coverage rebuilt 567 executables per renderer job and left long CLI contact cases unfinished. Successful complete throughput remains unproven."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "b08de46599c2adce544c47033d5ac5c129862399",
+    "revision": "5bf673e2ccce8c6a1413071e521c7aab910dc7eb",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1138,10 +1137,10 @@
     },
     "ci": {
       "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49714470576"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49720825357"
     },
-    "note": "Exact b08 local normal failed in 21m50s without a budget/resource fault. Python ran 558 tests in 157.43s with one failure and one error; a Rust destructor fixture also failed. Hosted CI failed in 27m24s; all three coverage jobs exhausted their work budgets. Builds took 11m56s headless, 9m36s Core renderer and 13m34s companion. Cache fixes and three fixture corrections are unverified Source work. No whole sub-30-minute pass or R14 acceptance exists.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/b08de46599c2adce544c47033d5ac5c129862399"
+    "note": "Local cycle failed only the cache-budget fixture in21m43s; local Rust roots and strict coverage passed. Hosted coverage failed its budgets. Current corrections are unchecked; all nineteen failed/incomplete attempts remain failed. No R14 acceptance or inherited waiver.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/5bf673e2ccce8c6a1413071e521c7aab910dc7eb"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1195,43 +1194,28 @@
   },
   "current_R14_verification": {
     "state": "failed",
-    "head": "b08de46599c2adce544c47033d5ac5c129862399",
-    "tree": "f80eb6e3bc68bdf165c9ecff49f4ef07f41dbf22",
-    "run_id": 49714470576,
+    "head": "5bf673e2ccce8c6a1413071e521c7aab910dc7eb",
+    "run_id": 49720825357,
     "attempt": 1,
     "accepted": false,
     "normal_actual_exit": 1,
-    "normal_elapsed_seconds": 1310.190527819097,
-    "normal_resource_faults": [],
-    "Python_unittests": 558,
-    "Python_elapsed_seconds": 157.43,
-    "Python_failures": 1,
-    "Python_errors": 1,
+    "normal_elapsed_seconds": 1303.497844761936,
     "hosted_state": "failure",
-    "all_five_hosted_roles_terminal": true,
-    "hosted_elapsed_seconds": 1644,
+    "hosted_elapsed_seconds": 1645,
     "hosted_coverage_budget_failures": 3,
     "whole_sub30_pass": false,
-    "actual_failure_classes": [
-      "Stale before_headless coverage callback mock.",
-      "Worker destructor marker publication race.",
-      "Hosted IMU fixture did not fence the server demand state.",
-      "All three hosted coverage jobs exhausted work budgets."
-    ],
     "next_source_correction": {
-      "state": "implementation",
-      "scope": "Correct the three fixtures, authenticate watched schema directory closure for timestamp restoration, and fill remaining bounded executable cache space.",
+      "state": "implementation_and_review",
+      "scope": "Pressure/build overlap, compatible compiler cache reuse and XPBDopt2 with safety retained.",
       "checks_run": false,
-      "accepted": false,
-      "paid_capacity_decision_pending": false
+      "accepted": false
     },
-    "cleanup": {
-      "records": 72,
+    "obsolete_cleanup": {
+      "records": 162,
       "actual_exit": 0,
-      "elapsed_seconds": 10.862142440862954,
-      "free_before_bytes": 68379009024,
-      "free_after_bytes": 87626248192,
-      "protected_Fuel_images_containers_demo_unchanged": true
+      "elapsed_seconds": 26.789423149079084,
+      "reclaimed_bytes": 21818884096,
+      "protected_resources_unchanged": true
     }
   },
   "R14_verification_history": [
@@ -1274,6 +1258,47 @@
         "checks_run": false,
         "accepted": false,
         "paid_capacity_decision_pending": false
+      }
+    },
+    {
+      "state": "failed",
+      "head": "b08de46599c2adce544c47033d5ac5c129862399",
+      "tree": "f80eb6e3bc68bdf165c9ecff49f4ef07f41dbf22",
+      "run_id": 49714470576,
+      "attempt": 1,
+      "accepted": false,
+      "normal_actual_exit": 1,
+      "normal_elapsed_seconds": 1310.190527819097,
+      "normal_resource_faults": [],
+      "Python_unittests": 558,
+      "Python_elapsed_seconds": 157.43,
+      "Python_failures": 1,
+      "Python_errors": 1,
+      "hosted_state": "failure",
+      "all_five_hosted_roles_terminal": true,
+      "hosted_elapsed_seconds": 1644,
+      "hosted_coverage_budget_failures": 3,
+      "whole_sub30_pass": false,
+      "actual_failure_classes": [
+        "Stale before_headless coverage callback mock.",
+        "Worker destructor marker publication race.",
+        "Hosted IMU fixture did not fence the server demand state.",
+        "All three hosted coverage jobs exhausted work budgets."
+      ],
+      "next_source_correction": {
+        "state": "implementation",
+        "scope": "Correct the three fixtures, authenticate watched schema directory closure for timestamp restoration, and fill remaining bounded executable cache space.",
+        "checks_run": false,
+        "accepted": false,
+        "paid_capacity_decision_pending": false
+      },
+      "cleanup": {
+        "records": 72,
+        "actual_exit": 0,
+        "elapsed_seconds": 10.862142440862954,
+        "free_before_bytes": 68379009024,
+        "free_after_bytes": 87626248192,
+        "protected_Fuel_images_containers_demo_unchanged": true
       }
     }
   ]
