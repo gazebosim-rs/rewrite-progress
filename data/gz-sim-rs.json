@@ -1105,28 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T20:00:43.559045+00:00",
+  "updated_at": "2026-12-16T21:15:08.234932+00:00",
   "state": "active",
-  "summary": "R14 is unaccepted. Hosted CI failed APT provisioning before tests. Normal, local DATA and package passed; app controls/shutdown returned 0 with DATA pending. No successor or new run is selected.",
+  "summary": "R14 remains unaccepted. Fresh affected checks and local reuse DATA passed; original 07108c product/package/app evidence is reused. All 13 hosted provisioning steps passed; tests and final hosted DATA remain pending.",
   "active": [
     {
       "id": "R14",
-      "title": "Hosted dependency timeout blocks R14 closeout",
-      "detail": "Exact 07108c normal 982.256s, local DATA 47.828s and fresh package 318.133s plus package DATA passed. App returned 0 in 371.907s; initial browser failure is retained, with same-session reload Resume/Pause/Reset and launcher shutdown observed. App DATA review is ongoing. Hosted 49886821184 is terminal: APT update 75s timeout before tests and 2 aggregate rejections; no other test failure known."
+      "title": "Bounded provisioning and exact-source evidence reuse",
+      "detail": "9451ea5e affected normal hook passed in 30.7385s; local reuse DATA cleared in 3.0252s. Original 07108c Rust/strict, package and app DATA keep their identities. Hosted 49905859193 is running after all 13 provisioning steps passed in 17\u201397s. Original 21:05:20\u201321:50:19 UTC window includes both preserved launch/fixture failures; no deadline renewal or acceptance."
     }
   ],
   "remaining": [
-    "Complete independent application DATA review; preserve the initial browser failure and recovered same-session controls/shutdown proof.",
-    "Retain all outcomes and diagnose hosted dependency provisioning; no successor or new verification run is selected.",
-    "Require complete hosted qualification and official DATA before acceptance or Main publication; no gate waiver."
+    "Finish the current hosted run and retain every producer/aggregate outcome within the original deadline.",
+    "Require independent official DATA and complete retained evidence before R14 acceptance or Main publication."
   ],
   "blockers": [
-    "Primary blocker: hosted APT index update timed out after 75s before tests; aggregate gates rejected incomplete producers.",
-    "Independent app DATA is pending; observed controls/shutdown are components, not whole-cycle acceptance."
+    "Hosted tests, aggregate coverage and independent official DATA are still pending."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "07108c056accfde9ec581961d2e60be1153a24b2",
+    "revision": "9451ea5e27426abdd0c90706a3e80362620ccb6d",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1138,11 +1136,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49886821184"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49905859193"
     },
-    "note": "Exact 07108c hosted ended cancelled: 5 success/7 cancelled/3 failure. Primary failure was the first 75s APT index update before tests; 2 aggregate rejections and no other test failure known. Normal 982.256s, local DATA 47.828s and fresh package 318.133s plus DATA passed. App 371.907s returned 0; initial browser failure retained, reload controls and shutdown observed, app DATA pending. Original deadline unchanged; no successor, acceptance or Main publication.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/07108c056accfde9ec581961d2e60be1153a24b2"
+    "note": "Fresh affected checks passed in 30.7385s and local reuse DATA in 3.0252s. Original 07108c Rust/strict, package and app DATA are authenticated and reused without replay or relabeling. Hosted 49905859193 is active: all 13 provisioning steps passed in 17\u201397s; tests and official DATA remain pending. Original 2699-second window includes the refused launcher and corrected fixture failure. No whole-cycle pass, acceptance or Main publication.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/9451ea5e27426abdd0c90706a3e80362620ccb6d"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1828,15 +1826,15 @@
     }
   ],
   "current_work": {
-    "state": "hosted_provisioning_failed_no_successor_selected",
-    "scope": "Live-owned publisher demand queries and paused fences for lidar, air-speed and paired logical-camera outputs; unchanged acquisition windows and numerical/wire oracles.",
-    "source_parent": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
-    "source_tree": "d1e7cb2f912139d793f194ea6b515f16e948ea95",
+    "state": "active_hosted_qualification_pending",
+    "scope": "Bounded package-index acquisition, retained timeout channels and authenticated reuse of unchanged completed product checks.",
+    "source_parent": "07108c056accfde9ec581961d2e60be1153a24b2",
+    "source_tree": "6a61735ae58f7f6adf15bd008d76baa2222f6cea",
     "source_review": "clear",
-    "checks_state": "normal_local_DATA_package_passed_app_component_zero_app_DATA_pending_hosted_failed",
+    "checks_state": "affected_normal_and_local_reuse_DATA_passed_hosted_pending",
     "accepted": false,
-    "fresh_package_application_required": true,
-    "expected_review_revision": "07108c056accfde9ec581961d2e60be1153a24b2",
+    "fresh_package_application_required": false,
+    "expected_review_revision": "9451ea5e27426abdd0c90706a3e80362620ccb6d",
     "storage": {
       "state": "historical_7569_cleanup_and_admission_record",
       "obsolete_compiler_files_removed": 17011,
@@ -1847,32 +1845,25 @@
       "applies_to_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
       "current_candidate_admission": "see_current_admission"
     },
-    "review_revision": "07108c056accfde9ec581961d2e60be1153a24b2",
+    "review_revision": "9451ea5e27426abdd0c90706a3e80362620ccb6d",
     "review_push_actual_exit": 0,
-    "fresh_package_application_state": "fresh_package_DATA_clear_app_component_zero_independent_app_DATA_pending",
+    "fresh_package_application_state": "original071_package_and_application_DATA_authenticated_clear_reused_without_replay",
     "compiler_restore_fallback": "existing_companion_to_core_renderer_same_abi_prefix_unchanged",
-    "operation_preparation": "awaiting_application_DATA_no_successor_selected",
+    "operation_preparation": "released_original_clock_unchanged",
     "current_admission": {
       "state": "passed_released",
-      "required_initial_free_bytes": 33285996544,
-      "actual_initial_resources": {
-        "SSD": 34696871936,
+      "required_initial_free_bytes": 21474836480,
+      "original_initial_resources": {
+        "SSD": 25439985664,
         "SHM": 17470738432,
         "runtime": 6731227136,
-        "MemAvailable": 43219075072
+        "MemAvailable": 43278749696
       },
-      "native_initial_ssd_bytes": 34696916992,
       "released": true,
-      "completed_storage_action": {
-        "scope": "exact obsolete compiler libraries only",
-        "actual_exit": 0,
-        "elapsed_seconds": 1.102389,
-        "files": 8124,
-        "recovered_allocated_bytes": 15962292224,
-        "post_cleanup_free_bytes": 34697138176,
-        "charged_to_original_deadline": true,
-        "evidence_source_fuel_demo_protected": true
-      }
+      "aggregate_write_bytes": 8589934592,
+      "local_write_bytes": 1073741824,
+      "original_deadline_unchanged": true,
+      "cleanup_this_cycle": false
     },
     "previous_preparation": {
       "stale_export_preservation": {
@@ -1916,6 +1907,120 @@
         "all_checked_hashes_equal": true,
         "post_cleanup_free_bytes": 27972247552,
         "charged_to_original_deadline": true
+      }
+    },
+    "previous_sensor_readiness_checkpoint": {
+      "state": "hosted_provisioning_failed_no_successor_selected",
+      "scope": "Live-owned publisher demand queries and paused fences for lidar, air-speed and paired logical-camera outputs; unchanged acquisition windows and numerical/wire oracles.",
+      "source_parent": "fdb2da84c4f0b6e3029ce4d5bd56f6ea460d3e9b",
+      "source_tree": "d1e7cb2f912139d793f194ea6b515f16e948ea95",
+      "source_review": "clear",
+      "checks_state": "normal_local_DATA_package_passed_app_component_zero_app_DATA_pending_hosted_failed",
+      "accepted": false,
+      "fresh_package_application_required": true,
+      "expected_review_revision": "07108c056accfde9ec581961d2e60be1153a24b2",
+      "storage": {
+        "state": "historical_7569_cleanup_and_admission_record",
+        "obsolete_compiler_files_removed": 17011,
+        "reclaimed_allocated_bytes": 31491121152,
+        "last_recorded_free_bytes": 47230087168,
+        "required_initial_free_bytes": 40802189312,
+        "source_fuel_demo_and_verification_evidence_preserved": true,
+        "applies_to_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
+        "current_candidate_admission": "see_current_admission"
+      },
+      "review_revision": "07108c056accfde9ec581961d2e60be1153a24b2",
+      "review_push_actual_exit": 0,
+      "fresh_package_application_state": "fresh_package_DATA_clear_app_component_zero_independent_app_DATA_pending",
+      "compiler_restore_fallback": "existing_companion_to_core_renderer_same_abi_prefix_unchanged",
+      "operation_preparation": "awaiting_application_DATA_no_successor_selected",
+      "current_admission": {
+        "state": "passed_released",
+        "required_initial_free_bytes": 33285996544,
+        "actual_initial_resources": {
+          "SSD": 34696871936,
+          "SHM": 17470738432,
+          "runtime": 6731227136,
+          "MemAvailable": 43219075072
+        },
+        "native_initial_ssd_bytes": 34696916992,
+        "released": true,
+        "completed_storage_action": {
+          "scope": "exact obsolete compiler libraries only",
+          "actual_exit": 0,
+          "elapsed_seconds": 1.102389,
+          "files": 8124,
+          "recovered_allocated_bytes": 15962292224,
+          "post_cleanup_free_bytes": 34697138176,
+          "charged_to_original_deadline": true,
+          "evidence_source_fuel_demo_protected": true
+        }
+      },
+      "previous_preparation": {
+        "stale_export_preservation": {
+          "state": "completed_atomic_rename",
+          "elapsed_seconds": 0.169,
+          "compiler_files_deleted": false,
+          "retained": true
+        }
+      },
+      "previous_0208_admission": {
+        "state": "passed",
+        "required_initial_free_bytes": 23622320128,
+        "actual_initial_resources": {
+          "SSD": 24665767936,
+          "SHM": 17470750720,
+          "runtime": 6731227136,
+          "MemAvailable": 43334266880
+        },
+        "released": true,
+        "cleanup_this_cycle": false
+      },
+      "previous_refresh_admission": {
+        "state": "passed_released",
+        "required_initial_free_bytes": 25769803776,
+        "actual_initial_resources": {
+          "SSD": 27972030464,
+          "SHM": 17470738432,
+          "runtime": 6731227136,
+          "MemAvailable": 43245510656
+        },
+        "native_initial_ssd_bytes": 27972079616,
+        "released": true,
+        "completed_storage_action": {
+          "method": "standard_fallocate_dig_holes",
+          "actual_exit": 0,
+          "elapsed_seconds": 252.994,
+          "recovered_allocated_bytes": 8435154944,
+          "files_deleted": 0,
+          "files_checked": 103680,
+          "files_allocation_changed": 80131,
+          "all_checked_hashes_equal": true,
+          "post_cleanup_free_bytes": 27972247552,
+          "charged_to_original_deadline": true
+        }
+      }
+    },
+    "previous_sensor_admission": {
+      "state": "passed_released",
+      "required_initial_free_bytes": 33285996544,
+      "actual_initial_resources": {
+        "SSD": 34696871936,
+        "SHM": 17470738432,
+        "runtime": 6731227136,
+        "MemAvailable": 43219075072
+      },
+      "native_initial_ssd_bytes": 34696916992,
+      "released": true,
+      "completed_storage_action": {
+        "scope": "exact obsolete compiler libraries only",
+        "actual_exit": 0,
+        "elapsed_seconds": 1.102389,
+        "files": 8124,
+        "recovered_allocated_bytes": 15962292224,
+        "post_cleanup_free_bytes": 34697138176,
+        "charged_to_original_deadline": true,
+        "evidence_source_fuel_demo_protected": true
       }
     }
   },
@@ -2371,6 +2476,70 @@
         "results": null,
         "gate_waiver": false
       }
+    },
+    "bounded_provisioning_reuse_successor": {
+      "state": "active_hosted_pending",
+      "revision": "9451ea5e27426abdd0c90706a3e80362620ccb6d",
+      "source_tree": "6a61735ae58f7f6adf15bd008d76baa2222f6cea",
+      "parent": "07108c056accfde9ec581961d2e60be1153a24b2",
+      "source_review": "clear",
+      "accepted": false,
+      "hosted_run": 49905859193,
+      "hosted_attempt": 1,
+      "hosted_event": "push",
+      "hosted_created_at": "2026-12-16T21:11:18Z",
+      "hosted_state": "in_progress",
+      "hosted_provisioning": {
+        "completed": 13,
+        "passed": 13,
+        "observed_elapsed_seconds_min": 17,
+        "observed_elapsed_seconds_max": 97
+      },
+      "started_at": "2026-12-16T21:05:20.549627+00:00",
+      "started_monotonic": 1840376.519534945,
+      "original_deadline_monotonic": 1843075.519534945,
+      "original_deadline_utc": "2026-12-16T21:50:19Z",
+      "budget_seconds": 2699,
+      "deadline_renewed": false,
+      "terminal": false,
+      "whole_cycle_pass": null,
+      "fresh_affected_normal": {
+        "state": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 30.7385,
+        "scope": "Current APT/workflow/reuse Python regressions and AST syntax; original unchanged product checks reused."
+      },
+      "independent_local_reuse_DATA": {
+        "state": "clear",
+        "elapsed_seconds": 3.0252
+      },
+      "reused_product_evidence": {
+        "revision": "07108c056accfde9ec581961d2e60be1153a24b2",
+        "normal_elapsed_seconds": 982.256,
+        "local_DATA_elapsed_seconds": 47.828,
+        "package_elapsed_seconds": 318.133,
+        "application_elapsed_seconds": 371.907,
+        "package_DATA_state": "clear",
+        "application_DATA_state": "clear",
+        "fresh_Rust_or_package_or_app_replay": false,
+        "original_attribution_preserved": true
+      },
+      "preserved_same_window_failures": [
+        {
+          "state": "failed_before_any_command",
+          "reason": "Supervisor deadline exceeded the maintained work-budget ceiling.",
+          "elapsed_seconds": 0.031236418057233095
+        },
+        {
+          "state": "failed_affected_normal",
+          "candidate_tree": "df708ebd6cad4182ce7a9510033c53302f521120",
+          "reason": "New reuse fixture budget 120 minus existing 90+30 reserves left no work; two errors in six tests. Corrected to 180 only in isolated successor.",
+          "fixture_tests": 6,
+          "fixture_errors": 2,
+          "fixture_elapsed_seconds": 3.862,
+          "failed_Source_preserved": true
+        }
+      ]
     }
   },
   "verification_duration_policy": {
