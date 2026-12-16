@@ -1105,21 +1105,23 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T16:50:13.889872+00:00",
+  "updated_at": "2026-12-16T17:20:00.074860+00:00",
   "state": "active",
-  "summary": "R14 final verification is running on the Main-integrated candidate under the 45-minute limit. Local checks, fresh package build and hosted CI are active; no pass or acceptance is claimed.",
+  "summary": "R14 local tests, strict coverage, fresh package and browser shutdown checks passed as components. Hosted CI is still running with an APT setup failure before tests. R14 remains unaccepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Final verification is running",
-      "detail": "The reviewed Main-integrated candidate is running local checks, fresh package qualification and the fifteen-job hosted workflow under one original deadline. Application qualification and independent audits still require the actual preceding gates to pass."
+      "title": "Local and application components passed; hosted CI incomplete",
+      "detail": "Exact 7569edbd passed the normal hook in 18m31s: headless 4,390, renderer 3,801 and Python 593 with no failures. Independent local DATA passed in 45.3s. Fresh package and actual browser/control/owned-shutdown components are independently reviewed. Hosted qualification has a confirmed APT mirror failure before tests and remains in progress."
     }
   ],
   "remaining": [
-    "Finish the running normal, strict coverage and hosted gates.",
-    "Complete current-source package/application qualification and independent local/official audits before acceptance or publication."
+    "Collect the complete hosted outcome and batch any actual failures before affected corrections or reruns.",
+    "Complete exact hosted qualification and independent official DATA before acceptance or publication."
   ],
-  "blockers": [],
+  "blockers": [
+    "Hosted CI has a confirmed APT mirror setup failure before tests; the workflow is still in progress."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "7569edbd20f3147d886c6dd696198e58f1474755",
@@ -1137,7 +1139,7 @@
       "state": "pending",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49850876932"
     },
-    "note": "Final verification is running. Current test counts, coverage and component outcomes remain pending; R14 is not accepted.",
+    "note": "Normal hook and strict coverage passed: headless 4,390, renderer 3,801 and Python 593 with no failures. Independent local DATA and fresh package/application components passed. Hosted CI is incomplete with an APT setup failure; no acceptance.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/7569edbd20f3147d886c6dd696198e58f1474755"
   },
   "R2_R9_acceptance": {
@@ -1824,12 +1826,12 @@
     }
   ],
   "current_work": {
-    "state": "final_verification_running",
+    "state": "local_and_application_components_passed_hosted_incomplete",
     "scope": "Deterministic real-publisher readiness, four hosted execution shards per cohort and the owner-authorized45-minute total verification allowance.",
     "source_parent": "fc80bd59a9a44e820bf9e5424aa3f692f4c09fc7",
     "source_tree": "fad371f6e1fcda86c79064643ad6b53de9fa12f7",
     "source_review": "clear",
-    "checks_state": "running",
+    "checks_state": "hosted_in_progress_setup_failure_confirmed",
     "accepted": false,
     "fresh_package_application_required": true,
     "expected_review_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
@@ -1845,12 +1847,41 @@
     "review_push_actual_exit": 0
   },
   "next_R14_verification": {
-    "state": "running",
+    "state": "local_and_application_components_passed_hosted_incomplete",
     "based_on_revision": "fc80bd59a9a44e820bf9e5424aa3f692f4c09fc7",
     "successor_source_tree": "fad371f6e1fcda86c79064643ad6b53de9fa12f7",
     "successor_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
     "hosted_run": 49850876932,
-    "results": null,
+    "results": {
+      "normal": {
+        "actual_exit": 0,
+        "elapsed_seconds": 1110.7746327118948,
+        "headless_count": 4390,
+        "renderer_count": 3801,
+        "python_count": 593,
+        "failures": 0,
+        "strict_coverage": "passed"
+      },
+      "independent_local_DATA": {
+        "state": "clear",
+        "elapsed_seconds": 45.30552744702436
+      },
+      "package": {
+        "state": "independently_reviewed_component",
+        "actual_exit": 0,
+        "elapsed_seconds": 347.5416897481773
+      },
+      "application": {
+        "state": "independently_reviewed_actual_browser_and_owned_shutdown",
+        "actual_exit": 0,
+        "elapsed_seconds": 224.35726388194598
+      },
+      "hosted": {
+        "state": "in_progress",
+        "confirmed_failure": "APT mirror setup before tests"
+      },
+      "all_required_gates_passed": false
+    },
     "accepted": false,
     "expected_review_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
     "hosted_attempt": 1,
