@@ -1105,22 +1105,22 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T11:45:58.815252+00:00",
+  "updated_at": "2026-12-16T12:18:06.148417+00:00",
   "state": "active",
-  "summary": "R14 verification is active on the reviewed correction batch. The prior failure remains recorded; current normal, hosted coverage and independent evidence outcomes are pending.",
+  "summary": "R14 remains unaccepted. Local verification failed after18m34s; hosted verification failed after26m57s. The next batch fixes fixture failures, local compiler-cache reuse, CLI shard balance and serial artifact downloads.",
   "active": [
     {
       "id": "R14",
-      "title": "Run the consolidated verification cycle",
-      "detail": "The exact reviewed successor is running under one original deadline, including setup. Normal, hosted and independent evidence outcomes remain pending. No retry, acceptance or release is inferred from the active state."
+      "title": "Fix measured verification bottlenecks",
+      "detail": "Stable local source paths and authenticated timestamp reuse are reviewed. CLI workloads are being balanced and independent artifact downloads parallelized before one consolidated final check."
     }
   ],
   "remaining": [
-    "Complete the active exact-source normal, strict coverage and hosted qualification gates.",
-    "Independently review the retained package, application and audit evidence before acceptance or Main publication."
+    "Complete implementation, regression and independent review of the measured correction batch.",
+    "Run the consolidated exact-source gates and independent audits within the original sub30-minute cycle."
   ],
   "blockers": [
-    "R14 awaits all required exact-source gates. The active cycle has no passing outcome yet; every prior failed or incomplete attempt remains preserved."
+    "R14 has no complete passing verification cycle. The two renderer shard1 jobs exhausted their budgets; local and hosted fixture failures remain recorded."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1136,10 +1136,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49788852408"
     },
-    "note": "Attempt27 is active under one original29m59s budget, including1.058s setup; no cleanup ran. Normal and hosted qualification outcomes, counts and coverage remain unknown. Attempt26 failed after29m31s: formatting, two progress-snapshot failures and the M49 test failure remain preserved; three producer jobs failed.",
+    "note": "Attempt27 failed: local18m34s, hosted26m57s. No passing full-cycle or coverage claim. Original failures and component-only package/application proof are retained.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/acbf533413087cf662345a3d9be2e8a7bd8fffac"
   },
   "R2_R9_acceptance": {
@@ -1196,27 +1196,41 @@
     "attempt": 27,
     "revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
     "source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
-    "state": "active_original_window",
+    "state": "failed_terminal",
     "accepted": false,
     "source_review": "clear",
     "hosted_run": 49788852408,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
+    "hosted_state": "completed_failure",
     "hosted_created_at": "2026-12-16T11:44:47Z",
-    "normal_state": "active_outcome_unknown",
+    "normal_state": "failed",
     "setup_seconds": 1.05789,
     "setup_charged_to_original_deadline": true,
     "cleanup_run": false,
     "budget_seconds": 1799,
     "deadline_renewed": false,
-    "terminal": false,
-    "normal_actual_exit": null,
-    "normal_elapsed_seconds": null,
-    "strict_coverage_state": "pending",
-    "local_DATA_state": "pending",
-    "official_DATA_state": "pending",
-    "package_application_DATA": "pending_confirmation",
-    "whole_cycle_pass": null
+    "terminal": true,
+    "normal_actual_exit": 1,
+    "normal_elapsed_seconds": 1111.191964634927,
+    "strict_coverage_state": "incomplete",
+    "local_DATA_state": "not_run_on_failed_normal",
+    "official_DATA_state": "not_run_on_failed_hosted",
+    "package_application_DATA": "component_only_clear_no_acceptance",
+    "whole_cycle_pass": false,
+    "root_elapsed_seconds": 1114.4781276939902,
+    "hosted_elapsed_seconds": 1617,
+    "hosted_terminal_jobs": 9,
+    "failures": [
+      "Six Python fixture failures locally and in hosted ordinary verification.",
+      "M52 magnetometer prefix cutoff in core renderer0.",
+      "CLI execution budget exhausted on both renderer shard1 producers.",
+      "Final hosted gates refused failed prerequisites."
+    ],
+    "passed_producers": [
+      "verify-core-inputs (0)",
+      "verify-core-inputs (1)",
+      "verify-renderer-inputs (0)"
+    ]
   },
   "R14_verification_history": [
     {
@@ -1595,22 +1609,23 @@
     }
   ],
   "current_work": {
-    "state": "active_verification",
-    "scope": "Complete the reviewed correction batch under the single original deadline; evaluate actual normal, hosted and independent evidence outcomes before acceptance.",
-    "source_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
-    "source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
-    "source_review": "clear",
-    "checks_state": "active_outcomes_pending",
+    "state": "implementation_review",
+    "scope": "Correct observed fixture failures, stabilize local compiler inputs, balance CLI shards and parallelize native artifact downloads.",
+    "based_on_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+    "source_revision": null,
+    "source_tree": null,
+    "source_review": "in_progress_complete_batch",
+    "checks_state": "not_run",
     "results": null,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "current_original_window_active",
-    "based_on_revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
-    "successor_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
-    "successor_source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
+    "state": "held_until_complete_review_and_resource_admission",
+    "based_on_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+    "successor_revision": null,
+    "successor_source_tree": null,
     "successor_revision_qualified": false,
-    "hosted_run": 49788852408,
+    "hosted_run": null,
     "results": null,
     "accepted": false
   }
