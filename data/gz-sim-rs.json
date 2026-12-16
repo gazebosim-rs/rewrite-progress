@@ -1105,27 +1105,26 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T11:20:23.314679+00:00",
+  "updated_at": "2026-12-16T11:45:58.815252+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted. Local setup failed before tests. Hosted jobs found formatting and concurrent progress-serialization failures; the remaining coverage jobs continue while the correction batch is reviewed.",
+  "summary": "R14 verification is active on the reviewed correction batch. The prior failure remains recorded; current normal, hosted coverage and independent evidence outcomes are pending.",
   "active": [
     {
       "id": "R14",
-      "title": "Batching verification failures",
-      "detail": "The editable successor contains formatting and synchronized progress-snapshot corrections. Archive authentication uses preserved executable bytes. Remaining coverage jobs continue without a restart; no current pass is claimed."
+      "title": "Run the consolidated verification cycle",
+      "detail": "The exact reviewed successor is running under one original deadline, including setup. Normal, hosted and independent evidence outcomes remain pending. No retry, acceptance or release is inferred from the active state."
     }
   ],
   "remaining": [
-    "Review all completed coverage outcomes and timings, then consolidate the affected corrections.",
-    "Complete the required exact-source gates under one original deadline before acceptance or publication."
+    "Complete the active exact-source normal, strict coverage and hosted qualification gates.",
+    "Independently review the retained package, application and audit evidence before acceptance or Main publication."
   ],
   "blockers": [
-    "Local setup failed after124.596s because a retained harness check used a mutable cache path; the Git hook and tests never started.",
-    "Hosted ordinary failed formatting before unit tests; headless1 and companion1 failed concurrent progress serialization. Remaining coverage jobs are active. No complete sub-30-minute verification pass exists."
+    "R14 awaits all required exact-source gates. The active cycle has no passing outcome yet; every prior failed or incomplete attempt remains preserved."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
+    "revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1137,11 +1136,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49782798144"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49788852408"
     },
-    "note": "R14 remains unaccepted. Local setup failed before tests. Hosted jobs found formatting and concurrent progress-serialization failures; the remaining coverage jobs continue while the correction batch is reviewed.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/0f4695830e28ba85f0edcc495b6cd950246fd813"
+    "note": "Attempt27 is active under one original29m59s budget, including1.058s setup; no cleanup ran. Normal and hosted qualification outcomes, counts and coverage remain unknown. Attempt26 failed after29m31s: formatting, two progress-snapshot failures and the M49 test failure remain preserved; three producer jobs failed.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/acbf533413087cf662345a3d9be2e8a7bd8fffac"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1194,44 +1193,30 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 26,
-    "revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
-    "source_tree": "ba969c4756aec6f02976ebc553ff04217e2a41d6",
-    "state": "local_setup_and_hosted_ordinary_failed_coverage_active",
+    "attempt": 27,
+    "revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+    "source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
+    "state": "active_original_window",
     "accepted": false,
     "source_review": "clear",
-    "hosted_run": 49782798144,
+    "hosted_run": 49788852408,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress_with_ordinary_failure",
-    "normal_state": "canceled_before_git_hook_and_tests",
-    "cleanup_and_setup_seconds": 266.917,
-    "cleanup_and_setup_charged_to_original_deadline": true,
+    "hosted_state": "in_progress",
+    "hosted_created_at": "2026-12-16T11:44:47Z",
+    "normal_state": "active_outcome_unknown",
+    "setup_seconds": 1.05789,
+    "setup_charged_to_original_deadline": true,
+    "cleanup_run": false,
+    "budget_seconds": 1799,
     "deadline_renewed": false,
     "terminal": false,
-    "started_at": null,
     "normal_actual_exit": null,
     "normal_elapsed_seconds": null,
     "strict_coverage_state": "pending",
     "local_DATA_state": "pending",
     "official_DATA_state": "pending",
     "package_application_DATA": "pending_confirmation",
-    "whole_cycle_pass": null,
-    "local_state": "failed_setup",
-    "local_elapsed_seconds": 124.596,
-    "current_local_tests_started": false,
-    "local_authentication_failure": "Original attempt23 harness hash compared against a mutable cache path overwritten by attempt25.",
-    "artifact_only_authentication_correction": "held",
-    "retained_archive_preserved": true,
-    "hosted_ordinary_state": "failed_formatting_before_unittests",
-    "hosted_ordinary_Python_tests_started": false,
-    "coverage_producers_state": "active",
-    "successor_state": "verification_failure_corrections_source_reviewed_checks_held",
-    "successor_source_changed_product_behavior": false,
-    "completed_hosted_failures": [
-      "ordinary formatting",
-      "headless1 concurrent progress serialization",
-      "companion1 concurrent progress serialization"
-    ]
+    "whole_cycle_pass": null
   },
   "R14_verification_history": [
     {
@@ -1558,20 +1543,74 @@
       "headless_shard1_elapsed_seconds": 764,
       "headless_shard0_build_seconds": 0.54,
       "package_application_DATA": "Current unchanged-input review clear; original component identities preserved."
+    },
+    {
+      "attempt": 26,
+      "revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
+      "source_tree": "ba969c4756aec6f02976ebc553ff04217e2a41d6",
+      "state": "failed_terminal_complete_failure_batch",
+      "accepted": false,
+      "source_review": "clear",
+      "hosted_run": 49782798144,
+      "hosted_attempt": 1,
+      "hosted_state": "failure",
+      "normal_state": "canceled_before_git_hook_and_tests",
+      "cleanup_and_setup_seconds": 266.917,
+      "cleanup_and_setup_charged_to_original_deadline": true,
+      "deadline_renewed": false,
+      "terminal": true,
+      "started_at": null,
+      "normal_actual_exit": null,
+      "normal_elapsed_seconds": null,
+      "strict_coverage_state": "not_qualified",
+      "local_DATA_state": "not_run",
+      "official_DATA_state": "not_run",
+      "package_application_DATA": "not_completed_on_current_attempt",
+      "whole_cycle_pass": false,
+      "local_state": "failed_setup",
+      "local_elapsed_seconds": 124.596,
+      "current_local_tests_started": false,
+      "local_authentication_failure": "Original attempt23 harness hash compared against a mutable cache path overwritten by attempt25.",
+      "artifact_only_authentication_correction": "source_reviewed_unverified",
+      "retained_archive_preserved": true,
+      "hosted_ordinary_state": "failed_formatting_before_unittests",
+      "hosted_ordinary_Python_tests_started": false,
+      "coverage_producers_state": "terminal",
+      "successor_state": "reviewed_correction_batch_unverified_performance_investigation",
+      "successor_source_changed_product_behavior": false,
+      "completed_hosted_failures": [
+        "ordinary formatting",
+        "headless1 concurrent progress serialization",
+        "companion1 concurrent progress serialization",
+        "companion0 M49 same-topic cutoff timeout"
+      ],
+      "observed_hosted_jobs": 8,
+      "hosted_headless0_state": "success",
+      "hosted_core_renderer_shards": {
+        "0": "cancelled_before_original_deadline",
+        "1": "cancelled_before_original_deadline"
+      },
+      "reported_end_to_end_seconds": 1771.0,
+      "reported_end_to_end_includes_setup": true
     }
   ],
   "current_work": {
-    "state": "batching_actual_failures",
-    "scope": "Finish independent review of formatting, concurrent progress snapshots and preserved-archive authentication; batch all current failures before one affected verification cycle.",
+    "state": "active_verification",
+    "scope": "Complete the reviewed correction batch under the single original deadline; evaluate actual normal, hosted and independent evidence outcomes before acceptance.",
+    "source_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+    "source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
     "source_review": "clear",
-    "checks_run": null,
+    "checks_state": "active_outcomes_pending",
+    "results": null,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "held_for_complete_failure_batch",
-    "based_on_revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
-    "successor_revision": null,
-    "hosted_run": null,
+    "state": "current_original_window_active",
+    "based_on_revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
+    "successor_revision": "acbf533413087cf662345a3d9be2e8a7bd8fffac",
+    "successor_source_tree": "913fdce0bf4e45c2fbff5224c5e3ac4440d9fa82",
+    "successor_revision_qualified": false,
+    "hosted_run": 49788852408,
     "results": null,
     "accepted": false
   }
