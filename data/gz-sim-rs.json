@@ -1105,7 +1105,7 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T19:41:16.145584+00:00",
+  "updated_at": "2026-12-16T19:50:51Z",
   "state": "active",
   "summary": "R14 verification is active on 07108c; manual CI 49886821184 is pending. Fresh package commands passed; independent package DATA, app and normal results remain pending. All setup, cleanup and waiting stay inside the original deadline.",
   "active": [
@@ -1113,6 +1113,11 @@
       "id": "R14",
       "title": "Sensor readiness correction in fresh final verification",
       "detail": "Exact 07108c/d1e7cb uses the original 2699-second clock. Charged setup 56.644s includes 1.102s cleanup; 31GiB admission passed. One manual dispatch 0 after verified push invisibility created CI 49886821184. At 19:39:43Z, 7 producers were active/6 queued. Package commands returned 0 in 318.133s; package DATA, fresh app, normal and official results remain pending."
+    },
+    {
+      "id": "PHYSICS-TERRAIN-RELEASE",
+      "title": "Local humanoid terrain walking release",
+      "detail": "The exact staged hook passed both local coverage profiles for 66a10041 in 92 minutes. Individual production coverage exceeded 95% across the 20-crate union, and four raw-profile merges reproduced the originals. Clean Ubuntu and the installed gz-web-rs playback passed. Hosted CI and the public release remain pending."
     }
   ],
   "remaining": [
