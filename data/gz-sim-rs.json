@@ -1105,28 +1105,28 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T06:26:43Z",
+  "updated_at": "2026-12-16T07:28:02Z",
   "state": "active",
-  "summary": "R14 local checks passed in 21m24s; hosted coverage timed out. Fixing unused compiler capacity and stale executable cache entries before final verification.",
+  "summary": "Affected R14 verification is active on unchanged Source. Local passes are reused; clean-install, wire and real browser/control/shutdown DATA cleared. Hosted qualification and its official audit remain pending.",
   "active": [
     {
       "id": "R14",
-      "title": "Reclaim compiler slots and cache current executables",
-      "detail": "Return pressure-test CPU slots to Cargo as each child is reaped. Archive current Cargo outputs before stale variants within the same cache budget. Complete independent Source review before one final timed cycle."
+      "title": "Affected hosted qualification and final official audit",
+      "detail": "Exact Source 4d357b34: reuse the completed local normal, audit and package DATA without replay. Application DATA cleared all 15 command exits, 41 finite examples, R14 finite execution, the installed wire test (3.57s), five screenshots, control acknowledgements and owned shutdown. Hosted qualification remains active within the original deadline for attempt 22."
     }
   ],
   "remaining": [
-    "Pass the consolidated final cycle within its shared 30-minute deadline, including setup and cleanup.",
-    "Complete local and hosted audits plus installed browser/control/shutdown proof before accepting R14."
+    "Finish hosted qualification and independent official audit under the original deadline, 2026-12-16T07:44:15.857Z.",
+    "Close the required whole-cycle proof and cleanup before accepting R14; preserve every failed attempt."
   ],
   "blockers": [
-    "Hosted builds stayed at two compiler workers after pressure ended; full builds took over 14 minutes.",
-    "The local auditor exceeded its read allocation; browser control/shutdown proof remains incomplete."
+    "Exact-Source hosted qualification remains pending; prior attempt21 coverage-budget failures remain failed.",
+    "The current application DATA cleared; official hosted DATA and a successful whole-cycle result are still pending."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "12da2b4f7821ab8876980f06c8e600d0f40776ab",
-    "rust_tests": 8159,
+    "revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
+    "rust_tests": null,
     "coverage": {
       "lines": null,
       "regions": null
@@ -1137,11 +1137,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49727642897"
+      "state": "pending",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49742041161"
     },
-    "note": "Local normal passed: 4,374 headless, 3,785 renderer and 561 Python tests, strict coverage and pressure checks. Controller/package chain took 21m24s. Hosted coverage failed in 27m34s. Current corrections are unchecked; the cache benefit begins after a corrected save. R14 remains unaccepted.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/12da2b4f7821ab8876980f06c8e600d0f40776ab"
+    "note": "Affected attempt22 runs unchanged Source 4d357b34. Reused local normal passed in 21m18.828s (4,374 headless, 3,785 renderer, 565 Python; profile counts overlap), local audit cleared in 45.91s and package DATA cleared. Current clean-install/wire/application actor exited 0, reaped with guards, in 235.158s; application DATA cleared all five screenshots, control acknowledgements and owned shutdown. Hosted qualification and official audit remain pending. No successful whole-cycle timing or R14 acceptance is claimed.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/4d357b3430626c74af50e28c60824b2dbcaa35c8"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1194,13 +1194,54 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "revision": "12da2b4f7821ab8876980f06c8e600d0f40776ab",
-    "state": "local_pass_hosted_failed",
+    "revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
+    "attempt": 22,
+    "state": "affected_verification_active",
     "accepted": false,
-    "local_seconds": 1284.333435201086,
-    "hosted_seconds": 1654,
-    "hosted_run": 49727642897,
-    "next": "Complete compiler-slot and current-executable cache corrections, then final verification."
+    "hosted_run": 49742041161,
+    "hosted_attempt": 1,
+    "hosted_state": "in_progress",
+    "deadline_utc": "2026-12-16T07:44:15.857Z",
+    "local_workload_replayed": false,
+    "reused_from_attempt21": {
+      "normal_actual_exit": 0,
+      "normal_elapsed_seconds": 1278.828,
+      "headless_tests": 4374,
+      "renderer_tests": 3785,
+      "Python_tests": 565,
+      "strict_coverage_passed": true,
+      "pressure_passed": true,
+      "local_audit_state": "clear",
+      "local_audit_elapsed_seconds": 45.91,
+      "package_DATA_state": "clear"
+    },
+    "application": {
+      "state": "DATA_clear",
+      "actual_exit": 0,
+      "child_reaped": true,
+      "caller_guards_passed": true,
+      "elapsed_seconds": 235.158,
+      "clean_install_and_wire_completed": true,
+      "observed_browser_controls": [
+        "Resume",
+        "Pause",
+        "Reset"
+      ],
+      "owned_launcher_actual_exit": 0,
+      "screenshot_DATA_state": "clear",
+      "accepted": false,
+      "DATA_report_sha256": "7509ee37ef683bf58fd1af93fd5ee77f5cef3ca5bc1cadb9245e3ef255b4f05a",
+      "commands": 15,
+      "all_command_exits_zero": true,
+      "finite_examples": 41,
+      "R14_finite_completed": true,
+      "installed_wire_tests_passed": 1,
+      "installed_wire_elapsed_seconds": 3.57,
+      "screenshots": 5,
+      "control_acknowledgements_and_owned_shutdown_DATA_clear": true
+    },
+    "whole_cycle_pass": null,
+    "next": "Finish pending hosted qualification and official DATA gates without renewing the current deadline; accept only completed whole-cycle proof."
   },
   "R14_verification_history": [
     {
@@ -1310,6 +1351,61 @@
         "reclaimed_bytes": 21818884096,
         "protected_resources_unchanged": true
       }
+    },
+    {
+      "revision": "12da2b4f7821ab8876980f06c8e600d0f40776ab",
+      "state": "local_pass_hosted_failed",
+      "accepted": false,
+      "local_seconds": 1284.333435201086,
+      "hosted_seconds": 1654,
+      "hosted_run": 49727642897,
+      "next": "Complete compiler-slot and current-executable cache corrections, then final verification."
+    },
+    {
+      "revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
+      "state": "local_pass_hosted_failed_affected_attempt22_planned",
+      "accepted": false,
+      "normal_actual_exit": 0,
+      "normal_elapsed_seconds": 1278.828,
+      "headless_tests": 4374,
+      "renderer_tests": 3785,
+      "Python_tests": 565,
+      "strict_coverage_passed": true,
+      "pressure_passed": true,
+      "local_audit_state": "clear",
+      "local_audit_elapsed_seconds": 45.91,
+      "package_DATA_state": "clear",
+      "hosted_run": 49736065811,
+      "hosted_state": "failure",
+      "hosted_completed_at": "2026-12-16T07:02:12Z",
+      "hosted_ordinary_state": "success",
+      "hosted_coverage_budget_failures": 3,
+      "companion_full_build_seconds": 906,
+      "companion_rebuilt_executables": 407,
+      "companion_fresh_executables": 172,
+      "new_headless_and_renderer_compiler_caches_saved": true,
+      "new_cache_whole_cycle_timing_pass": false,
+      "browser_state": "deadline_before_http_unverified",
+      "product_failure_inferred": false,
+      "affected_attempt22": {
+        "state": "planned_not_started",
+        "revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
+        "hosted_run": null,
+        "started_at": null,
+        "elapsed_seconds": null,
+        "accepted": false,
+        "local_workload_replay": false,
+        "reuse": [
+          "exact local normal",
+          "exact local audit",
+          "exact package DATA"
+        ],
+        "fresh": [
+          "hosted qualification with newly saved compiler caches",
+          "immediate browser/control/shutdown proof"
+        ]
+      },
+      "next": "Time the new affected cycle explicitly; retain every failed attempt and accept only completed mandatory proof."
     }
   ]
 }
