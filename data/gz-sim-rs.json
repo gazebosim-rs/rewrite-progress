@@ -1105,19 +1105,19 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T14:40:01.554856+00:00",
+  "updated_at": "2026-12-16T14:45:06.275761+00:00",
   "state": "active",
-  "summary": "R14 readiness and four-shard execution corrections are implemented and independently Source reviewed. Last local checks passed12m58s; hosted attempt30 failed. Final verification waits for storage; R14 remains unaccepted.",
+  "summary": "R14 now uses the owner-authorized45-minute total verification allowance. Cached builds, four hosted shards and publisher-readiness corrections remain. Source review is complete; final checks wait for storage and R14 remains unaccepted.",
   "active": [
     {
       "id": "R14",
       "title": "Final verification awaits storage",
-      "detail": "Sixteen changed files are independently Source reviewed. Four hosted shards per cohort, real publisher readiness, unchanged test and coverage gates. No verification job is running."
+      "detail": "Readiness and four-shard changes plus the45-minute budget update are Source reviewed. No verification job is running."
     }
   ],
   "remaining": [
     "Admit storage for fresh current-binary package and installed application proof.",
-    "Run the consolidated final cycle under the original below30minute deadline, then audit and publish if all gates pass."
+    "Run the consolidated final cycle within45minutes including setup and cleanup, then audit and publish if all gates pass."
   ],
   "blockers": [
     "Existing fresh-build safeguards require38GiB free;13.8GiB is available. Owner asked to free25GiB more or provide another storage path. The earlier29GiB estimate was conditional and is superseded."
@@ -1827,9 +1827,9 @@
   ],
   "current_work": {
     "state": "source_reviewed_verification_storage_held",
-    "scope": "Deterministic real-publisher readiness and four hosted execution shards per cohort.",
+    "scope": "Deterministic real-publisher readiness, four hosted execution shards per cohort and the owner-authorized45-minute total verification allowance.",
     "source_parent": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "source_tree": "36e10ff3df41b6f3b985c1693dbf478fa751ebfb",
+    "source_tree": "6cd94904fb4446979bca41c354a069b7dbe2b048",
     "source_review": "clear",
     "checks_state": "not_run",
     "accepted": false,
@@ -1838,10 +1838,19 @@
   "next_R14_verification": {
     "state": "not_released_storage_required",
     "based_on_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "successor_source_tree": "36e10ff3df41b6f3b985c1693dbf478fa751ebfb",
+    "successor_source_tree": "6cd94904fb4446979bca41c354a069b7dbe2b048",
     "successor_revision": null,
     "hosted_run": null,
     "results": null,
     "accepted": false
+  },
+  "verification_duration_policy": {
+    "owner_instruction": "A complete test run can take 45 min",
+    "date": "2026-12-16",
+    "total_limit_seconds": 2700,
+    "planned_total_deadline_seconds": 2699,
+    "local_and_hosted_work_seconds": 2640,
+    "nested_deadline_renewal": false,
+    "historical_results_unchanged": true
   }
 }
