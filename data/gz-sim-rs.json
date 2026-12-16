@@ -1105,24 +1105,22 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T14:26:50.703447+00:00",
+  "updated_at": "2026-12-16T14:37:03.120126+00:00",
   "state": "active",
-  "summary": "R14 local verification passed12m58s and corrected independent audit48s. Hosted CI failed one sensor readiness check and two renderer execution budgets. The28m10s cycle is terminal and R14 remains unaccepted.",
+  "summary": "R14 readiness and four-shard execution corrections are implemented and independently Source reviewed. Last local checks passed12m58s; hosted attempt30 failed. Final verification waits for storage; R14 remains unaccepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Correct real publisher readiness and hosted parallelism",
-      "detail": "Complete the bounded correction batch and independent review before testing again. No verification job or retry is active."
+      "title": "Final verification awaits storage",
+      "detail": "Sixteen changed files are independently Source reviewed. Four hosted shards per cohort, real publisher readiness, unchanged test and coverage gates. No verification job is running."
     }
   ],
   "remaining": [
-    "Observe the real sensor publisher readiness without weakening the fixed course.",
-    "Increase hosted parallelism while retaining exact shard union and coverage.",
-    "Restore sufficient free storage and complete one final verification cycle."
+    "Admit storage for fresh current-binary package and installed application proof.",
+    "Run the consolidated final cycle under the original below30minute deadline, then audit and publish if all gates pass."
   ],
   "blockers": [
-    "Sensor readiness assertion failed and two renderer producers exhausted execution budget.",
-    "Another verification cycle needs additional free storage; protected evidence and Fuel remain intact."
+    "About29GiB free is needed for the fresh complete cycle;13.8GiB is available. Owner asked to free16GiB more or provide another storage path."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1828,28 +1826,22 @@
     }
   ],
   "current_work": {
-    "state": "preparing_complete_correction_batch",
-    "scope": "Balance measured hosted primary and CLI workload without changing test semantics or coverage.",
-    "source_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
+    "state": "source_reviewed_verification_storage_held",
+    "scope": "Deterministic real-publisher readiness and four hosted execution shards per cohort.",
+    "source_parent": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
+    "source_tree": "36e10ff3df41b6f3b985c1693dbf478fa751ebfb",
     "source_review": "clear",
-    "checks_state": "terminal_failed",
-    "results": {
-      "normal": "passed",
-      "local_DATA": "corrected_clear_original_failed",
-      "hosted": "failed",
-      "official_DATA": "not_run"
-    },
-    "accepted": false
+    "checks_state": "not_run",
+    "accepted": false,
+    "fresh_package_application_required": true
   },
   "next_R14_verification": {
-    "state": "not_released_corrections_and_storage_required",
-    "based_on_revision": "5b6fdcd36aa151564b8a42000f5d01ac71fc4261",
-    "successor_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "successor_source_tree": "2b6412ffe58742829ae087074884b28b2c3a8ea7",
-    "successor_revision_qualified": false,
-    "hosted_run": 49813633212,
-    "results": "attempt30_failed_no_successor_run",
+    "state": "not_released_storage_required",
+    "based_on_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
+    "successor_source_tree": "36e10ff3df41b6f3b985c1693dbf478fa751ebfb",
+    "successor_revision": null,
+    "hosted_run": null,
+    "results": null,
     "accepted": false
   }
 }
