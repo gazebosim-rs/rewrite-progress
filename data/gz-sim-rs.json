@@ -1105,26 +1105,27 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T10:51:47.170223+00:00",
+  "updated_at": "2026-12-16T11:20:23.314679+00:00",
   "state": "active",
-  "summary": "R14 remains unaccepted. Cached headless compilation took0.54s, but uneven execution load and three tooling/test failures prevented completion. The full hosted attempt ended failed after27m27s.",
+  "summary": "R14 remains unaccepted. Local setup failed before tests. Hosted jobs found formatting and concurrent progress-serialization failures; the remaining coverage jobs continue while the correction batch is reviewed.",
   "active": [
     {
       "id": "R14",
-      "title": "Correcting failures and balancing execution",
-      "detail": "Batching metadata, continuous-counter and thread-retirement fixes. Redistributing work on existing runners and reusing the preserved archive before one affected verification cycle."
+      "title": "Batching verification failures",
+      "detail": "The editable successor contains formatting and synchronized progress-snapshot corrections. Archive authentication uses preserved executable bytes. Remaining coverage jobs continue without a restart; no current pass is claimed."
     }
   ],
   "remaining": [
-    "Complete the reviewed correction batch and fresh storage admission.",
-    "Run the affected final cycle, report measured duration and bottlenecks, and publish only after required gates pass."
+    "Review all completed coverage outcomes and timings, then consolidate the affected corrections.",
+    "Complete the required exact-source gates under one original deadline before acceptance or publication."
   ],
   "blockers": [
-    "Auxiliary-owner shards exhausted their budgets; local verification exceeded its disk-growth allocation. Full successful verification below30minutes remains unproven."
+    "Local setup failed after124.596s because a retained harness check used a mutable cache path; the Git hook and tests never started.",
+    "Hosted ordinary failed formatting before unit tests; headless1 and companion1 failed concurrent progress serialization. Remaining coverage jobs are active. No complete sub-30-minute verification pass exists."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
+    "revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1137,10 +1138,10 @@
     },
     "ci": {
       "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49773173565"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49782798144"
     },
-    "note": "Attempt25 failed. Partial headless shard1 completed in12m44s including setup; no full normal/CI pass or R14 acceptance. Main unchanged.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/97ce797e07c2fe01597832735cd9f1c01049aa91"
+    "note": "R14 remains unaccepted. Local setup failed before tests. Hosted jobs found formatting and concurrent progress-serialization failures; the remaining coverage jobs continue while the correction batch is reviewed.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/0f4695830e28ba85f0edcc495b6cd950246fd813"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1193,33 +1194,44 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "attempt": 25,
-    "revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
-    "source_tree": "f481acbb11af85be10b45803e38a4afba6ab456e",
-    "state": "failed",
+    "attempt": 26,
+    "revision": "0f4695830e28ba85f0edcc495b6cd950246fd813",
+    "source_tree": "ba969c4756aec6f02976ebc553ff04217e2a41d6",
+    "state": "local_setup_and_hosted_ordinary_failed_coverage_active",
     "accepted": false,
-    "hosted_run": 49773173565,
+    "source_review": "clear",
+    "hosted_run": 49782798144,
     "hosted_attempt": 1,
-    "hosted_state": "failure",
-    "normal_state": "failed_resource_guard",
-    "cleanup_seconds": 7.639985264046118,
-    "cleanup_freed_bytes": 4769132544,
-    "package_application_input_authentication_seconds": 0.8766411789692938,
-    "terminal": true,
-    "hosted_completed_at": "2026-12-16T10:44:46Z",
-    "hosted_elapsed_seconds": 1647,
-    "normal_elapsed_seconds": 1228.0826743189245,
+    "hosted_state": "in_progress_with_ordinary_failure",
+    "normal_state": "canceled_before_git_hook_and_tests",
+    "cleanup_and_setup_seconds": 266.917,
+    "cleanup_and_setup_charged_to_original_deadline": true,
+    "deadline_renewed": false,
+    "terminal": false,
+    "started_at": null,
     "normal_actual_exit": null,
-    "failures": [
-      "Two ordinary native-counter fixture errors.",
-      "Offline metadata requested unrelated Android dependency.",
-      "Thread-exhaustion probe observed one task after joined shutdown.",
-      "Headless0 and companion0 exceeded execution budgets.",
-      "Local disk growth exceeded12GiB."
-    ],
-    "headless_shard1_elapsed_seconds": 764,
-    "headless_shard0_build_seconds": 0.54,
-    "package_application_DATA": "Current unchanged-input review clear; original component identities preserved."
+    "normal_elapsed_seconds": null,
+    "strict_coverage_state": "pending",
+    "local_DATA_state": "pending",
+    "official_DATA_state": "pending",
+    "package_application_DATA": "pending_confirmation",
+    "whole_cycle_pass": null,
+    "local_state": "failed_setup",
+    "local_elapsed_seconds": 124.596,
+    "current_local_tests_started": false,
+    "local_authentication_failure": "Original attempt23 harness hash compared against a mutable cache path overwritten by attempt25.",
+    "artifact_only_authentication_correction": "held",
+    "retained_archive_preserved": true,
+    "hosted_ordinary_state": "failed_formatting_before_unittests",
+    "hosted_ordinary_Python_tests_started": false,
+    "coverage_producers_state": "active",
+    "successor_state": "verification_failure_corrections_source_reviewed_checks_held",
+    "successor_source_changed_product_behavior": false,
+    "completed_hosted_failures": [
+      "ordinary formatting",
+      "headless1 concurrent progress serialization",
+      "companion1 concurrent progress serialization"
+    ]
   },
   "R14_verification_history": [
     {
@@ -1517,16 +1529,46 @@
       "additional_Rust_case_failure_known": false,
       "hosted_completed_at": "2026-12-16T09:29:51Z",
       "hosted_elapsed_seconds": 1655
+    },
+    {
+      "attempt": 25,
+      "revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
+      "source_tree": "f481acbb11af85be10b45803e38a4afba6ab456e",
+      "state": "failed",
+      "accepted": false,
+      "hosted_run": 49773173565,
+      "hosted_attempt": 1,
+      "hosted_state": "failure",
+      "normal_state": "failed_resource_guard",
+      "cleanup_seconds": 7.639985264046118,
+      "cleanup_freed_bytes": 4769132544,
+      "package_application_input_authentication_seconds": 0.8766411789692938,
+      "terminal": true,
+      "hosted_completed_at": "2026-12-16T10:44:46Z",
+      "hosted_elapsed_seconds": 1647,
+      "normal_elapsed_seconds": 1228.0826743189245,
+      "normal_actual_exit": null,
+      "failures": [
+        "Two ordinary native-counter fixture errors.",
+        "Offline metadata requested unrelated Android dependency.",
+        "Thread-exhaustion probe observed one task after joined shutdown.",
+        "Headless0 and companion0 exceeded execution budgets.",
+        "Local disk growth exceeded12GiB."
+      ],
+      "headless_shard1_elapsed_seconds": 764,
+      "headless_shard0_build_seconds": 0.54,
+      "package_application_DATA": "Current unchanged-input review clear; original component identities preserved."
     }
   ],
   "current_work": {
-    "state": "implementation",
-    "scope": "Correct measured failures, rebalance execution and eliminate repeated archive copies.",
-    "checks_run": false,
+    "state": "batching_actual_failures",
+    "scope": "Finish independent review of formatting, concurrent progress snapshots and preserved-archive authentication; batch all current failures before one affected verification cycle.",
+    "source_review": "clear",
+    "checks_run": null,
     "accepted": false
   },
   "next_R14_verification": {
-    "state": "held_for_complete_reviewed_batch_and_fresh_admission",
+    "state": "held_for_complete_failure_batch",
     "based_on_revision": "97ce797e07c2fe01597832735cd9f1c01049aa91",
     "successor_revision": null,
     "hosted_run": null,
