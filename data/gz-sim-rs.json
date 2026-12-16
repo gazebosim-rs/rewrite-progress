@@ -1105,27 +1105,28 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T05:26:36.417561+00:00",
+  "updated_at": "2026-12-16T06:26:43Z",
   "state": "active",
-  "summary": "R14: local verification finished in 21m43s with one fixture failure; hosted coverage exceeded its budget. Fixing build reuse and long-test scheduling.",
+  "summary": "R14 local checks passed in 21m24s; hosted coverage timed out. Fixing unused compiler capacity and stale executable cache entries before final verification.",
   "active": [
     {
       "id": "R14",
-      "title": "Reduce rebuilds and overlap long verification work",
-      "detail": "Keep Cargo caches across compatible profile changes, optimize XPBD with safety checks intact, and run pressure tests while remaining targets compile. The previous cache boundary assertion is corrected. Independent review precedes one final timed cycle."
+      "title": "Reclaim compiler slots and cache current executables",
+      "detail": "Return pressure-test CPU slots to Cargo as each child is reaped. Archive current Cargo outputs before stale variants within the same cache budget. Complete independent Source review before one final timed cycle."
     }
   ],
   "remaining": [
-    "Complete independent Source review and one final verification cycle under the shared 30-minute deadline.",
-    "Pass installed RGBD browser/control/shutdown proof and required audits before accepting R14."
+    "Pass the consolidated final cycle within its shared 30-minute deadline, including setup and cleanup.",
+    "Complete local and hosted audits plus installed browser/control/shutdown proof before accepting R14."
   ],
   "blockers": [
-    "Hosted coverage rebuilt 567 executables per renderer job and left long CLI contact cases unfinished. Successful complete throughput remains unproven."
+    "Hosted builds stayed at two compiler workers after pressure ended; full builds took over 14 minutes.",
+    "The local auditor exceeded its read allocation; browser control/shutdown proof remains incomplete."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "5bf673e2ccce8c6a1413071e521c7aab910dc7eb",
-    "rust_tests": null,
+    "revision": "12da2b4f7821ab8876980f06c8e600d0f40776ab",
+    "rust_tests": 8159,
     "coverage": {
       "lines": null,
       "regions": null
@@ -1137,10 +1138,10 @@
     },
     "ci": {
       "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49720825357"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49727642897"
     },
-    "note": "Local cycle failed only the cache-budget fixture in21m43s; local Rust roots and strict coverage passed. Hosted coverage failed its budgets. Current corrections are unchecked; all nineteen failed/incomplete attempts remain failed. No R14 acceptance or inherited waiver.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/5bf673e2ccce8c6a1413071e521c7aab910dc7eb"
+    "note": "Local normal passed: 4,374 headless, 3,785 renderer and 561 Python tests, strict coverage and pressure checks. Controller/package chain took 21m24s. Hosted coverage failed in 27m34s. Current corrections are unchecked; the cache benefit begins after a corrected save. R14 remains unaccepted.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/12da2b4f7821ab8876980f06c8e600d0f40776ab"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -1193,30 +1194,13 @@
     "reopened": false
   },
   "current_R14_verification": {
-    "state": "failed",
-    "head": "5bf673e2ccce8c6a1413071e521c7aab910dc7eb",
-    "run_id": 49720825357,
-    "attempt": 1,
+    "revision": "12da2b4f7821ab8876980f06c8e600d0f40776ab",
+    "state": "local_pass_hosted_failed",
     "accepted": false,
-    "normal_actual_exit": 1,
-    "normal_elapsed_seconds": 1303.497844761936,
-    "hosted_state": "failure",
-    "hosted_elapsed_seconds": 1645,
-    "hosted_coverage_budget_failures": 3,
-    "whole_sub30_pass": false,
-    "next_source_correction": {
-      "state": "implementation_and_review",
-      "scope": "Pressure/build overlap, compatible compiler cache reuse and XPBDopt2 with safety retained.",
-      "checks_run": false,
-      "accepted": false
-    },
-    "obsolete_cleanup": {
-      "records": 162,
-      "actual_exit": 0,
-      "elapsed_seconds": 26.789423149079084,
-      "reclaimed_bytes": 21818884096,
-      "protected_resources_unchanged": true
-    }
+    "local_seconds": 1284.333435201086,
+    "hosted_seconds": 1654,
+    "hosted_run": 49727642897,
+    "next": "Complete compiler-slot and current-executable cache corrections, then final verification."
   },
   "R14_verification_history": [
     {
@@ -1299,6 +1283,32 @@
         "free_before_bytes": 68379009024,
         "free_after_bytes": 87626248192,
         "protected_Fuel_images_containers_demo_unchanged": true
+      }
+    },
+    {
+      "state": "failed",
+      "head": "5bf673e2ccce8c6a1413071e521c7aab910dc7eb",
+      "run_id": 49720825357,
+      "attempt": 1,
+      "accepted": false,
+      "normal_actual_exit": 1,
+      "normal_elapsed_seconds": 1303.497844761936,
+      "hosted_state": "failure",
+      "hosted_elapsed_seconds": 1645,
+      "hosted_coverage_budget_failures": 3,
+      "whole_sub30_pass": false,
+      "next_source_correction": {
+        "state": "implementation_and_review",
+        "scope": "Pressure/build overlap, compatible compiler cache reuse and XPBDopt2 with safety retained.",
+        "checks_run": false,
+        "accepted": false
+      },
+      "obsolete_cleanup": {
+        "records": 162,
+        "actual_exit": 0,
+        "elapsed_seconds": 26.789423149079084,
+        "reclaimed_bytes": 21818884096,
+        "protected_resources_unchanged": true
       }
     }
   ]
