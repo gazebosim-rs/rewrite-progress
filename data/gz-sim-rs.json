@@ -1105,7 +1105,7 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T12:54:43.407943+00:00",
+  "updated_at": "2026-12-16T12:57:29Z",
   "state": "active",
   "summary": "R14 local tests and strict coverage passed in18m34s. The end-to-end cycle failed within29m56s: hosted sensor timing failure, unfinished jobs cancelled, and a retained-audit import error. Corrections are being batched; R14 is unaccepted.",
   "active": [
@@ -1113,6 +1113,11 @@
       "id": "R14",
       "title": "Correct remaining verification failures",
       "detail": "Repair sensor demand timing and reader imports; investigate remaining hosted execution cost before affected verification."
+    },
+    {
+      "id": "PHYSICS-RETURN-PEAK",
+      "title": "Humanoid return-impact peak",
+      "detail": "Matched step eight improved from 5.53 to 3.48 N\u00b7s in one millisecond. Four sets of 24 landings completed and reset. The two original sets passed both impulse targets; an unseen course had a harder 20 ms push and the last set tied the shipping cushion. Native replay, direct force checks and release timing are complete. The option remains off by default."
     }
   ],
   "remaining": [
