@@ -1063,11 +1063,6 @@
       "title": "Humanoid foot-return cushioning on unfamiliar steps; all 24 landings took weight, with lower 20 ms ground impulses and higher 1 ms peaks",
       "commit": "eb756a08e759ea049397f28b0507f05151903734",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/eb756a08e759ea049397f28b0507f05151903734"
-    },
-    {
-      "title": "Sharp humanoid return impacts: step eight's 1 ms impulse fell 37%, with 7.3 mm more loaded sliding. Ninety-six course landings completed and reset. Course 1061 retained a harder 20 ms push; the feature remains opt-in. All 20 crates passed the strict staged coverage gate, and hosted CI 49802118830 passed.",
-      "commit": "fc80bd59a9a44e820bf9e5424aa3f692f4c09fc7",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/fc80bd59a9a44e820bf9e5424aa3f692f4c09fc7"
     }
   ],
   "plan_status": {
@@ -1110,23 +1105,21 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T16:22:23Z",
+  "updated_at": "2026-12-16T16:44:49.838195+00:00",
   "state": "active",
-  "summary": "R14 now uses the owner-authorized45-minute total verification allowance. Cached builds, four hosted shards and publisher-readiness corrections remain. Source review is complete; final checks wait for storage and R14 remains unaccepted.",
+  "summary": "R14 is integrated with Main and Source reviewed. Cleanup cleared the storage hold. Final runner review is underway before one verification cycle under 45 minutes; tests have not started.",
   "active": [
     {
       "id": "R14",
-      "title": "Final verification awaits storage",
-      "detail": "Readiness and four-shard changes plus the45-minute budget update are Source reviewed. No verification job is running."
+      "title": "Prepare the integrated final verification cycle",
+      "detail": "The four-shard and real-publisher readiness changes are Source reviewed. Final callers are being reviewed to preserve the latest completed executable evidence and build fresh current binaries for installed application qualification."
     }
   ],
   "remaining": [
-    "Admit storage for fresh current-binary package and installed application proof.",
-    "Run the consolidated final cycle within45minutes including setup and cleanup, then audit and publish if all gates pass."
+    "Finish final operational review and fresh resource admission.",
+    "Run the consolidated final cycle within 45 minutes including setup and cleanup, then audit and publish if all gates pass."
   ],
-  "blockers": [
-    "Existing fresh-build safeguards require38GiB free;13.8GiB is available. Owner asked to free25GiB more or provide another storage path. The earlier29GiB estimate was conditional and is superseded."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
@@ -1831,23 +1824,33 @@
     }
   ],
   "current_work": {
-    "state": "source_reviewed_verification_storage_held",
+    "state": "source_reviewed_preparing_final_verification",
     "scope": "Deterministic real-publisher readiness, four hosted execution shards per cohort and the owner-authorized45-minute total verification allowance.",
-    "source_parent": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "source_tree": "6cd94904fb4446979bca41c354a069b7dbe2b048",
+    "source_parent": "fc80bd59a9a44e820bf9e5424aa3f692f4c09fc7",
+    "source_tree": "fad371f6e1fcda86c79064643ad6b53de9fa12f7",
     "source_review": "clear",
     "checks_state": "not_run",
     "accepted": false,
-    "fresh_package_application_required": true
+    "fresh_package_application_required": true,
+    "expected_review_revision": "7569edbd20f3147d886c6dd696198e58f1474755",
+    "storage": {
+      "state": "hold_resolved_fresh_admission_pending",
+      "obsolete_compiler_files_removed": 17011,
+      "reclaimed_allocated_bytes": 31491121152,
+      "last_recorded_free_bytes": 47230087168,
+      "required_initial_free_bytes": 40802189312,
+      "source_fuel_demo_and_verification_evidence_preserved": true
+    }
   },
   "next_R14_verification": {
-    "state": "not_released_storage_required",
-    "based_on_revision": "36a60d2a63a2d2d2202933f42a1e8aea93946ad2",
-    "successor_source_tree": "6cd94904fb4446979bca41c354a069b7dbe2b048",
+    "state": "not_released_final_operational_review",
+    "based_on_revision": "fc80bd59a9a44e820bf9e5424aa3f692f4c09fc7",
+    "successor_source_tree": "fad371f6e1fcda86c79064643ad6b53de9fa12f7",
     "successor_revision": null,
     "hosted_run": null,
     "results": null,
-    "accepted": false
+    "accepted": false,
+    "expected_review_revision": "7569edbd20f3147d886c6dd696198e58f1474755"
   },
   "verification_duration_policy": {
     "owner_instruction": "A complete test run can take 45 min",
