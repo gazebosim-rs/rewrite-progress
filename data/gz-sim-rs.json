@@ -1105,23 +1105,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T07:28:02Z",
+  "updated_at": "2026-12-16T07:55:36Z",
   "state": "active",
-  "summary": "Affected R14 verification is active on unchanged Source. Local passes are reused; clean-install, wire and real browser/control/shutdown DATA cleared. Hosted qualification and its official audit remain pending.",
+  "summary": "R14 remains unaccepted. Hosted coverage exceeded its budget despite faster cached builds. The correction shares 180 scene test targets across eight binaries, preserving separate module processes and every test.",
   "active": [
     {
       "id": "R14",
-      "title": "Affected hosted qualification and final official audit",
-      "detail": "Exact Source 4d357b34: reuse the completed local normal, audit and package DATA without replay. Application DATA cleared all 15 command exits, 41 finite examples, R14 finite execution, the installed wire test (3.57s), five screenshots, control acknowledgements and owned shutdown. Hosted qualification remains active within the original deadline for attempt 22."
+      "title": "Reduce repeated test linking",
+      "detail": "Source review is underway for eight shared scene suites, narrow compatible cache reuse and a bounded IMU demand fixture correction. Original tests, process isolation, strict coverage and the common deadline remain. No tests have run on this correction."
     }
   ],
   "remaining": [
-    "Finish hosted qualification and independent official audit under the original deadline, 2026-12-16T07:44:15.857Z.",
-    "Close the required whole-cycle proof and cleanup before accepting R14; preserve every failed attempt."
+    "Finish independent Source review, including the original case/ignored roster and separate-process evidence.",
+    "Reclaim only reviewed obsolete build artifacts for the required verification allocation.",
+    "Run one consolidated final cycle; report actual elapsed time and bottlenecks before acceptance."
   ],
   "blockers": [
-    "Exact-Source hosted qualification remains pending; prior attempt21 coverage-budget failures remain failed.",
-    "The current application DATA cleared; official hosted DATA and a successful whole-cycle result are still pending."
+    "Attempt22 hosted coverage failed its budgets; Core renderer also recorded one IMU demand-retirement assertion failure.",
+    "Available disk is about 18.8GiB, below the 38GiB initial verification allocation. Protected evidence and live resources remain untouched."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1137,10 +1138,10 @@
       "partial": null
     },
     "ci": {
-      "state": "pending",
+      "state": "failure",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49742041161"
     },
-    "note": "Affected attempt22 runs unchanged Source 4d357b34. Reused local normal passed in 21m18.828s (4,374 headless, 3,785 renderer, 565 Python; profile counts overlap), local audit cleared in 45.91s and package DATA cleared. Current clean-install/wire/application actor exited 0, reaped with guards, in 235.158s; application DATA cleared all five screenshots, control acknowledgements and owned shutdown. Hosted qualification and official audit remain pending. No successful whole-cycle timing or R14 acceptance is claimed.",
+    "note": "Exact4d local normal passed in21m18.828s (4,374 headless,3,785 renderer,565 Python; overlapping profiles). Local audit/package and attempt22 application DATA cleared. Hosted22 failed in27m06s: coverage budgets and one Core renderer IMU assertion. Cached builds improved to8m27s/9m08s/10m01s. New suite Source is untested; no whole-cycle throughput pass or R14 acceptance.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/4d357b3430626c74af50e28c60824b2dbcaa35c8"
   },
   "R2_R9_acceptance": {
@@ -1196,11 +1197,11 @@
   "current_R14_verification": {
     "revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
     "attempt": 22,
-    "state": "affected_verification_active",
+    "state": "failed",
     "accepted": false,
     "hosted_run": 49742041161,
     "hosted_attempt": 1,
-    "hosted_state": "in_progress",
+    "hosted_state": "failure",
     "deadline_utc": "2026-12-16T07:44:15.857Z",
     "local_workload_replayed": false,
     "reused_from_attempt21": {
@@ -1240,8 +1241,17 @@
       "screenshots": 5,
       "control_acknowledgements_and_owned_shutdown_DATA_clear": true
     },
-    "whole_cycle_pass": null,
-    "next": "Finish pending hosted qualification and official DATA gates without renewing the current deadline; accept only completed whole-cycle proof."
+    "whole_cycle_pass": false,
+    "next": "Complete shared-suite/cache/fixture correction and independent review before consolidated verification.",
+    "hosted_completed_at": "2026-12-16T07:42:23Z",
+    "hosted_elapsed_seconds": 1626,
+    "hosted_build_seconds": {
+      "headless": 507,
+      "core_renderer": 548,
+      "companion_renderer": 601
+    },
+    "hosted_coverage_budget_failures": 3,
+    "core_renderer_imu_assertion_failures": 1
   },
   "R14_verification_history": [
     {
@@ -1406,6 +1416,71 @@
         ]
       },
       "next": "Time the new affected cycle explicitly; retain every failed attempt and accept only completed mandatory proof."
+    },
+    {
+      "revision": "4d357b3430626c74af50e28c60824b2dbcaa35c8",
+      "attempt": 22,
+      "state": "failed",
+      "accepted": false,
+      "hosted_run": 49742041161,
+      "hosted_attempt": 1,
+      "hosted_state": "failure",
+      "deadline_utc": "2026-12-16T07:44:15.857Z",
+      "local_workload_replayed": false,
+      "reused_from_attempt21": {
+        "normal_actual_exit": 0,
+        "normal_elapsed_seconds": 1278.828,
+        "headless_tests": 4374,
+        "renderer_tests": 3785,
+        "Python_tests": 565,
+        "strict_coverage_passed": true,
+        "pressure_passed": true,
+        "local_audit_state": "clear",
+        "local_audit_elapsed_seconds": 45.91,
+        "package_DATA_state": "clear"
+      },
+      "application": {
+        "state": "DATA_clear",
+        "actual_exit": 0,
+        "child_reaped": true,
+        "caller_guards_passed": true,
+        "elapsed_seconds": 235.158,
+        "clean_install_and_wire_completed": true,
+        "observed_browser_controls": [
+          "Resume",
+          "Pause",
+          "Reset"
+        ],
+        "owned_launcher_actual_exit": 0,
+        "screenshot_DATA_state": "clear",
+        "accepted": false,
+        "DATA_report_sha256": "7509ee37ef683bf58fd1af93fd5ee77f5cef3ca5bc1cadb9245e3ef255b4f05a",
+        "commands": 15,
+        "all_command_exits_zero": true,
+        "finite_examples": 41,
+        "R14_finite_completed": true,
+        "installed_wire_tests_passed": 1,
+        "installed_wire_elapsed_seconds": 3.57,
+        "screenshots": 5,
+        "control_acknowledgements_and_owned_shutdown_DATA_clear": true
+      },
+      "whole_cycle_pass": false,
+      "next": "Complete shared-suite/cache/fixture correction and independent review before consolidated verification.",
+      "hosted_completed_at": "2026-12-16T07:42:23Z",
+      "hosted_elapsed_seconds": 1626,
+      "hosted_build_seconds": {
+        "headless": 507,
+        "core_renderer": 548,
+        "companion_renderer": 601
+      },
+      "hosted_coverage_budget_failures": 3,
+      "core_renderer_imu_assertion_failures": 1
     }
-  ]
+  ],
+  "current_work": {
+    "state": "source_review",
+    "scope": "Shared scene test suites with isolated logical module processes and compatible compiler cache storage; bounded IMU retirement fixture.",
+    "checks_run": false,
+    "accepted": false
+  }
 }
