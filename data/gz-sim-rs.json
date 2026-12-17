@@ -1110,9 +1110,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T03:26:59.273995+00:00",
+  "updated_at": "2026-12-17T03:59:16.582248+00:00",
   "state": "active",
-  "summary": "R14 is accepted. R15 adds one ideal Rapier hinge reaction sensor with actual solver force/torque recording and canonical wire delivery; implementation and independent Source review are in progress.",
+  "summary": "R14 is accepted. R15 implementation and independent Source review are complete; consolidated verification is running after three corrected compile/environment failures. No R15 acceptance is claimed.",
   "active": [
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
@@ -1122,12 +1122,12 @@
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "Implementing optional full-step solver reaction recording, ideal joint-sensor loading and canonical Wrench publication. One unactuated world hinge; no general arm/contact/noise claim. Tests run after the complete Source batch and independent review."
+      "detail": "Ideal Rapier hinge reaction sensing and canonical Wrench delivery are implemented and Source-reviewed. Fresh normal verification is running; earlier compile/API/test-helper and executable-permission failures remain recorded."
     }
   ],
   "remaining": [
-    "Complete R15 implementation, numerical and wire/lifecycle regressions, documentation and independent Source review.",
-    "Run one consolidated final verification cycle below45minutes, reusing only unchanged passing evidence.",
+    "Complete R15 normal verification, strict coverage, exact hosted CI and independent audits within the original shared deadline.",
+    "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
@@ -3836,175 +3836,16 @@
     }
   ],
   "current_work": {
-    "state": "R14_complete_no_next_phase_started",
-    "scope": "Installed synchronized RGBD and optional colored point clouds, manifest-verified installation, actual browser controls and owned shutdown.",
-    "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "source_tree": "198bef601de189be491c8f5f6d351c061519cac3",
-    "source_parent": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
-    "normal_result": {
-      "state": "passed",
-      "actual_exit": 0,
-      "returned_reaped": true,
-      "faults": [],
-      "elapsed_seconds": 77.31652624206617,
-      "result_sha256": "42ccfc28fc150ddffe56f214120147218a5c69cda9a3bb2fad8bd96526e24321",
-      "qualification_mode": "authenticated-check-reuse",
-      "fresh_command_groups": 7
-    },
-    "local_DATA_result": {
-      "state": "NEXT_MAJOR_INTEGRATED_PROVISIONING_REUSE_AUDIT_CLEAR",
-      "errors": [],
-      "elapsed_seconds": 4.082756643882021,
-      "result_sha256": "b32b87ca13be858d9ebbd4b13c5329780e3290bfe9984b714700506c0af678e6",
-      "RAW_replayed": false
-    },
-    "hosted_run": 49949097559,
-    "hosted_attempt": 1,
-    "hosted_state": "completed_success",
-    "official_DATA_result": {
-      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
-      "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
-      "result_bytes": 8134539,
-      "reader_sha256": "7115307f39291b165060932e2a52eb5fee42c797a9542a0940a79af394abfdae",
-      "errors": [],
-      "signal": null,
-      "elapsed_seconds": 162.25155877205543,
-      "read_bytes": 61699639735,
-      "read_limit_bytes": 68719476736,
-      "commands": 79,
-      "all_commands_returned_reaped_zero": true,
-      "controller_actual_exit": 0,
-      "controller_reaped": true,
-      "byte_exact_RAW_comparisons": 5,
-      "strict_profiles": [
-        "core-headless",
-        "core-renderer",
-        "companion-renderer"
-      ],
-      "accepted_Main_coverage_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
-      "accepted_Main_coverage_profiles_passed": [
-        "core-headless",
-        "core-renderer",
-        "companion-renderer"
-      ],
-      "post_RAW_full_custody_retained": true,
-      "prior_failed_attempts": [
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "reason": "Expanded ZIP admission cap",
-          "elapsed_seconds": 10.104806795017794,
-          "errors": [
-            "ValueError('ZIP central-directory bounds exceeded')"
-          ],
-          "result_sha256": "108b3bdbde71750e2cb8428cab43a763251ac94cd0dbca92d7346ca73b10f398",
-          "metadata_commands": 12,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true
-        },
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "reason": "Guardian proof-member roster",
-          "elapsed_seconds": 56.047778905835,
-          "errors": [
-            "ValueError('Missing/extra final verification proof members')"
-          ],
-          "result_sha256": "69ce3335f2270b77e5477c2e65638e141d2fbc8b08f164d1a087c0872672fa68",
-          "metadata_commands": 27,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true
-        },
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "reason": "Native artifact transport mode",
-          "elapsed_seconds": 65.52871915511787,
-          "errors": [
-            "ValueError('Unsafe early pressure retained copy')"
-          ],
-          "result_sha256": "ee662b1c40b91e301789e1dafc00bfc9cbaeefee35ea512f130c028d02ceb5e2",
-          "metadata_commands": 32,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true
-        },
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "reason": "Original auxiliary verifier provenance",
-          "elapsed_seconds": 92.21864265599288,
-          "errors": [
-            "ValueError('native-off source/input binding differs')"
-          ],
-          "result_sha256": "43601e321b4d22358a79694d94822828beb2885546d8c2a27be8052ea8455753",
-          "metadata_commands": 41,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true
-        },
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "reason": "Reader output collision while closing original provenance",
-          "elapsed_seconds": 113.31157217314467,
-          "errors": [
-            "FileExistsError(17, 'File exists')"
-          ],
-          "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
-          "metadata_commands": 60,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true
-        }
-      ],
-      "independent_report_readback": "clear",
-      "accepted": false,
-      "Main_promoted": false
-    },
-    "package_commit": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
-    "retained_product_and_application_commit": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
-    "package_and_application_replayed": false,
-    "accepted": true,
-    "persistent_demo": "preserved",
-    "checks_active": false,
-    "closed_window_state": "FAILED_OFFICIAL_AUDIT",
-    "closed_window_elapsed_seconds": 2486.346609052969,
-    "Main": {
-      "previous_accepted": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
-      "promoted": true,
-      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-      "nonforced": true,
-      "actual_push_exit": 0,
-      "exact_remote_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-      "publication_result_sha256": "d2d50bcf1607bc515bb5273af23a117ffcce1f93478a25d383d20b91735313af",
-      "dispatch_actual_exit": 0,
-      "qualification_reused": true,
-      "CI": {
-        "run": 49958762677,
-        "attempt": 1,
-        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677",
-        "event": "workflow_dispatch",
-        "state": "completed_success",
-        "created_at": "2026-12-17T02:22:44Z",
-        "actual_success": true,
-        "completed_at": "2026-12-17T02:23:45Z",
-        "elapsed_seconds": 61.0,
-        "required_jobs": 15,
-        "all_jobs_explicit_reuse": true,
-        "workloads_replayed": false,
-        "fresh_Main_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-        "result_sha256": "971ce81603fa302b816a2db27c458a6fc5addea2f50d32a995315620cca735bd"
-      },
-      "accepted": true,
-      "independent_DATA_review": "clear"
-    },
-    "next_phase_started": false,
-    "new_release_or_tag": false,
-    "accepted_at": "2026-12-17T02:27:12.386376+00:00",
-    "acceptance_record_sha256": "f11f336068fdb94694138e205bcd77115bd7051e2b09eeee937e5f1980a69b51"
+    "phase": "R15",
+    "state": "verification_in_progress",
+    "source_tree": "6802a7f744e2ee85ef33ca0246e8835b8019f65a",
+    "source_parent": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+    "source_review": "clear",
+    "normal_passed": false,
+    "hosted_started": false,
+    "accepted": false,
+    "failed_attempts": 3,
+    "deadline_renewed": false
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -4433,8 +4274,179 @@
   },
   "current_R15_selection": {
     "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "state": "implementation_and_independent_source_review",
-    "checks_run": false,
+    "state": "verification_in_progress",
+    "checks_run": true,
     "accepted": false
+  },
+  "previous_R14_current_work": {
+    "state": "R14_complete_no_next_phase_started",
+    "scope": "Installed synchronized RGBD and optional colored point clouds, manifest-verified installation, actual browser controls and owned shutdown.",
+    "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+    "source_tree": "198bef601de189be491c8f5f6d351c061519cac3",
+    "source_parent": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
+    "normal_result": {
+      "state": "passed",
+      "actual_exit": 0,
+      "returned_reaped": true,
+      "faults": [],
+      "elapsed_seconds": 77.31652624206617,
+      "result_sha256": "42ccfc28fc150ddffe56f214120147218a5c69cda9a3bb2fad8bd96526e24321",
+      "qualification_mode": "authenticated-check-reuse",
+      "fresh_command_groups": 7
+    },
+    "local_DATA_result": {
+      "state": "NEXT_MAJOR_INTEGRATED_PROVISIONING_REUSE_AUDIT_CLEAR",
+      "errors": [],
+      "elapsed_seconds": 4.082756643882021,
+      "result_sha256": "b32b87ca13be858d9ebbd4b13c5329780e3290bfe9984b714700506c0af678e6",
+      "RAW_replayed": false
+    },
+    "hosted_run": 49949097559,
+    "hosted_attempt": 1,
+    "hosted_state": "completed_success",
+    "official_DATA_result": {
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+      "result_bytes": 8134539,
+      "reader_sha256": "7115307f39291b165060932e2a52eb5fee42c797a9542a0940a79af394abfdae",
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 162.25155877205543,
+      "read_bytes": 61699639735,
+      "read_limit_bytes": 68719476736,
+      "commands": 79,
+      "all_commands_returned_reaped_zero": true,
+      "controller_actual_exit": 0,
+      "controller_reaped": true,
+      "byte_exact_RAW_comparisons": 5,
+      "strict_profiles": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "accepted_Main_coverage_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "accepted_Main_coverage_profiles_passed": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "post_RAW_full_custody_retained": true,
+      "prior_failed_attempts": [
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Expanded ZIP admission cap",
+          "elapsed_seconds": 10.104806795017794,
+          "errors": [
+            "ValueError('ZIP central-directory bounds exceeded')"
+          ],
+          "result_sha256": "108b3bdbde71750e2cb8428cab43a763251ac94cd0dbca92d7346ca73b10f398",
+          "metadata_commands": 12,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Guardian proof-member roster",
+          "elapsed_seconds": 56.047778905835,
+          "errors": [
+            "ValueError('Missing/extra final verification proof members')"
+          ],
+          "result_sha256": "69ce3335f2270b77e5477c2e65638e141d2fbc8b08f164d1a087c0872672fa68",
+          "metadata_commands": 27,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Native artifact transport mode",
+          "elapsed_seconds": 65.52871915511787,
+          "errors": [
+            "ValueError('Unsafe early pressure retained copy')"
+          ],
+          "result_sha256": "ee662b1c40b91e301789e1dafc00bfc9cbaeefee35ea512f130c028d02ceb5e2",
+          "metadata_commands": 32,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Original auxiliary verifier provenance",
+          "elapsed_seconds": 92.21864265599288,
+          "errors": [
+            "ValueError('native-off source/input binding differs')"
+          ],
+          "result_sha256": "43601e321b4d22358a79694d94822828beb2885546d8c2a27be8052ea8455753",
+          "metadata_commands": 41,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Reader output collision while closing original provenance",
+          "elapsed_seconds": 113.31157217314467,
+          "errors": [
+            "FileExistsError(17, 'File exists')"
+          ],
+          "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
+          "metadata_commands": 60,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        }
+      ],
+      "independent_report_readback": "clear",
+      "accepted": false,
+      "Main_promoted": false
+    },
+    "package_commit": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+    "retained_product_and_application_commit": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
+    "package_and_application_replayed": false,
+    "accepted": true,
+    "persistent_demo": "preserved",
+    "checks_active": false,
+    "closed_window_state": "FAILED_OFFICIAL_AUDIT",
+    "closed_window_elapsed_seconds": 2486.346609052969,
+    "Main": {
+      "previous_accepted": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "promoted": true,
+      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "nonforced": true,
+      "actual_push_exit": 0,
+      "exact_remote_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "publication_result_sha256": "d2d50bcf1607bc515bb5273af23a117ffcce1f93478a25d383d20b91735313af",
+      "dispatch_actual_exit": 0,
+      "qualification_reused": true,
+      "CI": {
+        "run": 49958762677,
+        "attempt": 1,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677",
+        "event": "workflow_dispatch",
+        "state": "completed_success",
+        "created_at": "2026-12-17T02:22:44Z",
+        "actual_success": true,
+        "completed_at": "2026-12-17T02:23:45Z",
+        "elapsed_seconds": 61.0,
+        "required_jobs": 15,
+        "all_jobs_explicit_reuse": true,
+        "workloads_replayed": false,
+        "fresh_Main_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+        "result_sha256": "971ce81603fa302b816a2db27c458a6fc5addea2f50d32a995315620cca735bd"
+      },
+      "accepted": true,
+      "independent_DATA_review": "clear"
+    },
+    "next_phase_started": false,
+    "new_release_or_tag": false,
+    "accepted_at": "2026-12-17T02:27:12.386376+00:00",
+    "acceptance_record_sha256": "f11f336068fdb94694138e205bcd77115bd7051e2b09eeee937e5f1980a69b51"
   }
 }
