@@ -1115,14 +1115,19 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T05:29:31Z",
-  "state": "blocked",
+  "updated_at": "2026-12-17T05:41:38Z",
+  "state": "active",
   "summary": "R15 implementation and local qualification passed. The normal hook took 12m37s; independent local audit is clear. Hosted CI and publication await the owner\u2019s timing decision. R15 is not accepted.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
       "detail": "Ideal hinge force/torque sensing is implemented and Source-reviewed. Commit 5b488b68 passed Rust, Python, strict coverage and independent local DATA. Hosted CI, official DATA and publication remain pending."
+    },
+    {
+      "id": "PHYSICS-REPEATED-SUPPORT",
+      "title": "Weight acceptance after repeated bounces",
+      "detail": "Measuring both feet against the public 1.4.0 walker on the matched repeated bounce and unseen terrain."
     }
   ],
   "remaining": [
