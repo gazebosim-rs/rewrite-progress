@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T16:14:31.058388+00:00",
+  "updated_at": "2026-12-17T16:34:20.363058+00:00",
   "state": "active",
-  "summary": "R15: all 13 hosted test jobs passed. Coverage aggregation hit the obsolete shared deadline; correcting orchestration and reusing the successful results before final audit and shipment.",
+  "summary": "R15 deadline correction passed local checks and audit. Hosted recovery is running two aggregators and fresh tooling checks, reusing all 13 successful test jobs.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "All 13 producers passed on 9dd3e4cc in CI50090190719. Both coverage aggregators stopped before processing under the old shared deadline. Preparing authenticated aggregation-only recovery and fresh orchestration checks; local normal and audit remain valid. 45 minutes is a performance goal."
+      "detail": "Commit 655280a8 passed the normal hook in 88s and local audit in 3.4s. Recovery CI50102340445 authenticates all 13 successful jobs from CI50090190719; only two aggregators and fresh tooling checks run. Final hosted audit and Main publication remain pending."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
@@ -3848,7 +3848,7 @@
   "current_work": {
     "phase": "R15",
     "state": "hosted_ci_running_goal_closeout",
-    "source_parent": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44",
+    "source_parent": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
     "source_review": "clear",
     "normal_passed": true,
     "checks_started": true,
@@ -3858,7 +3858,7 @@
     "timing_decision_pending": false,
     "prior_qualified_commit": "5b488b68d57e54d035fbd4cbe2f42f7beb225f82",
     "prior_passes_preserved": true,
-    "source_tree": "89a1404d19a50968134ec1253755d1107e1e7457",
+    "source_tree": "2855dbc48207ead2b23910b0a9ce940c25135339",
     "prior_executables_preserved": true,
     "last_failed_normal": {
       "tree": "89a1404d19a50968134ec1253755d1107e1e7457",
@@ -3881,7 +3881,7 @@
     "owner_resume_authorized": true,
     "independent_audits": "local_clear_official_pending",
     "hosted_ci": "running",
-    "commit": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
+    "commit": "655280a874c394a3b91e4fb58257c85518b7668a",
     "normal_elapsed_seconds": 769.66683,
     "normal_common_window_elapsed_seconds": 952.306761,
     "local_audit_elapsed_seconds": 49.936009,
@@ -3889,7 +3889,7 @@
     "local_audit_independently_adopted": true,
     "review_branch_pushed": true,
     "Main_promoted": false,
-    "hosted_run": 50090190719,
+    "hosted_run": 50102340445,
     "provisioning_retry_proposal": {
       "state": "draft_review_blocked",
       "applied": false,
@@ -3948,10 +3948,13 @@
       "observation": "Matching environment-prefix caches were listed only on sibling physics/lighter-foot-support; Actions branch scope prevents their use by this review branch.",
       "cache_contents_independently_validated": false
     },
-    "hosted_state": "completed_failure_deadline_admission",
+    "hosted_state": "in_progress",
     "hosted_attempt": 1,
     "all_13_producers_passed": true,
-    "recovery_candidate": "/home/nkoenig/work/gazebo/rust/gz-sim-r15-deadline-closeout-20261217"
+    "recovery_candidate": "/home/nkoenig/work/gazebo/rust/gz-sim-r15-deadline-closeout-20261217",
+    "previous_failed_hosted_run": 50090190719,
+    "normal_seconds": 88.36543371994048,
+    "local_DATA_seconds": 3.3819371049758047
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
