@@ -1110,14 +1110,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T04:34:27Z",
-  "state": "active",
-  "summary": "R14 is accepted. R15\u2019s first verification cycle failed after 27m37s on two Scene regressions. Both fixes are Source-reviewed; corrected qualification is running. R15 remains unaccepted.",
+  "updated_at": "2026-12-17T04:52:37.326540+00:00",
+  "state": "blocked",
+  "summary": "R15 implementation and local qualification passed. The normal hook took 12m37s; independent local audit is clear. Hosted CI and publication await the owner\u2019s timing decision. R15 is not accepted.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "The complete ideal hinge sensor implementation is Source-reviewed. Two Scene failures are corrected together; a separate bounded verification attempt is active. Prior failures and cumulative timing remain recorded."
+      "detail": "Ideal hinge force/torque sensing is implemented and Source-reviewed. Commit 5b488b68 passed Rust, Python, strict coverage and independent local DATA. Hosted CI, official DATA and publication remain pending."
     },
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
@@ -1126,11 +1126,13 @@
     }
   ],
   "remaining": [
-    "Complete corrected R15 normal verification, strict coverage, exact hosted CI and independent audits within its shared deadline.",
+    "Resolve the timing decision, then complete hosted CI, official DATA and qualified publication using the passing local checks.",
     "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
-  "blockers": [],
+  "blockers": [
+    "The owner\u2019s 45-minute total-window rule leaves insufficient time after failed-check corrections. Approval to finish the remaining gates in a separate bounded window is pending; passing checks will be reused."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
@@ -3837,18 +3839,22 @@
   ],
   "current_work": {
     "phase": "R15",
-    "state": "verification_in_progress",
-    "source_tree": "30a10b695b373da1ef4714061bb550acb34b831d",
+    "state": "awaiting_owner_timing_decision",
+    "source_tree": "8cfb978a32914f38336c7ecc8e89571dfbf60d13",
     "source_parent": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
     "source_review": "clear",
-    "normal_passed": false,
+    "normal_passed": true,
     "hosted_started": false,
     "accepted": false,
-    "failed_attempts": 4,
+    "failed_attempts": 5,
     "deadline_renewed": false,
     "prior_cycle_failed": true,
     "prior_verification_seconds": 1657.2233154140413,
-    "current_attempt": "corrected_source"
+    "current_attempt": "corrected_source",
+    "commit": "5b488b68d57e54d035fbd4cbe2f42f7beb225f82",
+    "normal_elapsed_seconds": 757.0178054769058,
+    "timing_decision_pending": true,
+    "local_audit_passed": true
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -4277,7 +4283,7 @@
   },
   "current_R15_selection": {
     "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "state": "verification_in_progress",
+    "state": "awaiting_owner_timing_decision",
     "checks_run": true,
     "accepted": false
   },
