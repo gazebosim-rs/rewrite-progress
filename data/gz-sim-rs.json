@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T13:36:36.172052+00:00",
+  "updated_at": "2026-12-17T13:52:30.841194+00:00",
   "state": "active",
-  "summary": "R15 warm-cache verification is active in a new owner-authorized 45-minute window ending 14:17:19 UTC. Hosted CI and independent audits remain pending; R15 is not shipped.",
+  "summary": "R15 local qualification passed in 12m50s and independent local audit cleared in 50s. Exact-commit hosted CI is running; official audit and Main publication remain pending. R15 is not accepted.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "The owner authorized a new window at 13:32:20 UTC for reviewed tree 89a1404d on Main 3ec266af. The normal hook is running with the retained warm cache. Hosted CI and independent audits remain pending. Earlier failed windows and their evidence remain unchanged."
+      "detail": "Commit 9dd3e4cc passed the normal hook and independent local audit. Review-branch push succeeded; CI 50068436166 attempt 1 was queued at 13:51:25 UTC for that exact commit. The same owner-authorized window ends at 14:17:19 UTC. Main is unchanged; earlier failures remain failed."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
@@ -1136,7 +1136,7 @@
     }
   ],
   "remaining": [
-    "Complete the active warm-cache normal hook, hosted CI and independent audits by the authorized 14:17:19 UTC deadline, then publish qualified R15 work.",
+    "Complete exact-commit hosted CI and independent official audit by the unchanged 14:17:19 UTC deadline, then publish qualified R15 work.",
     "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
@@ -3847,12 +3847,12 @@
   ],
   "current_work": {
     "phase": "R15",
-    "state": "warm_normal_active",
+    "state": "hosted_ci_queued",
     "source_parent": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44",
     "source_review": "clear",
-    "normal_passed": null,
+    "normal_passed": true,
     "checks_started": true,
-    "hosted_started": false,
+    "hosted_started": true,
     "accepted": false,
     "owner_closeout_authorized": true,
     "timing_decision_pending": false,
@@ -3880,15 +3880,31 @@
       "result_sha256": "d1f216de9ee7b977dd7747fc28b4dce7ba1dc2b2856cac87b77680e15b1092c8"
     },
     "owner_resume_authorized": true,
-    "independent_audits": "pending",
-    "hosted_ci": "pending",
+    "independent_audits": "local_clear_official_pending",
+    "hosted_ci": "queued",
     "active_window": {
       "authorized_at": "2026-12-17T13:32:20Z",
       "deadline_utc": "2026-12-17T14:17:19Z",
       "deadline_monotonic": 1902295.138303991,
-      "normal_state": "active",
+      "normal_state": "passed",
       "compiler_cache_reused": true,
       "earlier_failed_windows_preserved": true
+    },
+    "commit": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
+    "normal_elapsed_seconds": 769.66683,
+    "normal_common_window_elapsed_seconds": 952.306761,
+    "local_audit_elapsed_seconds": 49.936009,
+    "local_audit_state": "clear",
+    "local_audit_independently_adopted": true,
+    "review_branch_pushed": true,
+    "Main_promoted": false,
+    "hosted_run": {
+      "id": 50068436166,
+      "attempt": 1,
+      "head": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
+      "state": "queued",
+      "observed_at": "2026-12-17T13:51:25Z",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50068436166"
     }
   },
   "next_R14_verification": {
@@ -4318,7 +4334,7 @@
   },
   "current_R15_selection": {
     "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "state": "warm_normal_active",
+    "state": "hosted_ci_queued",
     "checks_run": true,
     "accepted": false,
     "integration_base": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44"
