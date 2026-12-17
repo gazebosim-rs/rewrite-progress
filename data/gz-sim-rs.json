@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T13:20:40.611092+00:00",
+  "updated_at": "2026-12-17T13:36:36.172052+00:00",
   "state": "active",
-  "summary": "R15 corrected verification stopped at the shared deadline. All 633 Python tests passed, but headless qualification is incomplete. Hosted CI and independent audits have not run for this tree; R15 is not shipped.",
+  "summary": "R15 warm-cache verification is active in a new owner-authorized 45-minute window ending 14:17:19 UTC. Hosted CI and independent audits remain pending; R15 is not shipped.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "Tree 89a1404d fixed the stale verifier pin; all 633 Python tests passed. The normal hook failed at its inherited deadline after 12m46s (41m31s from window start), leaving partial headless evidence. No success audit or hosted CI ran. Prior failures and passes remain separate."
+      "detail": "The owner authorized a new window at 13:32:20 UTC for reviewed tree 89a1404d on Main 3ec266af. The normal hook is running with the retained warm cache. Hosted CI and independent audits remain pending. Earlier failed windows and their evidence remain unchanged."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
@@ -1136,13 +1136,11 @@
     }
   ],
   "remaining": [
-    "Complete corrected-source local qualification, hosted CI and independent audits within an explicitly authorized bounded window, then publish qualified R15 work.",
+    "Complete the active warm-cache normal hook, hosted CI and independent audits by the authorized 14:17:19 UTC deadline, then publish qualified R15 work.",
     "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
-  "blockers": [
-    "The corrected normal hook exhausted its inherited deadline with partial headless evidence. An additional bounded verification window remains an owner decision; silence does not authorize another run."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
@@ -3849,15 +3847,15 @@
   ],
   "current_work": {
     "phase": "R15",
-    "state": "verification_failed_awaiting_owner_decision",
+    "state": "warm_normal_active",
     "source_parent": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44",
     "source_review": "clear",
-    "normal_passed": false,
+    "normal_passed": null,
     "checks_started": true,
     "hosted_started": false,
     "accepted": false,
     "owner_closeout_authorized": true,
-    "timing_decision_pending": true,
+    "timing_decision_pending": false,
     "prior_qualified_commit": "5b488b68d57e54d035fbd4cbe2f42f7beb225f82",
     "prior_passes_preserved": true,
     "source_tree": "89a1404d19a50968134ec1253755d1107e1e7457",
@@ -3880,6 +3878,17 @@
       "elapsed_seconds": 1151.0900764008984,
       "failure": "one stale current-verifier hash assertion in 633 Python tests",
       "result_sha256": "d1f216de9ee7b977dd7747fc28b4dce7ba1dc2b2856cac87b77680e15b1092c8"
+    },
+    "owner_resume_authorized": true,
+    "independent_audits": "pending",
+    "hosted_ci": "pending",
+    "active_window": {
+      "authorized_at": "2026-12-17T13:32:20Z",
+      "deadline_utc": "2026-12-17T14:17:19Z",
+      "deadline_monotonic": 1902295.138303991,
+      "normal_state": "active",
+      "compiler_cache_reused": true,
+      "earlier_failed_windows_preserved": true
     }
   },
   "next_R14_verification": {
@@ -4309,7 +4318,7 @@
   },
   "current_R15_selection": {
     "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "state": "verification_failed_awaiting_owner_decision",
+    "state": "warm_normal_active",
     "checks_run": true,
     "accepted": false,
     "integration_base": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44"
