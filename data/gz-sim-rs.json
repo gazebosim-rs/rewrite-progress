@@ -1063,6 +1063,11 @@
       "title": "Humanoid foot-return cushioning on unfamiliar steps; all 24 landings took weight, with lower 20 ms ground impulses and higher 1 ms peaks",
       "commit": "eb756a08e759ea049397f28b0507f05151903734",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/eb756a08e759ea049397f28b0507f05151903734"
+    },
+    {
+      "title": "R14 installed synchronized RGBD and optional colored point clouds, with manifest-verified installation, browser controls and owned shutdown",
+      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/32ac13ca92269147c12e8c3bc238dbac20c7f63d"
     }
   ],
   "plan_status": {
@@ -1105,15 +1110,10 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T02:14:41.407542+00:00",
+  "updated_at": "2026-12-17T02:28:52.831284+00:00",
   "state": "active",
-  "summary": "R14 CI passed in 24m06s, reusing twelve producer checks. The independently reviewed final audit is running against retained evidence. Main publication and R14 acceptance remain pending.",
+  "summary": "R14 installed synchronized RGBD and colored point clouds are accepted on exact Main after authenticated reuse of passed checks. All failed attempts remain preserved. Earlier physics support continues separately; no R15 was started.",
   "active": [
-    {
-      "id": "R14",
-      "title": "Complete the independent audit and Main qualification",
-      "detail": "CI, artifact collection, local checks, installation and browser evidence are passed and reused. The reviewed reader now validates original provenance and captured metadata, with duplicate closing reads removed. Four earlier reader failures remain preserved. R14 is not yet accepted."
-    },
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
       "title": "Earlier sustained foot support",
@@ -1121,13 +1121,9 @@
     }
   ],
   "remaining": [
-    "Complete the independently reviewed official audit against retained original evidence.",
-    "Complete only the affected official audit and exact Main qualification under the active window\u2019s original deadline.",
-    "Accept and publish R14 only after all required actual gates pass; preserve failures and earlier physics support work."
+    "Earlier sustained foot support work continues separately. R14 is complete and starts no R15, tag or new 2.0 release."
   ],
-  "blockers": [
-    "The independent official audit and exact Main qualification must finish before R14 acceptance. Passed tests and artifact downloads are not being repeated."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
@@ -1143,9 +1139,9 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49949097559"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677"
     },
-    "note": "CI passed in 24m06s; collection took 481.05s. Affected normal checks took 77.32s and local DATA 4.08s. Product, package and browser proof is reused with original provenance. Four reader failures remain preserved. The reviewed correction is running; full before/after custody and strict coverage remain required. Main remains 66a10041 and R14 is unaccepted.",
+    "note": "R14 is accepted on exact Main 32ac13ca. Main CI run 49958762677 passed in 61s with all 15 explicit reuse messages and no workload replay. Official DATA took 162.25s with five byte-exact RAW comparisons and three strict profiles plus accepted Main coverage. The affected official/Main window completed in 27m11s using passed checks. Original local, package and browser identities are retained; all five failed readers and prior failed windows remain failed. No fresh full run under 45 minutes is claimed.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/32ac13ca92269147c12e8c3bc238dbac20c7f63d"
   },
   "R2_R9_acceptance": {
@@ -1202,9 +1198,9 @@
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
     "source_tree": "198bef601de189be491c8f5f6d351c061519cac3",
     "source_parent": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
-    "accepted_Main_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
-    "state": "closed_failed_official_audit",
-    "accepted": false,
+    "state": "R14_ACCEPTED_ON_MAIN",
+    "accepted": true,
+    "source_review": "clear",
     "normal": {
       "state": "passed",
       "actual_exit": 0,
@@ -1221,6 +1217,22 @@
       "elapsed_seconds": 4.082756643882021,
       "result_sha256": "b32b87ca13be858d9ebbd4b13c5329780e3290bfe9984b714700506c0af678e6",
       "RAW_replayed": false
+    },
+    "retained_components": {
+      "product_commit": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
+      "product_tree": "b053b12f973318ce3a8056d819758fe9edb6f043",
+      "package_commit": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
+      "baseline_cards_sha256": {
+        "normal": "9c6379d9274a18c98277bbd3c00fb7dd6d21355115cb486fe9c409a702f6c814",
+        "stage": "10c1ed8e94be14472885b5f5c8db328d0ebfb375e31ccd4c9c4f1fc05ba402d2",
+        "local_data": "196b49d5e989a0e923bc145b429c5de8316bb9203a02afd719c98b187664afc8",
+        "package_data": "953a5041140a07c6060fca045a912aca3125728af8f3829aefdbf5fffb8e5db4",
+        "application_data": "e6059460c3cbb620c9f74a715918eb7f4bb2b7e2b5825bdbe22a84c1c1f0b811",
+        "application_result": "5850351e2896259583088228f611d3341056f9512f74ebf7d27010633e24f590",
+        "package_spec": "efb84b5292849ec8a59fbed4d67c2ee0225f8bba756fbb743a48179e9798e647",
+        "manifest": "9ad8533944343106bc173d6e6c756323d77fb905a443a6261afb6a1ed45bf28c"
+      },
+      "package_or_application_replayed": false
     },
     "hosted": {
       "run": 49949097559,
@@ -1257,63 +1269,165 @@
           "digest": "sha256:a006875faa2f9fd978ab853288045997eacedde622c63a49f57dc7a1429b6b56"
         }
       ],
-      "independent_official_DATA": null,
+      "independent_official_DATA": {
+        "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+        "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+        "result_bytes": 8134539
+      },
       "elapsed_seconds": 1446
     },
-    "official_DATA": {
-      "state": "failed_roster_admission_correction_under_Source_review",
-      "result_sha256": null,
-      "errors": null,
-      "reader_sha256": null,
-      "only_method_change": "Pending reviewed guardian-proof roster correction; no active audit and no outcome bound.",
-      "prior_failed_attempts": [
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "elapsed_seconds": 10.104806795017794,
-          "errors": [
-            "ValueError('ZIP central-directory bounds exceeded')"
-          ],
-          "result_sha256": "108b3bdbde71750e2cb8428cab43a763251ac94cd0dbca92d7346ca73b10f398",
-          "commands": 12,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true,
-          "cause": "Core expanded ZIP members exceeded the prior4GiB central-directory admission cap before RAW processing."
-        },
-        {
-          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
-          "elapsed_seconds": 56.047778905835,
-          "errors": [
-            "ValueError('Missing/extra final verification proof members')"
-          ],
-          "result_sha256": "69ce3335f2270b77e5477c2e65638e141d2fbc8b08f164d1a087c0872672fa68",
-          "commands": 27,
-          "RAW_comparisons": 0,
-          "companion_RAW_comparisons": 0,
-          "accepted": false,
-          "original_failure_preserved": true,
-          "cause": "The reader rejected the final guardian proof-member roster; the retained guardian files were present. A narrow correction is under independent Source review."
-        }
-      ]
-    },
-    "Main_promoted": false,
-    "whole_cycle_pass": false,
-    "normal_and_local_DATA_replayed": false,
-    "original_anchor_monotonic": 1855434.414215478,
-    "original_deadline_monotonic": 1858133.414215478,
-    "started_at": "2026-12-17T01:16:18.459535+00:00",
-    "budget_seconds": 2699,
-    "deadline_renewed": false,
-    "separate_from_failed_window": true,
     "collection": {
       "state": "NEXT_MAJOR_INTEGRATED_HOSTED_ORIGINALS_COLLECTED",
       "sha256": "be363021b37c63536ecfa00ef453662bc8aa93f01434277dbf3a96ba893d8509",
       "elapsed_seconds": 481.0458559188992
     },
+    "official_DATA": {
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+      "result_bytes": 8134539,
+      "reader_sha256": "7115307f39291b165060932e2a52eb5fee42c797a9542a0940a79af394abfdae",
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 162.25155877205543,
+      "read_bytes": 61699639735,
+      "read_limit_bytes": 68719476736,
+      "commands": 79,
+      "all_commands_returned_reaped_zero": true,
+      "controller_actual_exit": 0,
+      "controller_reaped": true,
+      "byte_exact_RAW_comparisons": 5,
+      "strict_profiles": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "accepted_Main_coverage_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "accepted_Main_coverage_profiles_passed": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "post_RAW_full_custody_retained": true,
+      "prior_failed_attempts": [
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Expanded ZIP admission cap",
+          "elapsed_seconds": 10.104806795017794,
+          "errors": [
+            "ValueError('ZIP central-directory bounds exceeded')"
+          ],
+          "result_sha256": "108b3bdbde71750e2cb8428cab43a763251ac94cd0dbca92d7346ca73b10f398",
+          "metadata_commands": 12,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Guardian proof-member roster",
+          "elapsed_seconds": 56.047778905835,
+          "errors": [
+            "ValueError('Missing/extra final verification proof members')"
+          ],
+          "result_sha256": "69ce3335f2270b77e5477c2e65638e141d2fbc8b08f164d1a087c0872672fa68",
+          "metadata_commands": 27,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Native artifact transport mode",
+          "elapsed_seconds": 65.52871915511787,
+          "errors": [
+            "ValueError('Unsafe early pressure retained copy')"
+          ],
+          "result_sha256": "ee662b1c40b91e301789e1dafc00bfc9cbaeefee35ea512f130c028d02ceb5e2",
+          "metadata_commands": 32,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Original auxiliary verifier provenance",
+          "elapsed_seconds": 92.21864265599288,
+          "errors": [
+            "ValueError('native-off source/input binding differs')"
+          ],
+          "result_sha256": "43601e321b4d22358a79694d94822828beb2885546d8c2a27be8052ea8455753",
+          "metadata_commands": 41,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Reader output collision while closing original provenance",
+          "elapsed_seconds": 113.31157217314467,
+          "errors": [
+            "FileExistsError(17, 'File exists')"
+          ],
+          "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
+          "metadata_commands": 60,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
+        }
+      ],
+      "independent_report_readback": "clear",
+      "accepted": false,
+      "Main_promoted": false
+    },
+    "Main": {
+      "previous_accepted": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "promoted": true,
+      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "nonforced": true,
+      "actual_push_exit": 0,
+      "exact_remote_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "publication_result_sha256": "d2d50bcf1607bc515bb5273af23a117ffcce1f93478a25d383d20b91735313af",
+      "dispatch_actual_exit": 0,
+      "qualification_reused": true,
+      "CI": {
+        "run": 49958762677,
+        "attempt": 1,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677",
+        "event": "workflow_dispatch",
+        "state": "completed_success",
+        "created_at": "2026-12-17T02:22:44Z",
+        "actual_success": true,
+        "completed_at": "2026-12-17T02:23:45Z",
+        "elapsed_seconds": 61.0,
+        "required_jobs": 15,
+        "all_jobs_explicit_reuse": true,
+        "workloads_replayed": false,
+        "fresh_Main_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+        "result_sha256": "971ce81603fa302b816a2db27c458a6fc5addea2f50d32a995315620cca735bd"
+      },
+      "accepted": true,
+      "independent_DATA_review": "clear"
+    },
+    "qualification_strategy": "authenticated_reuse_of_passed_checks",
+    "normal_and_local_DATA_replayed": false,
+    "whole_cycle_pass": true,
+    "accepted_at": "2026-12-17T02:27:12.386376+00:00",
+    "acceptance_record_sha256": "f11f336068fdb94694138e205bcd77115bd7051e2b09eeee937e5f1980a69b51",
+    "elapsed_including_retention_seconds": 1631.2896173661575,
+    "original_anchor_monotonic": 1858057.083479669,
+    "original_deadline_monotonic": 1860756.083479669,
+    "started_at": "2026-12-17T02:00:01.096759+00:00",
+    "budget_seconds": 2699,
+    "deadline_renewed": false,
+    "fresh_full_run_under45_claimed": false,
     "terminal": true,
-    "elapsed_including_retention_seconds": 2486.346609052969,
-    "finished_at": "2026-12-17T01:57:44.774104+00:00"
+    "affected_window_scope": "Affected official audit and Main; prior passed checks reused",
+    "whole_fresh_run_claimed": false
   },
   "R14_verification_history": [
     {
@@ -3578,10 +3692,144 @@
       "companion_RAW_comparisons": 0,
       "accepted": false,
       "original_failure_preserved": true
+    },
+    {
+      "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+      "reason": "Reader output collision while closing original provenance",
+      "elapsed_seconds": 113.31157217314467,
+      "errors": [
+        "FileExistsError(17, 'File exists')"
+      ],
+      "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
+      "metadata_commands": 60,
+      "RAW_comparisons": 0,
+      "companion_RAW_comparisons": 0,
+      "accepted": false,
+      "original_failure_preserved": true
+    },
+    {
+      "state": "previous_closed_cached_final_status_preserved",
+      "record": {
+        "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+        "source_tree": "198bef601de189be491c8f5f6d351c061519cac3",
+        "source_parent": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
+        "accepted_Main_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+        "state": "closed_failed_official_audit",
+        "accepted": false,
+        "normal": {
+          "state": "passed",
+          "actual_exit": 0,
+          "returned_reaped": true,
+          "faults": [],
+          "elapsed_seconds": 77.31652624206617,
+          "result_sha256": "42ccfc28fc150ddffe56f214120147218a5c69cda9a3bb2fad8bd96526e24321",
+          "qualification_mode": "authenticated-check-reuse",
+          "fresh_command_groups": 7
+        },
+        "local_DATA": {
+          "state": "NEXT_MAJOR_INTEGRATED_PROVISIONING_REUSE_AUDIT_CLEAR",
+          "errors": [],
+          "elapsed_seconds": 4.082756643882021,
+          "result_sha256": "b32b87ca13be858d9ebbd4b13c5329780e3290bfe9984b714700506c0af678e6",
+          "RAW_replayed": false
+        },
+        "hosted": {
+          "run": 49949097559,
+          "attempt": 1,
+          "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49949097559",
+          "state": "completed_success",
+          "created_at": "2026-12-17T01:16:20Z",
+          "completed_at": "2026-12-17T01:40:26Z",
+          "physical_jobs": 6,
+          "successful_physical_jobs": 3,
+          "skipped_physical_jobs": 3,
+          "original_producers_reused": 12,
+          "refreshed_role": "verify-core-renderer (3)",
+          "current_finalizers": 2,
+          "logical_selected_jobs": 15,
+          "artifact_count": 3,
+          "artifacts": [
+            {
+              "id": 17069910403,
+              "name": "renderer-companion-coverage-49949097559-1",
+              "size_in_bytes": 789897560,
+              "digest": "sha256:e3e6fa286c85c245b81ae60525feb1098ebc6cbdafd53368443284f6cc0f2b9a"
+            },
+            {
+              "id": 17068617981,
+              "name": "core-renderer-inputs-shard3-49949097559-1",
+              "size_in_bytes": 1075540096,
+              "digest": "sha256:c797bcb83d5c19405cfcb66b95d96bbb3ff85308c4b81210e9053600a3d2a775"
+            },
+            {
+              "id": 17068459672,
+              "name": "render-coverage-49949097559-1",
+              "size_in_bytes": 1599651912,
+              "digest": "sha256:a006875faa2f9fd978ab853288045997eacedde622c63a49f57dc7a1429b6b56"
+            }
+          ],
+          "independent_official_DATA": null,
+          "elapsed_seconds": 1446
+        },
+        "official_DATA": {
+          "state": "failed_roster_admission_correction_under_Source_review",
+          "result_sha256": null,
+          "errors": null,
+          "reader_sha256": null,
+          "only_method_change": "Pending reviewed guardian-proof roster correction; no active audit and no outcome bound.",
+          "prior_failed_attempts": [
+            {
+              "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+              "elapsed_seconds": 10.104806795017794,
+              "errors": [
+                "ValueError('ZIP central-directory bounds exceeded')"
+              ],
+              "result_sha256": "108b3bdbde71750e2cb8428cab43a763251ac94cd0dbca92d7346ca73b10f398",
+              "commands": 12,
+              "RAW_comparisons": 0,
+              "companion_RAW_comparisons": 0,
+              "accepted": false,
+              "original_failure_preserved": true,
+              "cause": "Core expanded ZIP members exceeded the prior4GiB central-directory admission cap before RAW processing."
+            },
+            {
+              "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+              "elapsed_seconds": 56.047778905835,
+              "errors": [
+                "ValueError('Missing/extra final verification proof members')"
+              ],
+              "result_sha256": "69ce3335f2270b77e5477c2e65638e141d2fbc8b08f164d1a087c0872672fa68",
+              "commands": 27,
+              "RAW_comparisons": 0,
+              "companion_RAW_comparisons": 0,
+              "accepted": false,
+              "original_failure_preserved": true,
+              "cause": "The reader rejected the final guardian proof-member roster; the retained guardian files were present. A narrow correction is under independent Source review."
+            }
+          ]
+        },
+        "Main_promoted": false,
+        "whole_cycle_pass": false,
+        "normal_and_local_DATA_replayed": false,
+        "original_anchor_monotonic": 1855434.414215478,
+        "original_deadline_monotonic": 1858133.414215478,
+        "started_at": "2026-12-17T01:16:18.459535+00:00",
+        "budget_seconds": 2699,
+        "deadline_renewed": false,
+        "separate_from_failed_window": true,
+        "collection": {
+          "state": "NEXT_MAJOR_INTEGRATED_HOSTED_ORIGINALS_COLLECTED",
+          "sha256": "be363021b37c63536ecfa00ef453662bc8aa93f01434277dbf3a96ba893d8509",
+          "elapsed_seconds": 481.0458559188992
+        },
+        "terminal": true,
+        "elapsed_including_retention_seconds": 2486.346609052969,
+        "finished_at": "2026-12-17T01:57:44.774104+00:00"
+      }
     }
   ],
   "current_work": {
-    "state": "official_audit_active",
+    "state": "R14_complete_no_next_phase_started",
     "scope": "Installed synchronized RGBD and optional colored point clouds, manifest-verified installation, actual browser controls and owned shutdown.",
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
     "source_tree": "198bef601de189be491c8f5f6d351c061519cac3",
@@ -3607,12 +3855,32 @@
     "hosted_attempt": 1,
     "hosted_state": "completed_success",
     "official_DATA_result": {
-      "state": "independently_reviewed_official_audit_in_progress",
-      "result_sha256": null,
-      "errors": null,
-      "reader_sha256": "19b3b59ee5f5e35729271d4e5dcc7d5a880146a04c7624fdfb70d43dc2adfdca",
-      "started_at": "2026-12-17T02:00:01.096759+00:00",
-      "original_deadline": 1860756.083479669,
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+      "result_bytes": 8134539,
+      "reader_sha256": "7115307f39291b165060932e2a52eb5fee42c797a9542a0940a79af394abfdae",
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 162.25155877205543,
+      "read_bytes": 61699639735,
+      "read_limit_bytes": 68719476736,
+      "commands": 79,
+      "all_commands_returned_reaped_zero": true,
+      "controller_actual_exit": 0,
+      "controller_reaped": true,
+      "byte_exact_RAW_comparisons": 5,
+      "strict_profiles": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "accepted_Main_coverage_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "accepted_Main_coverage_profiles_passed": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "post_RAW_full_custody_retained": true,
       "prior_failed_attempts": [
         {
           "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
@@ -3669,28 +3937,70 @@
           "companion_RAW_comparisons": 0,
           "accepted": false,
           "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Reader output collision while closing original provenance",
+          "elapsed_seconds": 113.31157217314467,
+          "errors": [
+            "FileExistsError(17, 'File exists')"
+          ],
+          "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
+          "metadata_commands": 60,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
         }
       ],
-      "review_scope": [
-        "Original auxiliary verifier provenance",
-        "Reconstruction of authenticated metadata",
-        "Remove duplicate closing reads while retaining full before/after custody"
-      ],
-      "duplicate_closing_read_bytes_targeted": 10037992388,
-      "correction_verified": false,
-      "source_review": "CLEAR"
+      "independent_report_readback": "clear",
+      "accepted": false,
+      "Main_promoted": false
     },
     "package_commit": "ba08680269ffd623c8650d1fe72a9cbe3b1dcdb7",
     "retained_product_and_application_commit": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
     "package_and_application_replayed": false,
-    "accepted": false,
+    "accepted": true,
     "persistent_demo": "preserved",
-    "checks_active": true,
+    "checks_active": false,
     "closed_window_state": "FAILED_OFFICIAL_AUDIT",
-    "closed_window_elapsed_seconds": 2486.346609052969
+    "closed_window_elapsed_seconds": 2486.346609052969,
+    "Main": {
+      "previous_accepted": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "promoted": true,
+      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "nonforced": true,
+      "actual_push_exit": 0,
+      "exact_remote_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "publication_result_sha256": "d2d50bcf1607bc515bb5273af23a117ffcce1f93478a25d383d20b91735313af",
+      "dispatch_actual_exit": 0,
+      "qualification_reused": true,
+      "CI": {
+        "run": 49958762677,
+        "attempt": 1,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677",
+        "event": "workflow_dispatch",
+        "state": "completed_success",
+        "created_at": "2026-12-17T02:22:44Z",
+        "actual_success": true,
+        "completed_at": "2026-12-17T02:23:45Z",
+        "elapsed_seconds": 61.0,
+        "required_jobs": 15,
+        "all_jobs_explicit_reuse": true,
+        "workloads_replayed": false,
+        "fresh_Main_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+        "result_sha256": "971ce81603fa302b816a2db27c458a6fc5addea2f50d32a995315620cca735bd"
+      },
+      "accepted": true,
+      "independent_DATA_review": "clear"
+    },
+    "next_phase_started": false,
+    "new_release_or_tag": false,
+    "accepted_at": "2026-12-17T02:27:12.386376+00:00",
+    "acceptance_record_sha256": "f11f336068fdb94694138e205bcd77115bd7051e2b09eeee937e5f1980a69b51"
   },
   "next_R14_verification": {
-    "state": "active_official_and_Main_only_window",
+    "state": "R14_complete_no_further_window_selected",
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
     "source_tree": "198bef601de189be491c8f5f6d351c061519cac3",
     "source_parent": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
@@ -3699,12 +4009,32 @@
     "hosted_CI_replay": false,
     "collection_replay": false,
     "official_DATA": {
-      "state": "independently_reviewed_official_audit_in_progress",
-      "result_sha256": null,
-      "errors": null,
-      "reader_sha256": "19b3b59ee5f5e35729271d4e5dcc7d5a880146a04c7624fdfb70d43dc2adfdca",
-      "started_at": "2026-12-17T02:00:01.096759+00:00",
-      "original_deadline": 1860756.083479669,
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+      "result_bytes": 8134539,
+      "reader_sha256": "7115307f39291b165060932e2a52eb5fee42c797a9542a0940a79af394abfdae",
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 162.25155877205543,
+      "read_bytes": 61699639735,
+      "read_limit_bytes": 68719476736,
+      "commands": 79,
+      "all_commands_returned_reaped_zero": true,
+      "controller_actual_exit": 0,
+      "controller_reaped": true,
+      "byte_exact_RAW_comparisons": 5,
+      "strict_profiles": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "accepted_Main_coverage_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "accepted_Main_coverage_profiles_passed": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "post_RAW_full_custody_retained": true,
       "prior_failed_attempts": [
         {
           "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
@@ -3761,25 +4091,62 @@
           "companion_RAW_comparisons": 0,
           "accepted": false,
           "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Reader output collision while closing original provenance",
+          "elapsed_seconds": 113.31157217314467,
+          "errors": [
+            "FileExistsError(17, 'File exists')"
+          ],
+          "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
+          "metadata_commands": 60,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
         }
       ],
-      "review_scope": [
-        "Original auxiliary verifier provenance",
-        "Reconstruction of authenticated metadata",
-        "Remove duplicate closing reads while retaining full before/after custody"
-      ],
-      "duplicate_closing_read_bytes_targeted": 10037992388,
-      "correction_verified": false,
-      "source_review": "CLEAR"
+      "independent_report_readback": "clear",
+      "accepted": false,
+      "Main_promoted": false
     },
-    "Main": null,
+    "Main": {
+      "previous_accepted": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "promoted": true,
+      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "nonforced": true,
+      "actual_push_exit": 0,
+      "exact_remote_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "publication_result_sha256": "d2d50bcf1607bc515bb5273af23a117ffcce1f93478a25d383d20b91735313af",
+      "dispatch_actual_exit": 0,
+      "qualification_reused": true,
+      "CI": {
+        "run": 49958762677,
+        "attempt": 1,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677",
+        "event": "workflow_dispatch",
+        "state": "completed_success",
+        "created_at": "2026-12-17T02:22:44Z",
+        "actual_success": true,
+        "completed_at": "2026-12-17T02:23:45Z",
+        "elapsed_seconds": 61.0,
+        "required_jobs": 15,
+        "all_jobs_explicit_reuse": true,
+        "workloads_replayed": false,
+        "fresh_Main_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+        "result_sha256": "971ce81603fa302b816a2db27c458a6fc5addea2f50d32a995315620cca735bd"
+      },
+      "accepted": true,
+      "independent_DATA_review": "clear"
+    },
     "started_at": "2026-12-17T02:00:01.096759+00:00",
     "original_anchor_monotonic": 1858057.083479669,
     "original_deadline_monotonic": 1860756.083479669,
     "budget_seconds": 2699,
     "deadline_renewed": false,
-    "accepted": false,
-    "whole_cycle_pass": null,
+    "accepted": true,
+    "whole_cycle_pass": true,
     "review_ref": "review/r14-main-integration-20261216",
     "passed_checks_reused": true,
     "initial_resources": {
@@ -3794,7 +4161,10 @@
       "runtime": 1879048192,
       "MemAvailable": 8589934592
     },
-    "checks_active": false
+    "checks_active": false,
+    "accepted_at": "2026-12-17T02:27:12.386376+00:00",
+    "acceptance_record_sha256": "f11f336068fdb94694138e205bcd77115bd7051e2b09eeee937e5f1980a69b51",
+    "elapsed_including_retention_seconds": 1631.2896173661575
   },
   "verification_duration_policy": {
     "owner_instruction": "A complete test run can take 45 min",
@@ -3806,9 +4176,9 @@
     "historical_results_unchanged": true
   },
   "R14_acceptance": {
-    "state": "held_official_Source_batch_pending",
-    "accepted": false,
-    "all_tests_passed": null,
+    "state": "R14_ACCEPTED_ON_MAIN",
+    "accepted": true,
+    "all_tests_passed": true,
     "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
     "tree": "198bef601de189be491c8f5f6d351c061519cac3",
     "parent": "1c3a5564df3aa042ec684b8326e0446e12a13d03",
@@ -3881,16 +4251,40 @@
           "digest": "sha256:a006875faa2f9fd978ab853288045997eacedde622c63a49f57dc7a1429b6b56"
         }
       ],
-      "independent_official_DATA": null,
+      "independent_official_DATA": {
+        "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+        "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+        "result_bytes": 8134539
+      },
       "elapsed_seconds": 1446
     },
     "official_DATA": {
-      "state": "Source_batch_under_independent_review_no_active_audit",
-      "result_sha256": null,
-      "errors": null,
-      "reader_sha256": null,
-      "started_at": "2026-12-17T02:00:01.096759+00:00",
-      "original_deadline": 1860756.083479669,
+      "state": "INDEPENDENT_EXACT_REVIEW_HEAD_OFFICIAL_DATA_CLEAR",
+      "result_sha256": "c803f924420df5f3d5a4218915760163ac302f3b8d1668dbcfacc01dd8fb6e24",
+      "result_bytes": 8134539,
+      "reader_sha256": "7115307f39291b165060932e2a52eb5fee42c797a9542a0940a79af394abfdae",
+      "errors": [],
+      "signal": null,
+      "elapsed_seconds": 162.25155877205543,
+      "read_bytes": 61699639735,
+      "read_limit_bytes": 68719476736,
+      "commands": 79,
+      "all_commands_returned_reaped_zero": true,
+      "controller_actual_exit": 0,
+      "controller_reaped": true,
+      "byte_exact_RAW_comparisons": 5,
+      "strict_profiles": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "accepted_Main_coverage_base": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
+      "accepted_Main_coverage_profiles_passed": [
+        "core-headless",
+        "core-renderer",
+        "companion-renderer"
+      ],
+      "post_RAW_full_custody_retained": true,
       "prior_failed_attempts": [
         {
           "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
@@ -3947,32 +4341,64 @@
           "companion_RAW_comparisons": 0,
           "accepted": false,
           "original_failure_preserved": true
+        },
+        {
+          "state": "EXACT_REVIEW_OFFICIAL_DATA_FAILED",
+          "reason": "Reader output collision while closing original provenance",
+          "elapsed_seconds": 113.31157217314467,
+          "errors": [
+            "FileExistsError(17, 'File exists')"
+          ],
+          "result_sha256": "871d4aa31cb4217efe98e57947fc26d95a3101270230ef3945490e778149079b",
+          "metadata_commands": 60,
+          "RAW_comparisons": 0,
+          "companion_RAW_comparisons": 0,
+          "accepted": false,
+          "original_failure_preserved": true
         }
       ],
-      "review_scope": [
-        "Original auxiliary verifier provenance",
-        "Reconstruction of authenticated metadata",
-        "Remove duplicate closing reads while retaining full before/after custody"
-      ],
-      "duplicate_closing_read_bytes_targeted": 10037992388,
-      "correction_verified": false
+      "independent_report_readback": "clear",
+      "accepted": false,
+      "Main_promoted": false
     },
     "Main": {
       "previous_accepted": "66a10041ebf14f5e50e3e3bbe6435ea80f6f14f1",
-      "promoted": false,
-      "commit": null,
-      "qualification_reused": null,
-      "exact_readbacks": null
+      "promoted": true,
+      "commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "nonforced": true,
+      "actual_push_exit": 0,
+      "exact_remote_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+      "publication_result_sha256": "d2d50bcf1607bc515bb5273af23a117ffcce1f93478a25d383d20b91735313af",
+      "dispatch_actual_exit": 0,
+      "qualification_reused": true,
+      "CI": {
+        "run": 49958762677,
+        "attempt": 1,
+        "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677",
+        "event": "workflow_dispatch",
+        "state": "completed_success",
+        "created_at": "2026-12-17T02:22:44Z",
+        "actual_success": true,
+        "completed_at": "2026-12-17T02:23:45Z",
+        "elapsed_seconds": 61.0,
+        "required_jobs": 15,
+        "all_jobs_explicit_reuse": true,
+        "workloads_replayed": false,
+        "fresh_Main_readback": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+        "result_sha256": "971ce81603fa302b816a2db27c458a6fc5addea2f50d32a995315620cca735bd"
+      },
+      "accepted": true,
+      "independent_DATA_review": "clear"
     },
-    "accepted_at": null,
-    "acceptance_record_sha256": null,
-    "whole_cycle_pass": false,
-    "elapsed_including_setup_retention_seconds": 2486.346609052969,
-    "original_deadline": 1858133.414215478,
+    "accepted_at": "2026-12-17T02:27:12.386376+00:00",
+    "acceptance_record_sha256": "f11f336068fdb94694138e205bcd77115bd7051e2b09eeee937e5f1980a69b51",
+    "whole_cycle_pass": true,
+    "elapsed_including_setup_retention_seconds": 1631.2896173661575,
+    "original_deadline": 1860756.083479669,
     "deadline_renewed": false,
     "historical_failed_runs_unchanged": true,
-    "original_anchor_monotonic": 1855434.414215478,
-    "started_at": "2026-12-17T01:16:18.459535+00:00",
+    "original_anchor_monotonic": 1858057.083479669,
+    "started_at": "2026-12-17T02:00:01.096759+00:00",
     "previous_failed_window": {
       "elapsed_seconds": 2591.9455830350053,
       "runs": {
@@ -3986,6 +4412,16 @@
       "state": "NEXT_MAJOR_INTEGRATED_HOSTED_ORIGINALS_COLLECTED",
       "sha256": "be363021b37c63536ecfa00ef453662bc8aa93f01434277dbf3a96ba893d8509",
       "elapsed_seconds": 481.0458559188992
-    }
+    },
+    "publication_state": "ROOT_ADOPTED_AFTER_INDEPENDENT_MAIN_DATA_CLEAR",
+    "fresh_full_run_under45_claimed": false,
+    "R15_started": false,
+    "new_release_or_tag": false,
+    "acceptance_record_bytes": 20313,
+    "all_required_gates_passed": true,
+    "passed_checks_reused": true,
+    "whole_fresh_run_claimed": false,
+    "affected_window_scope": "Affected official audit and Main; prior passed checks reused",
+    "affected_window_terminal_sha256": "4b8271b40ca44846dbb816bae3b5f8c64452339295a5fa36aa3012416627a20e"
   }
 }
