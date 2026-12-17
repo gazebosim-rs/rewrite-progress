@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T15:37:21.723100+00:00",
+  "updated_at": "2026-12-17T16:14:31.058388+00:00",
   "state": "active",
-  "summary": "R15 CI is running for the locally qualified commit. Local checks are reused. The 45-minute target is a performance goal; final audit and Main publication remain pending.",
+  "summary": "R15: all 13 hosted test jobs passed. Coverage aggregation hit the obsolete shared deadline; correcting orchestration and reusing the successful results before final audit and shipment.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "CI 50090190719 attempt 1 is running for exact commit 9dd3e4cc. Its 12m50s normal hook and 50s independent local audit remain valid. Existing 44-minute CI fault watchdogs remain; the 45-minute goal is no longer an aggregate stop deadline. Prior run 50068436166 remains cancelled. Hosted caches on a sibling branch are not available to this review branch; no fully warm CI run is claimed."
+      "detail": "All 13 producers passed on 9dd3e4cc in CI50090190719. Both coverage aggregators stopped before processing under the old shared deadline. Preparing authenticated aggregation-only recovery and fresh orchestration checks; local normal and audit remain valid. 45 minutes is a performance goal."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
@@ -1136,7 +1136,7 @@
     }
   ],
   "remaining": [
-    "Finish exact-commit hosted qualification and independent official audit, then publish qualified R15 work; report elapsed time against the 45-minute performance goal.",
+    "Finish reviewed deadline-policy correction, reuse all successful producers, complete both coverage aggregators and independent audit, then publish R15.",
     "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
@@ -3889,14 +3889,7 @@
     "local_audit_independently_adopted": true,
     "review_branch_pushed": true,
     "Main_promoted": false,
-    "hosted_run": {
-      "id": 50090190719,
-      "attempt": 1,
-      "head": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
-      "state": "running",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50090190719",
-      "terminal_result": null
-    },
+    "hosted_run": 50090190719,
     "provisioning_retry_proposal": {
       "state": "draft_review_blocked",
       "applied": false,
@@ -3954,7 +3947,11 @@
       "fully_warm_hosted_cache_claimed": false,
       "observation": "Matching environment-prefix caches were listed only on sibling physics/lighter-foot-support; Actions branch scope prevents their use by this review branch.",
       "cache_contents_independently_validated": false
-    }
+    },
+    "hosted_state": "completed_failure_deadline_admission",
+    "hosted_attempt": 1,
+    "all_13_producers_passed": true,
+    "recovery_candidate": "/home/nkoenig/work/gazebo/rust/gz-sim-r15-deadline-closeout-20261217"
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
