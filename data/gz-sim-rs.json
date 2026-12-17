@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T09:19:24Z",
+  "updated_at": "2026-12-17T12:44:31.198979+00:00",
   "state": "active",
-  "summary": "R15 local checks passed on its original source. Main 1.4.0 integration and cache fixes are Source-reviewed; combined verification is blocked on safe storage capacity. R15 is not shipped.",
+  "summary": "R15 Main 1.4.0 integration is Source-reviewed. Storage is available, prior executables are archived, and combined normal verification is running. Hosted CI and final audit remain pending; R15 is not shipped.",
   "active": [
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "Integrated on Main 3ec266af with independent Source review. Original 5b488b68 normal (12m37s) and local DATA (47s) remain preserved. Combined normal, hosted CI and final audit have not started: storage admission and preservation of prior executables are unresolved."
+      "detail": "Reviewed integrated tree 437d5a4e is in normal verification after preserving all 815 prior qualified executables. Owner freed storage. Original passes remain preserved; current hosted CI and final audit follow successful combined checks."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
@@ -1131,13 +1131,11 @@
     }
   ],
   "remaining": [
-    "Provide safe storage capacity and preserve original R15 executables, then complete combined-source qualification, hosted CI, final audit and publication.",
+    "Complete the active combined-source verification, then hosted CI, independent final audit and qualified publication.",
     "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
-  "blockers": [
-    "Available SSD space is about 10 GiB, below the 14 GiB normal-start requirement; additional preservation capacity is also needed. The bounded search found no safe multi-GiB disposable artifacts. No tests or CI are running."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
@@ -3844,17 +3842,20 @@
   ],
   "current_work": {
     "phase": "R15",
-    "state": "blocked_storage_admission",
+    "state": "normal_verification_active",
     "source_parent": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44",
     "source_review": "clear",
     "normal_passed": false,
-    "checks_started": false,
+    "checks_started": true,
     "hosted_started": false,
     "accepted": false,
     "owner_closeout_authorized": true,
     "timing_decision_pending": false,
     "prior_qualified_commit": "5b488b68d57e54d035fbd4cbe2f42f7beb225f82",
-    "prior_passes_preserved": true
+    "prior_passes_preserved": true,
+    "source_tree": "437d5a4eb041fba0008bc51e745725f65d6c903a",
+    "prior_executables_preserved": true,
+    "resume_window_seconds": 2699
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -4283,7 +4284,7 @@
   },
   "current_R15_selection": {
     "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "state": "blocked_storage_admission",
+    "state": "normal_verification_active",
     "checks_run": true,
     "accepted": false,
     "integration_base": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44"
