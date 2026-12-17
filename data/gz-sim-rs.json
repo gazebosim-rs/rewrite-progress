@@ -1110,18 +1110,25 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T02:28:52.831284+00:00",
+  "updated_at": "2026-12-17T03:26:59.273995+00:00",
   "state": "active",
-  "summary": "R14 installed synchronized RGBD and colored point clouds are accepted on exact Main after authenticated reuse of passed checks. All failed attempts remain preserved. Earlier physics support continues separately; no R15 was started.",
+  "summary": "R14 is accepted. R15 adds one ideal Rapier hinge reaction sensor with actual solver force/torque recording and canonical wire delivery; implementation and independent Source review are in progress.",
   "active": [
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
       "title": "Earlier sustained foot support",
       "detail": "Local physics comparison complete. Two of 735 observed landings improved across 92 courses. Both versions lost balance on 15014 and both handed off to recovery on 17016. PR 41 is running strict workspace coverage and hosted CI."
+    },
+    {
+      "id": "R15",
+      "title": "Measured hinge force and torque",
+      "detail": "Implementing optional full-step solver reaction recording, ideal joint-sensor loading and canonical Wrench publication. One unactuated world hinge; no general arm/contact/noise claim. Tests run after the complete Source batch and independent review."
     }
   ],
   "remaining": [
-    "Earlier sustained foot support work continues separately. R14 is complete and starts no R15, tag or new 2.0 release."
+    "Complete R15 implementation, numerical and wire/lifecycle regressions, documentation and independent Source review.",
+    "Run one consolidated final verification cycle below45minutes, reusing only unchanged passing evidence.",
+    "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
@@ -4423,5 +4430,11 @@
     "whole_fresh_run_claimed": false,
     "affected_window_scope": "Affected official audit and Main; prior passed checks reused",
     "affected_window_terminal_sha256": "4b8271b40ca44846dbb816bae3b5f8c64452339295a5fa36aa3012416627a20e"
+  },
+  "current_R15_selection": {
+    "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+    "state": "implementation_and_independent_source_review",
+    "checks_run": false,
+    "accepted": false
   }
 }
