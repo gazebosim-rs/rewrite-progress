@@ -1115,8 +1115,8 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T14:15:44.101026+00:00",
-  "state": "blocked",
+  "updated_at": "2026-12-17T15:32:44Z",
+  "state": "active",
   "summary": "R15 local qualification and audit passed. Hosted CI was cancelled within the owner window after a provisioning failure and a confirmed cache miss. R15 is not shipped; Main remains unchanged.",
   "active": [
     {
@@ -1132,7 +1132,7 @@
     {
       "id": "PHYSICS-LIGHT-FOOT-RETURN",
       "title": "Weight acceptance on lighter foot returns",
-      "detail": "A partially loaded left foot now sustains weight in 85 ms versus 87 ms in 1.4.0. Both feet slide less over the full native walk. Qualifying the frozen Rust motor on the existing terrain cohort and fresh seeds 26001\u201326032, with complete foot-by-foot impulse and sliding checks."
+      "detail": "Complete on physics/lighter-foot-support at c6b07085. Terminal support 87 to 85 ms with equal peak landing impact; 196/198 eight-step walks, matching falls, and all sixteen additional moving terrains tie 1.4.0. Local coverage passed. Two hosted attempts timed out on Ubuntu provisioning; run 50081279667 passed twelve of thirteen producers, including renderer aggregation. Main promotion awaits a complete hosted run."
     }
   ],
   "remaining": [
