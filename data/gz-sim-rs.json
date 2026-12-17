@@ -1105,14 +1105,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-16T23:47:03.807584+00:00",
+  "updated_at": "2026-12-17T00:23:59.489788+00:00",
   "state": "active",
-  "summary": "R14 product checks and all 13 CI producer jobs passed. Two finalizers failed downloading coverage artifacts. A reviewed correction is running focused tooling checks before reusing those producers; R14 is not yet accepted.",
+  "summary": "R14 provisioning and artifact transfers are fixed. Coverage aggregation exposed one missing executed test binary. The correction will refresh only its renderer shard and reuse the other twelve producers. R14 is not yet accepted.",
   "active": [
     {
       "id": "R14",
-      "title": "Finish coverage artifact recovery",
-      "detail": "The provisioning timeout is fixed. Local normal checks passed in 19m35s and installed application/browser checks in 4m25s. Recovery preserves those results, reruns affected tooling, and requires both coverage finalizers plus independent audits before publication."
+      "title": "Finish exact coverage object recovery",
+      "detail": "All original test jobs passed. Independent comparison found one GPU-test execution without its exact retained binary. The correction retains runtime binaries per shard and refreshes only core renderer shard 3. Local, headless, package and browser results remain reusable."
     },
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
@@ -1121,12 +1121,12 @@
     }
   ],
   "remaining": [
-    "Complete the focused tooling hook and both authenticated CI recovery finalizers; preserve all 13 original producer passes.",
-    "Complete independent local and official audits, including coverage against accepted Main 66a10041.",
-    "Publish only after exact Main qualification; preserve the original failed runs and reused component identities."
+    "Review the correction and run the affected tooling checks plus one renderer shard; reuse the twelve unchanged producers.",
+    "Complete both coverage finalizers and independent local/official audits against accepted Main 66a10041.",
+    "Publish only after exact Main qualification; preserve all failed runs and original component identities."
   ],
   "blockers": [
-    "Both CI finalizers must complete coverage artifact transfer and aggregation; independent audits and exact Main qualification remain required."
+    "One renderer shard must retain its actual executed binary, followed by successful coverage aggregation, independent audits and exact Main qualification."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1143,9 +1143,9 @@
     },
     "ci": {
       "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49924361186"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49936313680"
     },
-    "note": "Normal verification passed in 19m35s; independent local audit in 52s; installed application and browser course in 4m25s. All thirteen producer jobs passed. Both finalizers failed downloading the 3.54 GB renderer artifact. R14 is not yet accepted.",
+    "note": "Retained normal checks passed in 19m35s, local audit in 52s, and installed application/browser course in 4m25s. The latest affected hook took 57s. Artifact transfer now completes; aggregation rejects differing test-binary hashes. One missing runtime binary requires a single shard refresh. R14 remains unaccepted.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/1c3a5564df3aa042ec684b8326e0446e12a13d03"
   },
   "R2_R9_acceptance": {
