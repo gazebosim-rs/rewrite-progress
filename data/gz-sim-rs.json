@@ -1115,7 +1115,7 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T12:44:31.198979+00:00",
+  "updated_at": "2026-12-17T13:07:21Z",
   "state": "active",
   "summary": "R15 Main 1.4.0 integration is Source-reviewed. Storage is available, prior executables are archived, and combined normal verification is running. Hosted CI and final audit remain pending; R15 is not shipped.",
   "active": [
@@ -1128,6 +1128,11 @@
       "id": "PHYSICS-REPEATED-SUPPORT",
       "title": "Weight acceptance after repeated bounces",
       "detail": "Local physics and replay verified at b5d35314. The right foot takes weight 5 ms sooner, with no higher impact or loaded sliding on either foot over 165 completed courses. Local strict coverage passed. Main promotion is blocked by hosted Ubuntu dependency setup timeouts in three runs, most recently Actions 50013488261."
+    },
+    {
+      "id": "PHYSICS-LIGHT-FOOT-RETURN",
+      "title": "Weight acceptance on lighter foot returns",
+      "detail": "A partially loaded left foot now sustains weight in 85 ms versus 87 ms in 1.4.0. Both feet slide less over the full native walk. Qualifying the frozen Rust motor on the existing terrain cohort and fresh seeds 26001\u201326032, with complete foot-by-foot impulse and sliding checks."
     }
   ],
   "remaining": [
