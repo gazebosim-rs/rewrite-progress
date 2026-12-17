@@ -1120,10 +1120,15 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T18:07:09.184752+00:00",
+  "updated_at": "2026-12-17T18:35:04.386710+00:00",
   "state": "active",
-  "summary": "R15 is accepted on Main: ideal world-hinge force/torque sensor, strict coverage and independent audits passed. Full review CI44m22; Main reused all15 jobs in40s.",
+  "summary": "R15 is shipped on Main e86a2836. R16 extends ideal force/torque sensing to one world-fixed joint; implementation and review preparation are active.",
   "active": [
+    {
+      "id": "R16",
+      "title": "R16: fixed-joint force/torque sensor",
+      "detail": "One world-mounted fixed Rapier impulse joint; measured six-axis reaction with retained demand, frame and canonical Wrench lifecycle. Physics and Scene/wire regressions proceed in parallel. One consolidated verification cycle follows complete implementation and independent review."
+    },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
       "title": "Weight acceptance after repeated bounces",
@@ -1136,7 +1141,7 @@
     }
   ],
   "remaining": [
-    "Broader force/torque configurations and any new distribution require their own bounded scope and qualification.",
+    "Complete and independently review R16, then run one consolidated required cycle using warm caches and retained valid evidence.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
@@ -4593,5 +4598,14 @@
     "local_and_hosted_work_seconds": 2640,
     "nested_deadline_renewal": false,
     "historical_results_unchanged": true
+  },
+  "current_R16_selection": {
+    "state": "implementation",
+    "accepted": false,
+    "checks_run": false,
+    "base_commit": "e86a2836e49941384ee6b662877c937a904fd9ec",
+    "contract": "docs/R16_FIXED_FORCE_TORQUE.md",
+    "verification_goal_seconds": 2700,
+    "aggregate_stop_deadline": null
   }
 }
