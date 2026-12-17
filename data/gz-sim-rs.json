@@ -1110,19 +1110,19 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T04:15:53.139101+00:00",
+  "updated_at": "2026-12-17T04:34:27Z",
   "state": "active",
   "summary": "R14 is accepted. R15\u2019s first verification cycle failed after 27m37s on two Scene regressions. Both fixes are Source-reviewed; corrected qualification is running. R15 remains unaccepted.",
   "active": [
     {
-      "id": "PHYSICS-EARLIER-SUPPORT",
-      "title": "Earlier sustained foot support",
-      "detail": "Local physics comparison complete. Two of 735 observed landings improved across 92 courses. Both versions lost balance on 15014 and both handed off to recovery on 17016. PR 41 is running strict workspace coverage and hosted CI."
-    },
-    {
       "id": "R15",
       "title": "Measured hinge force and torque",
       "detail": "The complete ideal hinge sensor implementation is Source-reviewed. Two Scene failures are corrected together; a separate bounded verification attempt is active. Prior failures and cumulative timing remain recorded."
+    },
+    {
+      "id": "PHYSICS-EARLIER-SUPPORT",
+      "title": "Earlier sustained foot support",
+      "detail": "Gazebo Rust 1.4.0 is public. The Linux download reproduced the matched 105 ms support onset, reduced sliding and the unseen-course replay in clean offline Ubuntu. Main integration PR 43 retains the RGBD port and passed local strict coverage; hosted checks are running."
     }
   ],
   "remaining": [
