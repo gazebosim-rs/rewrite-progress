@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T16:44:24.923449+00:00",
+  "updated_at": "2026-12-17T16:57:45.733247+00:00",
   "state": "active",
-  "summary": "R15 local checks passed; fixing hosted shard binary retention after aggregation rejected missing execution evidence. No acceptance yet.",
+  "summary": "R15 corrected shard retention is reviewed; local checks passed in88s and audit in3.3s. Cached full hosted qualification50106984800 is running.",
   "active": [
     {
       "id": "R15",
-      "title": "R15 force/torque: fix hosted aggregation",
-      "detail": "All13 prior producer jobs passed. Recovery50102340445 failed because independently built shard CLI binaries differed and follower bundles omitted their executed child binaries. Correct retention/aggregation, review, then fresh affected hosted qualification and final audit. Local9dd checks retained; no45min hardstop."
+      "title": "R15 force/torque: hosted qualification",
+      "detail": "e86a2836 retains actual CLI children and distinct split-test binaries. Independent Source review, normal87.53s and localDATA3.34s passed. CI50106984800 uses the existing reviewbranch caches. Prior failed aggregation remains failed; officialaudit andMainpublication pending."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
