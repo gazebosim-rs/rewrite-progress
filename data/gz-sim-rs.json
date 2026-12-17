@@ -1115,14 +1115,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T16:34:20.363058+00:00",
+  "updated_at": "2026-12-17T16:44:24.923449+00:00",
   "state": "active",
-  "summary": "R15 deadline correction passed local checks and audit. Hosted recovery is running two aggregators and fresh tooling checks, reusing all 13 successful test jobs.",
+  "summary": "R15 local checks passed; fixing hosted shard binary retention after aggregation rejected missing execution evidence. No acceptance yet.",
   "active": [
     {
       "id": "R15",
-      "title": "Measured hinge force and torque",
-      "detail": "Commit 655280a8 passed the normal hook in 88s and local audit in 3.4s. Recovery CI50102340445 authenticates all 13 successful jobs from CI50090190719; only two aggregators and fresh tooling checks run. Final hosted audit and Main publication remain pending."
+      "title": "R15 force/torque: fix hosted aggregation",
+      "detail": "All13 prior producer jobs passed. Recovery50102340445 failed because independently built shard CLI binaries differed and follower bundles omitted their executed child binaries. Correct retention/aggregation, review, then fresh affected hosted qualification and final audit. Local9dd checks retained; no45min hardstop."
     },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
