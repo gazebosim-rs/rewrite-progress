@@ -1073,6 +1073,11 @@
       "title": "Published Gazebo Rust 1.4.0 for local physics. Verified the public Linux download offline and integrated with the RGBD port on Main. On the matched landing weight arrived 2 ms sooner with 1.81 mm less sliding and no higher impact across either footfall.",
       "commit": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44"
+    },
+    {
+      "title": "R15 ideal world-hinge force/torque sensor and exact coverage-object retention",
+      "commit": "e86a2836e49941384ee6b662877c937a904fd9ec",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/e86a2836e49941384ee6b662877c937a904fd9ec"
     }
   ],
   "plan_status": {
@@ -1115,15 +1120,10 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T16:57:45.733247+00:00",
+  "updated_at": "2026-12-17T18:07:09.184752+00:00",
   "state": "active",
-  "summary": "R15 corrected shard retention is reviewed; local checks passed in88s and audit in3.3s. Cached full hosted qualification50106984800 is running.",
+  "summary": "R15 is accepted on Main: ideal world-hinge force/torque sensor, strict coverage and independent audits passed. Full review CI44m22; Main reused all15 jobs in40s.",
   "active": [
-    {
-      "id": "R15",
-      "title": "R15 force/torque: hosted qualification",
-      "detail": "e86a2836 retains actual CLI children and distinct split-test binaries. Independent Source review, normal87.53s and localDATA3.34s passed. CI50106984800 uses the existing reviewbranch caches. Prior failed aggregation remains failed; officialaudit andMainpublication pending."
-    },
     {
       "id": "PHYSICS-REPEATED-SUPPORT",
       "title": "Weight acceptance after repeated bounces",
@@ -1136,14 +1136,13 @@
     }
   ],
   "remaining": [
-    "Finish reviewed deadline-policy correction, reuse all successful producers, complete both coverage aggregators and independent audit, then publish R15.",
-    "Publish only qualified R15 code; no new package or release tag is selected.",
+    "Broader force/torque configurations and any new distribution require their own bounded scope and qualification.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
+    "revision": "e86a2836e49941384ee6b662877c937a904fd9ec",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1156,10 +1155,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/49958762677"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50121598365"
     },
-    "note": "R14 is accepted on exact Main 32ac13ca. Main CI run 49958762677 passed in 61s with all 15 explicit reuse messages and no workload replay. Official DATA took 162.25s with five byte-exact RAW comparisons and three strict profiles plus accepted Main coverage. The affected official/Main window completed in 27m11s using passed checks. Original local, package and browser identities are retained; all five failed readers and prior failed windows remain failed. No fresh full run under 45 minutes is claimed.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/32ac13ca92269147c12e8c3bc238dbac20c7f63d"
+    "note": "R15 exact Main e86a2836 accepted. Normal87.53s, local audit3.34s, full review CI50106984800 all15 passed in44m22; collector8m44 and official audit5m01 with five byte-exact RAW comparisons. Main CI50121598365 passed40s, all15 explicit reuse/no workload replay. Current continuation about2h32 including fixes/retries; complete closeout exceeded45min goal. Earlier failures retained. Source-only; R14 package/browser proof keeps its original identity.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/e86a2836e49941384ee6b662877c937a904fd9ec"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -4383,10 +4382,18 @@
   },
   "current_R15_selection": {
     "base_commit": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
-    "state": "hosted_ci_running_goal_closeout",
+    "state": "accepted_on_main",
     "checks_run": true,
-    "accepted": false,
-    "integration_base": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44"
+    "accepted": true,
+    "integration_base": "3ec266af124ecd5b2a4d2ca39d0f8b3144d31e44",
+    "commit": "e86a2836e49941384ee6b662877c937a904fd9ec",
+    "tree": "511e36351b9c06d28cc57593027f4c2c94655aae",
+    "review_ci": 50106984800,
+    "main_ci": 50121598365,
+    "verification_goal_seconds": 2700,
+    "aggregate_stop_deadline": null,
+    "source_only": true,
+    "official_audit_sha256": "c3403d5325bbd7f3ca1c922547bfe12c4882c79c21b96054e9c5013334177c53"
   },
   "previous_R14_current_work": {
     "state": "R14_complete_no_next_phase_started",
