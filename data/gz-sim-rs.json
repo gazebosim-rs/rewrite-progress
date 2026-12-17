@@ -1110,9 +1110,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T03:59:16.582248+00:00",
+  "updated_at": "2026-12-17T04:15:53.139101+00:00",
   "state": "active",
-  "summary": "R14 is accepted. R15 implementation and independent Source review are complete; consolidated verification is running after three corrected compile/environment failures. No R15 acceptance is claimed.",
+  "summary": "R14 is accepted. R15\u2019s first verification cycle failed after 27m37s on two Scene regressions. Both fixes are Source-reviewed; corrected qualification is running. R15 remains unaccepted.",
   "active": [
     {
       "id": "PHYSICS-EARLIER-SUPPORT",
@@ -1122,11 +1122,11 @@
     {
       "id": "R15",
       "title": "Measured hinge force and torque",
-      "detail": "Ideal Rapier hinge reaction sensing and canonical Wrench delivery are implemented and Source-reviewed. Fresh normal verification is running; earlier compile/API/test-helper and executable-permission failures remain recorded."
+      "detail": "The complete ideal hinge sensor implementation is Source-reviewed. Two Scene failures are corrected together; a separate bounded verification attempt is active. Prior failures and cumulative timing remain recorded."
     }
   ],
   "remaining": [
-    "Complete R15 normal verification, strict coverage, exact hosted CI and independent audits within the original shared deadline.",
+    "Complete corrected R15 normal verification, strict coverage, exact hosted CI and independent audits within its shared deadline.",
     "Publish only qualified R15 code; no new package or release tag is selected.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
@@ -3838,14 +3838,17 @@
   "current_work": {
     "phase": "R15",
     "state": "verification_in_progress",
-    "source_tree": "6802a7f744e2ee85ef33ca0246e8835b8019f65a",
+    "source_tree": "30a10b695b373da1ef4714061bb550acb34b831d",
     "source_parent": "32ac13ca92269147c12e8c3bc238dbac20c7f63d",
     "source_review": "clear",
     "normal_passed": false,
     "hosted_started": false,
     "accepted": false,
-    "failed_attempts": 3,
-    "deadline_renewed": false
+    "failed_attempts": 4,
+    "deadline_renewed": false,
+    "prior_cycle_failed": true,
+    "prior_verification_seconds": 1657.2233154140413,
+    "current_attempt": "corrected_source"
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
