@@ -4,6 +4,10 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R17: measured-cost verification workload balancing",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/6e47c5eb63c22a423121337328340fa503084b56"
+    },
+    {
       "title": "Native-compatible runtime IMU rate control, bounded one-way services and real C++ reset clients",
       "commit": "a8b80129071039568471efb9e9a56edd02b8effb",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a8b80129071039568471efb9e9a56edd02b8effb"
@@ -1140,14 +1144,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-21T17:33:41Z",
+  "updated_at": "2026-12-21T18:21:25.867810+00:00",
   "state": "active",
-  "summary": "R17 checked commit6e47c5eb is on Main. Local, review CI and independent audits passed. Main downstream passed; simulator repeated work after its reuse lookup omitted the successful review dispatch.",
+  "summary": "R17 accepted on Main6e47c5eb. Measured-cost shard balancing retained all gates. Local13m45; warm CI45m37. Total194.5min plus initial inspection, including a failed cold run and unnecessary Main rerun. R18 fixes reuse discovery.",
   "active": [
     {
-      "id": "R17",
-      "title": "R17: balance verification workloads",
-      "detail": "Normal13m45; review CI45m37; collection9m39; final audit4m45. Slowest producer21m37 vs34m15 inR16. Main50856323950 is running after a documented API discovery miss; no duplicate manual run. Original failed cold-cache CI retained."
+      "id": "R18",
+      "title": "R18: reliable exact-commit CI reuse discovery",
+      "detail": "Selected next: bounded repository exact-SHA discovery, strict existing review/job/artifact proof, mixed-list regressions and stale testing-guide correction. The filtered workflow endpoint omitted a valid review dispatch; Main repeated all gates. No R18 verification or acceptance claimed."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1156,13 +1160,13 @@
     }
   ],
   "remaining": [
-    "Finish existing Main simulator50856323950 and final closeout. Next bounded fix: robust exact-SHA review-run discovery with unchanged proof gates.",
+    "Complete R18 source batch and independent review, then one consolidated required cycle; confirm actual Main reuse and report full elapsed time.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "618137ee58c2e8ed1bf24fae7bb1932ced26acb0",
+    "revision": "6e47c5eb63c22a423121337328340fa503084b56",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1175,10 +1179,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50826656213"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50856323950"
     },
-    "note": "R17 exact6e47c5eb review50843603252 and independent local/official audits passed. Main downstream4jobs passed; simulator confirmation pending after reuse discovery miss. All original failed attempts preserved; no tests or coverage gates removed.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/618137ee58c2e8ed1bf24fae7bb1932ced26acb0"
+    "note": "R17 normal/strict coverage, exact review CI, independent local/official audits, Main15jobs and downstream4jobs passed. Warm slowest producer21m37 vsR16 34m15; full45-minute goal not met. Main reran59m52 after reuse discovery miss, all13 producer caches missed. Failed cold review and admission failure retained; no gate weakened. Recorded total194.5min plus initial inspection.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/6e47c5eb63c22a423121337328340fa503084b56"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
