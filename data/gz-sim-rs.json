@@ -1093,6 +1093,11 @@
       "title": "Earlier terminal support after a partially loaded foot catch",
       "commit": "c6b070858eac6a285c5280c0c70d1765f06632b0",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/c6b070858eac6a285c5280c0c70d1765f06632b0"
+    },
+    {
+      "title": "Ideal demand-activated six-axis world-fixed reaction sensing with wire regressions and exact reviewed qualification",
+      "commit": "618137ee58c2e8ed1bf24fae7bb1932ced26acb0",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/618137ee58c2e8ed1bf24fae7bb1932ced26acb0"
     }
   ],
   "plan_status": {
@@ -1135,14 +1140,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-21T14:34:22.742067+00:00",
+  "updated_at": "2026-12-21T14:55:54.276481+00:00",
   "state": "active",
-  "summary": "R16 local verification and exact hosted CI passed. Simulator47m10, downstream3m20; artifact collection and final independent audit precede Main publication.",
+  "summary": "R16 accepted and shipped on Main618137ee. Local22m26, reviewCI47m10, finalaudit5m02; Main reused all15 simulator checks in40s. R17 verification workload balancing is selected next.",
   "active": [
     {
-      "id": "R16",
-      "title": "R16: fixed-joint force/torque sensor",
-      "detail": "Exact618137ee: normal22m26 and local audit47s passed; simulator50814267426 all15 passed47m10 and downstream50814267585 all4 passed3m20. Collecting exact coverage artifacts for final audit. Earlier failed runs remain failed; R16 is not accepted yet."
+      "id": "R17",
+      "title": "R17: balance verification workloads",
+      "detail": "Selected next: spread shard-zero auxiliary qualifications across existing shards and balance measured costs. Preserve every test, trajectory, strict coverage and provenance check. R16 timing baseline: longest pressure case10m53; longest producer34m15; aggregation and artifact transfer remain material. Implementation has not started."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1151,13 +1156,13 @@
     }
   ],
   "remaining": [
-    "Complete and independently review R16, then run one consolidated required cycle using warm caches and retained valid evidence.",
+    "Implement and independently review bounded R17 verification scheduling; run one consolidated cycle and compare real elapsed time.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "e86a2836e49941384ee6b662877c937a904fd9ec",
+    "revision": "618137ee58c2e8ed1bf24fae7bb1932ced26acb0",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1170,10 +1175,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50121598365"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50826656213"
     },
-    "note": "R15 exact Main e86a2836 accepted. Normal87.53s, local audit3.34s, full review CI50106984800 all15 passed in44m22; collector8m44 and official audit5m01 with five byte-exact RAW comparisons. Main CI50121598365 passed40s, all15 explicit reuse/no workload replay. Current continuation about2h32 including fixes/retries; complete closeout exceeded45min goal. Earlier failures retained. Source-only; R14 package/browser proof keeps its original identity.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/e86a2836e49941384ee6b662877c937a904fd9ec"
+    "note": "R16 accepted at exact618137ee. Normal/strict coverage22m26; local audit47s; review CI15/15 passed47m10 and downstream4/4 passed3m20. Collection8m28; official audit5m02 with five byte-exact RAW comparisons. Main15/15 reused40s, downstream4/4 passed3m42. This continuation~102min; previous attempt and inactive gap excluded. Failed historical runs retained. No new package/tag; Fuel and live demo preserved.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/618137ee58c2e8ed1bf24fae7bb1932ced26acb0"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -4610,8 +4615,8 @@
     "historical_results_unchanged": true
   },
   "current_R16_selection": {
-    "state": "hosted_passed_audit_pending",
-    "accepted": false,
+    "state": "accepted",
+    "accepted": true,
     "checks_run": true,
     "base_commit": "993aa9fb924fd8ffe25a4d09549db621e628527c",
     "commit": "618137ee58c2e8ed1bf24fae7bb1932ced26acb0",
@@ -4623,6 +4628,78 @@
     "simulator_run": 50814267426,
     "simulator_seconds": 2830,
     "downstream_run": 50814267585,
-    "downstream_seconds": 200
+    "downstream_seconds": 200,
+    "acceptance_record_sha256": "5b8de26dd930b0b2de85cc4f2479d81c310d108e54ada309cfce9c28cc723928"
+  },
+  "R16_acceptance": {
+    "phase": "R16",
+    "state": "ACCEPTED_AND_PUBLISHED",
+    "accepted": true,
+    "accepted_at": "2026-12-21T14:55:30.838115+00:00",
+    "commit": "618137ee58c2e8ed1bf24fae7bb1932ced26acb0",
+    "tree": "d529478b2cdef19f57eb395a3251b0684723ad6a",
+    "parent": "993aa9fb924fd8ffe25a4d09549db621e628527c",
+    "scope": "Ideal demand-activated six-axis world-fixed impulse-joint reaction sensing",
+    "independent_Source_review": "clear",
+    "independent_local_official_publication_adoption": "clear",
+    "evidence": {
+      "prepared/final-hook-result.json": "7c7c81b559cd23c17196a07033d48ca75d50bd177d38647cb4bf9fcc56f4e228",
+      "local-audit-controller-message-result.json": "e6b96d59ec24480380caa1a123cdbc2ae6fc6659208fbde4d9511d4daabf6116",
+      "local-audit-controller-message-result-retry1.json": "ac7f05e99faa2e9f2f89ea13450ea052ede4611f46aa55592c02589224e29087",
+      "hosted-completed.json": "1957c812fd265f926596971a08fdb5f32b4456b8cf75d7eccedc77f5ae7a6289",
+      "downstream-completed.json": "5136ec5ea38966d5d1cb214394a95352f9ccc29c6e5c124ceeb0b92255c8256a",
+      "hosted-50814267426-attempt1/collection.json": "622d82a3e4e7baec3b02393105105021696c7e53964e9db819bdf1b2f6bfd523",
+      "official-audit-workspace-metadata-result.json": "f195ed60614c72bad913be010872d23f879fe186d479f43b1eb08dc9ee1bc84e",
+      "main-publication.json": "d6350270589590f6105761fc6b13b3e8d0782355236439d153d9f2bde6e1b174",
+      "main-simulator-completed.json": "42ef5d850221f6ec2150d7c56abfedbdeaff2359abfeac535707792705ec2e9b",
+      "main-reuse-confirmed.json": "e5dea9bb2abda44670fa970775b73e472a1cd8c34b72ccbc418a6d7393d67899",
+      "main-downstream-completed.json": "f5924a0d2d6bf68af4d7ac6c767d87a8d8a5ea851ba05ccf3dd2c6ba826de92e"
+    },
+    "timing": {
+      "continuation_started": "2026-12-21T13:13:11.862546+00:00",
+      "continuation_elapsed_seconds": 6139.0509627899155,
+      "normal_seconds": 1346.3922791969962,
+      "failed_local_caller_seconds": 7.177119316067547,
+      "local_audit_seconds": 46.72312880074605,
+      "review_simulator_job_span_seconds": 2830,
+      "review_downstream_job_span_seconds": 200,
+      "collection_seconds": 508.2169184028171,
+      "official_audit_seconds": 301.95082055730745,
+      "main_simulator_job_span_seconds": 40,
+      "main_downstream_job_span_seconds": 222,
+      "stages_overlap_do_not_sum": true,
+      "earlier_attempt_and_inactive_gap_excluded_from_continuation": true,
+      "original_phase_started": "2026-12-17T18:33:22.354631Z",
+      "calendar_elapsed_since_original_phase_seconds": 332528.483484
+    },
+    "main_simulator_explicit_reuse_jobs": 15,
+    "main_downstream_success_jobs": 4,
+    "normal_tests_replayed": false,
+    "original_failed_attempts_preserved": true,
+    "new_tag_or_package": false,
+    "persistent_demo": "preserved",
+    "Fuel": "preserved",
+    "next_bounded_scope": {
+      "id": "R17",
+      "title": "Balance verification shard workloads",
+      "scope": "Distribute leader-only auxiliary qualifications across existing shards using measured durations; preserve all tests, physical trajectories, strict coverage and provenance joins.",
+      "dependencies": [
+        "Accepted R16 exact Main",
+        "Retained timing evidence"
+      ],
+      "acceptance": "Independent Source review then one consolidated verification cycle; identical complete disjoint test roster and strict coverage, all hosted/audit gates; compare actual critical path and cache hits against R16.",
+      "next_safe_action": "Inspect maintained shard assignment and finalizer role contracts before changing Source."
+    }
+  },
+  "current_R17_selection": {
+    "id": "R17",
+    "title": "Balance verification shard workloads",
+    "scope": "Distribute leader-only auxiliary qualifications across existing shards using measured durations; preserve all tests, physical trajectories, strict coverage and provenance joins.",
+    "dependencies": [
+      "Accepted R16 exact Main",
+      "Retained timing evidence"
+    ],
+    "acceptance": "Independent Source review then one consolidated verification cycle; identical complete disjoint test roster and strict coverage, all hosted/audit gates; compare actual critical path and cache hits against R16.",
+    "next_safe_action": "Inspect maintained shard assignment and finalizer role contracts before changing Source."
   }
 }
