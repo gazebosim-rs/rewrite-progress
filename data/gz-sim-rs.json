@@ -1140,14 +1140,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-21T14:55:54.276481+00:00",
+  "updated_at": "2026-12-21T15:13:11.238981+00:00",
   "state": "active",
-  "summary": "R16 accepted and shipped on Main618137ee. Local22m26, reviewCI47m10, finalaudit5m02; Main reused all15 simulator checks in40s. R17 verification workload balancing is selected next.",
+  "summary": "R16 is accepted on Main618137ee. R17 is implementing deterministic workload balancing across four existing CI shards, preserving all tests and evidence. Baseline: slowest producer34m15, complete reviewCI47m10.",
   "active": [
     {
       "id": "R17",
       "title": "R17: balance verification workloads",
-      "detail": "Selected next: spread shard-zero auxiliary qualifications across existing shards and balance measured costs. Preserve every test, trajectory, strict coverage and provenance check. R16 timing baseline: longest pressure case10m53; longest producer34m15; aggregation and artifact transfer remain material. Implementation has not started."
+      "detail": "Implementation and regression Source are ready for independent review. Use retained unit costs to balance complete test rosters; reserve capacity for unchanged shard-zero auxiliary work. Preserve all tests, strict coverage and object/RAW provenance. No R17 checks have run."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1156,7 +1156,7 @@
     }
   ],
   "remaining": [
-    "Implement and independently review bounded R17 verification scheduling; run one consolidated cycle and compare real elapsed time.",
+    "Complete R17 independent Source review, one consolidated required cycle, final audits and normal publication; report actual elapsed comparison.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
