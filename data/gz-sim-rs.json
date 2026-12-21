@@ -1135,14 +1135,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-21T13:20:19Z",
+  "updated_at": "2026-12-21T13:45:33.253412+00:00",
   "state": "active",
-  "summary": "R16 is integrated and reviewed on current Main2.0.0. Combined qualification is next; the earlier hosted renderer timeout remains failed.",
+  "summary": "R16 combined normal and strict coverage passed in22m26s on Main2.0.0. Local audit passed47s after an isolated caller fix; hosted qualification is next.",
   "active": [
     {
       "id": "R16",
       "title": "R16: fixed-joint force/torque sensor",
-      "detail": "Resumed on current Main993aa9fb, preserving2.0.0 and embedding/descriptor changes. Integration and added PluginClaims regression are independently reviewed. Combined staged treed529478b awaits one final verification cycle; old local passes and failed hosted timeout stay at their original identity."
+      "detail": "Integrated618137ee passed one combined normal cycle:4517 headless and3911 renderer tests, Python660. Local audit47s/four byte-exact RAW comparisons; original7s audit path failure preserved. Exact simulator and downstream CI plus final audit remain before Main publication."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -4610,10 +4610,13 @@
     "historical_results_unchanged": true
   },
   "current_R16_selection": {
-    "state": "implementation",
+    "state": "local_qualified",
     "accepted": false,
-    "checks_run": false,
-    "base_commit": "e86a2836e49941384ee6b662877c937a904fd9ec",
+    "checks_run": true,
+    "base_commit": "993aa9fb924fd8ffe25a4d09549db621e628527c",
+    "commit": "618137ee58c2e8ed1bf24fae7bb1932ced26acb0",
+    "normal_seconds": 1346.3922791969962,
+    "local_audit_seconds": 46.72312880074605,
     "contract": "docs/R16_FIXED_FORCE_TORQUE.md",
     "verification_goal_seconds": 2700,
     "aggregate_stop_deadline": null
