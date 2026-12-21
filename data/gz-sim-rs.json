@@ -1135,14 +1135,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-21T13:45:33.253412+00:00",
+  "updated_at": "2026-12-21T14:34:22.742067+00:00",
   "state": "active",
-  "summary": "R16 combined normal and strict coverage passed in22m26s on Main2.0.0. Local audit passed47s after an isolated caller fix; hosted qualification is next.",
+  "summary": "R16 local verification and exact hosted CI passed. Simulator47m10, downstream3m20; artifact collection and final independent audit precede Main publication.",
   "active": [
     {
       "id": "R16",
       "title": "R16: fixed-joint force/torque sensor",
-      "detail": "Integrated618137ee passed one combined normal cycle:4517 headless and3911 renderer tests, Python660. Local audit47s/four byte-exact RAW comparisons; original7s audit path failure preserved. Exact simulator and downstream CI plus final audit remain before Main publication."
+      "detail": "Exact618137ee: normal22m26 and local audit47s passed; simulator50814267426 all15 passed47m10 and downstream50814267585 all4 passed3m20. Collecting exact coverage artifacts for final audit. Earlier failed runs remain failed; R16 is not accepted yet."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -4610,7 +4610,7 @@
     "historical_results_unchanged": true
   },
   "current_R16_selection": {
-    "state": "local_qualified",
+    "state": "hosted_passed_audit_pending",
     "accepted": false,
     "checks_run": true,
     "base_commit": "993aa9fb924fd8ffe25a4d09549db621e628527c",
@@ -4619,6 +4619,10 @@
     "local_audit_seconds": 46.72312880074605,
     "contract": "docs/R16_FIXED_FORCE_TORQUE.md",
     "verification_goal_seconds": 2700,
-    "aggregate_stop_deadline": null
+    "aggregate_stop_deadline": null,
+    "simulator_run": 50814267426,
+    "simulator_seconds": 2830,
+    "downstream_run": 50814267585,
+    "downstream_seconds": 200
   }
 }
