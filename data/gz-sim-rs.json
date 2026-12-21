@@ -1083,6 +1083,11 @@
       "title": "Earlier weight acceptance during a measured walking transfer",
       "commit": "bb9f52e8c555a0a1a1029d857084f794446a26c9",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/bb9f52e8c555a0a1a1029d857084f794446a26c9"
+    },
+    {
+      "title": "Earlier weight acceptance after repeated bounces",
+      "commit": "b5d35314526c0955dcbd0d485658aacac7c8e4b9",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/b5d35314526c0955dcbd0d485658aacac7c8e4b9"
     }
   ],
   "plan_status": {
@@ -1125,7 +1130,7 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-17T20:24:55Z",
+  "updated_at": "2026-12-21T13:10:55Z",
   "state": "active",
   "summary": "R16 local gates passed. One hosted renderer shard timed out; a same-source warm-cache retry follows current CI completion. R16 is not accepted.",
   "active": [
@@ -1133,11 +1138,6 @@
       "id": "R16",
       "title": "R16: fixed-joint force/torque sensor",
       "detail": "Local normal/strict coverage passed17m55s and independent audit49s at49074039. Hosted renderer shard0 exhausted its finite budget; twelve producers passed and core aggregation is finishing. Preserve this failure; next supported same-source run uses saved caches and unchanged local evidence."
-    },
-    {
-      "id": "PHYSICS-REPEATED-SUPPORT",
-      "title": "Weight acceptance after repeated bounces",
-      "detail": "Local physics and replay verified at b5d35314. The right foot takes weight 5 ms sooner, with no higher impact or loaded sliding on either foot over 165 completed courses. Local strict coverage passed. Main promotion is blocked by hosted Ubuntu dependency setup timeouts in three runs, most recently Actions 50013488261."
     },
     {
       "id": "PHYSICS-LIGHT-FOOT-RETURN",
