@@ -4,6 +4,10 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R23: nine pressure cells preserve all27 scenarios within two slots",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/4786de48b6f2be17c7b5357f210ee7eef8b25ea6"
+    },
+    {
       "title": "R22: streaming coverage-object decode; all gates passed, observed66% core decode improvement",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/85edf3b56c74d6725653427cc2779a3ac3cbbb4b"
     },
@@ -1166,14 +1170,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T07:35:11.140162+00:00",
+  "updated_at": "2026-12-22T08:30:12.417890+00:00",
   "state": "active",
-  "summary": "R23 normal checks passed13m42 and local audit48s. Hosted CI is active at4786de48. All27 pressure scenarios remain intact across nine cells and two slots. R24 follows after measured R23 acceptance.",
+  "summary": "R23 shipped at4786de48; all gates passed, Main reused all15 checks. Total76min; hosted26m51 showed no overall speedup. R24 implementation and independent review now target workload-group placement without adding resources.",
   "active": [
     {
-      "id": "R23",
-      "title": "R23: balance unchanged pressure scenarios in two slots",
-      "detail": "Whole implementation/regression/docs batch independently reviewed. Normal694Python and Rust/strict coverage passed; local raw-coverage/custody audit clear. Hosted51001438733/1 active. Next actual timing, official audit and Main reuse. Then complete R24. No checks replayed."
+      "id": "R24",
+      "title": "R24: stagger independent workload groups across existing shards",
+      "detail": "Keep auxiliary shard0 and every whole test unchanged. Apply fixed nonzero group maps after existing cost assignment. Implementation, regressions and independent review precede one consolidated cycle. Reuse warm caches; report actual timings without a promised speedup."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1182,13 +1186,13 @@
     }
   ],
   "remaining": [
-    "Complete R23 implementation/review, consolidated verification and shipment; then select and complete R24 using measured remaining work.",
+    "Complete R24 implementation/review, consolidated verification, independent audits and Main reuse/downstream shipment.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "85edf3b56c74d6725653427cc2779a3ac3cbbb4b",
+    "revision": "4786de48b6f2be17c7b5357f210ee7eef8b25ea6",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1201,10 +1205,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50996532166"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51009931529"
     },
-    "note": "R22: normal13m37, local49s, first-attempt hosted26m46, collection8m08, official5m21 passed. Python693; five byte-exact RAW groups, full custody clear. Main15jobs reused review50989180279/1 in38s; downstream4/4 in3m11. No reruns/waivers. Core decode219\u219275s, verifier435\u2192218s; download87\u2192178s regressed. Observational runner comparison. Total81min plus initial inspection; end-to-end45min goal not met.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/85edf3b56c74d6725653427cc2779a3ac3cbbb4b"
+    "note": "R23: normal13m42, local48s, hosted26m51, collection8m51, official5m21 passed. Python694; five byte-exact RAW groups and full custody clear. Main15jobs reused review51001438733/1 in38s; downstream4/4 in3m01. No reruns/waivers. Hosted was5s slower thanR22; pressure timing mixed, renderer recompilation and network varied. Total76min plus initial inspection; no overall CI speedup.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/4786de48b6f2be17c7b5357f210ee7eef8b25ea6"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
