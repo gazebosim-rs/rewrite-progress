@@ -4,6 +4,10 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R22: streaming coverage-object decode; all gates passed, observed66% core decode improvement",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/85edf3b56c74d6725653427cc2779a3ac3cbbb4b"
+    },
+    {
       "title": "R21 measured CI finalization stages; all gates passed and exact Main reuse confirmed",
       "commit": "a7cfec412961250caccdc4aa7dc31ca506b8b263",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a7cfec412961250caccdc4aa7dc31ca506b8b263"
@@ -1162,14 +1166,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T06:20:30.017232+00:00",
+  "updated_at": "2026-12-22T07:10:36.710193+00:00",
   "state": "active",
-  "summary": "R22 normal checks passed13m37s and local audit49s. Hosted CI is active at85edf3b5; its final aggregation will measure streaming speedup against R21. R21 remains accepted on Main.",
+  "summary": "R22 shipped at85edf3b5. Core object decode66% faster; hosted CI26m46, down7.3%. All gates passed with exact Main reuse. Total81min plus initial inspection. R23 pressure balancing selected, not started.",
   "active": [
     {
-      "id": "R22",
-      "title": "R22: bounded streaming of authenticated coverage objects",
-      "detail": "Reviewed bounded streaming implementation frozen. Normal693Python and retained Rust/coverage checks passed; local RAW/custody audit clear. Hosted50989180279/1 active. Next actual timing comparison, original evidence audit and Main publication/reuse. No speedup claim before measurements."
+      "id": "R23",
+      "title": "R23: balance unchanged pressure scenarios in two slots",
+      "detail": "Selected, not started. Existing pressure half-ms test636s dominates the headless producer; warm build0.59s. Split unchanged27 scenarios into9 explicit cells within the same2 slots. Preserve cold/reset equality, all assertions, token leases, RAW and custody. Measure actual savings; no promised speedup."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1178,13 +1182,13 @@
     }
   ],
   "remaining": [
-    "R22: implement and review bounded single-archive streaming, then one consolidated verification cycle with valid evidence reuse and measured timings.",
+    "R23 selected: preserve all pressure scenarios while balancing them across the existing two slots; implement/review before one consolidated verification cycle.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "a7cfec412961250caccdc4aa7dc31ca506b8b263",
+    "revision": "85edf3b56c74d6725653427cc2779a3ac3cbbb4b",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1197,10 +1201,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50975681515"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50996532166"
     },
-    "note": "R21: normal13m35, local48s, first-attempt hosted28m52, collection8m38, official5m14 passed. Python684; five byte-exact RAW groups and full custody clear. Main15jobs reused review50968726707/1 in43s; downstream4/4 in3m25. Total80min plus initial inspection. No test replay or gate waiver. Core decode219s of435s verifier dominates; one archive per profile. Instrumentation only, no speedup claim.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a7cfec412961250caccdc4aa7dc31ca506b8b263"
+    "note": "R22: normal13m37, local49s, first-attempt hosted26m46, collection8m08, official5m21 passed. Python693; five byte-exact RAW groups, full custody clear. Main15jobs reused review50989180279/1 in38s; downstream4/4 in3m11. No reruns/waivers. Core decode219\u219275s, verifier435\u2192218s; download87\u2192178s regressed. Observational runner comparison. Total81min plus initial inspection; end-to-end45min goal not met.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/85edf3b56c74d6725653427cc2779a3ac3cbbb4b"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
