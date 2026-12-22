@@ -1184,18 +1184,18 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T20:03:26.402503Z",
+  "updated_at": "2026-12-22T20:41:32.493227Z",
   "state": "active",
-  "summary": "The v2.1.0 source release is published at qualified commit 7b0e8dbe. All release checks passed; integration with current Main and R25 phase acceptance remain pending.",
+  "summary": "The v2.1.0 source release remains published at 7b0e8dbe. Full normal verification is running for the reviewed merge with current Main; R25 phase acceptance is pending.",
   "active": [
     {
       "id": "R25",
-      "title": "Published 2.1.0 source release; R25 Main integration pending",
-      "detail": "Source release: https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.1.0 at 7b0e8dbe. Normal 14m42s; all 15 CI jobs 60m35s; local/official audits and all four tag consumers passed. Recorded time to publication: 7h31m25s plus initial inspection. Prior failures preserved. Main 6e4 contains separate longer-walking work; R25 Main integration and phase acceptance remain pending."
+      "title": "R25 Main integration verification active",
+      "detail": "Combined tree b06d61fd merges release 7b0e8dbe with Main 6e4c42e0 and preserves longer-walking work. Full normal verification started at 20:40:45 UTC using warm compiler caches. A pre-test locator permission refusal was fixed without renewing the deadline. The v2.1.0 tag is unchanged; hosted checks, audits, Main publication and R25 acceptance remain pending."
     }
   ],
   "remaining": [
-    "Integrate qualified R25 with current Main while preserving its separate longer-walking work; complete the required normal gates, hosted checks and independent audits, reusing eligible unchanged evidence and compiler caches.",
+    "Complete combined-candidate verification and independent audits, promote the qualified commit normally, then confirm exact Main/downstream proof before accepting R25. Reuse eligible evidence and compiler caches.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
