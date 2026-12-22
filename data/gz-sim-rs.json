@@ -4,6 +4,11 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R21 measured CI finalization stages; all gates passed and exact Main reuse confirmed",
+      "commit": "a7cfec412961250caccdc4aa7dc31ca506b8b263",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a7cfec412961250caccdc4aa7dc31ca506b8b263"
+    },
+    {
       "title": "R20 sanitized CI authentication diagnostics and bounded transient retries; exact reviewed Main publication",
       "commit": "cb1291eba6e57b4ff2752132cb298e639ba3c5ae",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/cb1291eba6e57b4ff2752132cb298e639ba3c5ae"
@@ -1157,14 +1162,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T04:35:22.319208+00:00",
+  "updated_at": "2026-12-22T04:56:21.640874+00:00",
   "state": "active",
-  "summary": "R21 hosted CI passed in 28m52s; original evidence collection and final audit remain before shipment. Normal checks passed in 13m35s. R20 remains accepted on Main.",
+  "summary": "R21 shipped to Main a7cfec41. Hosted CI28m52s; total80min plus initial inspection. Timings identify archive decode as half of core verification. R22 streaming decode selected, not started.",
   "active": [
     {
-      "id": "R21",
-      "title": "R21: measure actual finalization costs",
-      "detail": "Timing-only implementation independently reviewed. Exact a7cfec41: normal13m35s, local48s, hosted15/15 in28m52s, downstream4/4. Original evidence collection active; final audit and Main publication remain. No speculative concurrency or speedup claim."
+      "id": "R22",
+      "title": "R22: bounded streaming of authenticated coverage objects",
+      "detail": "Selected, not started. Replace the intermediate expanded-tar write/read with bounded streaming through the maintained process owner. R21 measured219s decode of435s core verification. Preserve hashes, tar/ELF/mapping checks, expanded-byte limits, EOF/exit proof and cleanup. No speedup promised before qualification."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1173,13 +1178,13 @@
     }
   ],
   "remaining": [
-    "R21: complete timing instrumentation and review, measure actual stage costs during final qualification, then publish and choose a justified optimization.",
+    "R22: implement and review bounded single-archive streaming, then one consolidated verification cycle with valid evidence reuse and measured timings.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "cb1291eba6e57b4ff2752132cb298e639ba3c5ae",
+    "revision": "a7cfec412961250caccdc4aa7dc31ca506b8b263",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1192,10 +1197,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50960067875"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50975681515"
     },
-    "note": "R20: normal13m42, local49s, first-attempt hosted30m51, collection8m23, official5m20 passed. Python679; five byte-exact RAW groups and final custody clear. Main15jobs reused review50952701672/1 in39s; downstream4jobs3m35 passed. Total75.2min plus initial inspection, including one pre-audit CLI refusal corrected under its original deadline. No local replay or gate waiver. Core finalizer12m31 and evidence transfer dominate remaining overhead.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/cb1291eba6e57b4ff2752132cb298e639ba3c5ae"
+    "note": "R21: normal13m35, local48s, first-attempt hosted28m52, collection8m38, official5m14 passed. Python684; five byte-exact RAW groups and full custody clear. Main15jobs reused review50968726707/1 in43s; downstream4/4 in3m25. Total80min plus initial inspection. No test replay or gate waiver. Core decode219s of435s verifier dominates; one archive per profile. Instrumentation only, no speedup claim.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/a7cfec412961250caccdc4aa7dc31ca506b8b263"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
