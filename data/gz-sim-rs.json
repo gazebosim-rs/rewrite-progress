@@ -1157,14 +1157,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T03:39:38.426953+00:00",
+  "updated_at": "2026-12-22T03:47:58.692322+00:00",
   "state": "active",
-  "summary": "R21 implementation/review active: measure actual CI finalization stages. Independent evidence review found only one selected archive per profile, so speculative archive parallelism was dropped. R20 remains accepted.",
+  "summary": "R21 timing instrumentation, regressions and independent Source review are complete. Normal verification is running on frozen tree dd40a018; 684 Python tests expected. R20 remains the accepted Main baseline.",
   "active": [
     {
       "id": "R21",
       "title": "R21: measure actual finalization costs",
-      "detail": "Adding bounded fixed-label timing to existing decode/hash/merge/export/audit logs. Retained R19/R20 selected only shard0 archives; no concurrency change or speedup claim. Complete implementation/regressions/review before one final verification cycle."
+      "detail": "Fixed-label timing will separate actual authentication/decode/hash/merge/export/audit costs. No speculative concurrency; retained runs selected one archive per profile. Whole batch reviewed; consolidated normal verification active with warm cache. Hosted/audit/publication remain."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
