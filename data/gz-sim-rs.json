@@ -4,6 +4,11 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R20 sanitized CI authentication diagnostics and bounded transient retries; exact reviewed Main publication",
+      "commit": "cb1291eba6e57b4ff2752132cb298e639ba3c5ae",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/cb1291eba6e57b4ff2752132cb298e639ba3c5ae"
+    },
+    {
       "title": "R19: one shared renderer compiler cache; eight verified hits, one writer, all15 Main jobs reused in36s",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/839a6cd807f9947660d66f5df082437e9364fe09"
     },
@@ -1152,14 +1157,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T02:51:14.806520+00:00",
+  "updated_at": "2026-12-22T03:12:07.982646+00:00",
   "state": "active",
-  "summary": "R20 hosted CI passed all 15 jobs in 30m51s on its first attempt. Normal checks and local audit passed; original evidence collection and official audit precede Main publication.",
+  "summary": "R20 accepted and shipped at cb1291e. Hosted CI passed in 30m51s; Main reused all 15 jobs in 39s. Full delivery took about 75 minutes plus initial inspection. R21 bounded shard decoding is selected, not started.",
   "active": [
     {
-      "id": "R20",
-      "title": "R20: bounded CI authentication diagnostics",
-      "detail": "Frozen cb1291e: bounded transient authentication retries and sanitized diagnostics. Normal 13m42s, local audit 49s, hosted 30m51s and all four downstream checks passed. Collecting original evidence for official audit; Main publication remains."
+      "id": "R21",
+      "title": "R21 selected: bounded parallel shard-object decoding",
+      "detail": "Not started. Inspect decode-specific timing, then evaluate two-worker decoding of independent authenticated shard archives. Keep profiles sequential, aggregate storage admission, all hashes/RAW/coverage gates and owned cleanup. Speedup remains unproven."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1168,13 +1173,13 @@
     }
   ],
   "remaining": [
-    "R20: diagnose CI authentication failures under existing bounds; preserve strict proof gates and measure inclusive cycle time.",
+    "R21 selected, not started: inspect decode timing and bound independent shard-object unpacking concurrency without weakening proof or resource gates.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "839a6cd807f9947660d66f5df082437e9364fe09",
+    "revision": "cb1291eba6e57b4ff2752132cb298e639ba3c5ae",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1187,10 +1192,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50937159090"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50960067875"
     },
-    "note": "R19 normal13m32, local audit46s, exact review35m33, collection8m33, official audit5m20 passed. Main15jobs reused review50928518040/1 in36s; downstream4jobs3m passed. Total109.1min plus initial inspection includes failed CI28m40 (API authentication; original cause unproven). All13 producer cache hits; eight renderer jobs share one3.26GB entry. No local replay, duplicate companion write or gate waiver. Repository cache total13.98GB; no immediate total-reduction claim.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/839a6cd807f9947660d66f5df082437e9364fe09"
+    "note": "R20: normal13m42, local49s, first-attempt hosted30m51, collection8m23, official5m20 passed. Python679; five byte-exact RAW groups and final custody clear. Main15jobs reused review50952701672/1 in39s; downstream4jobs3m35 passed. Total75.2min plus initial inspection, including one pre-audit CLI refusal corrected under its original deadline. No local replay or gate waiver. Core finalizer12m31 and evidence transfer dominate remaining overhead.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/cb1291eba6e57b4ff2752132cb298e639ba3c5ae"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
