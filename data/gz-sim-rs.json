@@ -1179,14 +1179,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T17:50:44Z",
+  "updated_at": "2026-12-22T18:12:53.507319Z",
   "state": "active",
-  "summary": "R25 release integration: preserve newly published Main changes, then qualify the reviewed cache-restore correction. Prior CI passed 12 producers and core coverage; one cache-download timeout blocked release.",
+  "summary": "R25 release: the prior integrated candidate passed full local verification in 14m8s. Final Main integration is source-reviewed; its normal verification, hosted CI, audits and release publication remain pending.",
   "active": [
     {
       "id": "R25",
-      "title": "R25 and 2.1.0 release verification",
-      "detail": "Integrating Main a363705 DiffDrive, zero-torsion loading, opt-in Fuel downloads and accepted CI budget with R25/walking. Ten-minute cache restore correction reviewed; final integrated Source review and new compiler-cache preparation precede checks. Prior run took 1h33m23s and remains failed."
+      "title": "R25 and 2.1.0 final Main integration",
+      "detail": "Full local verification passed at 773bfdb8. Main 01ef2cfa adds a contact-test FIFO fix and 29 historical documentation lines; walking production is already identical. Frozen final tree 9599f99a merges both and has independent Source review. Final checks are pending; prior failed runs remain failed."
     },
     {
       "id": "PHYSICS-LONGER-WALKING-SUPPORT",
@@ -1195,12 +1195,10 @@
     }
   ],
   "remaining": [
-    "Complete combined 2.1.0 Source review, required verification/audits and exact Main/downstream proof, then publish the semver tag and changelog.",
+    "Qualify the final integrated tree with its required normal verification, hosted CI and independent audits; confirm exact Main/downstream proof, then publish the 2.1.0 semver tag and changelog.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
-  "blockers": [
-    "Combined Source must be qualified after Main advanced. Prior hosted failure was a cache-download timeout before tests; all twelve other producers and core coverage passed."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "3870c87848175a87d776c79b403650a0ae282647",
