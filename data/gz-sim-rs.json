@@ -4,6 +4,11 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R25: early Python syntax admission and Gazebo Rust 2.1.0 integrated on Main",
+      "commit": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/60dacb3ee13342fed8d068ec50fb95df59d5826a"
+    },
+    {
       "title": "R24: deterministic workload-group placement, independently audited and shipped",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/3870c87848175a87d776c79b403650a0ae282647"
     },
@@ -1184,24 +1189,18 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T21:03:34.523888Z",
-  "state": "active",
-  "summary": "R25 Main-integration candidate 60dac passed full normal verification and independent local audit. Review code is pushed and hosted checks are active. The published v2.1.0 tag and Main are unchanged; R25 acceptance remains pending.",
-  "active": [
-    {
-      "id": "R25",
-      "title": "R25 Main integration hosted checks active",
-      "detail": "Candidate 60dac passed normal verification in 19m0s (19m9s including preparation) and independent local audit in 47s. Review push passed. Simulator run 51169086673 attempt 1 and downstream run 51169086698 attempt 1 were created at 21:02:44 UTC; hosted checks are active. The published v2.1.0 tag and Main are unchanged. Official audit, Main publication and R25 acceptance remain pending."
-    }
-  ],
+  "updated_at": "2026-12-22T22:23:54.252660Z",
+  "state": "idle",
+  "summary": "R25 is accepted on Main at 60dacb3e with exact reviewed qualification reused and all four downstream checks passed. The v2.1.0 source release remains at 7b0e8dbe. The broader roadmap remains open.",
+  "active": [],
   "remaining": [
-    "Complete exact-candidate hosted checks and official audit, promote normally, then confirm exact Main/downstream proof before accepting R25. Preserve the published v2.1.0 tag and prior evidence.",
+    "Investigate measured renderer-build time as the next bounded performance scope; inspect retained timing and cache evidence before selecting implementation.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "3870c87848175a87d776c79b403650a0ae282647",
+    "revision": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1213,11 +1212,11 @@
       "partial": null
     },
     "ci": {
-      "state": "failure",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51094965520"
+      "state": "success",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51184826809"
     },
-    "note": "R24 remains the last accepted phase in this report; Main independently advanced to a363705. R25 prior exact 70ffe passed local normal/audit, four downstream jobs, twelve hosted producers and core coverage. One cache timeout blocked renderer coverage. No release acceptance claimed.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/3870c87848175a87d776c79b403650a0ae282647"
+    "note": "Exact Main passed all 15 explicit review-qualification reuse checks in 49s; full verifiers were skipped. Four Main downstream jobs passed in 2m57s. Review CI and local/official audits passed. Two failed official-audit attempts, a read-capture wrapping retry and earlier failures remain retained. Numeric test/coverage totals remain unreported.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/60dacb3ee13342fed8d068ec50fb95df59d5826a"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -4740,5 +4739,43 @@
     ],
     "acceptance": "Independent Source review then one consolidated verification cycle; identical complete disjoint test roster and strict coverage, all hosted/audit gates; compare actual critical path and cache hits against R16.",
     "next_safe_action": "Inspect maintained shard assignment and finalizer role contracts before changing Source."
+  },
+  "R25_acceptance": {
+    "commit": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
+    "tree": "b06d61fdf72a12eed1af2cad2563b4189a277e97",
+    "state": "accepted",
+    "Main_simulator_run": 51184826809,
+    "Main_simulator_attempt": 1,
+    "Main_explicit_reuse_jobs": 15,
+    "Main_full_verifiers_skipped": true,
+    "Main_downstream_run": 51184826818,
+    "Main_downstream_success_jobs": 4,
+    "review_simulator_run": 51169086673,
+    "review_simulator_success_jobs": 15,
+    "release_tag": "v2.1.0",
+    "release_commit": "7b0e8dbe466c72d4fcff293dd973a468aa41741a",
+    "tag_unchanged": true,
+    "timing": {
+      "closeout_started_utc": "2026-12-22T20:37:22.630602Z",
+      "Main_proof_finished_utc": "2026-12-22T22:22:38Z",
+      "closeout_through_Main_proof_seconds": 6315.369398,
+      "initial_inspection_precedes_timer": true,
+      "final_housekeeping_additional": true,
+      "prior_source_release_elapsed_seconds": 27084.642248,
+      "prior_release_period_separate": true,
+      "normal_seconds": 1140.139285187237,
+      "normal_operation_seconds": 1149.150364213623,
+      "local_audit_seconds": 46.719,
+      "review_simulator_seconds": 2867,
+      "review_downstream_seconds": 170,
+      "official_successful_retry_seconds": 336.075,
+      "Main_simulator_seconds": 49,
+      "Main_downstream_seconds": 177,
+      "parallel_and_nested_stages_overlap_do_not_sum": true
+    },
+    "failed_official_audit_attempts_preserved": 2,
+    "read_capture_wrapping_retry_preserved": true,
+    "original_failed_runs_preserved": true,
+    "next_scope": "Renderer-build investigation only; no implementation started"
   }
 }
