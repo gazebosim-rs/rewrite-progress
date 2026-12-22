@@ -1179,14 +1179,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T18:23:55Z",
+  "updated_at": "2026-12-22T18:35:55.079163Z",
   "state": "active",
-  "summary": "R25 release: the prior integrated candidate passed full local verification in 14m8s. Final Main integration is source-reviewed; its normal verification, hosted CI, audits and release publication remain pending.",
+  "summary": "R25 release candidate 7b0e8dbe passed full local verification in 14m42s and independent local audit in 47s. Review code is pushed; hosted CI is running and downstream checks are queued. R25 is not yet accepted.",
   "active": [
     {
       "id": "R25",
-      "title": "R25 and 2.1.0 final Main integration",
-      "detail": "Full local verification passed at 773bfdb8. Main 01ef2cfa adds a contact-test FIFO fix and 29 historical documentation lines; walking production is already identical. Frozen final tree 9599f99a merges both and has independent Source review. Final checks are pending; prior failed runs remain failed."
+      "title": "R25 and 2.1.0 hosted verification",
+      "detail": "Exact candidate 7b0e8dbe passed normal verification in 881.537s and independent local audit in 47.17s. Hosted run 51137568521 attempt 1 is active; downstream run 51137568503 is queued, with the hosted phase started at 18:34:15 UTC. Official audit, exact Main/downstream proof and release publication remain pending. Prior failures stay failed."
     },
     {
       "id": "PHYSICS-LONGER-WALKING-SUPPORT",
@@ -1195,7 +1195,7 @@
     }
   ],
   "remaining": [
-    "Qualify the final integrated tree with its required normal verification, hosted CI and independent audits; confirm exact Main/downstream proof, then publish the 2.1.0 semver tag and changelog.",
+    "Complete exact-candidate hosted CI, downstream checks and independent official audit; confirm exact Main/downstream proof, then publish the 2.1.0 semver tag and changelog.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
