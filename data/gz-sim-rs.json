@@ -1157,14 +1157,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T03:12:07.982646+00:00",
+  "updated_at": "2026-12-22T03:39:38.426953+00:00",
   "state": "active",
-  "summary": "R20 accepted and shipped at cb1291e. Hosted CI passed in 30m51s; Main reused all 15 jobs in 39s. Full delivery took about 75 minutes plus initial inspection. R21 bounded shard decoding is selected, not started.",
+  "summary": "R21 implementation/review active: measure actual CI finalization stages. Independent evidence review found only one selected archive per profile, so speculative archive parallelism was dropped. R20 remains accepted.",
   "active": [
     {
       "id": "R21",
-      "title": "R21 selected: bounded parallel shard-object decoding",
-      "detail": "Not started. Inspect decode-specific timing, then evaluate two-worker decoding of independent authenticated shard archives. Keep profiles sequential, aggregate storage admission, all hashes/RAW/coverage gates and owned cleanup. Speedup remains unproven."
+      "title": "R21: measure actual finalization costs",
+      "detail": "Adding bounded fixed-label timing to existing decode/hash/merge/export/audit logs. Retained R19/R20 selected only shard0 archives; no concurrency change or speedup claim. Complete implementation/regressions/review before one final verification cycle."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1173,7 +1173,7 @@
     }
   ],
   "remaining": [
-    "R21 selected, not started: inspect decode timing and bound independent shard-object unpacking concurrency without weakening proof or resource gates.",
+    "R21: complete timing instrumentation and review, measure actual stage costs during final qualification, then publish and choose a justified optimization.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
