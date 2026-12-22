@@ -1166,14 +1166,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T07:10:36.710193+00:00",
+  "updated_at": "2026-12-22T07:13:30.613389+00:00",
   "state": "active",
-  "summary": "R22 shipped at85edf3b5. Core object decode66% faster; hosted CI26m46, down7.3%. All gates passed with exact Main reuse. Total81min plus initial inspection. R23 pressure balancing selected, not started.",
+  "summary": "R23 implementation and independent review are active: balance all27 unchanged pressure scenarios within two process slots. R22 remains accepted. Owner authorized completion through R24; no tests run before review.",
   "active": [
     {
       "id": "R23",
       "title": "R23: balance unchanged pressure scenarios in two slots",
-      "detail": "Selected, not started. Existing pressure half-ms test636s dominates the headless producer; warm build0.59s. Split unchanged27 scenarios into9 explicit cells within the same2 slots. Preserve cold/reset equality, all assertions, token leases, RAW and custody. Measure actual savings; no promised speedup."
+      "detail": "Implementation, meaningful regression source and independent review are active in an isolated candidate. Preserve all27 scenarios, exact cold/reset equality, two-slot Cargo leases and raw-coverage provenance. Then run one consolidated cycle, ship R23, and select/complete R24 from measured results."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1182,7 +1182,7 @@
     }
   ],
   "remaining": [
-    "R23 selected: preserve all pressure scenarios while balancing them across the existing two slots; implement/review before one consolidated verification cycle.",
+    "Complete R23 implementation/review, consolidated verification and shipment; then select and complete R24 using measured remaining work.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
