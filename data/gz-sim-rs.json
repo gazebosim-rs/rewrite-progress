@@ -1170,14 +1170,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T08:32:54.317376+00:00",
+  "updated_at": "2026-12-22T08:53:01.368271+00:00",
   "state": "active",
-  "summary": "R23 shipped; inclusive closeout78min. R24 implementation and independent review are complete. Its single normal verification cycle is active with warm-cache reuse and preserved prior executables. No speedup is assumed.",
+  "summary": "R24 corrected normal verification active. First attempt failed after14m03 because a new regression had a missing parenthesis; original failure preserved. Correction independently reviewed. Warm cache/archive reused; all gates retained.",
   "active": [
     {
       "id": "R24",
       "title": "R24: stagger independent workload groups across existing shards",
-      "detail": "Frozen tree8849fae7: fixed nonzero group maps preserve every test, auxiliary shard0 and resource limits. All implementation, regression and docs reviewed before tests. Consolidated normal checks active; then local audit, hosted CI, official audit and Main reuse/downstream. Expected Python695."
+      "detail": "Corrected frozen treeb1c7fce5 preserves all tests and resource limits. One-character syntax fix reviewed and parsed before rerun. First normal failed; no partial qualification accepted. Corrected normal uses warm cache and existing authenticated archive. Then local/hosted/official/Main gates."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
