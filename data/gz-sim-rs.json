@@ -1174,14 +1174,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T15:25:21.967756+00:00",
+  "updated_at": "2026-12-22T16:21:48.333381+00:00",
   "state": "active",
-  "summary": "R25 corrected normal passed13m33s; independent local audit passed47s at70ffe149. Exact review CI51094965520 and downstream are active. v2.1.0 is not yet published.",
+  "summary": "R25 release qualification: local checks and audit passed; all four downstream jobs passed. Hosted simulator CI has a cache-download timeout; remaining jobs are still running.",
   "active": [
     {
       "id": "R25",
       "title": "R25 and 2.1.0 release verification",
-      "detail": "Corrected capacity batch qualified locally:712Python and bothRust profiles/coverage passed; independent32-command audit adopted. Root soleCI watcher95030 follows exact70ffe149 run51094965520; downstream51094965393. Then originalcollection, officialaudit, Mainreuse and sourcev2.1.0release. Priorfailures preserved."
+      "detail": "At 70ffe149, local normal passed in 13m33s and independent audit in 47s; four downstream jobs passed. One hosted renderer shard timed out downloading its build cache before tests. Remaining jobs are active; preserve results and batch the correction before release."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1194,7 +1194,7 @@
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [
-    "Exact hosted CI/downstream and final official audit remain pending before Main/source-release publication."
+    "Hosted renderer shard 3 exceeded its five-minute build-cache restore limit before tests; remaining jobs must finish before batching failures. Release is not published."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1210,10 +1210,10 @@
       "partial": null
     },
     "ci": {
-      "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51028471858"
+      "state": "failure",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51094965520"
     },
-    "note": "R24/3870 remains accepted. Current R25 at70ffe149 passed normal812.838s and local audit46.548s; reviewCI pending. Earlier failed normal/hosted attempts remain preserved and included in elapsed time. No whole-run speedup claimed.",
+    "note": "Accepted revision remains R24. R25 at 70ffe149 passed local normal, independent local audit and four downstream consumers. Current hosted run has a cache-download failure before tests; remaining jobs are active. No release acceptance or coverage claim yet.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/3870c87848175a87d776c79b403650a0ae282647"
   },
   "R2_R9_acceptance": {
