@@ -1162,14 +1162,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T04:56:21.640874+00:00",
+  "updated_at": "2026-12-22T05:50:55.938379+00:00",
   "state": "active",
-  "summary": "R21 shipped to Main a7cfec41. Hosted CI28m52s; total80min plus initial inspection. Timings identify archive decode as half of core verification. R22 streaming decode selected, not started.",
+  "summary": "R22 implementation and independent review underway: bounded streaming decode targets R21\u2019s219s archive cost. Tests will run after the complete batch is reviewed; R21 remains accepted on Main.",
   "active": [
     {
       "id": "R22",
       "title": "R22: bounded streaming of authenticated coverage objects",
-      "detail": "Selected, not started. Replace the intermediate expanded-tar write/read with bounded streaming through the maintained process owner. R21 measured219s decode of435s core verification. Preserve hashes, tar/ELF/mapping checks, expanded-byte limits, EOF/exit proof and cleanup. No speedup promised before qualification."
+      "detail": "Implementing bounded binary streaming through the maintained process owner, avoiding intermediate expanded-tar I/O. Regression source and independent review run alongside implementation. Preserve complete-stream byte limits, archive/member/ELF proof, EOF/zero exit and cleanup. No tests run yet; actual speedup remains unmeasured."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
