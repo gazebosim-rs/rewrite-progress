@@ -1170,14 +1170,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T08:30:12.417890+00:00",
+  "updated_at": "2026-12-22T08:32:54.317376+00:00",
   "state": "active",
-  "summary": "R23 shipped at4786de48; all gates passed, Main reused all15 checks. Total76min; hosted26m51 showed no overall speedup. R24 implementation and independent review now target workload-group placement without adding resources.",
+  "summary": "R23 shipped; inclusive closeout78min. R24 implementation and independent review are complete. Its single normal verification cycle is active with warm-cache reuse and preserved prior executables. No speedup is assumed.",
   "active": [
     {
       "id": "R24",
       "title": "R24: stagger independent workload groups across existing shards",
-      "detail": "Keep auxiliary shard0 and every whole test unchanged. Apply fixed nonzero group maps after existing cost assignment. Implementation, regressions and independent review precede one consolidated cycle. Reuse warm caches; report actual timings without a promised speedup."
+      "detail": "Frozen tree8849fae7: fixed nonzero group maps preserve every test, auxiliary shard0 and resource limits. All implementation, regression and docs reviewed before tests. Consolidated normal checks active; then local audit, hosted CI, official audit and Main reuse/downstream. Expected Python695."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1207,7 +1207,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51009931529"
     },
-    "note": "R23: normal13m42, local48s, hosted26m51, collection8m51, official5m21 passed. Python694; five byte-exact RAW groups and full custody clear. Main15jobs reused review51001438733/1 in38s; downstream4/4 in3m01. No reruns/waivers. Hosted was5s slower thanR22; pressure timing mixed, renderer recompilation and network varied. Total76min plus initial inspection; no overall CI speedup.",
+    "note": "R23: normal13m42, local48s, hosted26m51, collection8m51, official5m21 passed. Python694; five byte-exact RAW groups and full custody clear. Main15jobs reused review51001438733/1 in38s; downstream4/4 in3m01. No reruns/waivers. Hosted was5s slower thanR22; pressure timing mixed, renderer recompilation and network varied. Inclusive closeout78min plus initial inspection; no overall CI speedup.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/4786de48b6f2be17c7b5357f210ee7eef8b25ea6"
   },
   "R2_R9_acceptance": {
