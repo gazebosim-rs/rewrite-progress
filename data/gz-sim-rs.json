@@ -4,6 +4,10 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R19: one shared renderer compiler cache; eight verified hits, one writer, all15 Main jobs reused in36s",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/839a6cd807f9947660d66f5df082437e9364fe09"
+    },
+    {
       "title": "R18: reliable exact-commit CI discovery; all15 Main jobs reused reviewed results in38s",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/475bd9826d0085251bc5a6278a4c64908e878197"
     },
@@ -1148,14 +1152,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T00:25:00.088205+00:00",
+  "updated_at": "2026-12-22T00:44:32.169287+00:00",
   "state": "active",
-  "summary": "R19 hosted CI passed all15 jobs in35m33; normal13m32 and local audit46s passed. Original evidence collection and final audit precede Main publication.",
+  "summary": "R19 accepted on Main: eight renderer jobs share one3.26GB cache; all gates passed. Review CI35m33, Main reuse36s. Total109.1min includes failed CI28m40; R20 diagnostics selected, not started.",
   "active": [
     {
-      "id": "R19",
-      "title": "R19 selected: sustainable compiler-cache footprint",
-      "detail": "839a6cd8: review50928518040/1 all15PASS35m33 independently confirmed; first failed metadata-authentication run preserved. Shared renderer cache3.26GB, one writer and no companion duplicate. Original collection active; official audit and actual Main reuse remain."
+      "id": "R20",
+      "title": "R20 selected: actionable CI authentication failures",
+      "detail": "R19 accepted at839a6cd8. Next: sanitized authentication diagnostics and bounded transient-error handling in the existing verifier; invalid proof stays fail-closed. No implementation started. Preserve failed50923450244 evidence and all quality gates."
     },
     {
       "id": "PHYSICS-CRUISING-FOOT-SUPPORT",
@@ -1164,13 +1168,13 @@
     }
   ],
   "remaining": [
-    "R19: reduce redundant compiler-cache storage; preserve all gates and measure hits, footprint and inclusive cycle time.",
+    "R20: diagnose CI authentication failures under existing bounds; preserve strict proof gates and measure inclusive cycle time.",
     "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "475bd9826d0085251bc5a6278a4c64908e878197",
+    "revision": "839a6cd807f9947660d66f5df082437e9364fe09",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1183,10 +1187,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50906482298"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50937159090"
     },
-    "note": "R18 normal13m30, local audit47s, exact review35m42, collection9m01, official audit5m10 passed. Main15jobs explicitly reused review50896439039/1 in38s; downstream4jobs2m48 passed. Total122.3min plus initial inspection includes failed first CI46m (camera20s wait and retention reserve). All failures retained; no gates weakened. Warm cache12hits/1miss; under45min hosted goal met, full delivery goal not met.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/475bd9826d0085251bc5a6278a4c64908e878197"
+    "note": "R19 normal13m32, local audit46s, exact review35m33, collection8m33, official audit5m20 passed. Main15jobs reused review50928518040/1 in36s; downstream4jobs3m passed. Total109.1min plus initial inspection includes failed CI28m40 (API authentication; original cause unproven). All13 producer cache hits; eight renderer jobs share one3.26GB entry. No local replay, duplicate companion write or gate waiver. Repository cache total13.98GB; no immediate total-reduction claim.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/839a6cd807f9947660d66f5df082437e9364fe09"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
