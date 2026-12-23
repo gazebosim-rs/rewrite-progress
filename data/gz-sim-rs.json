@@ -1189,24 +1189,21 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T03:02:07.163856+00:00",
-  "state": "blocked",
-  "summary": "R26 normal checks, local audit and installed course passed. Hosted CI is running. Browser qualification is blocked by a saved localhost permission; no release acceptance yet.",
+  "updated_at": "2026-12-23T03:51:41.550760+00:00",
+  "state": "active",
+  "summary": "R26 normal checks, local audit and installed course passed. Hosted CI and final audit remain pending. Browser proof is WAIVED BY OWNER and UNVERIFIED for this release only; no acceptance yet.",
   "active": [
     {
       "id": "R26",
       "title": "Qualify the reviewed wheeled workflow",
-      "detail": "Candidate3ba53: normal17m34, local audit47.5s, fresh-prefix install58.5s; installed course/reset passed at both obstacle placements. CI51233080776 is running. Saved browser permissions block localhost8082; temporary qualification servers were safely stopped."
+      "detail": "Candidate 3ba53: normal checks, local audit and fresh-prefix install passed; installed course/reset passed at both obstacle placements. Exact hosted CI and final audit remain pending. Browser proof is WAIVED BY OWNER / UNVERIFIED; original blocked attempt is preserved."
     }
   ],
   "remaining": [
     "Complete exact hosted CI and independent final audit.",
-    "After browser permission is enabled, complete live drive/reset/record/replay proof in a fresh bounded window.",
-    "Publish qualified Main and immutable v2.2.0 source release; preserve prior tags, walking work, Fuel and the live demo."
+    "Publish qualified Main and immutable v2.2.0 source release with the explicit owner browser-proof exception; preserve prior tags, walking work, Fuel and the live demo."
   ],
-  "blockers": [
-    "Owner must enable browser access to http://127.0.0.1:8082 before required live/reset/replay proof. No workaround or browser waiver is used."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
@@ -3913,7 +3910,7 @@
   ],
   "current_work": {
     "phase": "R26",
-    "state": "browser_permission_blocked_hosted_active",
+    "state": "hosted_and_final_audit_pending_browser_owner_waived",
     "accepted": false,
     "source_parent": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
     "source_tree": "817ce030a7ea50b959529cf45110fd55512ddaa3",
@@ -3955,7 +3952,15 @@
     "hosted_simulator_run": 51233080776,
     "hosted_downstream_run": 51233081040,
     "blocked_origin": "http://127.0.0.1:8082",
-    "temporary_qualification_servers_retired": true
+    "temporary_qualification_servers_retired": true,
+    "browser_proof_status": "WAIVED BY OWNER / UNVERIFIED",
+    "browser_waiver": {
+      "owner_instruction": "Continue without this. Finish the release now.",
+      "scope": "R26 / v2.2.0 browser live-control, reset, recording, replay and shutdown qualification only",
+      "original_blocked_attempt_preserved": true,
+      "browser_data_pass": false,
+      "future_gates_waived": false
+    }
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
