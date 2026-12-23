@@ -1157,6 +1157,11 @@
       "title": "Gazebo Rust v2.1.1 published and public Ubuntu download verified: earlier support on steps 8, 9, 10 and 12, preserved per-foot impacts/sliding on 354 pairs, 54/54 changed lines in both coverage profiles, two runnable gz-web-rs replays",
       "commit": "7bcd9c863136924e936b421d8531f21b061f438b",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/7bcd9c863136924e936b421d8531f21b061f438b"
+    },
+    {
+      "title": "R26: v2.2.0 integrated into Main with FW3 fleet and FW12 walking preserved; Main-only release ancestry enforced; no new tag or release",
+      "commit": "75ba30f8e69c0b64982e1b214e85859797da22d2",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/75ba30f8e69c0b64982e1b214e85859797da22d2"
     }
   ],
   "plan_status": {
@@ -1199,23 +1204,25 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T06:45:49.370261+00:00",
-  "state": "active",
-  "summary": "v2.2.0 Main integration passed normal verification and independent local audit at 75ba30f8. Exact hosted CI is running. Server rules now reject off-Main tags and protect Main history.",
+  "updated_at": "2026-12-23T08:07:15.076901+00:00",
+  "state": "blocked",
+  "summary": "v2.2.0 integration into Main is accepted at 75ba30f8, preserving FW3 fleet and FW12 walking work. Main-only release rules are active. Hosted source-release admission remains open before the next publication; no new release was created.",
   "active": [
     {
       "id": "R26",
-      "title": "Main integration: hosted CI and final audit",
-      "detail": "Candidate 75ba30f8 preserves FW3 fleet and FW12 walking work. Normal passed in 19m30s; including preflight corrections 26m51s. Independent local audit passed in 47s. Exact simulator CI: https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51268423587. Main promotion remains gated on CI and official audit."
+      "title": "Next publication blocker: hosted release admission",
+      "detail": "Main integration is complete. Source-release admission run 51281448133 attempts 1 and 2 failed while downloading gh job logs; cause is unknown and no third retry ran. The live Main CLI admission of immutable v2.2.0 passed; the hosted admission workflow has not passed."
     }
   ],
   "remaining": [
-    "Finish exact hosted CI and independent official audit; promote 75ba30f8 normally to Main, confirm Main reuse/downstream/certificate and validate v2.2.0 release admission."
+    "Resolve the hosted source-release admission job-log download failure before future source publication; preserve failed attempts 1 and 2. No additional publication is part of this completed Main integration."
   ],
-  "blockers": [],
+  "blockers": [
+    "Future source publication: hosted admission run 51281448133 failed in attempts 1 and 2 at gh job-log download; cause unknown. Live Main CLI admission passed, but does not establish a hosted workflow pass."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
+    "revision": "75ba30f8e69c0b64982e1b214e85859797da22d2",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1228,10 +1235,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51184826809"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51281393234"
     },
-    "note": "Exact Main passed all 15 explicit review-qualification reuse checks in 49s; full verifiers were skipped. Four Main downstream jobs passed in 2m57s. Review CI and local/official audits passed. Two failed official-audit attempts, a read-capture wrapping retry and earlier failures remain retained. Numeric test/coverage totals remain unreported.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/60dacb3ee13342fed8d068ec50fb95df59d5826a"
+    "note": "Exact Main passed all 15 review-qualification reuse jobs; four Main downstream builds and ancestry certification passed. Normal verification, strict coverage and independent local/official audits passed. Two hosted release-admission attempts failed at job-log download and remain open for future publication; full live Main CLI admission passed. No new release/tag; prior browser waiver remains UNVERIFIED. Numeric coverage totals remain unreported.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/75ba30f8e69c0b64982e1b214e85859797da22d2"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -4883,5 +4890,74 @@
     "prior_failed_attempts_preserved": true,
     "published_at": "2026-12-23T04:26:19Z",
     "tag_downstream_run": 51246213244
+  },
+  "R26_Main_acceptance": {
+    "accepted": true,
+    "commit": "75ba30f8e69c0b64982e1b214e85859797da22d2",
+    "tree": "611728916ffeddf88d0984ec2d468fcca6b64962",
+    "main_push_and_readback": "passed",
+    "normal_seconds": 1169.542866032105,
+    "normal_with_preflight_seconds": 1611.2370365811512,
+    "local_audit_seconds": 46.97073432197794,
+    "review_ci": {
+      "run": 51268423587,
+      "jobs_passed": 15,
+      "seconds": 3430
+    },
+    "review_downstream": {
+      "run": 51268423356,
+      "jobs_passed": 4
+    },
+    "collection_seconds": 494.91,
+    "official_audit": {
+      "state": "CLEAR",
+      "seconds": 337.555,
+      "report_sha_prefix": "fd28"
+    },
+    "main_ci": {
+      "run": 51281393234,
+      "jobs_passed": 15,
+      "reused_review_run": 51268423587
+    },
+    "main_downstream": {
+      "run": 51281393240,
+      "jobs_passed": 4
+    },
+    "ancestry_certificate": {
+      "run": 51281393425,
+      "state": "success",
+      "actions_application_id": 15368
+    },
+    "server_rules": {
+      "ids": [
+        30295531,
+        30295532
+      ],
+      "state": "active",
+      "bypass": false,
+      "scope": "all tags",
+      "off_main_tag_rejection": "proven"
+    },
+    "live_main_cli_release_admission": "passed for immutable v2.2.0",
+    "hosted_source_release_admission": {
+      "run": 51281448133,
+      "attempts_failed": [
+        1,
+        2
+      ],
+      "failure_stage": "gh job-log download",
+      "cause": "unknown",
+      "third_retry_run": false,
+      "state": "OPEN: next publication blocker",
+      "required_for_this_no_new_release_main_integration": false
+    },
+    "browser_proof": "WAIVED BY OWNER / UNVERIFIED (prior source-release exception preserved)",
+    "tag_v2_2_0": "immutable; no new tag or release",
+    "started_utc": "2026-12-23T05:58:47Z",
+    "total_elapsed": {
+      "seconds": 7707.39638535073,
+      "checkpoint_utc": "2026-12-23T08:07:15.076901+00:00",
+      "includes": "implementation, review, failed attempts, verification, waits and reporting through this checkpoint"
+    }
   }
 }
