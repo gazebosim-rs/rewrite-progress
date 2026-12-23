@@ -1210,9 +1210,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T17:15:55.147841+00:00",
+  "updated_at": "2026-12-23T17:42:42.059048Z",
   "state": "active",
-  "summary": "Warehouse mission implementation reviewed; first verification found fixture admission and test lint failures, now corrected. Qualification and browser decision remain pending.",
+  "summary": "v2.3.0: normal verification passed in 16m57s, local audit in 51s and install in 21s. Hosted CI and installed mission proof remain open; browser access is unresolved. Original failures are preserved.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1221,17 +1221,17 @@
     },
     {
       "id": "R27-R29",
-      "title": "Warehouse missions: deliver, reset and reproduce",
-      "detail": "Corrected decorative-pad collision admission and test-helper lint after a 19m57s failed verification. Corrected source independently reviewed; required checks, audits, installed proof and release admission remain pending."
+      "title": "Warehouse missions: final qualification",
+      "detail": "Step-timed commands, two sensed cargo-delivery lanes, reset comparison and replay markers are implemented. Normal verification, local audit and fresh installation passed. Exact hosted CI is active; a CLI proof-wrapper preflight failed before mission launch and is being corrected. Browser access policy is unresolved; no waiver or browser pass exists. The original 19m57s failed test run remains failed."
     }
   ],
   "remaining": [
-    "Finish independent Source review and the consolidated required checks using valid evidence and warm caches.",
-    "Complete exact hosted CI, independent audits, clean-install and real viewer qualification.",
-    "Integrate qualified v2.3.0 into authoritative Main, verify release admission, then publish and report inclusive elapsed time."
+    "Complete exact hosted CI, installed mission proof and final evidence audit.",
+    "Qualify the fresh-prefix warehouse installation and both mission runs; resolve browser authority or an explicit release-specific owner decision.",
+    "Integrate the qualified release into Main, verify admission and publish v2.3.0 with honest inclusive timing."
   ],
   "blockers": [
-    "Browser tool denied localhost access despite owner consent. Fresh v2.3.0 browser proof or an explicit release-specific owner waiver remains pending."
+    "Browser tooling denied localhost access. Authority resolution or an explicit v2.3.0-only owner decision remains pending; prior browser exceptions do not apply."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -3939,13 +3939,23 @@
   ],
   "current_work": {
     "phase": "R27\u2013R29",
-    "state": "corrected_source_reviewed",
+    "state": "normal_and_local_audit_passed_hosted_active",
     "base": "23dc5b4810739b265ae965a5367e2a9b73787850",
     "source_tree": "5e9549a2784ebff7c843076e04a0c016e96ded26",
     "accepted": false,
     "first_verification_seconds": 1197.3643452278338,
     "first_verification": "failed",
-    "browser_qualified": false
+    "browser_qualified": false,
+    "commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
+    "corrected_verification_seconds": 1017.4558373661712,
+    "local_audit": "CLEAR",
+    "local_audit_seconds": 51.38618334196508,
+    "source_install_seconds": 20.888143435120583,
+    "hosted_runs": [
+      51397000949,
+      51397000796
+    ],
+    "cli_preflight": "failed before mission launch; correction in review"
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
