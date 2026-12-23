@@ -1162,6 +1162,12 @@
       "title": "R26: v2.2.0 integrated into Main with FW3 fleet and FW12 walking preserved; Main-only release ancestry enforced; no new tag or release",
       "commit": "75ba30f8e69c0b64982e1b214e85859797da22d2",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/75ba30f8e69c0b64982e1b214e85859797da22d2"
+    },
+    {
+      "title": "Hosted release admission fixed; accepted product checks reused",
+      "commit": "1120796fc66fe250817ac19ee331e1f89bd052f3",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/1120796fc66fe250817ac19ee331e1f89bd052f3",
+      "evidence": "Normal hook: 113 fresh tests, 76.056 seconds. Review CI 51335267545: all 15 jobs passed in 43 seconds. Downstream 51335267473: all four passed in 145 seconds. Independent audits clear. Main admission 51336226586 passed in 17 seconds on descendant 140509f. Product checks were reused; no Rust/RAW replay or new release."
     }
   ],
   "plan_status": {
@@ -1204,27 +1210,18 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T12:45:13Z",
+  "updated_at": "2026-12-23T12:50:35Z",
   "state": "active",
-  "summary": "v2.2.0 integration into Main is accepted at 75ba30f8, preserving FW3 fleet and FW12 walking work. Main-only release rules are active. Hosted source-release admission remains open before the next publication; no new release was created.",
+  "summary": "Hosted release admission is fixed and verified from Main. Fix 1120796 is contained in newer FW9 Main 140509f; v2.2.0 and its immutable tag are preserved.",
   "active": [
-    {
-      "id": "R26",
-      "title": "Next publication blocker: hosted release admission",
-      "detail": "Main integration is complete. Source-release admission run 51281448133 attempts 1 and 2 failed while downloading gh job logs; cause is unknown and no third retry ran. The live Main CLI admission of immutable v2.2.0 passed; the hosted admission workflow has not passed."
-    },
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
       "detail": "Both known falls reproduced on integrated Main with bit-identical v2.1.1 contact and pose records. A load-guided lateral transfer completed both in development. Checking strict per-foot impacts, sliding, held-out terrain and restart, alongside the paired gz-web-rs replay."
     }
   ],
-  "remaining": [
-    "Resolve the hosted source-release admission job-log download failure before future source publication; preserve failed attempts 1 and 2. No additional publication is part of this completed Main integration."
-  ],
-  "blockers": [
-    "Future source publication: hosted admission run 51281448133 failed in attempts 1 and 2 at gh job-log download; cause unknown. Live Main CLI admission passed, but does not establish a hosted workflow pass."
-  ],
+  "remaining": [],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "75ba30f8e69c0b64982e1b214e85859797da22d2",
@@ -1242,7 +1239,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51281393234"
     },
-    "note": "Exact Main passed all 15 review-qualification reuse jobs; four Main downstream builds and ancestry certification passed. Normal verification, strict coverage and independent local/official audits passed. Two hosted release-admission attempts failed at job-log download and remain open for future publication; full live Main CLI admission passed. No new release/tag; prior browser waiver remains UNVERIFIED. Numeric coverage totals remain unreported.",
+    "note": "Product qualification remains attached to accepted Main 75ba30f8: normal verification, strict coverage, independent local/official audits and exact hosted checks passed. Release-tooling fix 1120796 reused that product evidence and passed fresh affected checks. Hosted admission 51336226586 passed on descendant Main 140509f. Historical failures and cancelled runs remain preserved; this does not qualify FW9 product changes. No new release/tag; prior browser waiver remains UNVERIFIED. Numeric coverage totals remain unreported.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/75ba30f8e69c0b64982e1b214e85859797da22d2"
   },
   "R2_R9_acceptance": {
@@ -4953,8 +4950,13 @@
       "failure_stage": "gh job-log download",
       "cause": "unknown",
       "third_retry_run": false,
-      "state": "OPEN: next publication blocker",
-      "required_for_this_no_new_release_main_integration": false
+      "state": "Historical attempts remain failed; blocker resolved by follow-up",
+      "required_for_this_no_new_release_main_integration": false,
+      "original_closeout_state": "OPEN: next publication blocker",
+      "resolved_by": {
+        "commit": "1120796fc66fe250817ac19ee331e1f89bd052f3",
+        "successful_run": 51336226586
+      }
     },
     "browser_proof": "WAIVED BY OWNER / UNVERIFIED (prior source-release exception preserved)",
     "tag_v2_2_0": "immutable; no new tag or release",
@@ -4964,5 +4966,21 @@
       "checkpoint_utc": "2026-12-23T08:07:15.076901+00:00",
       "includes": "implementation, review, failed attempts, verification, waits and reporting through this checkpoint"
     }
+  },
+  "hosted_release_admission": {
+    "state": "complete",
+    "fix_commit": "1120796fc66fe250817ac19ee331e1f89bd052f3",
+    "workflow_run": 51336226586,
+    "workflow_url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51336226586",
+    "authoritative_main": "140509f0ba6c7c9ef2e497b11e31e05aa257455a",
+    "tag": "v2.2.0",
+    "tag_commit": "3ba53e63f9086146bb459c7d0769b690ba2067c6",
+    "product_evidence_reused_from": "75ba30f8e69c0b64982e1b214e85859797da22d2",
+    "historical_failures": "Original run 51281448133 attempts 1 and 2 remain failed. Corrected run 51335937555 rejected concurrent Main movement. Main simulator 51335935792 and downstream 51335935876 remain cancelled. Fresh admission against stable Main passed; this makes no FW9 product qualification claim.",
+    "normal_seconds": 76.05616123275831,
+    "review_ci_seconds": 43,
+    "downstream_seconds": 145,
+    "admission_seconds": 17,
+    "new_release_created": false
   }
 }
