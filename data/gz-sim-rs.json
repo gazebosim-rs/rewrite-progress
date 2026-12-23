@@ -1204,14 +1204,19 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T08:07:15.076901+00:00",
-  "state": "blocked",
+  "updated_at": "2026-12-23T12:27:19Z",
+  "state": "active",
   "summary": "v2.2.0 integration into Main is accepted at 75ba30f8, preserving FW3 fleet and FW12 walking work. Main-only release rules are active. Hosted source-release admission remains open before the next publication; no new release was created.",
   "active": [
     {
       "id": "R26",
       "title": "Next publication blocker: hosted release admission",
       "detail": "Main integration is complete. Source-release admission run 51281448133 attempts 1 and 2 failed while downloading gh job logs; cause is unknown and no third retry ran. The live Main CLI admission of immutable v2.2.0 passed; the hosted admission workflow has not passed."
+    },
+    {
+      "id": "PHYSICS-SENSED-SUPPORT",
+      "title": "Uneven-terrain walking with measured weight transfer",
+      "detail": "Reproducing the two eight-step falls from integrated Main 75ba30f8 and reserving longer unseen courses before controller development."
     }
   ],
   "remaining": [
