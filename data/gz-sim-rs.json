@@ -1189,20 +1189,20 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T02:03:58.702199Z",
+  "updated_at": "2026-12-23T02:23:03.421356+00:00",
   "state": "active",
-  "summary": "R26 / v2.2.0 implements drive, sense, reset and replay for a wheeled robot. Source review is complete and consolidated local verification is running. R25 and its immutable v2.1.0 release remain accepted.",
+  "summary": "R26 wheeled drive, lidar stop, reset and replay: reviewed caster correction is in verification. First failed candidate and pretest preservation refusal remain recorded. Accepted Main remains 60dacb3e.",
   "active": [
     {
       "id": "R26",
-      "title": "Wheeled workflow and bounded build-cache improvement",
-      "detail": "Implementation, regression source and independent review complete; exact staged c7348a is in normal verification. Next: local audit, hosted CI, source-install/live-browser/replay proof and final audit before v2.2.0 publication."
+      "title": "Qualify the reviewed wheeled workflow",
+      "detail": "The first run failed after 756.765s on world admission and formatting. The caster correction and preservation procedure passed independent review. Root restarted the normal hook using the warm cache and original operation window; CI, audits and browser proof remain pending."
     }
   ],
   "remaining": [
-    "Complete R26 verification, application proof and audits; publish qualified Main and source v2.2.0.",
-    "Measure actual cache retention and verification timing without promising a controlled whole-run speedup.",
-    "General navigation, ROS integration, fleet coordination and further walking development remain outside this release."
+    "Complete the corrected normal hook, retaining the failed first candidate and original compiler evidence.",
+    "Complete independent local and hosted audits, exact CI, browser drive/reset/record/replay proof and qualified source publication.",
+    "Preserve the accepted walking workflow, Fuel work and the persistent live demo."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
@@ -3910,115 +3910,34 @@
     }
   ],
   "current_work": {
-    "phase": "R15",
-    "state": "hosted_ci_running_goal_closeout",
-    "source_parent": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
-    "source_review": "clear",
-    "normal_passed": true,
-    "checks_started": true,
-    "hosted_started": true,
+    "phase": "R26",
+    "state": "corrected_normal_active",
     "accepted": false,
-    "owner_closeout_authorized": true,
-    "timing_decision_pending": false,
-    "prior_qualified_commit": "5b488b68d57e54d035fbd4cbe2f42f7beb225f82",
-    "prior_passes_preserved": true,
-    "source_tree": "2855dbc48207ead2b23910b0a9ce940c25135339",
-    "prior_executables_preserved": true,
-    "last_failed_normal": {
-      "tree": "89a1404d19a50968134ec1253755d1107e1e7457",
-      "elapsed_seconds": 766.0049224868417,
-      "common_window_elapsed_seconds": 2490.7536933058873,
-      "failure": "inherited verification deadline exhausted; headless evidence incomplete",
-      "result_sha256": "e5204f1cf08004df2eb1565cd45c9c765401b846423622c73895efcffff9baea",
-      "stage_state": "checks_failed",
-      "evidence_state": "partial",
-      "python_tests_passed": 633,
-      "audits_run": false,
-      "hosted_run": false
+    "source_parent": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
+    "source_tree": "263943078cb77a32e93d4e41a1434be4efa26d1d",
+    "source_review": "clear",
+    "normal_passed": false,
+    "normal_active": true,
+    "hosted_started": false,
+    "browser_qualified": false,
+    "first_candidate": {
+      "tree": "c7348a2252b805d46a775596297efae8e82c9ab6",
+      "normal_passed": false,
+      "elapsed_seconds": 756.765,
+      "operation_elapsed_seconds": 784.502,
+      "failure": "Unsupported collision count in the original course and module-order formatting",
+      "evidence_preserved": true
     },
-    "previous_failed_normal": {
-      "tree": "437d5a4eb041fba0008bc51e745725f65d6c903a",
-      "elapsed_seconds": 1151.0900764008984,
-      "failure": "one stale current-verifier hash assertion in 633 Python tests",
-      "result_sha256": "d1f216de9ee7b977dd7747fc28b4dce7ba1dc2b2856cac87b77680e15b1092c8"
-    },
-    "owner_resume_authorized": true,
-    "independent_audits": "local_clear_official_pending",
-    "hosted_ci": "running",
-    "commit": "655280a874c394a3b91e4fb58257c85518b7668a",
-    "normal_elapsed_seconds": 769.66683,
-    "normal_common_window_elapsed_seconds": 952.306761,
-    "local_audit_elapsed_seconds": 49.936009,
-    "local_audit_state": "clear",
-    "local_audit_independently_adopted": true,
-    "review_branch_pushed": true,
-    "Main_promoted": false,
-    "hosted_run": 50102340445,
-    "provisioning_retry_proposal": {
-      "state": "draft_review_blocked",
-      "applied": false,
-      "tested": false,
-      "finding": "Proposed retry budget cannot fit after first timeout and required retirement; correction remains pending."
-    },
-    "previous_hosted_run": {
-      "id": 50068436166,
-      "attempt": 1,
-      "head": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
-      "state": "completed",
-      "observed_at": null,
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50068436166",
-      "initial_queued_observation": {
-        "state": "queued",
-        "observed_at": "2026-12-17T13:51:25Z"
-      },
-      "terminal_result": {
-        "producer_success": 2,
-        "provisioning_failure": 1,
-        "cancelled": 10,
-        "finalizer_failure": 2,
-        "all_jobs_terminal": true
-      },
-      "ordinary": {
-        "state": "passed",
-        "elapsed_seconds": 652
-      },
-      "failure": {
-        "job": "companion renderer shard 2",
-        "step": "APT provisioning",
-        "timeout_seconds": 75,
-        "before_tests": true,
-        "log_retained": true
-      },
-      "conclusion": "cancelled"
-    },
-    "previous_closed_window": {
-      "authorized_at": "2026-12-17T13:32:20Z",
-      "deadline_utc": "2026-12-17T14:17:19Z",
-      "deadline_monotonic": 1902295.138303991,
-      "normal_state": "passed",
-      "compiler_cache_reused": true,
-      "earlier_failed_windows_preserved": true,
-      "unfinished_owned_qualification_stop_required_before_deadline": true,
-      "state": "closed",
-      "ci_state": "cancelled",
-      "window_seconds": 2699
-    },
-    "valid_local_checks_reused": true,
-    "performance_goal_seconds": 2700,
-    "aggregate_stop_deadline": false,
-    "ci_fault_watchdog_seconds": 2640,
-    "cache_status": {
-      "fully_warm_hosted_cache_claimed": false,
-      "observation": "Matching environment-prefix caches were listed only on sibling physics/lighter-foot-support; Actions branch scope prevents their use by this review branch.",
-      "cache_contents_independently_validated": false
-    },
-    "hosted_state": "in_progress",
-    "hosted_attempt": 1,
-    "all_13_producers_passed": true,
-    "recovery_candidate": "/home/nkoenig/work/gazebo/rust/gz-sim-r15-deadline-closeout-20261217",
-    "previous_failed_hosted_run": 50090190719,
-    "normal_seconds": 88.36543371994048,
-    "local_DATA_seconds": 3.3819371049758047
+    "correction": "Existing Rapier-backed multifidelity caster topology, explicit isotropic friction and formatting; physical acceptance assertions retained.",
+    "qualification_transferred": false,
+    "previous_pretest_failure": {
+      "scope": "preservation_preflight",
+      "elapsed_seconds": 3.514,
+      "tests_started": false,
+      "archive_created": false,
+      "cache_mutated": false,
+      "resolution": "Authenticate retained producer copies separately from two later-rebuilt live aliases; independently reviewed."
+    }
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -4785,13 +4704,115 @@
     "original_failed_runs_preserved": true,
     "next_scope": "Renderer-build investigation only; no implementation started"
   },
-  "R26_progress": {
-    "state": "LOCAL_VERIFICATION_ACTIVE",
-    "source_tree": "c7348a2252b805d46a775596297efae8e82c9ab6",
-    "base": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
+  "previous_R15_current_work_retained": {
+    "phase": "R15",
+    "state": "hosted_ci_running_goal_closeout",
+    "source_parent": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
+    "source_review": "clear",
+    "normal_passed": true,
+    "checks_started": true,
+    "hosted_started": true,
     "accepted": false,
-    "source_review": "CLEAR",
-    "tests": "running; no pass claimed",
-    "browser": "pending"
+    "owner_closeout_authorized": true,
+    "timing_decision_pending": false,
+    "prior_qualified_commit": "5b488b68d57e54d035fbd4cbe2f42f7beb225f82",
+    "prior_passes_preserved": true,
+    "source_tree": "2855dbc48207ead2b23910b0a9ce940c25135339",
+    "prior_executables_preserved": true,
+    "last_failed_normal": {
+      "tree": "89a1404d19a50968134ec1253755d1107e1e7457",
+      "elapsed_seconds": 766.0049224868417,
+      "common_window_elapsed_seconds": 2490.7536933058873,
+      "failure": "inherited verification deadline exhausted; headless evidence incomplete",
+      "result_sha256": "e5204f1cf08004df2eb1565cd45c9c765401b846423622c73895efcffff9baea",
+      "stage_state": "checks_failed",
+      "evidence_state": "partial",
+      "python_tests_passed": 633,
+      "audits_run": false,
+      "hosted_run": false
+    },
+    "previous_failed_normal": {
+      "tree": "437d5a4eb041fba0008bc51e745725f65d6c903a",
+      "elapsed_seconds": 1151.0900764008984,
+      "failure": "one stale current-verifier hash assertion in 633 Python tests",
+      "result_sha256": "d1f216de9ee7b977dd7747fc28b4dce7ba1dc2b2856cac87b77680e15b1092c8"
+    },
+    "owner_resume_authorized": true,
+    "independent_audits": "local_clear_official_pending",
+    "hosted_ci": "running",
+    "commit": "655280a874c394a3b91e4fb58257c85518b7668a",
+    "normal_elapsed_seconds": 769.66683,
+    "normal_common_window_elapsed_seconds": 952.306761,
+    "local_audit_elapsed_seconds": 49.936009,
+    "local_audit_state": "clear",
+    "local_audit_independently_adopted": true,
+    "review_branch_pushed": true,
+    "Main_promoted": false,
+    "hosted_run": 50102340445,
+    "provisioning_retry_proposal": {
+      "state": "draft_review_blocked",
+      "applied": false,
+      "tested": false,
+      "finding": "Proposed retry budget cannot fit after first timeout and required retirement; correction remains pending."
+    },
+    "previous_hosted_run": {
+      "id": 50068436166,
+      "attempt": 1,
+      "head": "9dd3e4cc83db3622e46433ba860d02bb6b7e05de",
+      "state": "completed",
+      "observed_at": null,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/50068436166",
+      "initial_queued_observation": {
+        "state": "queued",
+        "observed_at": "2026-12-17T13:51:25Z"
+      },
+      "terminal_result": {
+        "producer_success": 2,
+        "provisioning_failure": 1,
+        "cancelled": 10,
+        "finalizer_failure": 2,
+        "all_jobs_terminal": true
+      },
+      "ordinary": {
+        "state": "passed",
+        "elapsed_seconds": 652
+      },
+      "failure": {
+        "job": "companion renderer shard 2",
+        "step": "APT provisioning",
+        "timeout_seconds": 75,
+        "before_tests": true,
+        "log_retained": true
+      },
+      "conclusion": "cancelled"
+    },
+    "previous_closed_window": {
+      "authorized_at": "2026-12-17T13:32:20Z",
+      "deadline_utc": "2026-12-17T14:17:19Z",
+      "deadline_monotonic": 1902295.138303991,
+      "normal_state": "passed",
+      "compiler_cache_reused": true,
+      "earlier_failed_windows_preserved": true,
+      "unfinished_owned_qualification_stop_required_before_deadline": true,
+      "state": "closed",
+      "ci_state": "cancelled",
+      "window_seconds": 2699
+    },
+    "valid_local_checks_reused": true,
+    "performance_goal_seconds": 2700,
+    "aggregate_stop_deadline": false,
+    "ci_fault_watchdog_seconds": 2640,
+    "cache_status": {
+      "fully_warm_hosted_cache_claimed": false,
+      "observation": "Matching environment-prefix caches were listed only on sibling physics/lighter-foot-support; Actions branch scope prevents their use by this review branch.",
+      "cache_contents_independently_validated": false
+    },
+    "hosted_state": "in_progress",
+    "hosted_attempt": 1,
+    "all_13_producers_passed": true,
+    "recovery_candidate": "/home/nkoenig/work/gazebo/rust/gz-sim-r15-deadline-closeout-20261217",
+    "previous_failed_hosted_run": 50090190719,
+    "normal_seconds": 88.36543371994048,
+    "local_DATA_seconds": 3.3819371049758047
   }
 }
