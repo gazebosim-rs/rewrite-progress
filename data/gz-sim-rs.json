@@ -1147,6 +1147,11 @@
       "title": "Walking with three more placements: earlier weight on three landings, both feet protected, 338 course comparisons, Ubuntu package and gz-web-rs playback, 100% changed-line coverage in both profiles",
       "commit": "6e4c42e0318ff6a4a8e340b3e1f55dc0f6483cc3",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/6e4c42e0318ff6a4a8e340b3e1f55dc0f6483cc3"
+    },
+    {
+      "title": "v2.2.0 source release: wheeled drive, lidar braking, exact reset repetition and replay archives; browser proof owner-waived / unverified; Main integration pending",
+      "commit": "3ba53e63f9086146bb459c7d0769b690ba2067c6",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.2.0"
     }
   ],
   "plan_status": {
@@ -1189,14 +1194,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T04:14:42Z",
+  "updated_at": "2026-12-23T04:28:16.253066+00:00",
   "state": "active",
-  "summary": "R26 normal checks, local audit and installed course passed. Hosted CI and final audit remain pending. Browser proof is WAIVED BY OWNER and UNVERIFIED for this release only; no acceptance yet.",
+  "summary": "The v2.2.0 source release is published at qualified commit 3ba53e63. Browser proof is owner-waived and unverified. R26 Main integration and phase acceptance remain pending, preserving the newer FW3 fleet work.",
   "active": [
     {
       "id": "R26",
-      "title": "Qualify the reviewed wheeled workflow",
-      "detail": "Candidate 3ba53: normal checks, local audit and fresh-prefix install passed; installed course/reset passed at both obstacle placements. Exact hosted CI and final audit remain pending. Browser proof is WAIVED BY OWNER / UNVERIFIED; original blocked attempt is preserved."
+      "title": "Published 2.2.0 source release; R26 Main integration pending",
+      "detail": "Source release: https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.2.0 at 3ba53e63. Normal 17m34s; review CI 55m10s; independent local/official audits and installed courses passed. Browser proof is WAIVED BY OWNER / UNVERIFIED. Main c214 retains newer FW3 fleet work for 256 DiffDrive robots; integration and phase acceptance remain pending."
     },
     {
       "id": "PHYSICS-TWELFTH-LANDING",
@@ -1205,8 +1210,7 @@
     }
   ],
   "remaining": [
-    "Complete exact hosted CI and independent final audit.",
-    "Publish qualified Main and immutable v2.2.0 source release with the explicit owner browser-proof exception; preserve prior tags, walking work, Fuel and the live demo."
+    "Integrate R26 with current Main, preserving FW3 fleet and accepted walking work; finish required review, checks and audits using eligible evidence and warm caches."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
@@ -3915,7 +3919,7 @@
   ],
   "current_work": {
     "phase": "R26",
-    "state": "hosted_and_final_audit_pending_browser_owner_waived",
+    "state": "source_release_published_main_integration_pending",
     "accepted": false,
     "source_parent": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
     "source_tree": "817ce030a7ea50b959529cf45110fd55512ddaa3",
@@ -3965,7 +3969,18 @@
       "original_blocked_attempt_preserved": true,
       "browser_data_pass": false,
       "future_gates_waived": false
-    }
+    },
+    "hosted_passed": true,
+    "official_audit_passed": true,
+    "source_release_published": true,
+    "source_release_tag": "v2.2.0",
+    "source_release_commit": "3ba53e63f9086146bb459c7d0769b690ba2067c6",
+    "source_release_url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.2.0",
+    "Main_promoted": false,
+    "Main_integration_pending": true,
+    "current_Main_preserved": "c214fa0f953c01b650e47933242216d05a7bb5d9",
+    "tag_downstream_passed": true,
+    "tag_downstream_run": 51246213244
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -4842,5 +4857,31 @@
     "previous_failed_hosted_run": 50090190719,
     "normal_seconds": 88.36543371994048,
     "local_DATA_seconds": 3.3819371049758047
+  },
+  "R26_source_release": {
+    "tag": "v2.2.0",
+    "tag_object": "4d2fb00430af1174df7182f35008a7d532c2cb60",
+    "commit": "3ba53e63f9086146bb459c7d0769b690ba2067c6",
+    "tree": "817ce030a7ea50b959529cf45110fd55512ddaa3",
+    "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.2.0",
+    "source_release_only": true,
+    "browser_proof": "WAIVED BY OWNER / UNVERIFIED",
+    "browser_DATA_pass": false,
+    "Main_promoted": false,
+    "phase_accepted": false,
+    "preserved_Main_FW3_commit": "c214fa0f953c01b650e47933242216d05a7bb5d9",
+    "timing": {
+      "normal_seconds": 1054.2000365140848,
+      "review_CI_seconds": 3310,
+      "official_successful_retry_seconds": 344.846,
+      "failed_official_attempt_seconds": 281.301,
+      "total_release_seconds": 9602.338806,
+      "final_timing_held_until_actual_publication": false,
+      "initial_inspection_additional_approx_seconds": 196.66,
+      "includes_failed_attempts_and_waits": true
+    },
+    "prior_failed_attempts_preserved": true,
+    "published_at": "2026-12-23T04:26:19Z",
+    "tag_downstream_run": 51246213244
   }
 }
