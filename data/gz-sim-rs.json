@@ -1210,9 +1210,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T16:51:57.470069+00:00",
+  "updated_at": "2026-12-23T17:15:55.147841+00:00",
   "state": "active",
-  "summary": "v2.3.0 warehouse missions are implemented and in final Source review: fixed-step commands, two sensed delivery lanes, payload release, reset comparison and gzweb replay. Qualification and shipment remain pending.",
+  "summary": "Warehouse mission implementation reviewed; first verification found fixture admission and test lint failures, now corrected. Qualification and browser decision remain pending.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1222,7 +1222,7 @@
     {
       "id": "R27-R29",
       "title": "Warehouse missions: deliver, reset and reproduce",
-      "detail": "Implementation and regression source cover bounded command logs, two independently sensed lanes, kinematic payload carrying, blocked routes, exact reset comparison and visible mission markers. Final Source review precedes one consolidated verification cycle. No new phase or release is accepted."
+      "detail": "Corrected decorative-pad collision admission and test-helper lint after a 19m57s failed verification. Corrected source independently reviewed; required checks, audits, installed proof and release admission remain pending."
     }
   ],
   "remaining": [
@@ -1230,7 +1230,9 @@
     "Complete exact hosted CI, independent audits, clean-install and real viewer qualification.",
     "Integrate qualified v2.3.0 into authoritative Main, verify release admission, then publish and report inclusive elapsed time."
   ],
-  "blockers": [],
+  "blockers": [
+    "Browser tool denied localhost access despite owner consent. Fresh v2.3.0 browser proof or an explicit release-specific owner waiver remains pending."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "75ba30f8e69c0b64982e1b214e85859797da22d2",
@@ -3937,10 +3939,12 @@
   ],
   "current_work": {
     "phase": "R27\u2013R29",
-    "state": "implementation_review",
+    "state": "corrected_source_reviewed",
     "base": "23dc5b4810739b265ae965a5367e2a9b73787850",
+    "source_tree": "5e9549a2784ebff7c843076e04a0c016e96ded26",
     "accepted": false,
-    "checks_started": false,
+    "first_verification_seconds": 1197.3643452278338,
+    "first_verification": "failed",
     "browser_qualified": false
   },
   "next_R14_verification": {
