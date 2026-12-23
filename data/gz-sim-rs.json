@@ -1210,14 +1210,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T12:50:35Z",
+  "updated_at": "2026-12-23T13:33:11Z",
   "state": "active",
   "summary": "Hosted release admission is fixed and verified from Main. Fix 1120796 is contained in newer FW9 Main 140509f; v2.2.0 and its immutable tag are preserved.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
-      "detail": "Both known falls reproduced on integrated Main with bit-identical v2.1.1 contact and pose records. A load-guided lateral transfer completed both in development. Checking strict per-foot impacts, sliding, held-out terrain and restart, alongside the paired gz-web-rs replay."
+      "detail": "The frozen local walking controller completes and repeats both former falls. It keeps both feet inside the earlier impact and sliding limits at both cutoffs. Independent native checks verified all 16 weight transfers. Historical and held-out course qualification is running."
     }
   ],
   "remaining": [],
