@@ -1210,9 +1210,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T17:42:42.059048Z",
+  "updated_at": "2026-12-23T18:57:19.729444Z",
   "state": "active",
-  "summary": "v2.3.0: normal verification passed in 16m57s, local audit in 51s and install in 21s. Hosted CI and installed mission proof remain open; browser access is unresolved. Original failures are preserved.",
+  "summary": "v2.3.0 warehouse missions passed source checks, coverage, hosted CI, installed CLI proof and final audit. Release is held on browser access or an explicit v2.3.0-only waiver; Main/tag publication has not occurred.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1221,14 +1221,13 @@
     },
     {
       "id": "R27-R29",
-      "title": "Warehouse missions: final qualification",
-      "detail": "Step-timed commands, two sensed cargo-delivery lanes, reset comparison and replay markers are implemented. Normal verification, local audit and fresh installation passed. Exact hosted CI is active; a CLI proof-wrapper preflight failed before mission launch and is being corrected. Browser access policy is unresolved; no waiver or browser pass exists. The original 19m57s failed test run remains failed."
+      "title": "Warehouse missions: browser decision blocks publication",
+      "detail": "Normal verification (16m57s), local audit, installation and both installed missions passed. Hosted simulator passed all 15 jobs and downstream all four (58m03s simulator). Collection and final official audit (5m20s) are CLEAR. Browser tooling denied access; no v2.3.0 waiver or browser pass exists. Candidate 7e674f7 remains on the review branch; Main/tag/release publication is held."
     }
   ],
   "remaining": [
-    "Complete exact hosted CI, installed mission proof and final evidence audit.",
-    "Qualify the fresh-prefix warehouse installation and both mission runs; resolve browser authority or an explicit release-specific owner decision.",
-    "Integrate the qualified release into Main, verify admission and publish v2.3.0 with honest inclusive timing."
+    "Resolve browser authority and complete qualification, or record an explicit v2.3.0-only owner decision.",
+    "Integrate the qualified release into Main, verify exact Main/tag admission and publish with inclusive elapsed time."
   ],
   "blockers": [
     "Browser tooling denied localhost access. Authority resolution or an explicit v2.3.0-only owner decision remains pending; prior browser exceptions do not apply."
@@ -3939,7 +3938,7 @@
   ],
   "current_work": {
     "phase": "R27\u2013R29",
-    "state": "normal_and_local_audit_passed_hosted_active",
+    "state": "browser_decision_required_before_publication",
     "base": "23dc5b4810739b265ae965a5367e2a9b73787850",
     "source_tree": "5e9549a2784ebff7c843076e04a0c016e96ded26",
     "accepted": false,
@@ -3955,7 +3954,35 @@
       51397000949,
       51397000796
     ],
-    "cli_preflight": "failed before mission launch; correction in review"
+    "cli_preflight": {
+      "state": "failed",
+      "elapsed_seconds": 0.283,
+      "detail": "Unused viewer receipt preflight failed before either mission launched; corrected CLI-only qualification subsequently passed."
+    },
+    "main_promoted": false,
+    "installed_cli": "passed",
+    "browser_waived": false,
+    "official_audit": "CLEAR",
+    "hosted_simulator": {
+      "run": 51397000949,
+      "attempt": 1,
+      "jobs_passed": 15,
+      "state": "passed",
+      "elapsed_seconds": 3483
+    },
+    "hosted_downstream": {
+      "run": 51397000796,
+      "attempt": 1,
+      "jobs_passed": 4,
+      "state": "passed"
+    },
+    "collection": {
+      "state": "passed",
+      "elapsed_seconds": 556.547
+    },
+    "official_audit_seconds": 319.8479211698286,
+    "official_audit_sha256": "21a50c9efdde1e6673f29d986c4eb2fad3725a7a8ce40c62834fd422c33548dd",
+    "owned_operations_active": false
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
