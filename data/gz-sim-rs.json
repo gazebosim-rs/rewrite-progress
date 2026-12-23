@@ -1189,22 +1189,24 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T02:37:44.415190+00:00",
-  "state": "active",
-  "summary": "R26 wheeled workflow: reset identity and verifier corrections are reviewed; consolidated verification is running with the warm cache. Both failed candidates remain recorded. Accepted Main remains 60dacb3e.",
+  "updated_at": "2026-12-23T03:02:07.163856+00:00",
+  "state": "blocked",
+  "summary": "R26 normal checks, local audit and installed course passed. Hosted CI is running. Browser qualification is blocked by a saved localhost permission; no release acceptance yet.",
   "active": [
     {
       "id": "R26",
       "title": "Qualify the reviewed wheeled workflow",
-      "detail": "Second candidate failed after 608.487s: stale reset handles, version fixtures and an explicit CLI companion roster. All corrections and regressions passed Source review; new tree817ce030 is in normal verification. CI, audits, installation and browser proof remain pending."
+      "detail": "Candidate3ba53: normal17m34, local audit47.5s, fresh-prefix install58.5s; installed course/reset passed at both obstacle placements. CI51233080776 is running. Saved browser permissions block localhost8082; temporary qualification servers were safely stopped."
     }
   ],
   "remaining": [
-    "Complete the corrected normal hook, retaining the failed first candidate and original compiler evidence.",
-    "Complete independent local and hosted audits, exact CI, browser drive/reset/record/replay proof and qualified source publication.",
-    "Preserve the accepted walking workflow, Fuel work and the persistent live demo."
+    "Complete exact hosted CI and independent final audit.",
+    "After browser permission is enabled, complete live drive/reset/record/replay proof in a fresh bounded window.",
+    "Publish qualified Main and immutable v2.2.0 source release; preserve prior tags, walking work, Fuel and the live demo."
   ],
-  "blockers": [],
+  "blockers": [
+    "Owner must enable browser access to http://127.0.0.1:8082 before required live/reset/replay proof. No workaround or browser waiver is used."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
@@ -3911,14 +3913,14 @@
   ],
   "current_work": {
     "phase": "R26",
-    "state": "reset_correction_normal_active",
+    "state": "browser_permission_blocked_hosted_active",
     "accepted": false,
     "source_parent": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
     "source_tree": "817ce030a7ea50b959529cf45110fd55512ddaa3",
     "source_review": "clear",
-    "normal_passed": false,
-    "normal_active": true,
-    "hosted_started": false,
+    "normal_passed": true,
+    "normal_active": false,
+    "hosted_started": true,
     "browser_qualified": false,
     "first_candidate": {
       "tree": "c7348a2252b805d46a775596297efae8e82c9ab6",
@@ -3945,7 +3947,15 @@
       "operation_elapsed_seconds": 757.101654,
       "failure": "Stale robot/lidar ECS handles after reset, two version fixtures and missing runtime CLI companion entry",
       "evidence_preserved": true
-    }
+    },
+    "commit": "3ba53e63f9086146bb459c7d0769b690ba2067c6",
+    "local_audit_passed": true,
+    "source_install_passed": true,
+    "installed_course_two_placements_passed": true,
+    "hosted_simulator_run": 51233080776,
+    "hosted_downstream_run": 51233081040,
+    "blocked_origin": "http://127.0.0.1:8082",
+    "temporary_qualification_servers_retired": true
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
