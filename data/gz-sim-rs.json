@@ -1215,18 +1215,28 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-23T21:11:42Z",
+  "updated_at": "2026-12-23T23:36:30Z",
   "state": "active",
-  "summary": "v2.3.0 shipped from Main: warehouse delivery, step-timed commands, reset/replay and diagnostics. Browser proof is owner-waived/unverified for this release. Time to publication: 4h30m56s, including 2h04m awaiting that decision.",
+  "summary": "v2.4.0 R30\u2013R32 navigation implementation and independent source review are complete; normal verification is active. Release acceptance remains pending. v2.3.0 remains shipped on Main.",
   "active": [
+    {
+      "id": "R30-R32",
+      "title": "Warehouse navigation and sensed recovery",
+      "detail": "Bounded waypoint routes, physical turns, temporary-obstacle stop/resume, permanent blockage and exact reset/replay are implemented and source-reviewed. Normal verification is running on frozen tree e6615237. No v2.4.0 acceptance or browser pass is claimed."
+    },
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
       "detail": "The sixth landing now exactly matches the released walker on all 26,001 impulse and sliding samples. A new ground-pressure sensor passed analytical and reset checks. The wider independent walking suite and release gates remain open."
     }
   ],
-  "remaining": [],
-  "blockers": [],
+  "remaining": [
+    "Complete normal verification, independent local audit, installed scenarios, exact hosted/downstream CI and final audit.",
+    "Resolve v2.4.0 browser qualification, then integrate into Main and pass immutable-tag release admission before publication."
+  ],
+  "blockers": [
+    "Browser qualification remains pending for v2.4.0; no waiver has been granted for this release. The v2.3.0 exception does not transfer."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "75ba30f8e69c0b64982e1b214e85859797da22d2",
