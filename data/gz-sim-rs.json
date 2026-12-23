@@ -1189,13 +1189,20 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-22T22:23:54.252660Z",
-  "state": "idle",
-  "summary": "R25 is accepted on Main at 60dacb3e with exact reviewed qualification reused and all four downstream checks passed. The v2.1.0 source release remains at 7b0e8dbe. The broader roadmap remains open.",
-  "active": [],
+  "updated_at": "2026-12-23T02:03:58.702199Z",
+  "state": "active",
+  "summary": "R26 / v2.2.0 implements drive, sense, reset and replay for a wheeled robot. Source review is complete and consolidated local verification is running. R25 and its immutable v2.1.0 release remain accepted.",
+  "active": [
+    {
+      "id": "R26",
+      "title": "Wheeled workflow and bounded build-cache improvement",
+      "detail": "Implementation, regression source and independent review complete; exact staged c7348a is in normal verification. Next: local audit, hosted CI, source-install/live-browser/replay proof and final audit before v2.2.0 publication."
+    }
+  ],
   "remaining": [
-    "Investigate measured renderer-build time as the next bounded performance scope; inspect retained timing and cache evidence before selecting implementation.",
-    "Navigation, robotics integration and perception-guided manipulation remain separate 2.0 outcomes."
+    "Complete R26 verification, application proof and audits; publish qualified Main and source v2.2.0.",
+    "Measure actual cache retention and verification timing without promising a controlled whole-run speedup.",
+    "General navigation, ROS integration, fleet coordination and further walking development remain outside this release."
   ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
@@ -4777,5 +4784,14 @@
     "read_capture_wrapping_retry_preserved": true,
     "original_failed_runs_preserved": true,
     "next_scope": "Renderer-build investigation only; no implementation started"
+  },
+  "R26_progress": {
+    "state": "LOCAL_VERIFICATION_ACTIVE",
+    "source_tree": "c7348a2252b805d46a775596297efae8e82c9ab6",
+    "base": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
+    "accepted": false,
+    "source_review": "CLEAR",
+    "tests": "running; no pass claimed",
+    "browser": "pending"
   }
 }
