@@ -1220,18 +1220,29 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T12:47:22.975803+00:00",
+  "updated_at": "2026-12-24T15:01:25.912571+00:00",
   "state": "active",
-  "summary": "v2.4.0 shipped from Main: bounded warehouse navigation, sensed obstacle recovery and exact reset/replay. All nonbrowser gates passed; browser qualification is owner-waived/unverified for v2.4.0 only.",
+  "summary": "v2.5.0 shared-aisle traffic implementation is underway; v2.4.0 remains shipped. Independent review precedes final verification.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
       "detail": "The sixth landing now exactly matches the released walker on all 26,001 impulse and sliding samples. A new ground-pressure sensor passed analytical and reset checks. The wider independent walking suite and release gates remain open."
+    },
+    {
+      "id": "R33-R35",
+      "title": "Coordinated warehouse traffic",
+      "detail": "Implement two-robot conflict-zone reservations, yielding, bounded obstacle recovery and exact reset replay. Tests wait for complete implementation and independent review."
     }
   ],
-  "remaining": [],
-  "blockers": [],
+  "remaining": [
+    "Complete and independently review R33\u2013R35 implementation and regressions.",
+    "Run consolidated qualification with warm caches and eligible evidence reuse.",
+    "Complete installed application proof, final audit, Main integration and release admission."
+  ],
+  "blockers": [
+    "Browser tool rejects local demo access under saved policy; v2.5-specific owner decision is pending."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "5a096583acc043b3018d27e8258c1e20a4dcb618",
@@ -3937,48 +3948,12 @@
     }
   ],
   "current_work": {
-    "phase": "R30\u2013R32",
-    "state": "accepted_and_shipped",
-    "accepted": true,
-    "commit": "5a096583acc043b3018d27e8258c1e20a4dcb618",
-    "source_tree": "3fa47f5ee608710d0093686225d15b9970b1a8e6",
-    "main_promoted": true,
-    "normal_seconds": 1015.006437130738,
-    "failed_normal_seconds": [
-      1275.319152657874,
-      1218.5024189618416
-    ],
-    "local_audit": "CLEAR",
-    "official_audit": "CLEAR",
-    "installed_cli": "three missions and three comparisons passed",
-    "review_runs_passed": [
-      51477157577,
-      51477157607
-    ],
-    "main_runs_passed": [
-      51586473022,
-      51586473001,
-      51586472955
-    ],
-    "tagged_downstream": 51587094147,
-    "release_admission": 51587489720,
-    "tag": "v2.4.0",
-    "tag_object": "944002b50bb308720d725ebf071d8708738deb22",
-    "source_release_published": true,
-    "release": {
-      "id": 496106244,
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.4.0",
-      "published_at": "2026-12-24T12:47:20Z",
-      "readback": "passed"
-    },
-    "browser_qualified": false,
-    "browser_waived": true,
-    "browser_disposition": "WAIVED BY OWNER / UNVERIFIED for v2.4.0 only",
-    "other_gates_waived": false,
-    "elapsed_seconds_through_publication": 48200,
-    "elapsed_scope": "Approximately 2026-12-23 23:24 UTC through publication 2026-12-24 12:47:20 UTC, including failures, retries, verification, publication and approximately 10h39 awaiting the owner browser decision; approximately 2h44 excluding that wait. Not 13h23 of test execution.",
-    "controlled_speedup_claimed": false,
-    "owned_operations_active": false
+    "phase": "R33\u2013R35",
+    "release": "v2.5.0",
+    "state": "implementation_and_source_review",
+    "accepted": false,
+    "checks_run": false,
+    "base": "5a096583acc043b3018d27e8258c1e20a4dcb618"
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -5123,5 +5098,49 @@
     "browser_decision_wait_approx_seconds": 7440,
     "controlled_speedup_claimed": false,
     "owned_operations": "reaped"
+  },
+  "previous_R30_R32_current_work_retained": {
+    "phase": "R30\u2013R32",
+    "state": "accepted_and_shipped",
+    "accepted": true,
+    "commit": "5a096583acc043b3018d27e8258c1e20a4dcb618",
+    "source_tree": "3fa47f5ee608710d0093686225d15b9970b1a8e6",
+    "main_promoted": true,
+    "normal_seconds": 1015.006437130738,
+    "failed_normal_seconds": [
+      1275.319152657874,
+      1218.5024189618416
+    ],
+    "local_audit": "CLEAR",
+    "official_audit": "CLEAR",
+    "installed_cli": "three missions and three comparisons passed",
+    "review_runs_passed": [
+      51477157577,
+      51477157607
+    ],
+    "main_runs_passed": [
+      51586473022,
+      51586473001,
+      51586472955
+    ],
+    "tagged_downstream": 51587094147,
+    "release_admission": 51587489720,
+    "tag": "v2.4.0",
+    "tag_object": "944002b50bb308720d725ebf071d8708738deb22",
+    "source_release_published": true,
+    "release": {
+      "id": 496106244,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.4.0",
+      "published_at": "2026-12-24T12:47:20Z",
+      "readback": "passed"
+    },
+    "browser_qualified": false,
+    "browser_waived": true,
+    "browser_disposition": "WAIVED BY OWNER / UNVERIFIED for v2.4.0 only",
+    "other_gates_waived": false,
+    "elapsed_seconds_through_publication": 48200,
+    "elapsed_scope": "Approximately 2026-12-23 23:24 UTC through publication 2026-12-24 12:47:20 UTC, including failures, retries, verification, publication and approximately 10h39 awaiting the owner browser decision; approximately 2h44 excluding that wait. Not 13h23 of test execution.",
+    "controlled_speedup_claimed": false,
+    "owned_operations_active": false
   }
 }
