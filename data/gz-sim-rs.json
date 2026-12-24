@@ -4,6 +4,11 @@
   "model": "Codex coordinator with repository agents and an independent reviewer",
   "accepted_slices": [
     {
+      "title": "R33\u2013R35: v2.5.0 coordinated warehouse traffic shipped on Main",
+      "commit": "74ca0c844ee28ef770108a28c8a1204d6391d651",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.5.0"
+    },
+    {
       "title": "R25: early Python syntax admission and Gazebo Rust 2.1.0 integrated on Main",
       "commit": "60dacb3ee13342fed8d068ec50fb95df59d5826a",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/60dacb3ee13342fed8d068ec50fb95df59d5826a"
@@ -1220,31 +1225,23 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T17:22:33.866220+00:00",
-  "state": "blocked",
-  "summary": "v2.5.0 code, tests, strict coverage, installed scenarios, hosted CI and independent audits passed. Browser qualification is the remaining pre-integration blocker; release is not shipped. Hosted CI took 60m26s.",
+  "updated_at": "2026-12-24T19:21:39.512510+00:00",
+  "state": "idle",
+  "summary": "v2.5.0 coordinated warehouse traffic shipped from Main. All non-browser gates passed; browser proof is owner-waived/unverified for this release only. Total elapsed 4h23m, including about 1h51m awaiting the owner decision.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
       "detail": "The sixth landing now exactly matches the released walker on all 26,001 impulse and sliding samples. A new ground-pressure sensor passed analytical and reset checks. The wider independent walking suite and release gates remain open."
-    },
-    {
-      "id": "R33-R35",
-      "title": "Coordinated warehouse traffic",
-      "detail": "All non-browser qualification passed at 74ca0c84, including the corrected official audit. Browser proof remains unverified and not waived. Main integration, tag/downstream and release admission follow that decision."
     }
   ],
   "remaining": [
-    "Resolve v2.5 browser qualification: restore browser access or explicitly waive this release only.",
-    "Integrate qualified source into Main and complete tag/downstream/release admission before publication."
+    "The bounded v2.5.0 release is complete. Select the next release scope separately; retained walking work is preserved."
   ],
-  "blockers": [
-    "Browser tool rejects local demo access under saved policy; v2.5-specific owner decision is pending."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "5a096583acc043b3018d27e8258c1e20a4dcb618",
+    "revision": "74ca0c844ee28ef770108a28c8a1204d6391d651",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1257,10 +1254,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51477157577"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51619755741"
     },
-    "note": "v2.4.0 product qualified and published from exact Main 5a096583: normal verification, strict coverage, independent local and official audits, all 15 review CI jobs and downstream checks passed. Main CI 51586473022 authenticated reuse of exact review 51477157577; tagged downstream passed all four jobs and hosted release admission 51587489720 plus the final local guard passed. Browser qualification is WAIVED BY OWNER / UNVERIFIED for v2.4.0 only. Historical failures remain failed. Numeric totals remain unreported because profile counts are not deduplicated.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/5a096583acc043b3018d27e8258c1e20a4dcb618"
+    "note": "v2.5.0 shipped from exact Main 74ca0c84: normal checks, strict coverage, independent local/official audits, installed scenarios, 15 review CI jobs and downstream passed. Main reused reviewed results; tagged consumers and trusted-Main/local release admission passed. Browser proof is WAIVED BY OWNER / UNVERIFIED for v2.5.0 only. Historical failures remain failed. Hosted CI 60m26s versus 43m24s baseline; no speedup claimed. Numeric totals omitted because profile counts overlap.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/74ca0c844ee28ef770108a28c8a1204d6391d651"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -3948,12 +3945,29 @@
   ],
   "current_work": {
     "phase": "R33\u2013R35",
-    "release": "v2.5.0",
-    "state": "nonbrowser_qualified_browser_decision_pending",
-    "accepted": false,
+    "release": {
+      "passed": true,
+      "actual_exit_code": 0,
+      "invocation_returned": true,
+      "child_reaped": true,
+      "release_url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.5.0",
+      "release_id": 496522656,
+      "published_at": "2026-12-24T19:21:03Z",
+      "notes_sha256": "b463d67cbeedd2ce09d494e01624fbeffbe5edf6ce43e74ee67cfb30903dc8af",
+      "tag": "v2.5.0",
+      "commit": "74ca0c844ee28ef770108a28c8a1204d6391d651",
+      "tag_object": "9a08014f81490c6760b3407758dc444c0e37dc81",
+      "authoritative_main": "74ca0c844ee28ef770108a28c8a1204d6391d651",
+      "browser_qualified": false,
+      "browser_disposition": "WAIVED BY OWNER / UNVERIFIED for v2.5.0 only",
+      "elapsed_seconds": 3.6661455840803683,
+      "completed_utc": "2026-12-24T19:21:05.428107+00:00"
+    },
+    "state": "accepted_and_shipped",
+    "accepted": true,
     "checks_run": true,
     "base": "5a096583acc043b3018d27e8258c1e20a4dcb618",
-    "browser_qualification": "Pending owner decision; not waived",
+    "browser_qualification": "WAIVED BY OWNER / UNVERIFIED for v2.5.0 only",
     "source_tree": "c32eb2a5328159bc09293b5cd6dc1fc5b515e899",
     "normal_state": "passed",
     "normal_session": 63234,
@@ -3989,9 +4003,9 @@
     "installed_application": "six actions passed; independent evidence review CLEAR",
     "installed_application_seconds": 325.6027201479301,
     "browser_qualified": false,
-    "main_promoted": false,
+    "main_promoted": true,
     "official_audit": "CLEAR",
-    "release_qualified": false,
+    "release_qualified": true,
     "hosted_seconds": 3626,
     "hosted_jobs_passed": 15,
     "hosted_downstream_jobs_passed": 4,
@@ -4009,7 +4023,20 @@
     "owned_operations_active": false,
     "browser_decision_blocking_since": "2026-12-24T17:22:33.866220+00:00",
     "elapsed_seconds_to_nonbrowser_completion": 8673.86622,
-    "elapsed_scope": "Approximately14:58UTC through completed nonbrowser qualification; includes implementation, failures, retries, setup and audits. Hosted and local intervals overlap. Browser question was pending during work; this interval is not subtracted as owner wait."
+    "elapsed_scope": "Approximately14:58UTC through completed nonbrowser qualification; includes implementation, failures, retries, setup and audits. Hosted and local intervals overlap. Browser question was pending during work; this interval is not subtracted as owner wait.",
+    "browser_waived": true,
+    "tag": "v2.5.0",
+    "tag_object": "9a08014f81490c6760b3407758dc444c0e37dc81",
+    "main_runs_passed": [
+      51650766181,
+      51650765970,
+      51650766050
+    ],
+    "tagged_downstream": 51651287114,
+    "release_admission": 51651555965,
+    "elapsed_seconds_through_publication": 15783.0,
+    "owner_decision_wait_approximate_seconds": 6643.08652,
+    "elapsed_excluding_owner_wait_seconds": 9139.91348
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
