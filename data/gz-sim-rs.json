@@ -1220,9 +1220,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T15:01:25.912571+00:00",
+  "updated_at": "2026-12-24T15:37:29.886402+00:00",
   "state": "active",
-  "summary": "v2.5.0 shared-aisle traffic implementation is underway; v2.4.0 remains shipped. Independent review precedes final verification.",
+  "summary": "v2.5.0 corrected shared-aisle implementation is frozen and under consolidated normal and hosted verification. The original failed attempt remains failed; release acceptance is pending.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1232,13 +1232,13 @@
     {
       "id": "R33-R35",
       "title": "Coordinated warehouse traffic",
-      "detail": "Implement two-robot conflict-zone reservations, yielding, bounded obstacle recovery and exact reset replay. Tests wait for complete implementation and independent review."
+      "detail": "Independent review and the consolidated correction batch are complete. Normal verification and exact hosted CI are running in parallel on the frozen corrected source; no passing result or release acceptance is claimed."
     }
   ],
   "remaining": [
-    "Complete and independently review R33\u2013R35 implementation and regressions.",
-    "Run consolidated qualification with warm caches and eligible evidence reuse.",
-    "Complete installed application proof, final audit, Main integration and release admission."
+    "Consume actual corrected normal and exact hosted results; preserve the failed attempt and cancelled run.",
+    "Complete independent audits and installed application proof; resolve v2.5 browser qualification.",
+    "Integrate qualified source into Main and complete tag/downstream/release admission before publication."
   ],
   "blockers": [
     "Browser tool rejects local demo access under saved policy; v2.5-specific owner decision is pending."
@@ -3950,10 +3950,27 @@
   "current_work": {
     "phase": "R33\u2013R35",
     "release": "v2.5.0",
-    "state": "implementation_and_source_review",
+    "state": "corrected_verification_running",
     "accepted": false,
-    "checks_run": false,
-    "base": "5a096583acc043b3018d27e8258c1e20a4dcb618"
+    "checks_run": true,
+    "base": "5a096583acc043b3018d27e8258c1e20a4dcb618",
+    "browser_qualification": "Pending owner decision; not waived",
+    "previous_failed_attempt": {
+      "candidate": "d41f0afc5621635d24d6d7c2db8fe04c58b4988b",
+      "normal_seconds": 1222.409044393804,
+      "normal_state": "failed",
+      "hosted_run": 51611551766,
+      "hosted_state": "cancelled"
+    },
+    "source_tree": "fedf88f452a2390bc954c4593bba50e9c89cb12a",
+    "tentative_commit": "4cf1e4acdee1dc9244c5233332439b9ae89dcf0c",
+    "tentative_commit_qualified": false,
+    "normal_state": "running",
+    "normal_session": 49850,
+    "hosted_run": 51616165318,
+    "hosted_downstream_run": 51616165519,
+    "hosted_state": "running",
+    "sole_hosted_watcher_session": 95045
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
