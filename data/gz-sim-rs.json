@@ -1215,14 +1215,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T00:05:17.159560+00:00",
+  "updated_at": "2026-12-24T00:28:47Z",
   "state": "active",
-  "summary": "v2.4.0 navigation scenarios passed, but the first normal check failed tooling fixtures and strict coverage in 21m15s. Reviewed corrections are frozen; warm-cache verification is active.",
+  "summary": "v2.4.0: normal attempts failed after 21m15s and 20m19s; both remain failed. The reviewed test-only coverage correction is frozen and warm-cache verification is active. Acceptance remains pending.",
   "active": [
     {
       "id": "R30-R32",
       "title": "Warehouse navigation and sensed recovery",
-      "detail": "First run preserved as failed. Three verification fixtures and targeted navigation error-path coverage tests are corrected and independently reviewed. Corrected normal verification is active on frozen tree 3740d234. Release acceptance and browser qualification remain pending."
+      "detail": "First-run tooling fixtures are corrected; the second run failed only strict CLI region coverage. Additional meaningful fault/IO regressions are independently reviewed, with no product behavior changes. Normal verification is active on frozen tree 3fa47f5e. Release acceptance and browser qualification remain pending."
     },
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1231,7 +1231,7 @@
     }
   ],
   "remaining": [
-    "Run the reviewed corrected normal verification, then complete independent local audit, installed scenarios, exact hosted/downstream CI and final audit.",
+    "Complete the active normal verification, then independent local audit, installed scenarios, exact hosted/downstream CI and final audit.",
     "Resolve v2.4.0 browser qualification, then integrate into Main and pass immutable-tag release admission before publication."
   ],
   "blockers": [
