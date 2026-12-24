@@ -1215,14 +1215,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T00:28:47Z",
+  "updated_at": "2026-12-24T00:56:39Z",
   "state": "active",
-  "summary": "v2.4.0: normal attempts failed after 21m15s and 20m19s; both remain failed. The reviewed test-only coverage correction is frozen and warm-cache verification is active. Acceptance remains pending.",
+  "summary": "v2.4.0: normal verification passed in 16m55s, independent local audit cleared, and fresh installation passed. Exact review commit 5a096583 is in simulator CI; downstream CI passed. Release acceptance remains pending.",
   "active": [
     {
       "id": "R30-R32",
       "title": "Warehouse navigation and sensed recovery",
-      "detail": "First-run tooling fixtures are corrected; the second run failed only strict CLI region coverage. Additional meaningful fault/IO regressions are independently reviewed, with no product behavior changes. Normal verification is active on frozen tree 3fa47f5e. Release acceptance and browser qualification remain pending."
+      "detail": "Waypoint navigation and recovery: corrected normal passed (1015s), local-v2 audit CLEAR (49.16s), fresh installation passed (22.34s). Review commit 5a096583 is published; simulator run 51477157577 is active, downstream 51477157607 passed. Two prior normal failures remain failed; browser qualification is pending."
     },
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1231,7 +1231,7 @@
     }
   ],
   "remaining": [
-    "Complete the active normal verification, then independent local audit, installed scenarios, exact hosted/downstream CI and final audit.",
+    "Complete installed scenarios, exact simulator CI, original evidence collection and independent final audit.",
     "Resolve v2.4.0 browser qualification, then integrate into Main and pass immutable-tag release admission before publication."
   ],
   "blockers": [
