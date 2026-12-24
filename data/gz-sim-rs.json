@@ -1173,6 +1173,11 @@
       "title": "v2.3.0 warehouse missions: step-timed commands, sensed delivery, reset and replay",
       "commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.3.0"
+    },
+    {
+      "title": "v2.4.0 warehouse navigation: waypoint routes, sensed obstacle recovery, reset and replay",
+      "commit": "5a096583acc043b3018d27e8258c1e20a4dcb618",
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.4.0"
     }
   ],
   "plan_status": {
@@ -1215,31 +1220,21 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T01:56:27Z",
-  "state": "blocked",
-  "summary": "v2.4.0 nonbrowser qualification passed, including exact CI and the independent official audit. Awaiting the browser qualification decision before Main integration and release publication. Not shipped; no v2.4 waiver exists.",
+  "updated_at": "2026-12-24T12:47:22.975803+00:00",
+  "state": "active",
+  "summary": "v2.4.0 shipped from Main: bounded warehouse navigation, sensed obstacle recovery and exact reset/replay. All nonbrowser gates passed; browser qualification is owner-waived/unverified for v2.4.0 only.",
   "active": [
-    {
-      "id": "R30-R32",
-      "title": "Warehouse navigation and sensed recovery",
-      "detail": "Commit 5a096583 passed normal/strict coverage, local audit, installation, all six mission/comparison commands and exact hosted/downstream CI. Official audit cleared in351.456s with all five RAW comparisons byte-exact. Browser decision remains open; Main/tag admission and publication have not run. Prior failures remain failed."
-    },
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
       "detail": "The sixth landing now exactly matches the released walker on all 26,001 impulse and sliding samples. A new ground-pressure sensor passed analytical and reset checks. The wider independent walking suite and release gates remain open."
     }
   ],
-  "remaining": [
-    "Resolve browser qualification or an explicit v2.4.0-only owner decision; no waiver is currently granted.",
-    "Then perform normal Main integration, exact Main/downstream checks, immutable tag/downstream checks, release admission and publication."
-  ],
-  "blockers": [
-    "Awaiting the v2.4.0 browser qualification decision. No browser pass or v2.4.0 waiver exists; v2.3.0 waiver does not transfer."
-  ],
+  "remaining": [],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
-    "revision": "75ba30f8e69c0b64982e1b214e85859797da22d2",
+    "revision": "5a096583acc043b3018d27e8258c1e20a4dcb618",
     "rust_tests": null,
     "coverage": {
       "lines": null,
@@ -1252,10 +1247,10 @@
     },
     "ci": {
       "state": "success",
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51281393234"
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51477157577"
     },
-    "note": "Product qualification remains attached to accepted Main 75ba30f8: normal verification, strict coverage, independent local/official audits and exact hosted checks passed. Release-tooling fix 1120796 reused that product evidence and passed fresh affected checks. Hosted admission 51336226586 passed on descendant Main 140509f. Historical failures and cancelled runs remain preserved; this does not qualify FW9 product changes. No new release/tag; prior browser waiver remains UNVERIFIED. Numeric coverage totals remain unreported.",
-    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/75ba30f8e69c0b64982e1b214e85859797da22d2"
+    "note": "v2.4.0 product qualified and published from exact Main 5a096583: normal verification, strict coverage, independent local and official audits, all 15 review CI jobs and downstream checks passed. Main CI 51586473022 authenticated reuse of exact review 51477157577; tagged downstream passed all four jobs and hosted release admission 51587489720 plus the final local guard passed. Browser qualification is WAIVED BY OWNER / UNVERIFIED for v2.4.0 only. Historical failures remain failed. Numeric totals remain unreported because profile counts are not deduplicated.",
+    "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/5a096583acc043b3018d27e8258c1e20a4dcb618"
   },
   "R2_R9_acceptance": {
     "state": "R2_R9_ACCEPTED_WITH_OWNER_BROWSER_PROOF_EXCEPTION",
@@ -3942,91 +3937,48 @@
     }
   ],
   "current_work": {
-    "phase": "R27\u2013R29",
+    "phase": "R30\u2013R32",
     "state": "accepted_and_shipped",
-    "base": "23dc5b4810739b265ae965a5367e2a9b73787850",
-    "source_tree": "5e9549a2784ebff7c843076e04a0c016e96ded26",
     "accepted": true,
-    "first_verification_seconds": 1197.3643452278338,
-    "first_verification": "failed",
-    "browser_qualified": false,
-    "commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
-    "corrected_verification_seconds": 1017.4558373661712,
-    "local_audit": "CLEAR",
-    "local_audit_seconds": 51.38618334196508,
-    "source_install_seconds": 20.888143435120583,
-    "hosted_runs": [
-      51397000949,
-      51397000796
-    ],
-    "cli_preflight": {
-      "state": "failed",
-      "elapsed_seconds": 0.283,
-      "detail": "Unused viewer receipt preflight failed before either mission launched; corrected CLI-only qualification subsequently passed."
-    },
+    "commit": "5a096583acc043b3018d27e8258c1e20a4dcb618",
+    "source_tree": "3fa47f5ee608710d0093686225d15b9970b1a8e6",
     "main_promoted": true,
-    "installed_cli": "passed",
-    "browser_waived": true,
-    "official_audit": "CLEAR",
-    "hosted_simulator": {
-      "run": 51397000949,
-      "attempt": 1,
-      "jobs_passed": 15,
-      "state": "passed",
-      "elapsed_seconds": 3483
-    },
-    "hosted_downstream": {
-      "run": 51397000796,
-      "attempt": 1,
-      "jobs_passed": 4,
-      "state": "passed"
-    },
-    "collection": {
-      "state": "passed",
-      "elapsed_seconds": 556.547
-    },
-    "official_audit_seconds": 319.8479211698286,
-    "official_audit_sha256": "21a50c9efdde1e6673f29d986c4eb2fad3725a7a8ce40c62834fd422c33548dd",
-    "owned_operations_active": false,
-    "acceptance_state": "accepted",
-    "main_commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
-    "main_runs_passed": [
-      51437456494,
-      51437456410,
-      51437456430
+    "normal_seconds": 1015.006437130738,
+    "failed_normal_seconds": [
+      1275.319152657874,
+      1218.5024189618416
     ],
-    "main_simulator_reused_review_jobs": 15,
-    "tag": {
-      "name": "v2.3.0",
-      "object": "6e616c68860819548e17899d493ed0dd66230879",
-      "commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
-      "published": true
-    },
-    "tagged_downstream": {
-      "run": 51438149155,
-      "state": "passed",
-      "jobs_passed": 4
-    },
-    "release_admission": {
-      "run": 51438583170,
-      "state": "passed",
-      "cli_guard": "passed"
-    },
+    "local_audit": "CLEAR",
+    "official_audit": "CLEAR",
+    "installed_cli": "three missions and three comparisons passed",
+    "review_runs_passed": [
+      51477157577,
+      51477157607
+    ],
+    "main_runs_passed": [
+      51586473022,
+      51586473001,
+      51586472955
+    ],
+    "tagged_downstream": 51587094147,
+    "release_admission": 51587489720,
+    "tag": "v2.4.0",
+    "tag_object": "944002b50bb308720d725ebf071d8708738deb22",
     "source_release_published": true,
     "release": {
-      "id": 495237492,
-      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.3.0",
-      "published_at": "2026-12-23T21:10:56Z",
-      "readback": "passed",
-      "binary_assets": 0
+      "id": 496106244,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.4.0",
+      "published_at": "2026-12-24T12:47:20Z",
+      "readback": "passed"
     },
-    "browser_disposition": "WAIVED BY OWNER / UNVERIFIED for v2.3.0 only",
+    "browser_qualified": false,
+    "browser_waived": true,
+    "browser_disposition": "WAIVED BY OWNER / UNVERIFIED for v2.4.0 only",
     "other_gates_waived": false,
-    "elapsed_seconds_through_publication": 16256,
-    "elapsed_scope": "Approximately16:40Z through publication21:10:56Z; includes failures, retries, waits and about2h04m awaiting the browser decision. Excludes later final reporting.",
-    "browser_decision_wait_approx_seconds": 7440,
+    "elapsed_seconds_through_publication": 48200,
+    "elapsed_scope": "Approximately 2026-12-23 23:24 UTC through publication 2026-12-24 12:47:20 UTC, including failures, retries, verification, publication and approximately 10h39 awaiting the owner browser decision; approximately 2h44 excluding that wait. Not 13h23 of test execution.",
     "controlled_speedup_claimed": false,
-    "owned_operations": "reaped"
+    "owned_operations_active": false
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -5084,5 +5036,92 @@
     "current_Main_preserved": "c214fa0f953c01b650e47933242216d05a7bb5d9",
     "tag_downstream_passed": true,
     "tag_downstream_run": 51246213244
+  },
+  "previous_R27_R29_current_work_retained": {
+    "phase": "R27\u2013R29",
+    "state": "accepted_and_shipped",
+    "base": "23dc5b4810739b265ae965a5367e2a9b73787850",
+    "source_tree": "5e9549a2784ebff7c843076e04a0c016e96ded26",
+    "accepted": true,
+    "first_verification_seconds": 1197.3643452278338,
+    "first_verification": "failed",
+    "browser_qualified": false,
+    "commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
+    "corrected_verification_seconds": 1017.4558373661712,
+    "local_audit": "CLEAR",
+    "local_audit_seconds": 51.38618334196508,
+    "source_install_seconds": 20.888143435120583,
+    "hosted_runs": [
+      51397000949,
+      51397000796
+    ],
+    "cli_preflight": {
+      "state": "failed",
+      "elapsed_seconds": 0.283,
+      "detail": "Unused viewer receipt preflight failed before either mission launched; corrected CLI-only qualification subsequently passed."
+    },
+    "main_promoted": true,
+    "installed_cli": "passed",
+    "browser_waived": true,
+    "official_audit": "CLEAR",
+    "hosted_simulator": {
+      "run": 51397000949,
+      "attempt": 1,
+      "jobs_passed": 15,
+      "state": "passed",
+      "elapsed_seconds": 3483
+    },
+    "hosted_downstream": {
+      "run": 51397000796,
+      "attempt": 1,
+      "jobs_passed": 4,
+      "state": "passed"
+    },
+    "collection": {
+      "state": "passed",
+      "elapsed_seconds": 556.547
+    },
+    "official_audit_seconds": 319.8479211698286,
+    "official_audit_sha256": "21a50c9efdde1e6673f29d986c4eb2fad3725a7a8ce40c62834fd422c33548dd",
+    "owned_operations_active": false,
+    "acceptance_state": "accepted",
+    "main_commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
+    "main_runs_passed": [
+      51437456494,
+      51437456410,
+      51437456430
+    ],
+    "main_simulator_reused_review_jobs": 15,
+    "tag": {
+      "name": "v2.3.0",
+      "object": "6e616c68860819548e17899d493ed0dd66230879",
+      "commit": "7e674f7ee75bd71e49fcc2cb6c9eaef778bf909e",
+      "published": true
+    },
+    "tagged_downstream": {
+      "run": 51438149155,
+      "state": "passed",
+      "jobs_passed": 4
+    },
+    "release_admission": {
+      "run": 51438583170,
+      "state": "passed",
+      "cli_guard": "passed"
+    },
+    "source_release_published": true,
+    "release": {
+      "id": 495237492,
+      "url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.3.0",
+      "published_at": "2026-12-23T21:10:56Z",
+      "readback": "passed",
+      "binary_assets": 0
+    },
+    "browser_disposition": "WAIVED BY OWNER / UNVERIFIED for v2.3.0 only",
+    "other_gates_waived": false,
+    "elapsed_seconds_through_publication": 16256,
+    "elapsed_scope": "Approximately16:40Z through publication21:10:56Z; includes failures, retries, waits and about2h04m awaiting the browser decision. Excludes later final reporting.",
+    "browser_decision_wait_approx_seconds": 7440,
+    "controlled_speedup_claimed": false,
+    "owned_operations": "reaped"
   }
 }
