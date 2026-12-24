@@ -1225,9 +1225,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T21:34:24.094815+00:00",
+  "updated_at": "2026-12-24T21:46:03.091315+00:00",
   "state": "active",
-  "summary": "v2.6.0: implementing repeatable warehouse shifts, fair crossing requests and complete reset replay; v2.5.0 remains shipped.",
+  "summary": "v2.6.0 implementation and review complete; a pose-API compile correction is undergoing local and hosted qualification.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1237,13 +1237,13 @@
     {
       "id": "R36-R38",
       "title": "Repeatable warehouse operations",
-      "detail": "Implementing bounded outbound/return jobs, FIFO crossing reservations and whole-shift recordings. Independent source review precedes tests. Reusing the existing trusted review branch preserves eligible compiler-cache scope."
+      "detail": "Bounded shifts, physical returns, FIFO reservations and reset recording are implemented and reviewed. First compile failure is preserved; the reviewed pose-API correction is qualifying. Headless hosted cache reuse was observed."
     }
   ],
   "remaining": [
-    "Complete implementation and independent review.",
-    "Run consolidated qualification, installed scenarios and independent audits.",
-    "Resolve v2.6 browser qualification; no prior exception transfers.",
+    "Finish local/hosted qualification and independent audits.",
+    "Run installed shift scenarios and inspect reset/archive evidence.",
+    "Resolve v2.6 browser qualification; prior exceptions do not transfer.",
     "Integrate into Main, complete release admission and publish v2.6.0."
   ],
   "blockers": [
@@ -3955,9 +3955,10 @@
   ],
   "current_work": {
     "phase": "R36-R38",
-    "state": "implementation",
-    "base": "74ca0c844ee28ef770108a28c8a1204d6391d651",
-    "checks_run": false
+    "state": "verification",
+    "candidate": "934c24abe82da030b8cafb0ef995d31dcf821633",
+    "checks_passed": false,
+    "hosted_run": 51672333965
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
