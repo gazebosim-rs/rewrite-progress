@@ -1225,9 +1225,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T21:46:03.091315+00:00",
-  "state": "active",
-  "summary": "v2.6.0 implementation and review complete; a pose-API compile correction is undergoing local and hosted qualification.",
+  "updated_at": "2026-12-24T22:09:08.151250+00:00",
+  "state": "blocked",
+  "summary": "v2.6.0 correction is reviewed. Local tests passed, but Clippy failed; the next pass needs more disk space. Browser qualification remains unresolved.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1237,7 +1237,7 @@
     {
       "id": "R36-R38",
       "title": "Repeatable warehouse operations",
-      "detail": "Bounded shifts, physical returns, FIFO reservations and reset recording are implemented and reviewed. First compile failure is preserved; the reviewed pose-API correction is qualifying. Headless hosted cache reuse was observed."
+      "detail": "Local verification finished in 19m59s and failed Clippy; headless 4,619 and renderer 4,012 tests passed. Corrections are reviewed. Hosted checks continue; successor verification awaits storage. No release acceptance claimed."
     }
   ],
   "remaining": [
@@ -1247,7 +1247,8 @@
     "Integrate into Main, complete release admission and publish v2.6.0."
   ],
   "blockers": [
-    "Browser qualification remains unresolved after prior localhost access denial; v2.6-specific owner decision requested."
+    "About 25 GiB additional free space needed for retained verification and archive allocation; reviewed cleanup rejected inaccessible process inspection before deleting anything.",
+    "Browser qualification or an explicit v2.6-only owner exception is still required."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -3955,10 +3956,14 @@
   ],
   "current_work": {
     "phase": "R36-R38",
-    "state": "verification",
-    "candidate": "934c24abe82da030b8cafb0ef995d31dcf821633",
+    "state": "reviewed_correction_storage_blocked",
+    "candidate": "9cf8d04b67b16c17fecc1f13c2f27c52b7371761",
     "checks_passed": false,
-    "hosted_run": 51672333965
+    "previous_hosted_run": 51672333965,
+    "previous_normal_seconds": 1199.0662520593032,
+    "previous_normal": "failed_clippy",
+    "headless_tests_passed": 4619,
+    "renderer_tests_passed": 4012
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
