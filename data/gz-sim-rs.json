@@ -1220,9 +1220,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T15:58:59.710010+00:00",
+  "updated_at": "2026-12-24T16:27:33.832557+00:00",
   "state": "active",
-  "summary": "v2.5.0 shared-aisle implementation is frozen after a focused coverage correction. Third normal verification and exact hosted CI are running; both earlier failed attempts and their cancelled hosted runs remain preserved.",
+  "summary": "v2.5.0 local verification passed in 16m52s, independent local audit in 50s, source install in 22s, and six installed application actions in 5m26s. Hosted CI is still running; browser qualification awaits an owner decision.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1232,12 +1232,12 @@
     {
       "id": "R33-R35",
       "title": "Coordinated warehouse traffic",
-      "detail": "Focused error-path regression coverage is independently reviewed. Third normal verification and exact hosted CI run on frozen source; prior failed attempts remain failed, with no release acceptance claimed."
+      "detail": "Normal verification, strict local coverage, independent local audit, source install and six installed application actions passed. Exact hosted CI and official audit remain pending; browser proof is unverified and not waived."
     }
   ],
   "remaining": [
-    "Consume actual corrected normal and exact hosted results; preserve the failed attempt and cancelled run.",
-    "Complete independent audits and installed application proof; resolve v2.5 browser qualification.",
+    "Finish exact hosted CI and independent official audit using retained passing local checks.",
+    "Complete independent installed-application evidence review and resolve v2.5 browser qualification.",
     "Integrate qualified source into Main and complete tag/downstream/release admission before publication."
   ],
   "blockers": [
@@ -3950,15 +3950,13 @@
   "current_work": {
     "phase": "R33\u2013R35",
     "release": "v2.5.0",
-    "state": "coverage_correction_verification_running",
+    "state": "local_checks_passed_hosted_running",
     "accepted": false,
     "checks_run": true,
     "base": "5a096583acc043b3018d27e8258c1e20a4dcb618",
     "browser_qualification": "Pending owner decision; not waived",
     "source_tree": "c32eb2a5328159bc09293b5cd6dc1fc5b515e899",
-    "tentative_commit": "74ca0c844ee28ef770108a28c8a1204d6391d651",
-    "tentative_commit_qualified": false,
-    "normal_state": "running",
+    "normal_state": "passed",
     "normal_session": 63234,
     "hosted_run": 51619755741,
     "hosted_downstream_run": 51619755735,
@@ -3981,7 +3979,20 @@
         "hosted_run": 51616165318,
         "hosted_state": "cancelled"
       }
-    ]
+    ],
+    "commit": "74ca0c844ee28ef770108a28c8a1204d6391d651",
+    "normal_seconds": 1012.0840945262462,
+    "normal_session_reaped": true,
+    "local_audit": "CLEAR",
+    "local_audit_seconds": 49.945362443104386,
+    "source_install": "passed",
+    "source_install_seconds": 21.583522617816925,
+    "installed_application": "six actions passed; independent evidence review CLEAR",
+    "installed_application_seconds": 325.6027201479301,
+    "browser_qualified": false,
+    "main_promoted": false,
+    "official_audit": "pending",
+    "release_qualified": false
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
