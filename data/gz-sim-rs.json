@@ -1220,9 +1220,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T16:27:33.832557+00:00",
-  "state": "active",
-  "summary": "v2.5.0 local verification passed in 16m52s, independent local audit in 50s, source install in 22s, and six installed application actions in 5m26s. Hosted CI is still running; browser qualification awaits an owner decision.",
+  "updated_at": "2026-12-24T17:22:33.866220+00:00",
+  "state": "blocked",
+  "summary": "v2.5.0 code, tests, strict coverage, installed scenarios, hosted CI and independent audits passed. Browser qualification is the remaining pre-integration blocker; release is not shipped. Hosted CI took 60m26s.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1232,12 +1232,11 @@
     {
       "id": "R33-R35",
       "title": "Coordinated warehouse traffic",
-      "detail": "Normal verification, strict local coverage, independent local audit, source install and six installed application actions passed. Exact hosted CI and official audit remain pending; browser proof is unverified and not waived."
+      "detail": "All non-browser qualification passed at 74ca0c84, including the corrected official audit. Browser proof remains unverified and not waived. Main integration, tag/downstream and release admission follow that decision."
     }
   ],
   "remaining": [
-    "Finish exact hosted CI and independent official audit using retained passing local checks.",
-    "Complete independent installed-application evidence review and resolve v2.5 browser qualification.",
+    "Resolve v2.5 browser qualification: restore browser access or explicitly waive this release only.",
     "Integrate qualified source into Main and complete tag/downstream/release admission before publication."
   ],
   "blockers": [
@@ -3950,7 +3949,7 @@
   "current_work": {
     "phase": "R33\u2013R35",
     "release": "v2.5.0",
-    "state": "local_checks_passed_hosted_running",
+    "state": "nonbrowser_qualified_browser_decision_pending",
     "accepted": false,
     "checks_run": true,
     "base": "5a096583acc043b3018d27e8258c1e20a4dcb618",
@@ -3960,8 +3959,8 @@
     "normal_session": 63234,
     "hosted_run": 51619755741,
     "hosted_downstream_run": 51619755735,
-    "hosted_state": "running",
-    "sole_hosted_watcher_session": 44116,
+    "hosted_state": "passed",
+    "sole_hosted_watcher_session": null,
     "previous_failed_attempts": [
       {
         "candidate": "d41f0afc5621635d24d6d7c2db8fe04c58b4988b",
@@ -3991,8 +3990,26 @@
     "installed_application_seconds": 325.6027201479301,
     "browser_qualified": false,
     "main_promoted": false,
-    "official_audit": "pending",
-    "release_qualified": false
+    "official_audit": "CLEAR",
+    "release_qualified": false,
+    "hosted_seconds": 3626,
+    "hosted_jobs_passed": 15,
+    "hosted_downstream_jobs_passed": 4,
+    "collection": "passed",
+    "collection_seconds": 528.9922925219871,
+    "official_audit_session": null,
+    "failed_official_audit": {
+      "seconds": 225.8790930067189,
+      "reason": "Stale independent R16 cost table; corrected from prior v2.4 originals; original failure preserved"
+    },
+    "observed_speedup": false,
+    "hosted_vs_v24_seconds": 1022,
+    "official_audit_seconds": 368.8663269816898,
+    "official_audit_sha256": "683756b98ba231b7ea0aa1d2543f737f6792a818edcfe66b00ebb19b5b4e8ffb",
+    "owned_operations_active": false,
+    "browser_decision_blocking_since": "2026-12-24T17:22:33.866220+00:00",
+    "elapsed_seconds_to_nonbrowser_completion": 8673.86622,
+    "elapsed_scope": "Approximately14:58UTC through completed nonbrowser qualification; includes implementation, failures, retries, setup and audits. Hosted and local intervals overlap. Browser question was pending during work; this interval is not subtracted as owner wait."
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
