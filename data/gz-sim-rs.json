@@ -1215,14 +1215,14 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T01:38:46Z",
-  "state": "active",
-  "summary": "v2.4.0: exact simulator CI passed all 15 jobs in 43m24s; downstream and installed scenarios/comparisons passed. Original evidence collection is active; final audit and browser decision remain pending. Not yet accepted.",
+  "updated_at": "2026-12-24T01:56:27Z",
+  "state": "blocked",
+  "summary": "v2.4.0 nonbrowser qualification passed, including exact CI and the independent official audit. Awaiting the browser qualification decision before Main integration and release publication. Not shipped; no v2.4 waiver exists.",
   "active": [
     {
       "id": "R30-R32",
       "title": "Warehouse navigation and sensed recovery",
-      "detail": "Review commit 5a096583 passed simulator run 51477157577 (15 jobs), downstream 51477157607, normal verification, local audit, installation and all six mission/comparison commands. Original evidence collection is active; independent official audit and browser decision remain pending. Prior failed attempts remain failed."
+      "detail": "Commit 5a096583 passed normal/strict coverage, local audit, installation, all six mission/comparison commands and exact hosted/downstream CI. Official audit cleared in351.456s with all five RAW comparisons byte-exact. Browser decision remains open; Main/tag admission and publication have not run. Prior failures remain failed."
     },
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1231,11 +1231,11 @@
     }
   ],
   "remaining": [
-    "Finish original hosted evidence collection and independent official audit.",
-    "Resolve v2.4.0 browser qualification, then integrate into Main and pass immutable-tag release admission before publication."
+    "Resolve browser qualification or an explicit v2.4.0-only owner decision; no waiver is currently granted.",
+    "Then perform normal Main integration, exact Main/downstream checks, immutable tag/downstream checks, release admission and publication."
   ],
   "blockers": [
-    "Browser qualification remains pending for v2.4.0; no waiver has been granted for this release. The v2.3.0 exception does not transfer."
+    "Awaiting the v2.4.0 browser qualification decision. No browser pass or v2.4.0 waiver exists; v2.3.0 waiver does not transfer."
   ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
