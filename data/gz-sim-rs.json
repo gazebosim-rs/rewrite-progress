@@ -1230,17 +1230,25 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-25T14:17:24.668322+00:00",
+  "updated_at": "2026-12-25T15:30:33.675130+00:00",
   "state": "active",
-  "summary": "v2.6.0 shipped on Main: repeatable warehouse shifts, physical returns, fair crossing and deterministic replay. Browser qualification is owner-waived and unverified.",
+  "summary": "Implementing v2.7 mesh-aware RGB/depth sensing after reviewing the retained Gazebo migration gaps.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
       "title": "Uneven-terrain walking with measured weight transfer",
       "detail": "The sixth landing now exactly matches the released walker on all 26,001 impulse and sliding samples. A new ground-pressure sensor passed analytical and reset checks. The wider independent walking suite and release gates remain open."
+    },
+    {
+      "id": "RENDER-02",
+      "title": "Mesh-aware camera sensing",
+      "detail": "Admitting immutable local mesh visuals, extending the existing camera worker, and preparing generic wire/lifecycle regressions. Implementation and independent review precede tests."
     }
   ],
-  "remaining": [],
+  "remaining": [
+    "Complete mesh asset and renderer implementation and independent review.",
+    "Run consolidated verification, installed proof and applicable browser qualification; integrate and publish through Main."
+  ],
   "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
@@ -1259,7 +1267,7 @@
       "state": "success",
       "url": "https://github.com/gazebosim-rs/gz-sim-rs/actions/runs/51797132231"
     },
-    "note": "Normal hook, strict coverage, local and official audits, hosted CI, installed scenarios, reset comparisons and Main-first release admission passed. Browser qualification is owner-waived and unverified for v2.6.0 only. Profile counts are reported separately to avoid double-counting overlapping tests.",
+    "note": "Retained measurements describe the published v2.6 revision only. v2.7 implementation has not been tested or accepted.",
     "revision_url": "https://github.com/gazebosim-rs/gz-sim-rs/commit/51de37fd937d7ce2d315ca6fdea99d7cb6568f26"
   },
   "R2_R9_acceptance": {
@@ -3947,77 +3955,9 @@
     }
   ],
   "current_work": {
-    "phase": "R36-R38",
-    "state": "accepted_and_shipped",
-    "candidate": "51de37fd937d7ce2d315ca6fdea99d7cb6568f26",
-    "source_tree": "cf6b3b4f51c11bf1d5e517bf470e7f05abb782e3",
-    "accepted": true,
-    "checks_passed": true,
-    "normal_passed": true,
-    "normal_seconds": 925.1698593972251,
-    "local_audit_passed": true,
-    "source_install_passed": true,
-    "installed_application_passed": true,
-    "reset_compare_passed": true,
-    "negative_compare_passed": true,
-    "application_audit_passed": true,
-    "official_audit_passed": true,
-    "hosted_run": 51789319758,
-    "hosted_passed_jobs": 15,
-    "downstream_run": 51789319834,
-    "downstream_passed_jobs": 4,
-    "browser_qualification": "WAIVED BY OWNER / UNVERIFIED for v2.6.0 only",
-    "rust_profiles": {
-      "headless": {
-        "passed": 4619,
-        "failed": 0,
-        "ignored": 53
-      },
-      "renderer": {
-        "passed": 4014,
-        "failed": 0,
-        "ignored": 144
-      }
-    },
-    "python_tests_passed": 755,
-    "main_commit": "51de37fd937d7ce2d315ca6fdea99d7cb6568f26",
-    "release_tag": "v2.6.0",
-    "release_url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.6.0",
-    "release_id": 497392592,
-    "published_at": "2026-12-25T14:16:06Z",
-    "timing": {
-      "first_recorded_start_utc": "2026-12-24T21:28:51+00:00",
-      "resume_reference_utc": "2026-12-25T12:44:00+00:00",
-      "resume_reference_precision": "minute",
-      "completed_utc": "2026-12-25T14:16:07.999937+00:00",
-      "inclusive_elapsed_seconds": 60436.999937,
-      "local_normal_attempt_seconds": [
-        147.74604172632098,
-        1199.0662520593032,
-        1036.302332954947,
-        925.1698593972251
-      ],
-      "hosted_watch_seconds": 2502.073,
-      "first_recorded_start_precision": "second",
-      "resumed_elapsed_seconds": 5527.999937
-    },
-    "main_runs": {
-      "simulator": {
-        "run": 51797132231,
-        "jobs": 15
-      },
-      "downstream": {
-        "run": 51797132203,
-        "jobs": 4
-      },
-      "release-main-ancestry": {
-        "run": 51797132219,
-        "jobs": 1
-      }
-    },
-    "tag_downstream_run": 51797697307,
-    "release_admission_run": 51797925886,
-    "release_readback_at": "2026-12-25T14:16:07.999937+00:00"
+    "phase": "R39-R41",
+    "state": "implementation",
+    "scope": "Mesh-aware RGB/depth sensing; no new passing evidence."
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
@@ -5219,5 +5159,78 @@
     "browser_qualification": "WAIVED BY OWNER / UNVERIFIED for v2.6.0 only",
     "all_other_gates_passed": true,
     "main_before_release": true
+  },
+  "previous_work": {
+    "phase": "R36-R38",
+    "state": "accepted_and_shipped",
+    "candidate": "51de37fd937d7ce2d315ca6fdea99d7cb6568f26",
+    "source_tree": "cf6b3b4f51c11bf1d5e517bf470e7f05abb782e3",
+    "accepted": true,
+    "checks_passed": true,
+    "normal_passed": true,
+    "normal_seconds": 925.1698593972251,
+    "local_audit_passed": true,
+    "source_install_passed": true,
+    "installed_application_passed": true,
+    "reset_compare_passed": true,
+    "negative_compare_passed": true,
+    "application_audit_passed": true,
+    "official_audit_passed": true,
+    "hosted_run": 51789319758,
+    "hosted_passed_jobs": 15,
+    "downstream_run": 51789319834,
+    "downstream_passed_jobs": 4,
+    "browser_qualification": "WAIVED BY OWNER / UNVERIFIED for v2.6.0 only",
+    "rust_profiles": {
+      "headless": {
+        "passed": 4619,
+        "failed": 0,
+        "ignored": 53
+      },
+      "renderer": {
+        "passed": 4014,
+        "failed": 0,
+        "ignored": 144
+      }
+    },
+    "python_tests_passed": 755,
+    "main_commit": "51de37fd937d7ce2d315ca6fdea99d7cb6568f26",
+    "release_tag": "v2.6.0",
+    "release_url": "https://github.com/gazebosim-rs/gz-sim-rs/releases/tag/v2.6.0",
+    "release_id": 497392592,
+    "published_at": "2026-12-25T14:16:06Z",
+    "timing": {
+      "first_recorded_start_utc": "2026-12-24T21:28:51+00:00",
+      "resume_reference_utc": "2026-12-25T12:44:00+00:00",
+      "resume_reference_precision": "minute",
+      "completed_utc": "2026-12-25T14:16:07.999937+00:00",
+      "inclusive_elapsed_seconds": 60436.999937,
+      "local_normal_attempt_seconds": [
+        147.74604172632098,
+        1199.0662520593032,
+        1036.302332954947,
+        925.1698593972251
+      ],
+      "hosted_watch_seconds": 2502.073,
+      "first_recorded_start_precision": "second",
+      "resumed_elapsed_seconds": 5527.999937
+    },
+    "main_runs": {
+      "simulator": {
+        "run": 51797132231,
+        "jobs": 15
+      },
+      "downstream": {
+        "run": 51797132203,
+        "jobs": 4
+      },
+      "release-main-ancestry": {
+        "run": 51797132219,
+        "jobs": 1
+      }
+    },
+    "tag_downstream_run": 51797697307,
+    "release_admission_run": 51797925886,
+    "release_readback_at": "2026-12-25T14:16:07.999937+00:00"
   }
 }
