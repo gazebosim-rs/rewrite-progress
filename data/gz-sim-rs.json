@@ -1230,9 +1230,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-25T15:30:33.675130+00:00",
-  "state": "active",
-  "summary": "Implementing v2.7 mesh-aware RGB/depth sensing after reviewing the retained Gazebo migration gaps.",
+  "updated_at": "2026-12-25T15:38:17.635909+00:00",
+  "state": "blocked",
+  "summary": "v2.7 mesh-camera implementation and independent source review are complete; verification is held for storage.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1242,14 +1242,16 @@
     {
       "id": "RENDER-02",
       "title": "Mesh-aware camera sensing",
-      "detail": "Admitting immutable local mesh visuals, extending the existing camera worker, and preparing generic wire/lifecycle regressions. Implementation and independent review precede tests."
+      "detail": "Local STL/glTF/GLB camera meshes, GPU geometry reuse and generic wire/lifecycle regression code are implemented and source-reviewed. No tests or release acceptance yet."
     }
   ],
   "remaining": [
     "Complete mesh asset and renderer implementation and independent review.",
     "Run consolidated verification, installed proof and applicable browser qualification; integrate and publish through Main."
   ],
-  "blockers": [],
+  "blockers": [
+    "Verification storage is below the retained starting floor: about66GiB free versus70GiB minimum; requested20GiB additional headroom. Protected caches and evidence are preserved."
+  ],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "51de37fd937d7ce2d315ca6fdea99d7cb6568f26",
@@ -3956,8 +3958,13 @@
   ],
   "current_work": {
     "phase": "R39-R41",
-    "state": "implementation",
-    "scope": "Mesh-aware RGB/depth sensing; no new passing evidence."
+    "state": "source_reviewed_storage_blocked",
+    "accepted": false,
+    "checks_passed": false,
+    "candidate_tree": "f6871a0acbceed157619d00cd97b0a530d8ccd4d",
+    "source_review": "CLEAR",
+    "tests_run": false,
+    "browser_qualification": "PENDING; no prior release waiver transfers"
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
