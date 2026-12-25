@@ -1225,9 +1225,9 @@
   "system_status": {
     "apply_joint_force": "in_progress"
   },
-  "updated_at": "2026-12-24T22:09:08.151250+00:00",
-  "state": "blocked",
-  "summary": "v2.6.0 correction is reviewed. Local tests passed, but Clippy failed; the next pass needs more disk space. Browser qualification remains unresolved.",
+  "updated_at": "2026-12-25T12:52:10.277918+00:00",
+  "state": "active",
+  "summary": "v2.6.0 final local and hosted checks are running after reviewed Clippy fixes and 25.06 GiB of obsolete compiler cleanup. Browser qualification is explicitly owner-waived and unverified.",
   "active": [
     {
       "id": "PHYSICS-SENSED-SUPPORT",
@@ -1237,19 +1237,15 @@
     {
       "id": "R36-R38",
       "title": "Repeatable warehouse operations",
-      "detail": "Local verification finished in 19m59s and failed Clippy; headless 4,619 and renderer 4,012 tests passed. Corrections are reviewed. Hosted checks continue; successor verification awaits storage. No release acceptance claimed."
+      "detail": "Implementation and correction review complete. Fresh final checks are running with warm caches; prior failed runs stay failed. Fuel, demo and evidence preserved. Browser exception applies only to v2.6.0; all other release gates remain required."
     }
   ],
   "remaining": [
-    "Finish local/hosted qualification and independent audits.",
+    "Complete local and hosted verification and independent audits.",
     "Run installed shift scenarios and inspect reset/archive evidence.",
-    "Resolve v2.6 browser qualification; prior exceptions do not transfer.",
     "Integrate into Main, complete release admission and publish v2.6.0."
   ],
-  "blockers": [
-    "About 25 GiB additional free space needed for retained verification and archive allocation; reviewed cleanup rejected inaccessible process inspection before deleting anything.",
-    "Browser qualification or an explicit v2.6-only owner exception is still required."
-  ],
+  "blockers": [],
   "history_url": "https://github.com/gazebosim-rs/rewrite-progress/blob/414a02a5bb305abb964873059c546b15ee2f56ec/data/gz-sim-rs.json",
   "quality": {
     "revision": "74ca0c844ee28ef770108a28c8a1204d6391d651",
@@ -3956,14 +3952,18 @@
   ],
   "current_work": {
     "phase": "R36-R38",
-    "state": "reviewed_correction_storage_blocked",
+    "state": "final_verification",
     "candidate": "9cf8d04b67b16c17fecc1f13c2f27c52b7371761",
     "checks_passed": false,
     "previous_hosted_run": 51672333965,
     "previous_normal_seconds": 1199.0662520593032,
     "previous_normal": "failed_clippy",
     "headless_tests_passed": 4619,
-    "renderer_tests_passed": 4012
+    "renderer_tests_passed": 4012,
+    "hosted_run": 51787300761,
+    "downstream_run": 51787300781,
+    "browser_qualification": "WAIVED BY OWNER / UNVERIFIED for v2.6.0 only",
+    "cleanup_allocated_bytes": 26908717056
   },
   "next_R14_verification": {
     "state": "R14_complete_no_further_window_selected",
